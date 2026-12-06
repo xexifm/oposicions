@@ -299,6 +299,34 @@
   "ECB2025": {
    "name": "Estratègia catalana de la bicicleta 2025 (Acord GOV/160/2019) i Programa d'actuació 2026-2030 (Acord GOV/74/2026)",
    "url": "https://territori.gencat.cat/ca/03_infraestructures_i_mobilitat/bicicleta/"
+  },
+  "ESTBICIVIA": {
+   "name": "Nous estàndards de disseny de la Bicivia (AMB, Jornada tècnica 25-3-2025)",
+   "url": "https://blogs.amb.cat/bicicleta/wp-content/uploads/sites/5/2025/03/Presentacio-nous-estandards-de-disseny-de-la-Bicivia.pdf"
+  },
+  "AUDBICIVIA": {
+   "name": "Informe d'auditoria de la xarxa Bicivia 2024 (AMB; COMOBA i Col·lectiu Punt 6)",
+   "url": "https://blogs.amb.cat/bicicleta/wp-content/uploads/sites/5/2025/04/PRESENTACIO-AUDITORIA-BICIVIA-2024.pdf"
+  },
+  "PLANOLAMB": {
+   "name": "Xarxa pedalable de l'àrea metropolitana de Barcelona (plànol AMB 2025)",
+   "url": "https://recam.amb.cat/bitstreams/a1411850-cee2-44ac-8164-8567150bbe1b/download"
+  },
+  "AMBICI": {
+   "name": "AMBici, la bicicleta metropolitana (TMB) i notes de TMB sobre el servei",
+   "url": "https://www.tmb.cat/ca/ambici-bici-metropolitana"
+  },
+  "BICIBOX": {
+   "name": "Reglament del servei Bicibox (modificació aprovada inicialment pel Consell Metropolità el 20-12-2022, BOPB)",
+   "url": "https://bop.diba.cat/anuncio/descargar-pdf/3377264"
+  },
+  "BBXMETRO": {
+   "name": "«El servei d'aparcament segur Bicibox arriba al metro» (TMB, 21-7-2021)",
+   "url": "https://noticies.tmb.cat/sala-de-premsa/servei-daparcament-segur-bicicletes-particulars-bicibox-arriba-metro"
+  },
+  "CORNMOBACT": {
+   "name": "Mobilitat activa (Cornellà Natura, Ajuntament de Cornellà)",
+   "url": "https://www.cornella.cat/ca/viure-a-cornella/cornella-natura/cornella-natura/mobilitat-sostenible-i-qualitat-de-l-aire/mobilitat-activa"
   }
  },
  "blocks": {
@@ -920,7 +948,12 @@
    "block": 11,
    "blockName": "Específic · La bicicleta",
    "sources": [
-    "L9_2003"
+    "RD518_2026",
+    "ESTBICIVIA",
+    "AUDBICIVIA",
+    "D209_2023",
+    "ORDCIRCCORN",
+    "L9_2025"
    ]
   },
   {
@@ -929,7 +962,11 @@
    "block": 11,
    "blockName": "Específic · La bicicleta",
    "sources": [
-    "L9_2003"
+    "CORNMOBACT",
+    "ESTBICIVIA",
+    "AUDBICIVIA",
+    "PLANOLAMB",
+    "CORNNAT"
    ]
   },
   {
@@ -938,7 +975,12 @@
    "block": 11,
    "blockName": "Específic · La bicicleta",
    "sources": [
-    "L9_2003"
+    "L9_2025",
+    "ECB2025",
+    "AUDBICIVIA",
+    "BBXMETRO",
+    "PLANOLAMB",
+    "PMMU2019"
    ]
   },
   {
@@ -947,7 +989,10 @@
    "block": 11,
    "blockName": "Específic · La bicicleta",
    "sources": [
-    "L9_2003"
+    "AMBICI",
+    "L9_2025",
+    "BICIBOX",
+    "AUDBICIVIA"
    ]
   },
   {
@@ -956,7 +1001,12 @@
    "block": 11,
    "blockName": "Específic · La bicicleta",
    "sources": [
-    "L9_2003"
+    "BICIBOX",
+    "CORNMOBACT",
+    "BBXMETRO",
+    "L9_2025",
+    "RD518_2026",
+    "ORDCIRCCORN"
    ]
   },
   {

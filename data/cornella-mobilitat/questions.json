@@ -8482,6 +8482,806 @@
    "explain": "Els quatre eixos són vies ciclistes QUOTIDIANES, rutes CICLOTURÍSTIQUES, INTERMODALITAT amb aparcaments segurs, i PROMOCIÓ I GOVERNANÇA. No inclou cap eix d'ajuts a la compra.",
    "source": "ECB2025",
    "article": "Acord GOV/74/2026"
+  },
+  {
+   "id": "t136q1",
+   "theme": 136,
+   "block": 11,
+   "q": "Amb quin senyal pot l'autoritat fer obligatori l'ús del carril bici segons l'art. 153 del RGC?",
+   "options": [
+    "R-407a",
+    "S-28",
+    "R-101",
+    "P-22"
+   ],
+   "correct": 0,
+   "explain": "L'art. 153.1 del RGC (RD 518/2026) diu que, si hi ha carril bici, el seu ús és PREFERENT, i que l'autoritat competent el pot fer OBLIGATORI amb el senyal R-407a (via reservada per a cicles).",
+   "source": "RD518_2026",
+   "article": "Art. 153 RGC"
+  },
+  {
+   "id": "t136q2",
+   "theme": 136,
+   "block": 11,
+   "q": "Quina separació mínima han de deixar els vehicles a motor amb el ciclista que els precedeix al mateix carril?",
+   "options": [
+    "1,5 metres",
+    "5 metres",
+    "2 metres",
+    "10 metres"
+   ],
+   "correct": 1,
+   "explain": "L'art. 153.4 del RGC obliga els conductors de vehicles a motor a deixar una separació mínima de 5 METRES amb els ciclistes que els precedeixen en el mateix carril. A l'avançament s'aplica la norma general d'1,5 m.",
+   "source": "RD518_2026",
+   "article": "Art. 153.4 RGC"
+  },
+  {
+   "id": "t136q3",
+   "theme": 136,
+   "block": 11,
+   "q": "En quins carrers pot l'ajuntament permetre la circulació de bicicletes en contrasentit segons el RGC?",
+   "options": [
+    "De dos carrils per sentit a 50 km/h",
+    "Només a les travessies",
+    "D'un sol carril i limitats a 30 km/h",
+    "A qualsevol carrer sense senyalitzar-ho"
+   ],
+   "correct": 2,
+   "explain": "L'art. 153.6 del RGC permet a l'autoritat municipal, amb senyalització prèvia, autoritzar la bici en els dos sentits en vies urbanes d'UN SOL CARRIL limitades a 30 KM/H o menys.",
+   "source": "RD518_2026",
+   "article": "Art. 153.6 RGC"
+  },
+  {
+   "id": "t136q4",
+   "theme": 136,
+   "block": 11,
+   "q": "Quina amplada recomanable fixen els estàndards de la Bicivia per a un carril bici segregat bidireccional?",
+   "options": [
+    "1,5 metres, més el resguard",
+    "2 metres, més el resguard",
+    "5 metres, més el resguard",
+    "3 metres o més, més el resguard"
+   ],
+   "correct": 3,
+   "explain": "Els estàndards de la Bicivia (AMB, 2025) recomanen ≥ 3 M + R per al carril segregat BIDIRECCIONAL, amb un mínim de 2,4 m + R. Per a l'unidireccional, ≥ 2 m + R i mínim 1,5 m + R.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t136q5",
+   "theme": 136,
+   "block": 11,
+   "q": "Quin resguard cal deixar si el carril bici està delimitat per un element de més de 0,60 m d'alçada?",
+   "options": [
+    "0,50 m",
+    "0 m",
+    "0,20 m",
+    "0,25 m"
+   ],
+   "correct": 0,
+   "explain": "Segons els estàndards de la Bicivia, el RESGUARD depèn de l'element: 0 m per a desnivells ≤ 0,06 m; 0,20 m per a vorades de 0,06 a 0,15 m; 0,25 m per a separadors de 0,15 a 0,60 m; 0,50 m per a elements de més de 0,60 m.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t136q6",
+   "theme": 136,
+   "block": 11,
+   "q": "Per sobre de quina intensitat de trànsit no es considera segura una via compartida entre cotxes i bicicletes?",
+   "options": [
+    "100 vehicles/dia",
+    "1.000 vehicles/dia",
+    "6.000 vehicles/dia",
+    "20.000 vehicles/dia"
+   ],
+   "correct": 1,
+   "explain": "Els estàndards de la Bicivia, citant el Manual per al disseny de vies ciclistes de Catalunya, diuen que perquè una via sigui segura com a via COMPARTIDA, la IMD no pot superar els 1.000 VEHICLES/DIA i les velocitats han de ser baixes.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t136q7",
+   "theme": 136,
+   "block": 11,
+   "q": "Quina il·luminació mitjana demanen els estàndards de la Bicivia a les cruïlles?",
+   "options": [
+    "1 lux",
+    "5 lux",
+    "15 lux",
+    "50 lux"
+   ],
+   "correct": 2,
+   "explain": "Els estàndards de la Bicivia demanen una il·luminació mitjana de 10 LUX a la via i de 15 LUX a les cruïlles, com indica el Reial decret 1890/2008, d'eficiència energètica en l'enllumenat exterior.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t136q8",
+   "theme": 136,
+   "block": 11,
+   "q": "On s'han d'ubicar els carrils bici segons l'art. 18.4 del Codi d'accessibilitat?",
+   "options": [
+    "Sempre a la vorera",
+    "Al mig de la vorera, sense separació",
+    "Als parcs, mai als carrers",
+    "A la calçada"
+   ],
+   "correct": 3,
+   "explain": "L'art. 18.4 del Codi d'accessibilitat (Decret 209/2023) diu que els carrils bici i VMP s'han d'ubicar a la CALÇADA. Si el trànsit intens justifica aixecar-los a nivell de vorera, cal una separació física continuada amb la vorera.",
+   "source": "D209_2023",
+   "article": "Art. 18.4 Codi d'accessibilitat"
+  },
+  {
+   "id": "t136q9",
+   "theme": 136,
+   "block": 11,
+   "q": "Què exigeix el Codi d'accessibilitat per a un carril bici en una via de plataforma única sense separació física?",
+   "options": [
+    "Paviment tàctil i contrast cromàtic",
+    "Una barana contínua d'1 m d'alçada",
+    "Un semàfor a cada portal del carrer",
+    "Un límit de 5 km/h per a les bicis"
+   ],
+   "correct": 0,
+   "explain": "L'art. 18.5 del Codi exigeix, en plataforma única i espais lliures, una PAVIMENTACIÓ TÀCTIL DIFERENCIADA i un CONTRAST CROMÀTIC perquè les persones cegues o amb baixa visió identifiquin el carril. No cal si ja hi ha separació física.",
+   "source": "D209_2023",
+   "article": "Art. 18.5 Codi d'accessibilitat"
+  },
+  {
+   "id": "t136q10",
+   "theme": 136,
+   "block": 11,
+   "q": "A quina velocitat màxima poden circular els VMP pel carril bici en vorera segons l'ordenança de Cornellà?",
+   "options": [
+    "5 km/h",
+    "10 km/h",
+    "20 km/h",
+    "25 km/h"
+   ],
+   "correct": 1,
+   "explain": "L'art. 12.10 de l'ordenança de circulació de Cornellà permet als VMP circular pel carril bici en VORERA a un màxim de 10 KM/H, i pel carril bici en CALÇADA a un màxim de 25 km/h, sempre en el sentit senyalitzat.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 12 Ordenança de circulació"
+  },
+  {
+   "id": "t137q1",
+   "theme": 137,
+   "block": 11,
+   "q": "Quants quilòmetres de xarxa pedalable té Cornellà segons l'Ajuntament?",
+   "options": [
+    "Uns 9 km",
+    "Uns 17 km",
+    "Més de 42 km",
+    "Més de 120 km"
+   ],
+   "correct": 2,
+   "explain": "La pàgina de mobilitat activa de Cornellà Natura diu que la ciutat compta amb MÉS DE 42 KM de xarxa pedalable, formada per vies de diverses característiques regulades per l'ordenança de circulació.",
+   "source": "CORNMOBACT",
+   "article": "Cornellà Natura, mobilitat activa"
+  },
+  {
+   "id": "t137q2",
+   "theme": 137,
+   "block": 11,
+   "q": "Quins eixos de la xarxa principal Bicivia passen per Cornellà?",
+   "options": [
+    "Bicivia 1 i 3",
+    "Bicivia 2 i 4",
+    "Bicivia 8 i 9",
+    "Bicivia 5 i 7"
+   ],
+   "correct": 3,
+   "explain": "Segons l'auditoria de la Bicivia, per Cornellà hi passen la BICIVIA 5 (Cornellà-Badalona pel carrer de Provença) i la BICIVIA 7 (Castelldefels-Barcelona per la C-245).",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t137q3",
+   "theme": 137,
+   "block": 11,
+   "q": "Quin òrgan va aprovar la Bicivia i en quin any?",
+   "options": [
+    "El Consell Metropolità, el 2016",
+    "El Parlament de Catalunya, el 2010",
+    "El Ministeri de Transports, el 2021",
+    "El ple de Cornellà, el 2019"
+   ],
+   "correct": 0,
+   "explain": "Els estàndards de la Bicivia expliquen que és la xarxa de vies pedalables metropolitanes aprovada pel CONSELL METROPOLITÀ el 2016, per connectar en bici tots els municipis de l'AMB de manera segura, directa i contínua.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t137q4",
+   "theme": 137,
+   "block": 11,
+   "q": "Quins municipis uneix la xarxa primària o bàsica de la Bicivia?",
+   "options": [
+    "Només els de la costa",
+    "Els de més de 25.000 habitants",
+    "Els de menys de 5.000 habitants",
+    "Només els que tenen estació de metro"
+   ],
+   "correct": 1,
+   "explain": "La XARXA PRIMÀRIA de la Bicivia, d'uns 275 km, uneix els municipis de més de 25.000 HABITANTS i els centres de treball de més de 4.000 llocs de treball. La secundària uneix la resta.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t137q5",
+   "theme": 137,
+   "block": 11,
+   "q": "Quants grans eixos té la xarxa primària de la Bicivia?",
+   "options": [
+    "5: tots horitzontals",
+    "12: 6 verticals i 6 horitzontals",
+    "9: 4 verticals i 5 horitzontals",
+    "3: un per riu i un per la costa"
+   ],
+   "correct": 2,
+   "explain": "La xarxa primària de la Bicivia té 9 GRANS EIXOS: 4 VERTICALS, que la travessen de nord a sud, i 5 HORITZONTALS, que la creuen d'est a oest.",
+   "source": "ESTBICIVIA",
+   "article": "Estàndards Bicivia 2025"
+  },
+  {
+   "id": "t137q6",
+   "theme": 137,
+   "block": 11,
+   "q": "Quin percentatge de la Bicivia del municipi de Cornellà estava executat segons l'auditoria (dades d'octubre de 2023)?",
+   "options": [
+    "El 11,73 %",
+    "El 50 %",
+    "El 98,36 %",
+    "El 76,93 %"
+   ],
+   "correct": 3,
+   "explain": "La taula per municipis de l'auditoria de la Bicivia dona a Cornellà 6 km de xarxa principal, 16,74 km de Bicivia en total i un 76,93 % EXECUTAT.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t137q7",
+   "theme": 137,
+   "block": 11,
+   "q": "Quin tram d'alta complexitat de la Bicivia afecta Cornellà?",
+   "options": [
+    "El pas sobre el Llobregat (C-245)",
+    "El túnel de Vallvidrera",
+    "El pont sobre l'AP-7 a Sant Cugat",
+    "El soterrament de les vies a Sant Feliu"
+   ],
+   "correct": 0,
+   "explain": "L'auditoria inclou com a tram d'alta complexitat el PAS SOBRE EL RIU LLOBREGAT (C-245) entre Cornellà i Sant Boi, a la Bicivia 7 i de titularitat de la Generalitat, que era en redacció.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t137q8",
+   "theme": 137,
+   "block": 11,
+   "q": "Quin percentatge de tota la Bicivia (544,7 km) estava executat segons l'auditoria del 2024?",
+   "options": [
+    "Un 15 % aproximadament",
+    "Un 66 % aproximadament",
+    "Un 35 % aproximadament",
+    "Un 95 % aproximadament"
+   ],
+   "correct": 1,
+   "explain": "L'auditoria dona 544,7 km planificats i 361,5 km executats, és a dir un 66,37 %. Per això una de les recomanacions és completar el 34 % restant.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t137q9",
+   "theme": 137,
+   "block": 11,
+   "q": "Per on travessa Barcelona la Bicivia 5, que surt de Cornellà?",
+   "options": [
+    "Per la Diagonal",
+    "Pel front marítim",
+    "Pel carrer de Provença",
+    "Per la Meridiana"
+   ],
+   "correct": 2,
+   "explain": "La Bicivia 5 connecta CORNELLÀ amb BADALONA i travessa Barcelona pel carrer de PROVENÇA. Passa per l'Hospitalet, Barcelona, Santa Coloma i Badalona.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t137q10",
+   "theme": 137,
+   "block": 11,
+   "q": "Quina ruta cicloturística europea passa per Cornellà?",
+   "options": [
+    "L'EuroVelo 1 (Ruta Atlàntica)",
+    "La Via de la Plata cicloturista",
+    "El Camí de Sant Jaume en bici",
+    "L'EuroVelo 8 (Ruta Mediterrània)"
+   ],
+   "correct": 3,
+   "explain": "L'Ajuntament destaca que Cornellà és punt de pas de l'EUROVELO 8, coneguda com la RUTA MEDITERRÀNIA, una de les principals rutes de cicloturisme d'Europa.",
+   "source": "CORNMOBACT",
+   "article": "Cornellà Natura, mobilitat activa"
+  },
+  {
+   "id": "t138q1",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin ordre de prioritat estableix l'art. 28 de la Llei 9/2025 per a la mobilitat urbana?",
+   "options": [
+    "Activa, transport públic, alta ocupació i privat",
+    "Privat, transport públic, activa i alta ocupació",
+    "Transport públic, privat, activa i alta ocupació",
+    "Alta ocupació, activa, privat i transport públic"
+   ],
+   "correct": 0,
+   "explain": "L'art. 28 de la Llei 9/2025 diu que s'afavorirà, en aquest ordre: la MOBILITAT ACTIVA (a peu i en bici), el TRANSPORT PÚBLIC COL·LECTIU, els esquemes d'ALTA OCUPACIÓ i, en el vehicle privat, les tecnologies menys contaminants.",
+   "source": "L9_2025",
+   "article": "Art. 28 Llei 9/2025"
+  },
+  {
+   "id": "t138q2",
+   "theme": 138,
+   "block": 11,
+   "q": "Cada quant s'ha de revisar l'Estratègia Estatal d'impuls de la bicicleta segons la Llei 9/2025?",
+   "options": [
+    "Cada any",
+    "Cada 5 anys",
+    "Cada 2 anys",
+    "Cada 10 anys"
+   ],
+   "correct": 1,
+   "explain": "La DA 6a de la Llei 9/2025 diu que l'Estratègia Estatal d'impuls de la bicicleta definirà criteris i indicadors de seguiment, i que la seva revisió i actualització es farà CADA 5 ANYS.",
+   "source": "L9_2025",
+   "article": "DA 6a Llei 9/2025"
+  },
+  {
+   "id": "t138q3",
+   "theme": 138,
+   "block": 11,
+   "q": "Qui aprova l'Estratègia Estatal d'impuls de l'ús de la bicicleta?",
+   "options": [
+    "Les Corts Generals",
+    "La DGT i el Ministeri d'Interior",
+    "El Consell de Ministres",
+    "La Federació de Municipis"
+   ],
+   "correct": 2,
+   "explain": "La DA 6a.3 de la Llei 9/2025 atribueix al CONSELL DE MINISTRES l'aprovació de l'Estratègia, a proposta del Ministeri de Transports i Mobilitat Sostenible.",
+   "source": "L9_2025",
+   "article": "DA 6a Llei 9/2025"
+  },
+  {
+   "id": "t138q4",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin servei de l'AMB cedeix temporalment bicicletes elèctriques a empreses?",
+   "options": [
+    "Bicivia",
+    "AMBici",
+    "Bicing",
+    "Biciempresa"
+   ],
+   "correct": 3,
+   "explain": "Entre les accions del PMMU per impulsar la bici, l'AMB cita BICIEMPRESA: campanyes de cessió temporal de bicicletes elèctriques a les empreses, al costat de Bicibox, e-Bicibox i la Bicivia.",
+   "source": "BBXMETRO",
+   "article": "TMB, Bicibox al metro"
+  },
+  {
+   "id": "t138q5",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin percentatge de les persones usuàries comptades a la Bicivia són dones, segons l'auditoria del 2024?",
+   "options": [
+    "El 18 %",
+    "El 5 %",
+    "El 50 %",
+    "El 64 %"
+   ],
+   "correct": 0,
+   "explain": "L'auditoria de la Bicivia, feta amb perspectiva feminista, constata una gran bretxa de gènere: a l'aforament de la Bicivia les dones ciclistes són només el 18 % de les persones usuàries.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t138q6",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin percentatge d'usuaris de Bicibox el feia servir per anar a la feina o a estudiar el 2020?",
+   "options": [
+    "El 18 %",
+    "El 64 %",
+    "El 42 %",
+    "El 95,8 %"
+   ],
+   "correct": 1,
+   "explain": "Segons l'enquesta a 800 usuaris de Bicibox, els desplaçaments per FEINA o ESTUDIS van passar del 42 % (2018) al 64 % (2020). El 95,8 % considera el servei segur o molt segur.",
+   "source": "BBXMETRO",
+   "article": "Enquesta Bicibox 2020-2021"
+  },
+  {
+   "id": "t138q7",
+   "theme": 138,
+   "block": 11,
+   "q": "Quina mesura recomana l'auditoria de la Bicivia per millorar la percepció de seguretat de les dones?",
+   "options": [
+    "Prohibir la bici de nit",
+    "Tancar els carrils a les 22 h",
+    "Auditories nocturnes amb dones",
+    "Augmentar la velocitat permesa"
+   ],
+   "correct": 2,
+   "explain": "L'auditoria recomana fer AUDITORIES DE SEGURETAT NOCTURNES amb dones ciclistes, il·luminació contínua per usar la xarxa les 24 hores i un protocol contra l'assetjament viari.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t138q8",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin d'aquests objectius NO és dels que fixa la DA 6a de la Llei 9/2025 per a l'Estratègia de la bicicleta?",
+   "options": [
+    "Fomentar el cicloturisme",
+    "Aprofitar el potencial de la indústria",
+    "Promoure la intermodalitat amb el transport públic",
+    "Fer obligatori el casc a tots els adults"
+   ],
+   "correct": 3,
+   "explain": "La DA 6a cita: promoure un ús segur i eficient, la bici en la mobilitat quotidiana i l'última milla, el CICLOTURISME i la salut, la INDÚSTRIA i l'ocupació, i la INTERMODALITAT amb el transport públic. No parla del casc.",
+   "source": "L9_2025",
+   "article": "DA 6a Llei 9/2025"
+  },
+  {
+   "id": "t138q9",
+   "theme": 138,
+   "block": 11,
+   "q": "Quina dada d'equivalència fa servir el plànol de la xarxa pedalable de l'AMB per animar a pedalar?",
+   "options": [
+    "1 km ≈ 5 minuts en bici",
+    "1 km ≈ 1 minut en bici",
+    "1 km ≈ 15 minuts en bici",
+    "1 km ≈ 30 minuts en bici"
+   ],
+   "correct": 0,
+   "explain": "El plànol de la xarxa pedalable metropolitana del 2025 indica que 1 KM són uns 5 MINUTS en bicicleta, i que els trajectes de fins a 10 km són ideals per fer-los pedalant.",
+   "source": "PLANOLAMB",
+   "article": "Plànol xarxa pedalable AMB 2025"
+  },
+  {
+   "id": "t138q10",
+   "theme": 138,
+   "block": 11,
+   "q": "Quina estructura de l'AMB fa la promoció escolar, laboral i formativa de la bici?",
+   "options": [
+    "L'Autoritat del Transport Metropolità",
+    "L'Oficina Metropolitana de la Bicicleta",
+    "El Servei Català de Trànsit",
+    "La Mesa de la Bicicleta de Catalunya"
+   ],
+   "correct": 1,
+   "explain": "L'auditoria de la Bicivia explica que la promoció de la bici (escolar, laboral, formació en circulació segura i suport a entitats) es desenvolupa des de l'OFICINA METROPOLITANA DE LA BICICLETA de l'AMB.",
+   "source": "AUDBICIVIA",
+   "article": "Auditoria Bicivia 2024"
+  },
+  {
+   "id": "t139q1",
+   "theme": 139,
+   "block": 11,
+   "q": "Qui és el titular i qui gestiona el servei AMBici?",
+   "options": [
+    "Titular la Generalitat; gestor Renfe",
+    "Titular Barcelona; gestor BSM",
+    "Titular l'AMB; gestor TMB",
+    "Titular l'ATM; gestor FGC"
+   ],
+   "correct": 2,
+   "explain": "L'AMBici és un servei de titularitat de l'ÀREA METROPOLITANA DE BARCELONA (AMB) i el gestiona TRANSPORTS METROPOLITANS DE BARCELONA (TMB), a través de la societat del grup PSM.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q2",
+   "theme": 139,
+   "block": 11,
+   "q": "Quan i a quins municipis va començar a funcionar l'AMBici?",
+   "options": [
+    "Gener del 2020: Badalona i Montgat",
+    "Juny del 2024: només l'Hospitalet",
+    "Maig del 2010: tots els municipis de l'AMB",
+    "Gener 2023: Cornellà, Sant Feliu i Despí"
+   ],
+   "correct": 3,
+   "explain": "L'AMBici es va activar el GENER DEL 2023 i va començar a SANT FELIU, SANT JOAN DESPÍ i CORNELLÀ; en els mesos següents va arribar als altres 12 municipis, fins a 15.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q3",
+   "theme": 139,
+   "block": 11,
+   "q": "En quants municipis metropolitans és present l'AMBici?",
+   "options": [
+    "15",
+    "6",
+    "29",
+    "36"
+   ],
+   "correct": 0,
+   "explain": "L'AMBici és a 15 MUNICIPIS de l'AMB, entre els quals Cornellà, l'Hospitalet, Badalona i el Prat. L'anunciada unificació amb el Bicing preveu arribar a 29 municipis.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q4",
+   "theme": 139,
+   "block": 11,
+   "q": "Quin tipus de bicicletes té l'AMBici?",
+   "options": [
+    "Totes mecàniques",
+    "100 % elèctriques",
+    "Meitat mecàniques i meitat elèctriques",
+    "Elèctriques només als municipis amb pendent"
+   ],
+   "correct": 1,
+   "explain": "L'AMBici té una flota de bicis 100 % ELÈCTRIQUES (model e-SMARTbike 2.0), amb assistència que es desactiva als 25 km/h. Això facilita l'ús als barris alts i per a les persones grans.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q5",
+   "theme": 139,
+   "block": 11,
+   "q": "Quin és el preu de l'abonament anual de l'AMBici sense Bicing?",
+   "options": [
+    "10 €/any",
+    "65 €/any",
+    "40 €/any",
+    "120 €/any"
+   ],
+   "correct": 2,
+   "explain": "Segons TMB, l'abonament anual de l'AMBici costa 40 €/any, amb 0,15 € els primers 30 minuts i 0,50 € cada 30 minuts addicionals fins a 2 h. Combinat amb el Bicing de tarifa plana, 65 €/any.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q6",
+   "theme": 139,
+   "block": 11,
+   "q": "Quin horari té el servei AMBici?",
+   "options": [
+    "24 hores, tots els dies",
+    "De 7:00 a 24:00 només feiners",
+    "De 6:00 a 22:00 tots els dies",
+    "De 5:00 a 2:00, tots els dies"
+   ],
+   "correct": 3,
+   "explain": "El web de TMB indica que l'AMBici funciona de 5:00 a 2:00 tots els dies de l'any (feiners, dissabtes i festius). L'antic e-Bicibox funcionava de 7 a 24 h.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q7",
+   "theme": 139,
+   "block": 11,
+   "q": "Amb quins fons es va cofinançar la implantació de l'AMBici?",
+   "options": [
+    "Fons Next Generation",
+    "Fons de cohesió del 2007",
+    "Només amb la taxa de residus",
+    "Amb el cànon de l'aigua"
+   ],
+   "correct": 0,
+   "explain": "L'AMBici es va cofinançar amb 7 M€ del Pla de recuperació, transformació i resiliència del Ministeri de Transports (fons NEXT GENERATION).",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q8",
+   "theme": 139,
+   "block": 11,
+   "q": "Què permet l'abonament metropolità vigent des de l'1 de març de 2023?",
+   "options": [
+    "Usar AMBici amb el bitllet de metro",
+    "Usar AMBici i Bicing amb preu reduït",
+    "Aparcar a Bicibox sense registre",
+    "Llogar patinets a tota l'AMB"
+   ],
+   "correct": 1,
+   "explain": "L'ABONAMENT METROPOLITÀ facilita l'ús conjunt de l'AMBici i el Bicing de Barcelona amb condicions preferents (entre 53 i 65 €/any). S'hi afegeixen estacions de transferència a les zones limítrofes.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t139q9",
+   "theme": 139,
+   "block": 11,
+   "q": "Què demostra que les estacions més usades de l'AMBici siguin a prop de RENFE, TRAM o FGC?",
+   "options": [
+    "Que la gent no fa servir el tren",
+    "Que el servei només és turístic",
+    "La integració amb el transport públic",
+    "Que les estacions estan mal ubicades"
+   ],
+   "correct": 2,
+   "explain": "TMB destaca que les terminals més usades són prop de METRO, RENFE, TRAM o FGC (com FGC Cornellà-Riera), cosa que corrobora l'èxit de la INTERMODALITAT amb el transport públic metropolità.",
+   "source": "AMBICI",
+   "article": "TMB, balanç AMBici"
+  },
+  {
+   "id": "t139q10",
+   "theme": 139,
+   "block": 11,
+   "q": "Quin servei de l'AMB va ser l'antecedent de l'AMBici?",
+   "options": [
+    "La Bicivia",
+    "Biciempresa",
+    "El Bicing",
+    "L'e-Bicibox"
+   ],
+   "correct": 3,
+   "explain": "L'AMBici recull l'experiència de l'e-BICIBOX, el servei de bici elèctrica compartida de l'AMB en mòduls de 14 places, i pren el Bicing com a referent. La modificació del reglament Bicibox del 2022 elimina l'abonament e-Bicibox.",
+   "source": "AMBICI",
+   "article": "TMB, AMBici"
+  },
+  {
+   "id": "t140q1",
+   "theme": 140,
+   "block": 11,
+   "q": "Quants mòduls Bicibox té Cornellà segons l'Ajuntament?",
+   "options": [
+    "19 mòduls amb 265 places",
+    "5 mòduls amb 40 places",
+    "45 mòduls amb 300 places",
+    "100 mòduls amb 1.000 places"
+   ],
+   "correct": 0,
+   "explain": "La pàgina de mobilitat activa de l'Ajuntament diu que a Cornellà hi ha 19 MÒDULS de Bicibox amb capacitat per a 265 BICICLETES, i que el servei s'hi va implantar el 2011.",
+   "source": "CORNMOBACT",
+   "article": "Cornellà Natura, mobilitat activa"
+  },
+  {
+   "id": "t140q2",
+   "theme": 140,
+   "block": 11,
+   "q": "Quant temps seguit es pot deixar la bici a Bicibox amb l'abonament ordinari en un dia laborable?",
+   "options": [
+    "2 hores",
+    "48 hores",
+    "12 hores",
+    "Una setmana"
+   ],
+   "correct": 1,
+   "explain": "El reglament Bicibox i la web de Cornellà fixen un màxim de 48 HORES seguides, que s'amplia a 72 hores en caps de setmana i festius. Excedir-lo és un incompliment lleu.",
+   "source": "BICIBOX",
+   "article": "Art. 14 Reglament Bicibox"
+  },
+  {
+   "id": "t140q3",
+   "theme": 140,
+   "block": 11,
+   "q": "Quina entitat va crear el servei Bicibox el 2010?",
+   "options": [
+    "L'Autoritat del Transport Metropolità",
+    "La Generalitat de Catalunya",
+    "L'Entitat Metropolitana del Transport",
+    "L'Ajuntament de Barcelona"
+   ],
+   "correct": 2,
+   "explain": "El preàmbul del reglament explica que el 6 de maig de 2010 el Consell Metropolità de l'ENTITAT METROPOLITANA DEL TRANSPORT (EMT) va aprovar el servei Bicibox. Després el va assumir l'AMB (Llei 31/2010).",
+   "source": "BICIBOX",
+   "article": "Preàmbul Reglament Bicibox"
+  },
+  {
+   "id": "t140q4",
+   "theme": 140,
+   "block": 11,
+   "q": "Quin vehicle permet aparcar l'abonament familiar de Bicibox?",
+   "options": [
+    "Un segon cotxe de la família",
+    "Una moto de fins a 125 cc",
+    "Qualsevol vehicle d'un menor de 18 anys",
+    "El vehicle d'un menor de 14 anys"
+   ],
+   "correct": 3,
+   "explain": "L'abonament FAMILIAR dona dret a una plaça addicional per al vehicle infantil d'un MENOR DE 14 ANYS, lligada a l'abonament principal del pare, la mare o el tutor.",
+   "source": "BICIBOX",
+   "article": "Art. 8 Reglament Bicibox"
+  },
+  {
+   "id": "t140q5",
+   "theme": 140,
+   "block": 11,
+   "q": "Quin d'aquests incompliments del reglament Bicibox és molt greu?",
+   "options": [
+    "Deixar la plaça oberta",
+    "Excedir el temps màxim",
+    "Causar danys de 40 €",
+    "No comunicar un canvi de dades"
+   ],
+   "correct": 0,
+   "explain": "L'art. 26 del reglament considera MOLT GREU deixar una plaça oberta, cedir les credencials, no pagar o causar danys de 200 € o més. Excedir el temps i els danys fins a 60 € són lleus.",
+   "source": "BICIBOX",
+   "article": "Art. 26 Reglament Bicibox"
+  },
+  {
+   "id": "t140q6",
+   "theme": 140,
+   "block": 11,
+   "q": "Quina mesura s'aplica a un incompliment molt greu del servei Bicibox?",
+   "options": [
+    "Bloqueig del compte d'una setmana",
+    "Baixa sense possibilitat de nova alta",
+    "Un avís per correu electrònic",
+    "Una multa de trànsit de 200 €"
+   ],
+   "correct": 1,
+   "explain": "L'art. 27 preveu per als incompliments MOLT GREUS el bloqueig indefinit i la BAIXA DEL SERVEI sense possibilitat de nova alta, a més del pagament de tarifes i danys. Els lleus comporten bloqueig d'una setmana i els greus, d'un mes.",
+   "source": "BICIBOX",
+   "article": "Art. 27 Reglament Bicibox"
+  },
+  {
+   "id": "t140q7",
+   "theme": 140,
+   "block": 11,
+   "q": "Quin article de la Llei 9/2025 preveu reservar estacionament segur de bicicletes als edificis residencials?",
+   "options": [
+    "L'article 33.1",
+    "L'article 18.2.d",
+    "L'article 29.4.e",
+    "La disposició addicional 1a"
+   ],
+   "correct": 2,
+   "explain": "L'art. 29.4.e de la Llei 9/2025 preveu normativa municipal que reservi espais d'ESTACIONAMENT SEGUR de bicis en edificis RESIDENCIALS, de serveis públics, terminals de transport i entorns d'equipaments.",
+   "source": "L9_2025",
+   "article": "Art. 29.4 Llei 9/2025"
+  },
+  {
+   "id": "t140q8",
+   "theme": 140,
+   "block": 11,
+   "q": "Quant de temps ha de passar sense reclamar una bici retirada al dipòsit de Bicibox perquè es consideri abandonada?",
+   "options": [
+    "48 hores des de la retirada",
+    "1 setmana des de la notificació",
+    "5 anys des de la retirada",
+    "3 mesos des de la notificació"
+   ],
+   "correct": 3,
+   "explain": "L'art. 21 del reglament diu que, si en 3 MESOS des de la notificació el vehicle no s'ha retirat ni reclamat, s'entén que s'ha abandonat i que s'hi renuncia, i l'AMB en pot disposar.",
+   "source": "BICIBOX",
+   "article": "Art. 21 Reglament Bicibox"
+  },
+  {
+   "id": "t140q9",
+   "theme": 140,
+   "block": 11,
+   "q": "Segons l'ordenança de Cornellà, quan es pot retirar una bici estacionada a la via pública per abandonament?",
+   "options": [
+    "Després d'un mes abandonada al lloc",
+    "Després de 24 hores al mateix lloc",
+    "Mai, perquè no és un vehicle",
+    "Només si està lligada a un arbre"
+   ],
+   "correct": 0,
+   "explain": "L'art. 12.27 de l'ordenança permet retirar bicis i VMP C0, C1 i C2 estacionats UN MES al mateix lloc quan falta algun element indispensable o se'n pot deduir un notori estat d'ABANDONAMENT.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 12 Ordenança de circulació"
+  },
+  {
+   "id": "t140q10",
+   "theme": 140,
+   "block": 11,
+   "q": "Quines dues estacions de metro van estrenar Bicibox el juliol del 2021?",
+   "options": [
+    "Cornellà Centre i Can Boixeres",
+    "Parc Logístic i Badalona Pompeu Fabra",
+    "Sants Estació i Diagonal",
+    "Fondo i Santa Coloma (L1)"
+   ],
+   "correct": 1,
+   "explain": "El 21 de juliol de 2021 Bicibox va arribar per primera vegada al metro, a PARC LOGÍSTIC (L9 Sud, 32 places) i BADALONA POMPEU FABRA (L2, 37 places), en aparcaments de doble nivell.",
+   "source": "BBXMETRO",
+   "article": "TMB, Bicibox al metro"
   }
  ]
 }

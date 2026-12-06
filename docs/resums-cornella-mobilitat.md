@@ -3113,3 +3113,289 @@ L'ESTRATÈGIA CATALANA DE LA BICICLETA 2025 (ECB2025) la va aprovar el Govern am
 - **Fitxa ECB2025**: Acord GOV/160/2019, de 5 de novembre; tres pilars; més de 80 accions; objectiu del 8 %.
 - **Programa 2026-2030**: Acord GOV/74/2026; 240,2 M€; quatre eixos; 266,5 km de vies ciclistes i 40 bicitancats.
 - **Governança**: Mesa de la Bicicleta, oberta a l'adhesió d'ajuntaments i entitats. A escala estatal, la Llei 9/2025 (DA 6a) preveu una Estratègia Estatal d'impuls de la bicicleta.
+
+---
+
+## Tema 136. Disseny de carrils bici. Tipus. Normativa i recomanacions de disseny.
+*Bloc 11 · Específic · La bicicleta*
+
+Normes: **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **ESTBICIVIA** (Nous estàndards de disseny de la Bicivia (AMB, Jornada tècnica 25-3-2025)); **AUDBICIVIA** (Informe d'auditoria de la xarxa Bicivia 2024 (AMB; COMOBA i Col·lectiu Punt 6)); **D209_2023** (Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+La bicicleta és un VEHICLE: sempre que es pugui ha de tenir un ESPAI PROPI, protegit del trànsit motoritzat i diferenciat de l'espai de vianants. Quan la secció no ho permet, cal PACIFICAR la via perquè bicis i cotxes la comparteixin amb seguretat. El tema combina la norma (RGC i ordenança), l'accessibilitat (Codi d'accessibilitat) i les recomanacions tècniques (Manual de la Generalitat, guia del Ministeri i estàndards de la Bicivia de l'AMB).
+
+### 1. Marc normatiu
+- RGC art. 153 (RD 518/2026, des de l'1-10-2026): sense carril o via específica, la bici va per la CALÇADA. Si hi ha carril bici, el seu ús és PREFERENT, i l'autoritat el pot fer OBLIGATORI amb el senyal R-407a.
+- Art. 153: prohibit circular per les VORERES (excepte menors de 12 anys si ho permet l'ajuntament); preferentment pel CENTRE DEL CARRIL; els vehicles a motor han de deixar 5 METRES de separació amb el ciclista que els precedeix; als carrers d'un sol carril a 30 km/h o menys es pot permetre el CONTRASENTIT; les voreres-bici es regulen per ordenança.
+- Llei 9/2025: art. 29.3.c (vies ciclistes PROTEGIDES, SEGURES i CONNECTADES) i art. 29.4.b (xarxa cohesionada amb característiques tècniques mínimes HOMOGÈNIES).
+- Codi d'accessibilitat (Decret 209/2023) art. 18.4 i 18.5, i ordenança de circulació de Cornellà, arts. 11 i 12.
+
+### 2. Tipologies
+- CARRIL BICI SEGREGAT o PROTEGIT, unidireccional o bidireccional. És la tipologia amb més percepció de seguretat i la més recomanable per a una xarxa INCLUSIVA.
+- Ubicació més segura: al costat de la VORERA, entre la circulació motoritzada i l'espai de vianants.
+- Carril unidireccional en el sentit de la marxa o en CONTRASENTIT; PISTA BICI o camí verd (fora de la calçada).
+- VORERA BICI (a nivell de vorera); ZONA 30 compartida i espais de convivència amb vianants.
+- VIA COMPARTIDA amb el trànsit: només és segura si la IMD no supera els 1.000 VEHICLES/DIA i les velocitats són baixes (criteri del Manual de la Generalitat que recullen els estàndards de la Bicivia). La mesura més efectiva per calmar és la XICANA o canvi de trajectòria.
+
+### 3. Amplades (estàndards Bicivia, AMB 2025)
+| Tipus | Recomanable | Mínima |
+|---|---|---|
+| Carril segregat unidireccional | ≥ 2 m + R | 1,5 m + R |
+| Carril segregat bidireccional | ≥ 3 m + R | 2,4 m + R |
+| Resguard R: desnivell ≤ 0,06 m | 0 m | — |
+| R: vorada o peça de 0,06 a 0,15 m | 0,20 m | — |
+| R: separador de 0,15 a 0,60 m | 0,25 m | — |
+| R: element de més de 0,60 m | 0,50 m | — |
+*Amplada de la via = amplada LLIURE (conducció i separació entre ciclistes) + RESGUARD (espai fins a l'element que la delimita). El mínim de 2,4 m del bidireccional ve de la guia de recomanacions del Ministeri. La Bicivia es dimensiona per uns 2.000 usos/dia de mitjana.*
+
+### 4. Altres criteris de disseny
+- IL·LUMINACIÓ: 10 lux de mitjana a la via i 15 lux a les cruïlles (RD 1890/2008).
+- PENDENTS: millor per sota del 5 %; si el carril és compartit amb vianants, cal complir també el Codi d'accessibilitat.
+- SEMÀFORS: integrar el flux ciclista, evitar els polsadors i adaptar els cicles a la velocitat de la bici.
+- CONFORT: ombra i arbres caducifolis; mobiliari al llarg de la ruta (bancs, fonts, estacions d'autoreparació i inflat).
+- SENYALITZACIÓ d'identitat i orientació (la Bicivia té un manual propi). Criteris de l'auditoria: 1 m per ciclista i 0,5 m de separació, és a dir 2,5 m practicables (mínim del manual holandès CROW) i amplades òptimes de 3,6 m (bidireccional) i 2,5 m (unidireccional).
+
+### 5. Accessibilitat i convivència
+- Codi art. 18.4: els carrils bici i VMP s'han d'ubicar a la CALÇADA. Si el trànsit intens justifica aixecar-los a nivell de vorera, cal una SEPARACIÓ FÍSICA CONTINUADA (pilones, franja verda) que eviti la sortida dels vehicles i no faci ensopegar els vianants.
+- Codi art. 18.5: en plataforma única i espais lliures, PAVIMENT TÀCTIL DIFERENCIAT i CONTRAST CROMÀTIC perquè les persones cegues identifiquin el carril (no cal si ja hi ha separació física).
+- Ordenança de Cornellà, art. 12: VMP pel carril bici en vorera a 10 km/h com a màxim i en calçada a 25 km/h; 1,5 m de distància a façanes i vianants; edat mínima de 12 anys per a les vies ciclistes en calçada (els menors, acompanyats).
+- Al carril bici la bici té prioritat de pas davant dels girs dels vehicles; en un pas de vianants el ciclista ha de baixar i creuar caminant.
+
+### 6. Documents de referència
+- Manual per al disseny de vies ciclistes de Catalunya (Generalitat, DPTOP, 2007).
+- Guia de recomanacions per al disseny d'infraestructura ciclista (Ministeri de Transports): unifica criteris i no és vinculant.
+- Nous estàndards de la Bicivia (Jornada tècnica de l'AMB, 25 de març de 2025): criteris per als equips redactors.
+- Auditoria de la Bicivia 2024: proposa validar els criteris i incorporar-los al Manual de disseny de vies urbanes per a la mobilitat sostenible de l'AMB.
+
+### Punts clau
+- **Regla d'or**: Espai propi i protegit sempre que es pugui; si no, pacificar (≤1.000 veh/dia i velocitat baixa).
+- **Xifres**: Unidireccional 2 m (mín. 1,5) i bidireccional 3 m (mín. 2,4) + resguard; 10/15 lux; pendent < 5 %.
+- **RGC 153**: Calçada si no hi ha carril; R-407a el fa obligatori; 5 m de separació; contrasentit en carrers de 30.
+- **Codi d'accessibilitat**: Carril bici a la calçada (art. 18.4) i paviment tàctil diferenciat en plataforma única (art. 18.5).
+
+---
+
+## Tema 137. Xarxa pedalable de Cornellà. Xarxa Bicivia.
+*Bloc 11 · Específic · La bicicleta*
+
+Normes: **CORNMOBACT** (Mobilitat activa (Cornellà Natura, Ajuntament de Cornellà)); **ESTBICIVIA** (Nous estàndards de disseny de la Bicivia (AMB, Jornada tècnica 25-3-2025)); **AUDBICIVIA** (Informe d'auditoria de la xarxa Bicivia 2024 (AMB; COMOBA i Col·lectiu Punt 6)); **PLANOLAMB** (Xarxa pedalable de l'àrea metropolitana de Barcelona (plànol AMB 2025)); **CORNNAT** (Projecte estratègic Cornellà Natura (Ajuntament de Cornellà)).
+
+Cornellà té MÉS DE 42 KM DE XARXA PEDALABLE, segons l'Ajuntament, formada per vies de característiques diverses regulades per l'ordenança de circulació. La ciutat és punt de pas de l'EUROVELO 8 (Ruta Mediterrània) i forma part de la BICIVIA, la xarxa de vies pedalables metropolitanes de l'AMB. Hi passen els eixos BICIVIA 5 (Cornellà-Badalona) i BICIVIA 7 (Castelldefels-Barcelona per la C-245).
+
+### 1. La xarxa pedalable de Cornellà
+- Més de 42 km de vies de diversos tipus: carrils bici, carrers 30, plataformes úniques i camins. L'ordenança diu quins vehicles (bicis i VMP) poden circular per cadascuna.
+- Model de la «CIUTAT DELS 15 MINUTS»: tots els serveis a 15 minuts a peu o en bici; s'integra al projecte estratègic CORNELLÀ NATURA.
+- Camins rurals senyalitzats cap al riu Llobregat i el Canal de la Infanta (tres itineraris), per fer a peu o en bici.
+- EUROVELO 8: ruta cicloturística europea que travessa el municipi.
+- Serveis: BICIBOX des del 2011 (19 mòduls i 265 places) i AMBICI des de gener del 2023.
+
+### 2. Què és la Bicivia
+- Xarxa de vies pedalables metropolitanes aprovada pel CONSELL METROPOLITÀ el 2016, fruit d'un consens tècnic i polític amb els 36 municipis i les administracions titulars de les vies.
+- Objectiu: connectar en bici TOTS els municipis de l'AMB de manera segura, directa i contínua.
+- Uns 545 km (estàndards 2025), o 551 km segons el plànol de la xarxa pedalable del 2025.
+- XARXA PRIMÀRIA o bàsica, d'uns 275 km: uneix els municipis de MÉS DE 25.000 HABITANTS i els centres de treball de MÉS DE 4.000 LLOCS DE TREBALL.
+- XARXA SECUNDÀRIA, d'uns 270-275 km: la resta de municipis i centres de treball.
+- La primària té 9 GRANS EIXOS: 4 VERTICALS (nord-sud) i 5 HORITZONTALS (est-oest).
+
+### 3. Els eixos principals
+| Eix | Recorregut | Longitud (AMB 2016) |
+|---|---|---|
+| 1 | Castelldefels-Montgat pel front marítim | 46 km |
+| 2 | El Prat-Sant Andreu de la Barca, paral·lel al Llobregat | 22 km |
+| 3 | El Prat-Montgat per la Gran Via | 22 km |
+| 4 | Castellbisbal-Barcelona per l'antiga N-340 | 18 km |
+| 5 | CORNELLÀ-Badalona pel carrer de Provença | 22 km |
+| 6 | Barberà-Barcelona per l'antiga N-150 | 18 km |
+| 7 | Castelldefels-Barcelona per la C-245 (passa per CORNELLÀ) | 34 km |
+| 8 | Sant Adrià-Montcada, paral·lel al Besòs | 11 km |
+| 9 | Cervelló-Cerdanyola pel Vallès | 25 km |
+*El plànol del 2025 dona longituds lleugerament diferents (Bicivia 5: 23 km; Bicivia 7: 31 km).*
+
+### 4. Cornellà a la Bicivia (auditoria 2024, dades d'octubre de 2023)
+- Eixos: BICIVIA 5 i 7. Uns 6 km de xarxa principal i 16,74 km de Bicivia al municipi, amb un 76,93 % EXECUTAT.
+- Tram d'alta complexitat: PAS SOBRE EL RIU LLOBREGAT (C-245) entre Cornellà i Sant Boi, de titularitat de la Generalitat, en redacció. També hi ha pendent un pas per sota de les vies (municipal-Adif, Bicivia 7).
+- Inversions: millora de la seguretat dels carrils bici de Cornellà (2021), amb 484.125 € de pressupost, 200.000 € de subvenció de l'AMB i 2.755 m; fase II de l'AVINGUDA DELS ALPS (Bicivia 5), amb 2,3 M€.
+- Aforaments del 2023: Av. dels Alps-Parc de Can Mercader, 410 ciclistes; eix C-245 a la carretera de Sant Boi, 269.
+
+### 5. Estat de la Bicivia metropolitana
+- Total: 544,7 km planificats i 361,5 km executats (66,37 %); en queda un 34 % per fer.
+- Bicivia 4, 98,36 %; Bicivia 7, 81,28 %; Bicivia 5, 68,99 %; Bicivia 6, 53,07 %; xarxa secundària, 60,89 %.
+- Finançament: subvencions de l'AMB als ajuntaments (als programes 2016-2021, fins a 200.000 € per actuació), fons FEDER i altres plans.
+- Auditoria (COMOBA i Col·lectiu Punt 6), feta amb PERSPECTIVA FEMINISTA: les dones són només el 18 % de les persones usuàries comptades.
+- Recomanacions: acabar els trams i resoldre'n les discontinuïtats, enllumenat continu, senyalització, debatre que l'AMB en faci el manteniment, integrar Bicing i AMBici i estendre Bicibox a Barcelona.
+
+### 6. Paper de l'enginyer municipal
+- Coordinar els projectes municipals perquè ENLLACIN amb els eixos Bicivia en tot el recorregut.
+- Aplicar els ESTÀNDARDS de la Bicivia (amplades, resguards, il·luminació) i el Codi d'accessibilitat.
+- Tramitar les SUBVENCIONS de l'AMB i coordinar-se amb les administracions titulars (Generalitat a la C-245, Adif a les vies del tren).
+- Fer aforaments i seguiment (usos/dia, percentatge de dones, accidentalitat) i integrar-ho al PMUS.
+
+### Punts clau
+- **Cornellà**: Més de 42 km pedalables; Bicivia 5 i 7; 76,93 % de la Bicivia municipal executada; EuroVelo 8.
+- **Bicivia**: Aprovada el 2016; uns 545 km; primària d'uns 275 km (municipis > 25.000 hab. i centres > 4.000 llocs de treball); 9 eixos (4 verticals i 5 horitzontals).
+- **Punt crític**: Pas sobre el Llobregat per la C-245 entre Cornellà i Sant Boi (Generalitat).
+
+---
+
+## Tema 138. Polítiques de promoció de la bicicleta.
+*Bloc 11 · Específic · La bicicleta*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **ECB2025** (Estratègia catalana de la bicicleta 2025 (Acord GOV/160/2019) i Programa d'actuació 2026-2030 (Acord GOV/74/2026)); **AUDBICIVIA** (Informe d'auditoria de la xarxa Bicivia 2024 (AMB; COMOBA i Col·lectiu Punt 6)); **BBXMETRO** («El servei d'aparcament segur Bicibox arriba al metro» (TMB, 21-7-2021)); **PLANOLAMB** (Xarxa pedalable de l'àrea metropolitana de Barcelona (plànol AMB 2025)); **PMMU2019** (Pla metropolità de mobilitat urbana (PMMU) 2019-2024 de l'AMB (aprovació definitiva 27-10-2020)).
+
+Promoure la bici vol dir actuar alhora en INFRAESTRUCTURA (xarxa i aparcaments), SERVEIS (bici pública, aparcament segur, intermodalitat), REGULACIÓ (calmat del trànsit, ordenances) i PROMOCIÓ i EDUCACIÓ. El marc és multinivell: Llei 9/2025 i Estratègia estatal, Estratègia catalana de la bicicleta, PMMU i serveis de l'AMB, i plans municipals com el PMUS i Cornellà Natura.
+
+### 1. Marc estatal
+- Llei 9/2025, art. 28: ordre de prioritat de la mobilitat urbana. Primer la MOBILITAT ACTIVA (a peu, persones amb mobilitat reduïda i BICICLETA), després el transport públic, l'alta ocupació i finalment el vehicle privat menys contaminant.
+- Mobilitat activa: desplaçar-se amb mitjans no motoritzats o amb l'activitat física humana, com caminar o anar en bici.
+- DA 6a: el Govern ha de disposar d'una ESTRATÈGIA ESTATAL d'impuls de la bicicleta (Ministeri de Transports, aprovada pel Consell de Ministres i revisada CADA 5 ANYS).
+- Objectius de la DA 6a: ús segur i eficient; la bici en la mobilitat quotidiana i l'última milla de mercaderies; CICLOTURISME i salut; INDÚSTRIA i ocupació; INTERMODALITAT amb aparcaments i bici compartida a les estacions.
+- Precedent: l'Estratègia Estatal per la Bicicleta, aprovada pel Consell de Ministres el 8 de juny de 2021 amb horitzó 2025.
+
+### 2. Marc català i metropolità
+- ESTRATÈGIA CATALANA DE LA BICICLETA 2025 (Acord GOV/160/2019): objectiu del 8 % dels desplaçaments; Programa d'actuació 2026-2030 (Acord GOV/74/2026), amb 240,2 M€; Mesa de la Bicicleta.
+- PMMU 2019-2024 de l'AMB: la bici és una de les LÍNIES ESTRATÈGIQUES clau per canviar hàbits i millorar la qualitat de l'aire.
+- Instruments de l'AMB: BICIVIA (xarxa), BICIBOX (aparcament segur), AMBICI (bici elèctrica compartida, que ha substituït e-Bicibox) i BICIEMPRESA (cessió temporal de bicis elèctriques a empreses).
+- OFICINA METROPOLITANA DE LA BICICLETA: promoció escolar i laboral, formació en circulació segura i suport a les entitats ciclistes.
+
+### 3. Tipus de mesures
+| Àmbit | Exemples |
+|---|---|
+| Infraestructura | Carrils protegits i continus, zones 30, contrasentits, aparcaments al carrer i als edificis |
+| Serveis | Bici pública elèctrica, aparcaments segurs, bicitancats a les estacions, bici al bus i al tren |
+| Regulació | Calmat del trànsit, reserves d'aparcament a les ordenances (Llei 9/2025, art. 29.4.e), prioritat semafòrica ciclista |
+| Promoció | Campanyes, formació i educació viària, camins escolars en bici, plans de desplaçament d'empresa |
+| Informació | Plànols tipus metro, temps de recorregut a la senyalització (1 km ≈ 5 min), apps |
+*El plànol de la xarxa pedalable de l'AMB recorda que els trajectes de fins a 10 km són ideals per fer-los en bici.*
+
+### 4. Gènere i inclusió
+- Bretxa de gènere: les dones són el 18 % de les persones usuàries comptades a la Bicivia (auditoria 2024).
+- Recomanacions: il·luminació contínua per usar la xarxa les 24 hores, AUDITORIES NOCTURNES amb dones ciclistes, un protocol contra l'ASSETJAMENT VIARI i la participació de dones en el disseny de les polítiques.
+- Infraestructura per a cicles NO CONVENCIONALS (càrrega, adaptats, amb remolc): calen més amplades.
+- Connectar la xarxa amb els EQUIPAMENTS QUOTIDIANS, no només amb els grans centres de treball.
+
+### 5. Resultats que es poden mesurar
+- Enquesta a 800 usuaris de Bicibox (desembre 2020-gener 2021): els desplaçaments per FEINA o ESTUDIS passen del 42 % (2018) al 64 % (2020).
+- El 58 % dels usuaris fa desplaçaments INTERURBANS i el 46 % combina la bici amb altres modes (INTERMODALITAT).
+- El 95,8 % considera Bicibox un servei segur o molt segur.
+- Indicadors habituals: quota modal de la bici, aforaments (usos/dia), percentatge de dones, km de xarxa executada, places d'aparcament i accidentalitat.
+
+### 6. Aplicació a Cornellà
+- Ciutat dels 15 minuts i més de 42 km de xarxa pedalable dins Cornellà Natura.
+- Serveis metropolitans: Bicibox des del 2011 (19 mòduls i 265 places) i AMBici, que va arrencar el gener del 2023 a Cornellà, Sant Feliu i Sant Joan Despí.
+- Camins escolars a peu i en bici i educació viària als centres.
+- PMUS 2024-2030: el marc local per programar infraestructura, aparcament i promoció.
+
+### Punts clau
+- **Jerarquia**: Llei 9/2025, art. 28: mobilitat activa (a peu i en bici) primer, després transport públic, alta ocupació i vehicle privat.
+- **Estratègies**: Estatal (DA 6a Llei 9/2025; la primera, del 8-6-2021); catalana (ECB2025, GOV/160/2019); metropolitana (PMMU, Bicivia, Bicibox, AMBici, Biciempresa).
+- **Dada clau**: Bicibox: 64 % de desplaçaments per feina o estudis (2020) i 46 % d'usuaris intermodals.
+
+---
+
+## Tema 139. Serveis de bicicleta pública compartida com a complement dels mitjans de transport públics. El servei Ambici.
+*Bloc 11 · Específic · La bicicleta*
+
+Normes: **AMBICI** (AMBici, la bicicleta metropolitana (TMB) i notes de TMB sobre el servei); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **BICIBOX** (Reglament del servei Bicibox (modificació aprovada inicialment pel Consell Metropolità el 20-12-2022, BOPB)); **AUDBICIVIA** (Informe d'auditoria de la xarxa Bicivia 2024 (AMB; COMOBA i Col·lectiu Punt 6)).
+
+Els sistemes de BICICLETA PÚBLICA COMPARTIDA posen bicis de lloguer de curta durada a disposició de la ciutadania i COMPLEMENTEN el transport públic, sobretot en el primer i l'últim quilòmetre. A l'àrea metropolitana el servei és l'AMBICI: titularitat de l'AMB, gestió de TMB, en marxa des de GENER DEL 2023, a 15 MUNICIPIS (Cornellà inclòs) i amb una flota 100 % ELÈCTRICA integrada amb el Bicing de Barcelona.
+
+### 1. Concepte i marc
+- Llei 9/2025: els SERVEIS DE MOBILITAT COMPARTIDA posen vehicles a disposició per llogar-los sense conductor durant períodes normalment curts.
+- Art. 29.4.d: estendre i millorar els sistemes de PRÉSTEC de bicicletes fins als barris perifèrics i els intercanviadors, i harmonitzar targetes i títols cap a un sistema INTERMODAL i integrat.
+- Models: amb ESTACIÓ i ancoratge, ESTACIONS VIRTUALS o sense estació (free-floating); bici mecànica o elèctrica.
+- Claus de l'èxit: densitat i ubicació de les estacions (prop del transport públic), REDISTRIBUCIÓ de bicis, manteniment, tarifa senzilla i integració amb altres serveis.
+
+### 2. L'AMBici
+- Creat per l'AMB i gestionat per TMB (a través de la societat del grup PSM). Cofinançat amb 7 M€ del Pla de recuperació (fons NEXT GENERATION).
+- Va començar el gener del 2023 a SANT FELIU, SANT JOAN DESPÍ i CORNELLÀ, i es va estendre fins a 15 municipis. L'Hospitalet en va completar el desplegament.
+- Municipis: l'Hospitalet, Badalona, Cornellà, Santa Coloma de Gramenet, el Prat, Esplugues, Sant Feliu, Sant Adrià, Sant Joan Despí, Sant Just, Molins de Rei, Sant Boi, Viladecans, Gavà i Castelldefels.
+- Projecte: 2.600 bicis elèctriques en 236 estacions. Avui (web de TMB): més de 230 estacions, més de 2.600 bicis i més de 5.700 places, a més de 55 estacions +P amb 1.100 places fora d'ancoratge.
+- Horari: de 5:00 a 2:00 tots els dies de l'any. Model e-SMARTbike 2.0, amb assistència fins a 25 KM/H i geolocalització.
+- Almenys el 50 % de les estacions tenen recàrrega elèctrica; la resta són autònomes amb plaques fotovoltaiques.
+
+### 3. Tarifes (web de TMB)
+| Abonament | Preu | Ús |
+|---|---|---|
+| Anual AMBici | 40 €/any | 0,15 € els primers 30 min; 0,50 € cada 30 min fins a 2 h; després 5 €/h |
+| AMBici + Bicing tarifa plana | 65 €/any | Mateixes condicions a l'AMBici; Bicing amb tarifa plana |
+| 1, 2 o 3 dies | 5, 9 o 12 € | Primers 30 min gratis; 0,50 € cada 30 min fins a 2 h |
+*El 2023 es va aplicar una tarifa promocional de 25 €/any amb els primers 30 minuts gratis. L'app és gratuïta i la targeta física costa 6 €.*
+
+### 4. Integració amb el Bicing
+- ABONAMENT METROPOLITÀ des de l'1 de març de 2023, per usar tots dos serveis a preu reduït (entre 53 i 65 €/any).
+- ESTACIONS DE TRANSFERÈNCIA a les zones limítrofes amb Barcelona (n'hi havia 7 previstes), com Campus UPC-Diagonal Besòs o Ciutat de la Justícia. La més usada és Zona Universitària/Diagonal.
+- S'ha anunciat la UNIFICACIÓ de Bicing i AMBici en una xarxa comuna 100 % elèctrica (segons la premsa, 29 municipis el 2031).
+- L'auditoria de la Bicivia en recomana la integració total per cobrir els desplaçaments intermunicipals amb un sol sistema.
+
+### 5. Balanç d'ús (any i mig de servei)
+- Més de 2 MILIONS de viatges i uns 20.000 usuaris registrats.
+- Més de 5.000 desplaçaments diaris els dies feiners; entre 3.000 i 4.000 els caps de setmana. Puntes de 14 a 15 h i de 17 a 21 h.
+- Les estacions més usades són al costat de RENFE, TRAM o FGC (entre les deu primeres hi ha FGC CORNELLÀ-RIERA): demostra la INTERMODALITAT.
+- Al Prat, Badalona, Molins i Castelldefels l'ús és sobretot intern; a Sant Joan Despí, Esplugues, Sant Just i Sant Adrià és sobretot extern, per connectar amb altres municipis.
+
+### 6. Antecedent i planificació
+- e-BICIBOX: bici elèctrica compartida de l'AMB en mòduls de 14 places (12 municipis, 45 mòduls i 300 bicis; 30 €/any; de 7 a 24 h). La modificació del reglament Bicibox del 2022 n'elimina l'abonament.
+- L'AMBici recull l'experiència d'e-Bicibox, pren el Bicing com a referent i s'emmarca en el PMMU 2019-2024 i el PAM 2019-2023.
+- Per a l'ajuntament: cedir espai públic per a les estacions, ubicar-les als nodes de transport (FGC, Renfe, TRAM, metro) i connectar-les amb la xarxa pedalable.
+
+### Punts clau
+- **AMBici**: AMB (titular) i TMB (gestor); des de gener 2023; 15 municipis; 2.600 bicis 100 % elèctriques; de 5 a 2 h.
+- **Tarifa**: 40 €/any; 0,15 € els primers 30 min; 0,50 € cada 30 min fins a 2 h; amb Bicing, 65 €/any.
+- **Intermodalitat**: Les estacions més usades són als nodes ferroviaris; estacions de transferència i abonament metropolità amb el Bicing.
+
+---
+
+## Tema 140. Aparcaments segurs per a bicicletes. El servei Bicibox.
+*Bloc 11 · Específic · La bicicleta*
+
+Normes: **BICIBOX** (Reglament del servei Bicibox (modificació aprovada inicialment pel Consell Metropolità el 20-12-2022, BOPB)); **CORNMOBACT** (Mobilitat activa (Cornellà Natura, Ajuntament de Cornellà)); **BBXMETRO** («El servei d'aparcament segur Bicibox arriba al metro» (TMB, 21-7-2021)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)).
+
+El ROBATORI és una de les grans barreres per usar la bici, i per això calen APARCAMENTS SEGURS a casa, a la feina i a les estacions. A l'àrea metropolitana el servei és el BICIBOX: aparcaments tancats de l'AMB per a bicicletes i VMP particulars, complementaris al transport públic. A Cornellà funciona des del 2011, amb 19 MÒDULS i 265 PLACES, i hi ha l'oficina d'atenció a l'usuari (passeig dels Ferrocarrils Catalans, 144).
+
+### 1. Marc normatiu
+- Llei 9/2025, art. 29.4.e: normativa municipal que reservi ESTACIONAMENT SEGUR de bicis en edificis RESIDENCIALS i de serveis públics, TERMINALS de transport i a la via pública prop de centres educatius, sanitaris, esportius i culturals.
+- Art. 29.4.f: facilitar l'aparcament de bicis a les PARADES i ESTACIONS de transport públic o al voltant.
+- RGC art. 156.2 (RD 518/2026): l'ordenança pot regular l'estacionament de vehicles de DUES RODES a voreres i zones de vianants, sense entorpir els vianants.
+- Ordenança de Cornellà, art. 12: estacionar preferentment als LLOCS DESTINATS; prohibit lligar la bici a arbres, semàfors, bancs o marquesines quan dificulti la seva funció, i deixar-la davant de passos o en reserves; retirada per ABANDONAMENT després d'un mes al mateix lloc.
+- Estratègia catalana: el programa 2026-2030 preveu 40 BICITANCATS al costat d'estacions ferroviàries.
+
+### 2. Tipus d'aparcament
+- Aparcament obert al carrer (U invertida): de rotació curta i ús general.
+- Tipus Bicibox (reglament, art. 6): MÒDULS TANCATS amb places individuals; RECINTES COL·LECTIUS amb ancoratge individual; LOCALS INTERIORS; ESTACIONS OBERTES amb ancoratge; ESTACIONS VIRTUALS (bloqueig mecànic o electrònic d'una roda).
+- Aparcaments col·lectius metàl·lics de més de 50 places als grans intercanviadors, i de 30-40 places als vestíbuls de metro.
+- Serveis afegits: punts de manteniment, consignes, recàrrega de bateries.
+
+### 3. El servei Bicibox
+- Creat per l'EMT (6 de maig de 2010) i assumit per l'AMB. Modificacions: 2012 (adaptació a la Llei 31/2010 de l'AMB i temps d'estacionament més flexibles), 2018 (aparcaments col·lectius i e-Bicibox) i 2022 (aprovació inicial pel Consell Metropolità el 20 de desembre).
+- Canvis del 2022: s'admeten VMP; l'APP és el canal principal; hi ha abonaments de LLARGA DURADA i FAMILIAR; s'elimina e-Bicibox.
+- Gestió indirecta amb un CONTRACTE DE SERVEIS; l'AMB en manté la titularitat i el control. Funciona 24 hores, 365 dies l'any.
+- Expansió: el 2021 va arribar al metro (Parc Logístic, 32 places, i Badalona Pompeu Fabra, 37 places) i ja era a 21 municipis amb gairebé 17.000 usuaris.
+- Admet bicicletes, tricicles, patinets, monopatins i altres VMP.
+
+### 4. Abonaments i condicions
+| Abonament | Condició |
+|---|---|
+| Bicibox | Dret a una plaça amb vehicle registrat. Màxim 48 h seguides, i 72 h en caps de setmana i festius (reglament i web de Cornellà) |
+| Bicibox de llarga durada | Plaça RESERVADA en un mòdul durant la vigència (1 any) |
+| Familiar | Plaça addicional per al vehicle d'un menor de 14 anys, lligada a l'abonament principal |
+| Edats | Majors d'edat; de 14 a 18 anys amb autorització del pare, la mare o el tutor |
+*El plànol de l'AMB del 2025 mostra els abonaments GRATUÏT (màx. 24 h), FLEXIBLE (màx. 72 h) i TOTAL (plaça reservada). Les tarifes s'aproven per ordenança i es publiquen al web.*
+
+### 5. Incompliments (reglament, arts. 26-27)
+| Grau | Exemples | Mesura |
+|---|---|---|
+| Lleu | Danys fins a 60 €; excedir el temps màxim; no comunicar canvis de dades o la pèrdua de la targeta | Bloqueig del compte fins a 1 setmana |
+| Greu | Danys de 60 a 200 €; aparcar un vehicle no registrat o en una plaça d'una altra tipologia o reservada; 2 lleus en 6 mesos | Bloqueig fins a 1 mes |
+| Molt greu | Danys de 200 € o més; cedir credencials; deixar la plaça oberta; no pagar; 2 greus en 6 mesos | Baixa sense possibilitat de tornar-se a donar d'alta |
+*Abans de la mesura, l'usuari té 15 dies hàbils per presentar al·legacions. Si un vehicle va al dipòsit i no es reclama en 3 mesos des de la notificació, s'entén que s'ha abandonat.*
+
+### 6. Dades i recomanacions
+- Enquesta a 800 usuaris (2020-2021): el 64 % el fa servir per anar a la FEINA o a ESTUDIAR, el 58 % per a desplaçaments interurbans, el 46 % és intermodal i el 95,8 % el considera segur.
+- L'abonament Bicibox i el de llarga durada inclouen una ASSEGURANÇA en cas de robatori (segons el valor declarat i l'antiguitat); el familiar no.
+- Si s'ha de desmuntar un mòdul, el servei avisa amb 96 HORES d'antelació.
+- L'auditoria de la Bicivia recomana estendre Bicibox a Barcelona, començant per les estacions de transport de gran capacitat.
+- Per a l'ajuntament: preveure places a les ordenances d'edificació i als equipaments, i ubicar mòduls a les estacions de FGC, Renfe, TRAM i metro.
+
+### Punts clau
+- **Bicibox a Cornellà**: Des del 2011; 19 mòduls i 265 places; oficina d'atenció a l'usuari al passeig dels Ferrocarrils Catalans, 144.
+- **Temps**: Màxim 48 h seguides i 72 h en cap de setmana (reglament); el plànol del 2025 mostra un abonament gratuït de 24 h i un flexible de 72 h.
+- **Marc**: Llei 9/2025, art. 29.4.e i f; RGC 156.2; ordenança de Cornellà, art. 12; reglament Bicibox de l'AMB.

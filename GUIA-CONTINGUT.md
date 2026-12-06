@@ -326,7 +326,8 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   - Codi d'accessibilitat (Decret 209/2023): text publicat a `eli/es-ct/d/2023/11/28/209/dof/cat/pdf`;
     els annexos (2a amb els paràmetres) són PDF a part i no surten al text. Llei 13/2014: ruta `con`.
 - Camins escolars, pacificació i bici (131-135): fonts verificades: fitxa DGT «Camins escolars Cornellà» (2022; inici 2010, 20 de 36 centres, entorns a 20 km/h), PAMEC (School Chance), Guia pràctica de facilitats per als vianants (Generalitat 2020; reductors cada 30-150 m, coixí berlinès ≤6.000 veh/dia, zona 30 ≤1 km2) i pàgina de la bicicleta de territori.gencat.cat (ECB2025 per Acord GOV/160/2019; Programa 2026-2030 per Acord GOV/74/2026, 240,2 M€). Novetat: art. 158 RGC (RD 518/2026) sobre camins i zones escolars segurs.
-- Progrés: lots 101-105, 106-110, 111-115, 116-120, 121-125, 126-130 i 131-135 fets (resum + 10 preguntes cadascun).
+- Bici (136-140): fonts verificades: «Nous estàndards de la Bicivia» (AMB, 25-3-2025; amplades i resguards), «Auditoria Bicivia 2024» (km executats per eix i municipi; Cornellà: Bicivia 5 i 7, 76,93 %), plànol de la xarxa pedalable AMB 2025, web i notes de TMB sobre l'AMBici (tarifes, balanç), reglament Bicibox (BOPB, aprovació inicial 20-12-2022) i pàgina municipal de mobilitat activa (42 km, Bicibox 19 mòduls/265 places). El Manual de vies ciclistes de la Generalitat (2007) no s'ha pogut descarregar: se'n citen només els criteris que recullen els documents de l'AMB. Atenció: el plànol del 2025 mostra abonaments Bicibox nous (gratuït 24 h, flexible 72 h, total) diferents dels del reglament (48/72 h).
+- Progrés: lots 101-105, 106-110, 111-115, 116-120, 121-125, 126-130, 131-135 i 136-140 fets (resum + 10 preguntes cadascun).
 
 ---
 
