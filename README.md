@@ -9,7 +9,8 @@ Funciona al **PC i al mòbil**, es pot instal·lar com a **app (PWA)** i s'hi po
 | | Contingut | On són les dades |
 |---|---|---|
 | **Montornès del Vallès** · tècnic/a superior en arquitectura/enginyeria (OPO 2024 · BOPB 18-3-2026) | 90 temes amb resum, 900 preguntes, 180 casos | [`data/montornes`](./data/montornes) |
-| **Cornellà de Llobregat** · temari general A1, part comuna | 18 temes amb resum, 180 preguntes | [`data/cornella`](./data/cornella) |
+| **Cornellà de Llobregat** · enginyer/a d'activitats (temari general A1, part comuna) | 18 temes amb resum, 180 preguntes | [`data/cornella`](./data/cornella) |
+| **Cornellà de Llobregat** · enginyer/a de mobilitat (BOPB 2-12-2026) | temari general (1-18, copiat de l'anterior) + específic (101-172, en curs) | [`data/cornella-mobilitat`](./data/cornella-mobilitat) |
 | **UOC MBA** · Màster en Direcció i Administració d'Empreses | assignatures, mòduls i reptes | repositori **privat** `xexifm/uoc-mba-dades` (cal un token; vegeu [`GUIA-CONTINGUT.md`](./GUIA-CONTINGUT.md)) |
 
 Per afegir-ne una de nova, vegeu la checklist de [`GUIA-CONTINGUT.md`](./GUIA-CONTINGUT.md).

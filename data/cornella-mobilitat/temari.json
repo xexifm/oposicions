@@ -1,0 +1,1058 @@
+{
+ "_meta": {
+  "info": "Oposició de tècnic/a superior enginyer/a industrial (ENGINYER DE MOBILITAT, FA137, grup A1) de l'Ajuntament de Cornellà de Llobregat: bases específiques BOPB 2-12-2026 (CVE 202610186233). Temes 1-18: temari general A1 (Annex III de les Bases Generals; el mateix que l'oposició d'enginyer/a d'activitats). Temes 101-172: temari específic 1-72 de l'Annex I (tema 1NN = específic NN). Material d'estudi no oficial generat amb IA; contrasta sempre amb la normativa vigent abans de l'examen."
+ },
+ "format": {
+  "label": "l'Exercici 1 de la Base 10.1 (20 preguntes tipus test, 19 punts, mínim 9,5)",
+  "questions": 20,
+  "minutes": 30,
+  "maxPoints": 19,
+  "penalty": 0.25,
+  "minScore": 9.5,
+  "cases": {
+   "maxPoints": 38,
+   "minScore": 19,
+   "minutesPerCase": 60
+  }
+ },
+ "norms": {
+  "CE1978": {
+   "name": "Constitució espanyola de 1978",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  "LOPJ": {
+   "name": "LO 6/1985 del poder judicial",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+  },
+  "EAC2006": {
+   "name": "Estatut d'autonomia de Catalunya (LO 6/2006)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"
+  },
+  "TUE": {
+   "name": "Tractat de la Unió Europea (versió consolidada)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M/TXT"
+  },
+  "TFUE": {
+   "name": "Tractat de funcionament de la UE (versió consolidada)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"
+  },
+  "LRBRL": {
+   "name": "Llei 7/1985 reguladora de les bases del règim local",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+  },
+  "TRRL": {
+   "name": "RDL 781/1986 (TR disposicions règim local)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-9865"
+  },
+  "DL2_2003": {
+   "name": "DL 2/2003 (TR Llei municipal i de règim local de Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2003/04/28/2"
+  },
+  "CEAL": {
+   "name": "Carta europea de l'autonomia local (1985)",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-4370"
+  },
+  "TRLHL": {
+   "name": "RDL 2/2004 (TR Llei reguladora de les hisendes locals)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+  },
+  "L39_2015": {
+   "name": "Llei 39/2015 del procediment administratiu comú",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  "L40_2015": {
+   "name": "Llei 40/2015 de règim jurídic del sector públic",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  "LJCA": {
+   "name": "Llei 29/1998 de la jurisdicció contenciosa administrativa",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718"
+  },
+  "LCSP": {
+   "name": "Llei 9/2017 de contractes del sector públic",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  "L38_2003": {
+   "name": "Llei 38/2003 general de subvencions",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977"
+  },
+  "ROAS": {
+   "name": "Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1995/06/13/179"
+  },
+  "L33_2003": {
+   "name": "Llei 33/2003 del patrimoni de les administracions públiques",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254"
+  },
+  "RD1372_1986": {
+   "name": "RD 1372/1986 (Reglament de béns de les entitats locals)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958"
+  },
+  "D336_1988": {
+   "name": "Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1988/10/17/336"
+  },
+  "TREBEP": {
+   "name": "RDL 5/2015 (TR Estatut bàsic de l'empleat públic)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+  },
+  "CORN": {
+   "name": "Ajuntament de Cornellà de Llobregat",
+   "url": "https://www.cornella.cat"
+  },
+  "L9_2003": {
+   "name": "Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2003/06/13/9"
+  },
+  "D344_2006": {
+   "name": "Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2006/09/19/344"
+  },
+  "D362_2006": {
+   "name": "Decret 362/2006, pel qual s'aproven les Directrius Nacionals de Mobilitat",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2006/10/03/362"
+  },
+  "TRLUC": {
+   "name": "DL 1/2010, text refós de la Llei d'urbanisme de Catalunya",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2010/08/03/1"
+  },
+  "RLUC": {
+   "name": "Decret 305/2006, Reglament de la Llei d'urbanisme",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2006/07/18/305"
+  },
+  "TRLSV": {
+   "name": "RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722"
+  },
+  "RGC": {
+   "name": "RD 1428/2003, Reglament general de circulació",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514"
+  },
+  "L7_2021": {
+   "name": "Llei 7/2021, de canvi climàtic i transició energètica (estatal)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447"
+  },
+  "L16_2017": {
+   "name": "Llei 16/2017, de l'1 d'agost, del canvi climàtic (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2017/08/01/16"
+  },
+  "RD1052_2022": {
+   "name": "RD 1052/2022, pel qual es regulen les zones de baixes emissions",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22690"
+  },
+  "L34_2007": {
+   "name": "Llei 34/2007, de qualitat de l'aire i protecció de l'atmosfera",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19744"
+  },
+  "D226_2006": {
+   "name": "Decret 226/2006, zones de protecció especial de l'ambient atmosfèric (40 municipis)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2006/05/23/226"
+  },
+  "DIR2024_2881": {
+   "name": "Directiva (UE) 2024/2881, relativa a la qualitat de l'aire ambient",
+   "url": "https://eur-lex.europa.eu/eli/dir/2024/2881/oj"
+  },
+  "L16_2002": {
+   "name": "Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2002/06/28/16"
+  },
+  "L37_2003": {
+   "name": "Llei 37/2003, del soroll (estatal)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20976"
+  },
+  "L33_2011": {
+   "name": "Llei 33/2011, general de salut pública",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15623"
+  },
+  "L18_2009": {
+   "name": "Llei 18/2009, de salut pública (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2009/10/22/18"
+  },
+  "LEC": {
+   "name": "Reglament (UE) 2021/1119, Llei europea del clima",
+   "url": "https://eur-lex.europa.eu/eli/reg/2021/1119/oj"
+  },
+  "REG2019_631": {
+   "name": "Reglament (UE) 2019/631, normes d'emissions de CO2 de turismes i furgonetes noves (modificat pel Reglament 2023/851)",
+   "url": "https://eur-lex.europa.eu/eli/reg/2019/631/oj"
+  },
+  "OMS": {
+   "name": "Organització Mundial de la Salut (guies de qualitat de l'aire 2021 i de soroll 2018)",
+   "url": "https://www.who.int"
+  }
+ },
+ "blocks": {
+  "1": "Dret constitucional, Estatut i Unió Europea",
+  "2": "Règim local i hisendes locals",
+  "3": "Fonts, acte i procediment administratiu",
+  "4": "Contractació, foment, serveis i béns",
+  "5": "Sanció, responsabilitat i funció pública",
+  "6": "Específic · Mobilitat sostenible, medi ambient i salut",
+  "7": "Específic · Legislació i planificació de la mobilitat",
+  "8": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+  "9": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+  "10": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+  "11": "Específic · La bicicleta",
+  "12": "Específic · Transport públic i intermodalitat",
+  "13": "Específic · Viari, interseccions, semàfors i senyalització",
+  "14": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+  "15": "Específic · Aparcament i distribució urbana de mercaderies",
+  "16": "Específic · Projectes, gènere, innovació i governança"
+ },
+ "temari": [
+  {
+   "num": 1,
+   "title": "La Constitució espanyola de 1978: estructura i principis generals.",
+   "block": 1,
+   "blockName": "Dret constitucional, Estatut i Unió Europea",
+   "sources": [
+    "CE1978"
+   ]
+  },
+  {
+   "num": 2,
+   "title": "El poder legislatiu, el poder executiu i el poder judicial: estructura a l'Estat espanyol.",
+   "block": 1,
+   "blockName": "Dret constitucional, Estatut i Unió Europea",
+   "sources": [
+    "CE1978",
+    "LOPJ"
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Organització territorial de l'Estat: l'Administració central, autonòmica i local.",
+   "block": 1,
+   "blockName": "Dret constitucional, Estatut i Unió Europea",
+   "sources": [
+    "CE1978",
+    "L40_2015",
+    "LRBRL"
+   ]
+  },
+  {
+   "num": 4,
+   "title": "L'Estatut d'Autonomia de Catalunya: estructura, contingut essencial i principis fonamentals.",
+   "block": 1,
+   "blockName": "Dret constitucional, Estatut i Unió Europea",
+   "sources": [
+    "EAC2006",
+    "CE1978"
+   ]
+  },
+  {
+   "num": 5,
+   "title": "La Unió Europea: antecedents i objectius. Els tractats originaris i de modificació.",
+   "block": 1,
+   "blockName": "Dret constitucional, Estatut i Unió Europea",
+   "sources": [
+    "TUE",
+    "TFUE"
+   ]
+  },
+  {
+   "num": 6,
+   "title": "El règim local espanyol: principis constitucionals i regulació jurídica. Relacions entre ens territorials. L'autonomia local.",
+   "block": 2,
+   "blockName": "Règim local i hisendes locals",
+   "sources": [
+    "CE1978",
+    "LRBRL",
+    "CEAL",
+    "DL2_2003"
+   ]
+  },
+  {
+   "num": 7,
+   "title": "El municipi. Organització municipal. Òrgans necessaris. Òrgans complementaris. Competències.",
+   "block": 2,
+   "blockName": "Règim local i hisendes locals",
+   "sources": [
+    "LRBRL",
+    "DL2_2003",
+    "TRRL"
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Les hisendes locals.",
+   "block": 2,
+   "blockName": "Règim local i hisendes locals",
+   "sources": [
+    "TRLHL",
+    "CE1978"
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Submissió de l'Administració a la llei. Fonts del dret públic. La llei: classes. El reglament: classes. Potestat reglamentària a l'àmbit local.",
+   "block": 3,
+   "blockName": "Fonts, acte i procediment administratiu",
+   "sources": [
+    "CE1978",
+    "L39_2015",
+    "LRBRL"
+   ]
+  },
+  {
+   "num": 10,
+   "title": "L'acte administratiu. Concepte. Elements. Actes nuls i anul·lables. Procediment administratiu. Fases. Notificació.",
+   "block": 3,
+   "blockName": "Fonts, acte i procediment administratiu",
+   "sources": [
+    "L39_2015"
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Revisió dels actes administratius: d'ofici i en via de recurs administratiu. El recurs contenciós-administratiu.",
+   "block": 3,
+   "blockName": "Fonts, acte i procediment administratiu",
+   "sources": [
+    "L39_2015",
+    "LJCA"
+   ]
+  },
+  {
+   "num": 12,
+   "title": "La contractació administrativa. Classes de contractes. La selecció del contractista. Drets i deures del contractista i de l'Administració.",
+   "block": 4,
+   "blockName": "Contractació, foment, serveis i béns",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 13,
+   "title": "L'activitat de foment. Convenis i subvencions.",
+   "block": 4,
+   "blockName": "Contractació, foment, serveis i béns",
+   "sources": [
+    "L38_2003",
+    "L40_2015"
+   ]
+  },
+  {
+   "num": 14,
+   "title": "El servei públic local. Formes de prestació dels serveis públics. La gestió directa i la indirecta.",
+   "block": 4,
+   "blockName": "Contractació, foment, serveis i béns",
+   "sources": [
+    "LRBRL",
+    "ROAS",
+    "LCSP"
+   ]
+  },
+  {
+   "num": 15,
+   "title": "Els béns de les Entitats locals. El domini públic. Els béns patrimonials de les Entitats locals.",
+   "block": 4,
+   "blockName": "Contractació, foment, serveis i béns",
+   "sources": [
+    "L33_2003",
+    "RD1372_1986",
+    "D336_1988",
+    "DL2_2003"
+   ]
+  },
+  {
+   "num": 16,
+   "title": "La potestat sancionadora administrativa.",
+   "block": 5,
+   "blockName": "Sanció, responsabilitat i funció pública",
+   "sources": [
+    "L40_2015",
+    "L39_2015",
+    "LRBRL"
+   ]
+  },
+  {
+   "num": 17,
+   "title": "La responsabilitat de les administracions públiques.",
+   "block": 5,
+   "blockName": "Sanció, responsabilitat i funció pública",
+   "sources": [
+    "L40_2015",
+    "L39_2015",
+    "CE1978"
+   ]
+  },
+  {
+   "num": 18,
+   "title": "Règim jurídic del personal al servei de les Administracions Públiques. L'Estatut Bàsic de l'Empleat Públic.",
+   "block": 5,
+   "blockName": "Sanció, responsabilitat i funció pública",
+   "sources": [
+    "TREBEP",
+    "CE1978"
+   ]
+  },
+  {
+   "num": 101,
+   "title": "Planificació urbana i mobilitat.",
+   "block": 6,
+   "blockName": "Específic · Mobilitat sostenible, medi ambient i salut",
+   "sources": [
+    "L9_2003",
+    "TRLUC",
+    "D344_2006"
+   ]
+  },
+  {
+   "num": 102,
+   "title": "Mobilitat urbana i qualitat ambiental.",
+   "block": 6,
+   "blockName": "Específic · Mobilitat sostenible, medi ambient i salut",
+   "sources": [
+    "L9_2003",
+    "L34_2007",
+    "D226_2006",
+    "DIR2024_2881",
+    "L16_2002"
+   ]
+  },
+  {
+   "num": 103,
+   "title": "Relació entre mobilitat urbana i salut pública.",
+   "block": 6,
+   "blockName": "Específic · Mobilitat sostenible, medi ambient i salut",
+   "sources": [
+    "OMS",
+    "L33_2011",
+    "L18_2009"
+   ]
+  },
+  {
+   "num": 104,
+   "title": "Contribució del transport al canvi climàtic.",
+   "block": 6,
+   "blockName": "Específic · Mobilitat sostenible, medi ambient i salut",
+   "sources": [
+    "LEC",
+    "REG2019_631",
+    "L7_2021",
+    "L16_2017"
+   ]
+  },
+  {
+   "num": 105,
+   "title": "La jerarquia de la mobilitat sostenible.",
+   "block": 6,
+   "blockName": "Específic · Mobilitat sostenible, medi ambient i salut",
+   "sources": [
+    "L9_2003",
+    "D362_2006",
+    "RGC"
+   ]
+  },
+  {
+   "num": 106,
+   "title": "Llei 9/2003, de 13 de juny, de mobilitat de Catalunya.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 107,
+   "title": "Decret 344/2006 de regulació dels estudis d'avaluació de la mobilitat generada.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "D344_2006",
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 108,
+   "title": "Decret 362/2006 pel qual s'aproven les Directius Nacionals de Mobilitat.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "D362_2006",
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 109,
+   "title": "Pla Director d'Infraestructures 2021-2030.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 110,
+   "title": "Pla de Transport de Viatgers de Catalunya.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 111,
+   "title": "Pla Metropolità de Mobilitat Urbana.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 112,
+   "title": "Pla Director de Mobilitat de la Regió Metropolitana de Barcelona.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 113,
+   "title": "Projecte estratègic Cornellà Natura i la seva relació amb la mobilitat.",
+   "block": 7,
+   "blockName": "Específic · Legislació i planificació de la mobilitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 114,
+   "title": "Plans de mobilitat urbana sostenible. Objectius i contingut.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 115,
+   "title": "Fonts d'informació per a l'anàlisi general dels desplaçaments.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 116,
+   "title": "Participació ciutadana en el marc d'un pla de mobilitat urbana sostenible.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 117,
+   "title": "Fases d'aprovació d'un Pla de mobilitat sostenible i procés de tramitació ambiental.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 118,
+   "title": "Avaluació d'escenaris de mobilitat en un Pla de mobilitat urbana sostenible.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 119,
+   "title": "Indicadors de seguiment d'un Pla de mobilitat urbana sostenible.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 120,
+   "title": "Plans de desplaçament empresa. Objectius i contingut.",
+   "block": 8,
+   "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 121,
+   "title": "Decret 132/2024 referent al Pla de Qualitat de l'Aire amb horitzó a 2027.",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 122,
+   "title": "Zones de Baixes Emissions. Marc normatiu i estratègies per al seu desenvolupament.",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "L7_2021",
+    "RD1052_2022"
+   ]
+  },
+  {
+   "num": 123,
+   "title": "Control de les Zones de Baixes Emissions.",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 124,
+   "title": "Ordenança relativa a la restricció de l'accés, circulació i estacionament de determinats vehicles a la ciutat de Cornellà de Llobregat amb l'objectiu de preservar i millorar la qualitat d'aire.",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "L7_2021",
+    "RD1052_2022"
+   ]
+  },
+  {
+   "num": 125,
+   "title": "Mapa de capacitat acústica.",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 126,
+   "title": "Mapa estratègic de soroll (Aglomeració del Baix Llobregat).",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 127,
+   "title": "Ordenança de circulació de vehicles i vianants de Cornellà.",
+   "block": 9,
+   "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
+   "sources": [
+    "TRLSV",
+    "RGC"
+   ]
+  },
+  {
+   "num": 128,
+   "title": "Jerarquització i tipologia de vies de la xarxa de vianants.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 129,
+   "title": "Codi d'accessibilitat de Catalunya.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 130,
+   "title": "Plans d'accessibilitat.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 131,
+   "title": "Disseny i gestió de camins escolars.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 132,
+   "title": "Els camins escolars a Cornellà.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 133,
+   "title": "Mesures de pacificació del trànsit.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 134,
+   "title": "Urbanisme tàctic aplicat a la mobilitat.",
+   "block": 10,
+   "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 135,
+   "title": "Estratègia catalana de la bicicleta.",
+   "block": 11,
+   "blockName": "Específic · La bicicleta",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 136,
+   "title": "Disseny de carrils bici. Tipus. Normativa i recomanacions de disseny.",
+   "block": 11,
+   "blockName": "Específic · La bicicleta",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 137,
+   "title": "Xarxa pedalable de Cornellà. Xarxa Bicivia.",
+   "block": 11,
+   "blockName": "Específic · La bicicleta",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 138,
+   "title": "Polítiques de promoció de la bicicleta.",
+   "block": 11,
+   "blockName": "Específic · La bicicleta",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 139,
+   "title": "Serveis de bicicleta pública compartida com a complement dels mitjans de transport públics. El servei Ambici.",
+   "block": 11,
+   "blockName": "Específic · La bicicleta",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 140,
+   "title": "Aparcaments segurs per a bicicletes. El servei Bicibox.",
+   "block": 11,
+   "blockName": "Específic · La bicicleta",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 141,
+   "title": "Transport públic. Disseny de xarxes urbanes en ciutats mitjanes. Competències metropolitanes.",
+   "block": 12,
+   "blockName": "Específic · Transport públic i intermodalitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 142,
+   "title": "Transport públic a Cornellà. Actuacions per a fomentar el seu ús.",
+   "block": 12,
+   "blockName": "Específic · Transport públic i intermodalitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 143,
+   "title": "Prioritat semafòrica per a autobusos.",
+   "block": 12,
+   "blockName": "Específic · Transport públic i intermodalitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 144,
+   "title": "Carrils bus i plataformes reservades.",
+   "block": 12,
+   "blockName": "Específic · Transport públic i intermodalitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 145,
+   "title": "Els serveis de bus a la demanda.",
+   "block": 12,
+   "blockName": "Específic · Transport públic i intermodalitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 146,
+   "title": "Intermodalitat i nodes d'intercanvi.",
+   "block": 12,
+   "blockName": "Específic · Transport públic i intermodalitat",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 147,
+   "title": "Jerarquització de la xarxa viària.",
+   "block": 13,
+   "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 148,
+   "title": "Traçat del viari urbà. Seccions transversals del viari urbà.",
+   "block": 13,
+   "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 149,
+   "title": "Interseccions. Disseny de rotondes.",
+   "block": 13,
+   "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 150,
+   "title": "Semaforització. Normativa. Manteniment i conservació.",
+   "block": 13,
+   "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 151,
+   "title": "Senyalització horitzontal, vertical. Normativa, manteniment i conservació.",
+   "block": 13,
+   "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 152,
+   "title": "Senyalització d'obres. Normativa. Manteniment i conservació.",
+   "block": 13,
+   "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 153,
+   "title": "Pla d'Impuls al Vehicle Elèctric 2025-2030.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 154,
+   "title": "Xarxa pública de punts de recàrrega per a vehicles elèctrics. Estratègia i desenvolupament.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 155,
+   "title": "Estudis de trànsit. Models de trànsit. Sistemes d'Informació geogràfica.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 156,
+   "title": "Centres de control de trànsit.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 157,
+   "title": "Reial Decret Legislatiu 6/2015, pel qual s'aprova el text refós de la llei sobre trànsit, circulació de vehicles de motor i seguretat viària.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "TRLSV",
+    "RGC"
+   ]
+  },
+  {
+   "num": 158,
+   "title": "Plans locals de seguretat viària.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "TRLSV"
+   ]
+  },
+  {
+   "num": 159,
+   "title": "Seguretat viària: concepte, objectius i polítiques públiques; exposició, risc i gravetat.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "TRLSV"
+   ]
+  },
+  {
+   "num": 160,
+   "title": "Educació i sensibilització viària.",
+   "block": 14,
+   "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 161,
+   "title": "L'estacionament en superfície: tipus, regulació i gestió.",
+   "block": 15,
+   "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 162,
+   "title": "Contingut i elaboració d'un pla d'aparcaments.",
+   "block": 15,
+   "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 163,
+   "title": "Aparcaments d'intercanvi.",
+   "block": 15,
+   "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 164,
+   "title": "Distribució urbana de mercaderies.",
+   "block": 15,
+   "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 165,
+   "title": "Microplataformes logístiques.",
+   "block": 15,
+   "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 166,
+   "title": "Naturalesa dels projectes d'obres. Contingut i procediment d'aprovació.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 167,
+   "title": "Mobilitat des d'una perspectiva de gènere.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 168,
+   "title": "Noves tecnologies aplicades a la mobilitat.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 169,
+   "title": "Mobilitat com a servei (MaaS) i digitalització.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 170,
+   "title": "La ciutat dels quinze minuts. Concepte i condicions.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 171,
+   "title": "Fiscalitat aplicada a la mobilitat sostenible.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  },
+  {
+   "num": 172,
+   "title": "La governança de la mobilitat.",
+   "block": 16,
+   "blockName": "Específic · Projectes, gènere, innovació i governança",
+   "sources": [
+    "L9_2003"
+   ]
+  }
+ ]
+}

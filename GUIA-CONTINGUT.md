@@ -105,7 +105,12 @@ taula han de tenir **exactament** tantes cel·les com `headers`.
   de desar; mai s'envia el dubte a producció.
 - Gramàtica catalana correcta i entenedora; extensió mínima ~1 pàgina A4.
 - Mantenir `docs/resums-tots.md` (exportació de tots els resums en un únic fitxer
-  per a revisions externes).
+  per a revisions externes). Per a les oposicions noves: `python3 tools/export_resums.py
+  <muni> "Títol"` → `docs/resums-<muni>.md`.
+- **Normes enllaçades**: l'app només enllaça (i posa al glossari) les formes que hi ha a
+  `LAW_TOKENS` d'`assets/js/app.js` («Llei 9/2003», «Decret 344/2006», «RGC»…). Si una
+  oposició nova cita normes noves, cal afegir-hi el token (només enllaça si la clau és a
+  `norms` de l'oposició activa, així que no afecta les altres).
 
 ---
 
@@ -138,9 +143,19 @@ taula han de tenir **exactament** tantes cel·les com `headers`.
 - Coherència amb els resums: si una pregunta fixa un termini o quantia, el resum del
   tema l'ha de recollir igual.
 
+- **La correcta no pot delatar-se per la longitud**: a més de la mitjana, es compta
+  en quantes preguntes la correcta és ESTRICTAMENT l'opció més llarga (o la més curta).
+  A l'atzar seria ~25 %; el validador talla per sobre del 40 %. (Auditoria del 2026-12-06:
+  als bancs antics la correcta era la més llarga en el 49 % de Cornellà i el 52 % de
+  Montornès: «triar la més llarga» donava gairebé un aprovat.) Els empats («20 µg/m³» /
+  «40 µg/m³») no compten.
+- Res de «totes / cap de les anteriors», opcions repetides ni explicacions de menys de
+  ~120 caràcters; `article` sempre informat.
+
 ### Eina: `tools/qadd.py`
-Helper amb `add()` (rotació automàtica de posicions, ids) i `validate()`
-(ids/enunciats únics, posicions, equilibri de longituds <12%). Ús típic: un script
+Helper amb `add()` (rotació automàtica de posicions, ids; temes de 3 xifres → `t101q1`)
+i `validate()` (ids/enunciats únics, posicions, equilibri de longituds <12%, correcta
+estrictament més llarga/curta ≤40 %, opcions úniques, sense `**`, explicació i article). Ús típic: un script
 per lot (`q_51_60.py`) que importa el helper, afegeix les 50 preguntes i valida
 **abans** de desar. Si `validate()` peta per longituds: llistar les preguntes amb
 més diferència correcta−distractors i escurçar les correctes.
@@ -193,7 +208,9 @@ Per a cada **lot de 10 temes** (preguntes+resums) o **15 casos**:
    existents dels temes del lot (evitar repetir enunciats i angles; reutilitzar fets).
 3. **Generar** amb un script per lot (a `tools/` o en un directori temporal) que usa
    els helpers i **valida abans de desar**.
-4. **Validació global** (script curt): totals per tema, ids i enunciats únics,
+4. **Validació global** — `python3 tools/check_resums.py <muni> [101-105]` per als resums
+   (claus, taules quadrades, `**`, notes de dubte, mida ≥4 KB, 5-7 seccions, fonts a `norms`)
+   i `validate()` de `qadd.py` per a les preguntes. Abans es feia amb un script curt: totals per tema, ids i enunciats únics,
    estructura dels resums (claus permeses, taules quadrades), **cap `**` ni notes de
    dubte**, mides dels resums (cap per sota de ~4 KB).
 5. **Prova de navegador** quan el canvi ho justifiqui (Chromium headless amb
@@ -257,6 +274,25 @@ per tema: els fixos de les preguntes amb `sim` i un d'aleatori; el simulacre del
 | `questions` | Nombre de preguntes del simulacre oficial |
 | `minScore` | Nota mínima per aprovar (sobre `maxPoints`) |
 | `cases` | Opcional: `{ maxPoints, minScore, minutesPerCase, count }` |
+
+Si el `format` **general** porta `questions` (un sol test de tot el temari, com a Cornellà ·
+Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
+
+---
+
+## 6 bis bis. Cornellà · Enginyer/a de mobilitat (`data/cornella-mobilitat`)
+
+- Bases específiques: BOPB 2-12-2026 (CVE 202610186233), plaça FA137, A1. Concurs-oposició:
+  **Exercici 1** test de 20 preguntes (19 punts, mínim 9,5), **Exercici 2** cas pràctic amb
+  preguntes tancades (38 punts, mínim 19), entrevista (3 punts), català C1 (apte/no apte).
+- **Numeració**: temes **1-18** = temari general A1 (copiat tal qual de `data/cornella`,
+  amb els mateixos ids `t01q1`…); temes **101-172** = temari específic 1-72 de l'Annex I
+  (tema `1NN` = específic NN), en 11 blocs (6-16) amb el prefix «Específic ·».
+- `format` general: 20 preguntes, 30 min, 19 punts, mínim 9,5, −25 % per errada (les bases
+  específiques no fixen ni el temps ni la penalització: són hipòtesis de pràctica fins que
+  es confirmin a les Bases Generals o a la convocatòria de l'exercici).
+- Volum per tema específic: **resum + 10 preguntes** (sense casos de moment). Lots de 5 temes.
+- Si es corregeix el temari general a `data/cornella`, cal copiar-ho també aquí.
 
 ---
 
@@ -345,7 +381,8 @@ per tema: els fixos de les preguntes amb `sim` i un d'aleatori; el simulacre del
 
 ---
 
-*Última actualització: 2026-10-24 (UOC MBA: assignatures amb codi i ordre de l'aula, format d'examen per tema i 3 simulacres fixos + aleatori).
+*Última actualització: 2026-12-06 (Cornellà · Mobilitat; validació de la correcta més llarga, `check_resums.py`, `export_resums.py`, simulacre de tot el temari).
+Anterior: 2026-10-24 (UOC MBA: assignatures amb codi i ordre de l'aula, format d'examen per tema i 3 simulacres fixos + aleatori).
 Anterior: 2026-10-19 (UOC MBA amb dades privades i format d'examen configurable).
 Anterior: 2026-07-06 (procés complet de Montornès: 90 resums profunds, 900 preguntes, 180 casos;
 helpers a `tools/`).*

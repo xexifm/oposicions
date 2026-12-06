@@ -9,7 +9,7 @@
    Les dades d'oposicions PRIVADES (p. ex. UOC MBA) NO van a ASSETS: es llegeixen
    d'api.github.com (un altre origen, no interceptat) i la còpia offline la desa
    l'app a IndexedDB (assets/js/privdata.js). */
-const CACHE = 'estudi-v92';
+const CACHE = 'estudi-v93';
 const ASSETS = [
   './',
   './index.html',
@@ -28,6 +28,10 @@ const ASSETS = [
   './data/cornella/resums.json',
   './data/cornella/questions.json',
   './data/cornella/cases.json',
+  './data/cornella-mobilitat/temari.json',
+  './data/cornella-mobilitat/resums.json',
+  './data/cornella-mobilitat/questions.json',
+  './data/cornella-mobilitat/cases.json',
   './manifest.webmanifest',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',

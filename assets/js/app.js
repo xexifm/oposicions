@@ -29,12 +29,22 @@ const MUNIS = {
   },
   cornella: {
     id:'cornella', dir:'cornella',
-    name:'Cornellà de Llobregat', short:'Cornellà',
-    role:'Temari general A1 · part comuna (18 temes)',
+    name:'Cornellà de Llobregat · Activitats', short:'Cornellà · Activitats',
+    role:'Enginyer/a d\'activitats · temari general A1 (18 temes)',
     crest:'C', color:'#a61a2f', shield:'assets/icons/cornella-escut.png',
     web:'https://www.cornella.cat',
     grader:'Ets un membre del tribunal qualificador d\'una oposició A1 de l\'Ajuntament de Cornellà de Llobregat (temari general, part comuna). Corregeixes un supòsit pràctic amb rigor jurídic i criteri professional.',
     portal:{ name:'Ajuntament de Cornellà', url:'https://www.cornella.cat' },
+  },
+  'cornella-mobilitat': {
+    id:'cornella-mobilitat', dir:'cornella-mobilitat',
+    name:'Cornellà de Llobregat · Mobilitat', short:'Cornellà · Mobilitat',
+    role:'Enginyer/a de mobilitat · general (1-18) i específic (101-172)',
+    crest:'C', color:'#1f6f8b', colorDeep:'#154f63', shield:'assets/icons/cornella-escut.png',
+    web:'https://www.cornella.cat',
+    grader:'Ets un membre del tribunal qualificador de l\'oposició de tècnic/a superior enginyer/a industrial (enginyer/a de mobilitat, A1) de l\'Ajuntament de Cornellà de Llobregat. Corregeixes un cas pràctic de l\'Exercici 2 amb rigor tècnic i jurídic i criteri professional.',
+    portal:{ name:'Ajuntament de Cornellà', url:'https://www.cornella.cat' },
+    footnote:'Convocatòria BOPB 2-12-2026, CVE 202610186233. Temes 101-172 = temari específic 1-72.',
   },
   // Oposició amb dades PRIVADES: el contingut no és a data/ (repositori públic)
   // sinó al repositori privat indicat, i es llegeix amb un token (vegeu loadData).
@@ -323,6 +333,12 @@ const LAW_TOKENS = [
   ['TRLSRU','TRLSRU'], ['TRLUC','TRLUC'], ['TRLHL','TRLHL'], ['TREBEP','TREBEP'],
   ['LOPDGDD','LOPDGDD'], ['LRBRL','LRBRL'], ['RLUC','RLUC'], ['LCSP','LCSP'],
   ['ROAS','ROAS'], ['RGPD','RGPD'], ['TRRL','TRRL'], ['LEF','LEF'], ['LOE','LOE'],
+  ['Llei 9/2003','L9_2003'], ['Decret 344/2006','D344_2006'], ['Decret 362/2006','D362_2006'],
+  ['DNM','D362_2006'], ['RDL 6/2015','TRLSV'], ['TRLSV','TRLSV'], ['RGC','RGC'], ['RD 1428/2003','RGC'],
+  ['Llei 7/2021','L7_2021'], ['Llei 16/2017','L16_2017'], ['RD 1052/2022','RD1052_2022'],
+  ['Llei 34/2007','L34_2007'], ['Decret 226/2006','D226_2006'], ['Directiva 2024/2881','DIR2024_2881'],
+  ['Llei 16/2002','L16_2002'], ['Llei 37/2003','L37_2003'], ['Llei 33/2011','L33_2011'],
+  ['Llei 18/2009','L18_2009'], ['Decret 132/2024','D132_2024'], ['OMS','OMS'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
@@ -1154,12 +1170,17 @@ function examenConfig(){
   // Simulacre oficial: un per cada bloc amb format propi que fixi el nombre de preguntes.
   const blocksWithThemeExam = new Set(temari.filter(t=>themeHasExam(t.num)).map(t=>String(t.block)));
   const themeSimCards = temari.filter(t=>themeHasExam(t.num)).map(t=>simCardHtml(t.num, true)).join('');
-  const sims = Object.keys(blocks).sort((a,b)=>a-b)
-    .filter(b=>!blocksWithThemeExam.has(String(b)))
-    .map(b=>({ b, f:blockFormat(b) }))
-    .filter(x=>x.f && x.f.questions)
+  // Si el format general fixa el nombre de preguntes (p. ex. un sol test de tot el
+  // temari, com a Cornellà · Mobilitat), també hi ha un simulacre de tot el temari.
+  const rootF = DATA.temari && DATA.temari.format;
+  const sims = [
+    ...(rootF && rootF.questions ? [{ b:'all', name:'Tot el temari', f:generalFormat(), themes:null }] : []),
+    ...Object.keys(blocks).sort((a,b)=>a-b)
+      .filter(b=>!blocksWithThemeExam.has(String(b)))
+      .map(b=>({ b, name:blocks[b], f:blockFormat(b), themes:themesOfBlock(b) })),
+  ].filter(x=>x.f && x.f.questions)
     .map(x=>({ ...x, nCases: cases && x.f.cases && x.f.cases.count || 0,
-      avail: poolQuestions(themesOfBlock(x.b)).length }));
+      avail: poolQuestions(x.themes).length }));
   const simCard = sims.length ? `
     <div class="card offcard">
       <b>🎓 Simulacre oficial</b>
@@ -1167,7 +1188,7 @@ function examenConfig(){
       preguntes, temps, puntuació i nota mínima.</p>
       <div class="simlist">${sims.map(x=>`
         <button class="btn block" data-sim="${x.b}" ${x.avail?'':'disabled'} style="text-align:left;flex-direction:column;align-items:flex-start">
-          <b>${esc(lb.block)} ${x.b} · ${esc(blocks[x.b])}</b>
+          <b>${x.b==='all' ? esc(x.name) : `${esc(lb.block)} ${x.b} · ${esc(x.name)}`}</b>
           <span class="muted" style="font-size:.85rem;font-weight:400">${esc(formatDesc(x.f, x.nCases))}${
             x.avail < x.f.questions ? ` · ara només hi ha ${x.avail} pregunta(es)` : ''}</span>
         </button>`).join('')}</div>
@@ -1285,8 +1306,8 @@ function examenConfig(){
     if (store.pendingExam() && !confirm('Tens un examen en procés que es perdrà si en comences un de nou. Vols continuar?')) return;
     store.clearPendingExam();
     const timer = f.minutes || (n*minutesPerQ(f) + x.nCases*minutesPerCase(f));
-    startExam({ themes: themesOfBlock(x.b), n, cases: x.nCases, timer, weak:false,
-      official:true, simBlock:x.b, simName: blocks[x.b], format: f });
+    startExam({ themes: x.themes, n, cases: x.nCases, timer, weak:false,
+      official:true, simBlock:x.b, simName: x.name, format: f });
   }));
   if (pending){
     byId('resumeBtn').addEventListener('click', resumeExam);
