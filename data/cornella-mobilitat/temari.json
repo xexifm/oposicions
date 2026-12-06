@@ -279,6 +279,10 @@
   "ORDCIRCCORN": {
    "name": "Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)",
    "url": "https://www.cornella.cat/files/contenidos/InfoPublica/2020/CIRCULACIO/ESBORRANY.pdf"
+  },
+  "MESBLLI": {
+   "name": "Mapa estratègic de soroll de l'aglomeració del Baix Llobregat I (memòria, Generalitat, juliol 2015)",
+   "url": "https://sjdespi.cat/sites/default/files/memoria_mapa_estrategic_de_soroll_baix_llobregat_i.pdf"
   }
  },
  "blocks": {
@@ -783,6 +787,7 @@
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
     "D176_2009",
+    "MESBLLI",
     "L16_2002",
     "L37_2003",
     "RD1513_2005",

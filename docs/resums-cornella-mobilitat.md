@@ -2564,7 +2564,7 @@ El MAPA DE CAPACITAT ACÚSTICA és l'instrument que ASSIGNA ELS NIVELLS D'IMMISS
 ## Tema 126. Mapa estratègic de soroll (Aglomeració del Baix Llobregat).
 *Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
 
-Normes: **D176_2009** (Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002 de protecció contra la contaminació acústica); **L16_2002** (Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)); **L37_2003** (Llei 37/2003, del soroll (estatal)); **RD1513_2005** (RD 1513/2005, que desplega la Llei 37/2003 en l'avaluació i gestió del soroll ambiental); **DIR2002_49** (Directiva 2002/49/CE, sobre avaluació i gestió del soroll ambiental).
+Normes: **D176_2009** (Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002 de protecció contra la contaminació acústica); **MESBLLI** (Mapa estratègic de soroll de l'aglomeració del Baix Llobregat I (memòria, Generalitat, juliol 2015)); **L16_2002** (Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)); **L37_2003** (Llei 37/2003, del soroll (estatal)); **RD1513_2005** (RD 1513/2005, que desplega la Llei 37/2003 en l'avaluació i gestió del soroll ambiental); **DIR2002_49** (Directiva 2002/49/CE, sobre avaluació i gestió del soroll ambiental).
 
 El MAPA ESTRATÈGIC DE SOROLL (MES) és l'eina europea per avaluar GLOBALMENT l'exposició de la població al soroll ambiental en una zona, i la base dels PLANS D'ACCIÓ. Cornellà forma part de l'AGLOMERACIÓ DEL BAIX LLOBREGAT I, una aglomeració supramunicipal. A l'examen cauen la definició, qui l'elabora i l'aprova, els llindars de les aglomeracions, els índexs, la periodicitat de 5 anys i la relació amb el mapa de capacitat acústica.
 
@@ -2592,17 +2592,20 @@ El MAPA ESTRATÈGIC DE SOROLL (MES) és l'eina europea per avaluar GLOBALMENT l'
 - L'àmbit d'un MES d'aglomeració és un POLÍGON TANCAT (art. 28); cal tenir en compte els focus externs que hi incideixen (RD 1513/2005).
 
 ### 4. Contingut tècnic
-- Índexs: Lden (dia-vespre-nit) i Ln (nit) com a índexs europeus, a més de Ld i Le.
+- Índexs: Lden i Ln (europeus) i Ld (7-21 h), Le (21-23 h) i Ln (23-7 h); a Catalunya el Lden és informatiu, no té caràcter legal.
 - Altura d'avaluació: 4 M sobre el sòl, i rangs de 5 dB (annex IV RD 1513/2005).
 - Fonts: trànsit VIARI, FERROVIARI, AERI i ACTIVITAT INDUSTRIAL (inclosos els ports); a Catalunya també es cartografia l'OCI.
 - Resultats: persones, habitatges, escoles i hospitals exposats per franges; mapes de superació de valors límit; cartografia en SIG georeferenciada.
+- Fases cada 5 anys: 2007 (aglomeracions de més de 250.000 hab), 2012 (totes) i després 2017, 2022...; la fase 2022-2027 s'ha sotmès a informació pública.
 - Mètodes de càlcul comuns europeus (CNOSSOS-EU).
 
 ### 5. L'aglomeració del Baix Llobregat I
-- Segons la documentació pública del MES, l'aglomeració del BAIX LLOBREGAT I inclou CORNELLÀ, ESPLUGUES, SANT FELIU, SANT JOAN DESPÍ i SANT JUST DESVERN; n'hi ha una altra de diferent, el Baix Llobregat II.
-- És SUPRAMUNICIPAL: el MES l'aprova el Departament (Territori/Transició Ecològica) i els municipis elaboren el pla d'acció coordinat.
-- Fases europees cada 5 anys: 2007 (aglomeracions >250.000 hab), 2012, 2017, 2022... La FASE 4 (2022-2027) s'ha sotmès a informació pública.
-- Hi ha mapes de soroll TOTAL, VIARI i d'OCI amb índexs Ld, Le, Ln i Lden; com a la majoria d'aglomeracions, la font principal sol ser el trànsit viari.
+- Aglomeració SUPRAMUNICIPAL formada per L'HOSPITALET DE LLOBREGAT, CORNELLÀ, ESPLUGUES, SANT FELIU, SANT JOAN DESPÍ i SANT JUST DESVERN; el Baix Llobregat II és Viladecans, Gavà i Sant Boi.
+- Té més de 250.000 habitants: va tenir MES des de la 1a fase (2007-2012, aprovat el 2-11-2009); l'actualització amb dades de 2012 (memòria de juliol de 2015) va comptar 465.238 habitants.
+- L'han elaborat els AJUNTAMENTS (mesures de 24 h i de 15 min) i la Generalitat ho agrupa i ho tramet a la UE.
+- Lden: el 67,7 % de la població és per sota de 65 dB(A) i el 32,3 % per sobre (1,4 % per sobre de 75). Ln: el 63,1 % és per sota de 55 dB(A).
+- Font principal: TRÀNSIT VIARI; ferroviari puntual (línia de RENFE a Sant Feliu i Sant Joan Despí) i industrial a Esplugues.
+- Pla d'acció vigent amb 5 tipus de mesures: regulació, incentius, inversions (ferm sonoreductor, pantalles), actuacions estratègiques i sensibilització.
 
 ### 6. Plans d'acció (arts. 33-36 Decret 176/2009)
 - Objectius: afrontar globalment el soroll, fixar ACCIONS PRIORITÀRIES on se superen els objectius i protegir les ZONES TRANQUIL·LES.
@@ -2613,7 +2616,7 @@ El MAPA ESTRATÈGIC DE SOROLL (MES) és l'eina europea per avaluar GLOBALMENT l'
 ### Punts clau
 - **Xifres clau**: Aglomeració: més de 100.000 habitants.; Viari 3 milions de vehicles/any; ferroviari 30.000 trens/any; aeroport 50.000 moviments/any.; Revisió cada 5 anys; informació pública mínima d'1 mes; altura 4 m.
 - **MES vs mapa de capacitat acústica**: El mapa de capacitat acústica (tema 125) assigna objectius de qualitat per zones; el MES DIAGNOSTICA l'exposició de la població i alimenta el pla d'acció.
-- **Competència**: Aglomeració municipal: ajuntament. Aglomeració supramunicipal com el Baix Llobregat I: el departament declara, coordina i aprova.
+- **Baix Llobregat I**: L'Hospitalet, Cornellà, Esplugues, Sant Feliu, Sant Joan Despí i Sant Just Desvern. La font principal és el trànsit viari; el departament coordina i aprova el MES i els municipis en fan les dades i el pla d'acció.
 
 ---
 
