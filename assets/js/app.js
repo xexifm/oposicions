@@ -350,6 +350,7 @@ const LAW_TOKENS = [
   ['Guia pràctica de facilitats per als vianants','GUIAVIAN'], ['Acord GOV/160/2019','ECB2025'], ['Acord GOV/74/2026','ECB2025'], ['PAMEC','PAMEC'],
   ['estàndards de la Bicivia','ESTBICIVIA'], ['auditoria de la Bicivia','AUDBICIVIA'], ['reglament Bicibox','BICIBOX'], ['reglament del servei Bicibox','BICIBOX'],
   ['carta de serveis del transport públic urbà','CARTAAMB'], ['El Meu Bus','ELMEUBUS'], ['Clic.cat','CLICCAT'],
+  ['Norma 3.1-IC','N31IC'], ['Ordre FOM/273/2016','N31IC'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

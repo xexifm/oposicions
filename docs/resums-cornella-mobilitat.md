@@ -3644,3 +3644,247 @@ El TRANSPORT A LA DEMANDA es presta quan l'usuari el SOL·LICITA, amb itinerari,
 - **Definició**: Prèvia sol·licitud; itinerari fix o no; contracte públic (Llei 9/2025 art. 2.u; LOTT art. 64).
 - **El Meu Bus**: Parades fixes, ruta no fixa, reserva fins a 45 min abans, sense cost extra; Torre Baró (2019) i Montbau (2022).
 - **Clic.cat**: 235 línies, 736 nuclis, app o telèfon.
+
+---
+
+## Tema 146. Intermodalitat i nodes d'intercanvi.
+*Bloc 12 · Específic · Transport públic i intermodalitat*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **PDI2021** (Pla director d'infraestructures del transport públic col·lectiu 2021-2030 (ATM Àrea de Barcelona)); **PTVC2020** (Pla de transport de viatgers de Catalunya 2020 (Acord de Govern de 7-3-2017)); **CORNTP** (Transport públic a Cornellà (web de l'Ajuntament de Cornellà)); **CORNTSOST** (Transport sostenible (Cornellà Natura, Ajuntament de Cornellà)).
+
+La INTERMODALITAT és la possibilitat de combinar diversos modes en un mateix viatge amb el mínim temps, cost i esforç. Els NODES D'INTERCANVI (intercanviadors, estacions i aparcaments d'intercanvi o P+R) són les peces que la fan possible. La Llei 9/2025 i la Llei 9/2003 la consideren un principi bàsic, i el pdM i el PDI de l'ATM la concreten en programes i inversions.
+
+### 1. Marc legal
+- Llei 9/2025, art. 39.1: les administracions vetllaran perquè el transport per carretera i ferrocarril i els serveis de mobilitat formin un sistema COORDINAT, INTERMODAL i INTEGRAT; SERVEIS EN XARXA amb NODES DE CANVI on l'usuari completa la ruta, amb coordinació FÍSICA i HORÀRIA, interoperabilitat, integració tarifària i pagament digital.
+- Art. 39.2: els operadors han de facilitar la combinació amb la bicicleta, els VMP i el transport sota demanda. Art. 39.3: solucions tecnològiques d'informació, accés i pagament.
+- Llei 9/2003, art. 2.q: promoure APARCAMENTS DISSUASIUS per a cotxes, motos i bicicletes a les estacions de tren i bus i als accessos a les ciutats, amb capacitat suficient.
+- Plans: pdM 2020-2025 i PDI 2021-2030 (ATM); als PMUS s'hi ha de preveure la connexió entre modes.
+
+### 2. Tipus de nodes
+- INTERCANVIADOR: punt on conflueixen diversos modes o línies, dissenyat per fer el transbord curt, segur i accessible (recorreguts mínims, informació integrada, espera còmoda).
+- ESTACIÓ INTERMODAL: estació ferroviària amb connexions amb bus, taxi, bici i cotxe (per exemple, la nova estació intermodal del Prat).
+- APARCAMENT D'INTERCANVI o P+R (park and ride): el cotxe es deixa a la perifèria i es continua amb transport públic. El pdM els anomena «PORTES D'ACCÉS metropolitanes a la xarxa de transport públic».
+- Aparcaments segurs de BICICLETES a les estacions (Bicibox) i parades de bus enllaçades amb el ferrocarril.
+
+### 3. Diagnosi i objectius del pdM 2020-2025
+- Al SIMMB hi ha 101 INTERCANVIADORS i punts de correspondència que inclouen almenys un mode ferroviari.
+- Els aparcaments d'intercanvi sumen 13.076 PLACES; el 50% són a la segona corona tarifària (6.778 places).
+- Objectiu: passar de 107 a 165 P&R, una estratègia integral d'aparcaments d'enllaç i prioritzar els intercanviadors més necessaris, amb grans aparcaments de bicicletes.
+- Mesures 2.6 (intercanviadors com a garants de la connectivitat intermodal) i 2.7 (aparcaments d'intercanvi modal: les portes d'accés metropolitanes).
+
+### 4. Programa d'intercanviadors del PDI 2021-2030
+| Actuació | Inversió (M€) |
+|---|---|
+| IN01 Intercanviador de Glòries | 26,0 |
+| IN03 Nova estació intermodal del Prat | 59,0 |
+| IN05 Acabament de l'intercanviador de Martorell | 30,0 |
+| IN06 / IN07 Aparcaments d'enllaç a FGC / Renfe-ADIF | 100,0 / 200,0 |
+| IN09 Millora pl. Catalunya – pg. de Gràcia | 79,3 |
+| IN10 Ribera-Salines (FGC), a Cornellà | 54,7 |
+*El programa inclou tres tipus d'actuacions: millora d'intercanviadors existents, noves estacions sobre línies existents i aparcaments d'intercanvi modal. Ribera-Salines milloraria la correspondència entre la línia Llobregat-Anoia i el Trambaix.*
+
+### 5. Cornellà i criteris de disseny
+- CORNELLÀ CENTRE és l'intercanviador principal: metro L5, Rodalies (R1 i R4), TRAM (T1 i T2) i bus, amb un P+R de 100 places al centre comercial Llobregat (2021) i un altre de 40 places al c/ Sevilla (2020).
+- Criteris: transbords curts i a nivell, ACCESSIBILITAT universal, informació en temps real i senyalització unificada, espais d'espera protegits, aparcament de bicis i accés a peu segur.
+- Integració TARIFÀRIA (sistema de l'ATM) perquè el transbord no penalitzi el preu.
+- Ubicar els P+R allà on interceptin el cotxe ABANS de la congestió i amb bona freqüència de transport públic.
+
+### Punts clau
+- **Xifres SIMMB**: 101 intercanviadors; 13.076 places d'aparcament d'intercanvi; de 107 a 165 P&R.
+- **Llei 9/2025 art. 39**: Sistema coordinat, intermodal i integrat; nodes de canvi amb coordinació física i horària.
+- **Cornellà**: Intercanviador de Cornellà Centre; projecte Ribera-Salines (FGC-Trambaix) al PDI.
+
+---
+
+## Tema 147. Jerarquització de la xarxa viària.
+*Bloc 13 · Específic · Viari, interseccions, semàfors i senyalització*
+
+Normes: **RGC** (RD 1428/2003, Reglament general de circulació); **L31_2010** (Llei 31/2010, de 3 d'agost, de l'Àrea Metropolitana de Barcelona); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **RIERA** (L'ús social dels barris metropolitans: informe sobre la vida pública al barri de Riera de Cornellà (AMB, IERMB i Barcelona Regional, 2022)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **GUIAVIAN** (Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)).
+
+JERARQUITZAR la xarxa viària vol dir assignar a cada carrer una FUNCIÓ (moure trànsit de pas, distribuir-lo o donar accés i espai d'estada) i dissenyar-lo i regular-lo d'acord amb aquesta funció. És la base per concentrar el trànsit en pocs eixos i pacificar la resta, i el RGC hi vincula els límits de velocitat urbans.
+
+### 1. Funcions del viari
+- MOBILITAT: moure fluxos de pas amb capacitat i continuïtat (vies de gran capacitat i eixos bàsics).
+- ACCÉS: arribar a habitatges, comerços i activitats (carrers locals).
+- ESTADA i relació social: el carrer com a espai públic (carrers de vianants, plataforma única, zones de convivència).
+- Com més alta és la jerarquia, més pes té la mobilitat motoritzada; com més baixa, més pes tenen l'estada, els vianants i la bici. La guia de vianants recorda que la pacificació no s'ha de limitar a la jerarquia: cal considerar el carrer segons les activitats, el seu paper a la xarxa i la seguretat.
+
+### 2. Nivells habituals
+| Nivell | Funció | Exemple a Cornellà |
+|---|---|---|
+| Gran capacitat | Trànsit metropolità i de pas | A-2 (accés a les Rondes) |
+| Estructurant de ciutat / bàsica | Connectar barris i municipis | Av. del Baix Llobregat, C-245 |
+| Primària / col·lectora | Distribuir el trànsit cap als barris | Vies que reparteixen cap als barris |
+| Local | Accés i estada | Retícula de sentit únic, un carril, plataforma única |
+*Categories de la cartografia de Barcelona Regional per a l'informe sobre el barri de Riera de Cornellà (AMB-IERMB-BR, 2022).*
+
+### 3. Velocitats urbanes (RGC, art. 50)
+- 20 km/h en vies de PLATAFORMA ÚNICA de calçada i vorera.
+- 30 km/h en vies d'UN ÚNIC CARRIL PER SENTIT.
+- 50 km/h en vies de DOS O MÉS CARRILS PER SENTIT. Els carrils reservats (per exemple, el carril bus) NO es compten.
+- L'autoritat municipal pot REBAIXAR els límits amb senyalització i, excepcionalment, pujar fins a 50 km/h vies d'un carril per sentit. A les travessies el límit és de 50 km/h; les mercaderies perilloses, màxim 40 km/h a les vies de 50 km/h.
+- Art. 50.7: els municipis poden adoptar mesures de CALMAT DEL TRÀNSIT.
+
+### 4. La xarxa bàsica i les competències
+- Llei 31/2010, art. 14.B.d: l'AMB aprova el PMMU i determina la XARXA VIÀRIA BÀSICA metropolitana.
+- pdM 2020-2025: la xarxa viària del SIMMB fa 1.685 km, dels quals un 41,6% són autopistes; les vies més congestionades són les rondes de Barcelona.
+- Ordenança de circulació de Cornellà (text del 2020, art. 12): defineix la xarxa bàsica com la que CONCENTRA UN GRAN FLUX DE TRÀNSIT; hi està prohibit circular amb VMP de tipus A i B.
+- La jerarquia es fixa al PMUS i al planejament, i orienta la senyalització, la regulació semafòrica, l'aparcament i les rutes de transport públic.
+- Llei 9/2025, art. 33.3: en carrers de DOS O MÉS CARRILS per sentit cal analitzar una via ciclista; en els d'UN CARRIL per sentit o de sentit únic, mesures de CONVIVÈNCIA entre modes.
+- pdM 2020-2025: gestionar la xarxa viària prioritzant l'EFICIÈNCIA del transport públic per carretera.
+
+### 5. Cas: el barri de Riera de Cornellà (2022)
+- Delimitat al sud per l'A-2 (accessos des de la C-245 i des del centre comercial) i travessat per l'eix estructurant de l'av. del Baix Llobregat, que connecta amb el polígon d'Almeda, l'Hospitalet i les Rondes.
+- Xarxa en RETÍCULA de carrers de SENTIT ÚNIC i UN SOL CARRIL, amb aparcament en un costat: la manca de semàfors i el carril únic donen caràcter PACIFICAT al barri.
+- Al sud, amb equipaments metropolitans, carrers de doble sentit i aparcament a banda i banda per absorbir la demanda d'esdeveniments.
+- El carrer Verge de Montserrat està tancat al trànsit des del 2018, i alguns carrers es tanquen els caps de setmana.
+
+### Punts clau
+- **RGC art. 50**: 20 km/h plataforma única; 30 km/h un carril per sentit; 50 km/h dos o més carrils (sense comptar els reservats).
+- **Competència**: L'AMB determina la xarxa viària bàsica metropolitana (Llei 31/2010).
+- **Principi**: Concentrar el trànsit en pocs eixos bàsics i pacificar la xarxa local.
+
+---
+
+## Tema 148. Traçat del viari urbà. Seccions transversals del viari urbà.
+*Bloc 13 · Específic · Viari, interseccions, semàfors i senyalització*
+
+Normes: **N31IC** (Ordre FOM/273/2016, per la qual s'aprova la Norma 3.1-IC Traçat, de la Instrucció de Carreteres); **D209_2023** (Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya); **GUIAVIAN** (Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)); **RGC** (RD 1428/2003, Reglament general de circulació); **ESTBICIVIA** (Nous estàndards de disseny de la Bicivia (AMB, Jornada tècnica 25-3-2025)).
+
+El TRAÇAT (planta i alçat) i la SECCIÓ TRANSVERSAL defineixen com es reparteix l'amplada d'un carrer entre calçada, aparcament, transport públic, bicicleta, vianants, arbrat i serveis. A la ciutat, la secció s'ha de dissenyar a partir de la FUNCIÓ del carrer i de l'ACCESSIBILITAT, no només de la capacitat per als cotxes.
+
+### 1. Referents normatius
+- Norma 3.1-IC Traçat (Ordre FOM/273/2016): s'aplica als projectes de carreteres de la Xarxa de l'Estat, també als TRAMS URBANS I PERIURBANS de carreteres amb les seves peculiaritats. No regula les vies ciclistes.
+- Codi d'accessibilitat (Decret 209/2023): condicions dels espais urbans viaris (arts. 10 i 14).
+- RGC: límits de velocitat urbans per nombre de carrils (art. 50).
+- Guies tècniques: guia de facilitats per als vianants (Generalitat) i estàndards de la Bicivia (AMB).
+
+### 2. Elements de la secció
+- CALÇADA: carrils de circulació, carrils reservats (bus, bici), aparcament i càrrega i descàrrega.
+- Norma 3.1-IC: l'amplada habitual del carril és 3,50 m, i es pot REDUIR de forma justificada en trams PERIURBANS i URBANS, considerant alhora una reducció de la velocitat.
+- BOMBEIG en recta: en calçada única de doble sentit, inclinació transversal mínima del 2% cap a cada costat des de l'eix.
+- La secció es fixa segons la INTENSITAT i la composició del trànsit previsibles a l'any horitzó (20 anys després de l'entrada en servei).
+- VORERA en tres franges (guia de vianants): parament de l'edifici, CIRCULACIÓ de vianants (lliure d'obstacles) i MOBILIARI (bancs, semàfors, senyals, enllumenat, arbrat).
+
+### 3. Accessibilitat de la secció (Decret 209/2023)
+- Vies NOVES (art. 10): un itinerari de vianants ACCESSIBLE a cada costat (o al costat per on es pugui circular); els passeigs centrals també n'han de tenir.
+- Art. 10.c: la PLATAFORMA ÚNICA només és admissible en vies d'ús per a vianants; ha de tenir prou amplada perquè els itineraris laterals no se superposin amb l'espai de circulació ocasional de vehicles.
+- Vies EXISTENTS (art. 14): itinerari ACCESSIBLE si la vorera fa 2,40 m o més i el pendent no supera el 6%; PRACTICABLE si fa menys de 2,40 m.
+- Alçada lliure de branques i obstacles: 2,20 m sobre la superfície transitable (art. 27).
+
+### 4. Criteris de repartiment
+- Començar pels VIANANTS i el TRANSPORT PÚBLIC; després bici, distribució de mercaderies, aparcament i, finalment, capacitat per al trànsit general.
+- Carrers d'un carril per sentit: 30 km/h; reduir l'amplada de calçada ajuda a calmar el trànsit (la guia de vianants recomana reduir la secció si cal pacificar una via bàsica).
+- Vies ciclistes segregades amb les amplades dels estàndards de la Bicivia; carril bus amb continuïtat.
+- Refugis a la mitjana imprescindibles en vies amples (tres o més carrils per sentit o més de 20 m de calçada). L'illot ha de tenir l'amplada del pas, permetre creuar-se dues cadires de rodes (mínim 1,80 m) i una llargada mínima d'1,50 m; si no supera els 4 m de llargada, enrasat amb la calçada.
+- Plataformes elevades per a vianants: llargada entre 10 i 30 m (12 m mínim si hi passa transport públic).
+
+### 5. Traçat en planta i alçat
+- La 3.1-IC demana HOMOGENEÏTAT de característiques geomètriques perquè el conductor no hagi de fer canvis bruscos de velocitat, i que les variacions es percebin amb canvis progressius i senyalització.
+- Al medi urbà el traçat ve condicionat per la trama existent: el disseny pot introduir CANVIS DE TRAJECTÒRIA (xicanes) i estrenyiments per reduir la velocitat.
+- Pendents longitudinals: com més suaus, més accessibles; el Codi admet fins al 10% en ampliacions de nuclis amb pendent natural superior al 20% (art. 12).
+
+### Punts clau
+- **Carril**: 3,50 m habitual (3.1-IC), reduïble en trams urbans amb menys velocitat.
+- **Vorera**: Accessible si fa ≥2,40 m i pendent ≤6% (vies existents); franges de parament, circulació i mobiliari.
+- **Bombeig**: 2% mínim cap a cada costat en calçada única de doble sentit.
+
+---
+
+## Tema 149. Interseccions. Disseny de rotondes.
+*Bloc 13 · Específic · Viari, interseccions, semàfors i senyalització*
+
+Normes: **N31IC** (Ordre FOM/273/2016, per la qual s'aprova la Norma 3.1-IC Traçat, de la Instrucció de Carreteres); **GUIAVIAN** (Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)).
+
+Les INTERSECCIONS concentren la major part dels conflictes del viari: segons l'Anuari del Servei Català de Trànsit del 2018 (citat a la guia de vianants), el 40% dels accidents urbans es produeixen en alguna cruïlla. El disseny ha de garantir VISIBILITAT, velocitats baixes i passos de vianants segurs. La ROTONDA (glorieta) redueix els conflictes entre vehicles, però a la ciutat té inconvenients per als vianants.
+
+### 1. Tipus d'intersecció
+- Sense semàfor, amb PRIORITAT (STOP, cediu el pas o prioritat de la dreta).
+- SEMAFORITZADA: regula el pas per fases; permet prioritzar vianants i transport públic.
+- GLORIETA o rotonda: calçada anular de sentit únic i PRIORITARI, en què els accessos són interdependents (Norma 3.1-IC, 10.6).
+- Cruïlles en T modificades amb illots, mini-rotondes i plataformes elevades per pacificar.
+
+### 2. Glorietes: què diu la Norma 3.1-IC
+- La maniobra base és la INSERCIÓ: el vehicle entra quan hi ha un buit a la calçada anular, que circula a poca velocitat.
+- NO funcionen com a glorietes, encara que ho semblin: les que tenen ENTRADES REGULADES PER SEMÀFOR, les d'hipòdrom, les PARTIDES (travessades per una calçada) i les grans calçades anulars colectores-distribuïdores.
+- Accessos separats com a mínim 20 m entre puntes d'illots; angle d'entrada entre 45 i 67 gons, amb una INFLEXIÓ de la trajectòria imposada per l'illot central i l'illot separador.
+- Calçada anular amb inclinació transversal del 2% cap a fora; peralt d'entrada no superior al 5%.
+- Holgura mínima de 60 cm entre dos vehicles paral·lels.
+
+### 3. Dimensions de les glorietes (3.1-IC)
+| Calçada anular sense semàfors | Diàmetre exterior mínim | Recomanat urbà | Recomanat periurbà |
+|---|---|---|---|
+| 1 carril | 28 m | 30-40 m | 35-45 m |
+| 2 carrils concèntrics | 35 m | 45-55 m | 55-60 m |
+*Mini-glorietes: diàmetre interior sovint inferior a 4 m. En carreteres convencionals i multicarril només s'usen anells d'1 o 2 carrils; més carrils van associats a travessies amb semàfors.*
+
+### 4. Rotondes i vianants (guia de la Generalitat)
+| Tipus | Diàmetre | Àmbit |
+|---|---|---|
+| Minirotonda | D < 22 m | Barris residencials, amb vianants |
+| Rotonda compacta | 22-40 m | Àmbit urbà, amb vianants |
+| Gran rotonda | D > 40 m | Periurbà o rural, sense vianants |
+*Els vianants han de creuar pel PERÍMETRE, amb illots refugi (en rotondes importants, 5 m d'amplada i 1,5 m d'obertura mínims).*
+
+### 5. Criteris urbans
+- La guia NO RECOMANA rotondes en zona urbana, excepte als punts d'entrada a la ciutat i si el trànsit ho permet: allarguen els recorreguts a peu (68 m contra 50 m en una cruïlla convencional, en una rotonda de 40 m) i fan perdre espai de vianants.
+- Hi ha menys accidents entre vehicles i són menys greus que en una cruïlla semaforitzada, però augmenta la probabilitat d'atropellament.
+- Polígons: diàmetres de més de 50 m per a pesants i intensitats inferiors a 20.000 vehicles/dia.
+- Visibilitat a les cruïlles: no aparcar en els 10 m anteriors al pas de vianants i avançar la vorera (orelles).
+
+### 6. Altres criteris de la 3.1-IC per a glorietes
+- ILLOT CENTRAL: la millor ubicació és quan els eixos de totes les vies passen pel centre geomètric; s'admeten lleugers desplaçaments cap a l'ESQUERRA, no cap a la dreta, i s'han d'evitar les entrades gairebé tangencials.
+- GORJAL (corona franquejable de l'illot central): inclinació del 3-4% cap a fora i 2 cm per sobre de la calçada anular.
+- ALÇAT: l'eix de la calçada anular ha d'estar en un pla horitzontal o amb una inclinació inferior al 3%.
+- El NOMBRE DE CARRILS de l'anell es fixa amb un estudi de capacitat i de nivells de servei; en carreteres interurbanes cal advertir prou la presència de la glorieta.
+
+### Punts clau
+- **3.1-IC**: Glorieta d'1 carril: diàmetre exterior ≥28 m (urbana 30-40 m); de 2 carrils ≥35 m (urbana 45-55 m).
+- **No són glorietes**: Les regulades per semàfor, les partides i les d'hipòdrom.
+- **Vianants**: Creuar pel perímetre amb refugis; el 40% dels accidents urbans són a cruïlles.
+
+---
+
+## Tema 150. Semaforització. Normativa. Manteniment i conservació.
+*Bloc 13 · Específic · Viari, interseccions, semàfors i senyalització*
+
+Normes: **RGC** (RD 1428/2003, Reglament general de circulació); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **GUIAVIAN** (Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)); **CONTSEM** (Anunci de licitació del manteniment de les instal·lacions semafòriques de Cornellà (BOE 30-5-2015)).
+
+La SEMAFORITZACIÓ regula per temps el dret de pas en cruïlles i passos de vianants. És l'eina principal de GESTIÓ del trànsit urbà: pot prioritzar vianants i transport públic, controlar l'accés a una zona i coordinar eixos. El RGC en fixa els tipus i el significat de les llums, i el TRLSV fa responsable el titular de la via del manteniment.
+
+### 1. Normativa
+- RGC, art. 143: quatre tipus de semàfors: per a VIANANTS, CIRCULARS per a vehicles, QUADRATS o de CARRIL, i RESERVATS a determinats vehicles (bicis, tramvia i bus). El significat de les llums és a l'apartat 4 de l'annex I.
+- RGC, art. 133: ORDRE DE PREFERÈNCIA: 1) agents; 2) senyalització circumstancial i abalisament; 3) SEMÀFORS; 4) senyals verticals; 5) marques vials. Si hi ha contradicció entre senyals del mateix tipus, preval la més restrictiva.
+- TRLSV (RDL 6/2015), art. 57: el TITULAR DE LA VIA és responsable de la instal·lació i conservació de les senyals. Art. 58: cal retirar o substituir les que han perdut l'objecte o estan deteriorades.
+- Contractació del manteniment: contracte de SERVEIS (LCSP).
+
+### 2. Significat de les llums (annex I, RGC)
+- VERMELL fix: prohibeix el pas; no es pot rebassar el semàfor ni la línia de detenció.
+- AMBRE fix: cal aturar-se com amb el vermell, llevat que no es pugui fer amb seguretat.
+- AMBRE INTERMITENT: extremar la precaució i, si escau, cedir el pas. En passos amb semàfor de vianants, no pot coincidir amb el verd fix dels vianants i ha d'anar precedit del vermell fix.
+- VERD fix: pas permès amb prioritat. FLETXA VERDA sobre fons negre: es pot fer el moviment indicat sigui quina sigui l'altra llum, cedint el pas.
+- VIANANTS: vermell (no començar a creuar); verd (es pot creuar); VERD INTERMITENT: el temps per acabar de creuar s'acaba.
+
+### 3. Disseny i programació
+- Elements: CICLE, FASES, repartiment de verds, desfasaments (ones verdes) i temps de seguretat (ambre i tot vermell).
+- Programació FIXA o ACTUADA (detectors, polsadors de vianants); coordinació d'eixos i prioritat al transport públic.
+- Guia de vianants: cicles curts i verds de vianants llargs donen millor servei; els semàfors de vianants han de tenir dispositius ACÚSTICS; amb polsador cal una resposta ràpida.
+- LPI (fase d'encreuament avançat): el vianant té verd uns segons abans que els vehicles que giren; és més visible.
+- Pas semaforitzat: amplada recomanada de 4,00 m i zona d'espera de 2 m.
+
+### 4. Manteniment i conservació
+- PREVENTIU: revisions periòdiques de reguladors, làmpades/LED, òptiques, suports, cablejat, detectors i polsadors; neteja; comprovació de temps i sincronització.
+- CORRECTIU: reparació d'avaries i danys per accidents amb temps de resposta compromesos; servei d'urgències.
+- Gestió: inventari, telegestió des del centre de control (alarmes d'avaria) i registre d'incidències.
+- Cornellà (licitació BOE 30-5-2015): manteniment PREVENTIU I CORRECTIU de les instal·lacions semafòriques, de les PILONES RETRÀCTILS de control d'accés i de la senyalització vertical LLUMINOSA de passos de vianants; 24 mesos prorrogables 24 més; valor estimat de 269.330,67 €; classificació grup P, subgrup 1, categoria A.
+
+### 5. Quan semaforitzar
+- Quan, a partir d'un volum de trànsit, la simple prioritat no garanteix un funcionament segur (guia de vianants).
+- Per seguretat: passos amb visibilitat limitada o a prop de punts sensibles (escoles, hospitals).
+- Per gestió: afavorir un itinerari de vianants, controlar l'accés a una zona o prioritzar el transport públic.
+- Al contrari, un semàfor innecessari incrementa esperes i incompliments: cal avaluar-ho amb estudis de trànsit.
+
+### Punts clau
+- **Ordre de preferència**: Agents > circumstancial > semàfors > senyals verticals > marques vials (RGC art. 133).
+- **Tipus**: Vianants, circulars, de carril i reservats (RGC art. 143).
+- **Manteniment**: Responsabilitat del titular de la via (TRLSV art. 57); preventiu i correctiu.

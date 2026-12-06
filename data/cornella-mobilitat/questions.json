@@ -10082,6 +10082,806 @@
    "explain": "La guia de l'ATM per integrar la perspectiva de gènere als PMUS (2023) proposa, per a una mobilitat segura, nocturna i festiva, el servei de PARADA A DEMANDA a totes les línies nocturnes de bus i serveis a demanda vinculats a activitats nocturnes i festives.",
    "source": "GUIAPMUS",
    "article": "Fase 3. Propostes"
+  },
+  {
+   "id": "t146q1",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'art. 39.1 de la Llei 9/2025, com han de ser els serveis de transport per carretera, ferrocarril i mobilitat?",
+   "options": [
+    "Un sistema coordinat, intermodal i integrat",
+    "Un conjunt de xarxes independents per modes",
+    "Un sistema gestionat per un únic operador",
+    "Una xarxa radial centrada en el ferrocarril"
+   ],
+   "correct": 0,
+   "explain": "L'art. 39.1 de la Llei 9/2025 demana que constitueixin un sistema COORDINAT, INTERMODAL i INTEGRAT, de fàcil ús, amb serveis en xarxa i nodes de canvi on l'usuari completa la ruta, amb coordinació física i horària.",
+   "source": "L9_2025",
+   "article": "Art. 39.1"
+  },
+  {
+   "id": "t146q2",
+   "theme": 146,
+   "block": 12,
+   "q": "Quin tipus de coordinació han de tenir els serveis als nodes de canvi segons l'art. 39.1 de la Llei 9/2025?",
+   "options": [
+    "Només tarifària",
+    "Física i horària",
+    "Només informativa",
+    "Comercial i publicitària"
+   ],
+   "correct": 1,
+   "explain": "L'art. 39.1 de la Llei 9/2025 parla de nodes de canvi de servei amb coordinació tant FÍSICA com HORÀRIA, i de fomentar la interoperabilitat, la integració tarifària i les eines digitals de pagament.",
+   "source": "L9_2025",
+   "article": "Art. 39.1"
+  },
+  {
+   "id": "t146q3",
+   "theme": 146,
+   "block": 12,
+   "q": "Què promou l'art. 2.q de la Llei 9/2003 de mobilitat de Catalunya per afavorir l'intercanvi modal?",
+   "options": [
+    "Peatges urbans als accessos a les ciutats",
+    "Noves autopistes de circumval·lació",
+    "Aparcaments dissuasius a les estacions",
+    "Aparcaments gratuïts als centres urbans"
+   ],
+   "correct": 2,
+   "explain": "L'art. 2.q de la Llei 9/2003 promou la construcció d'APARCAMENTS DISSUASIUS per a cotxes, motos i bicicletes a les estacions de tren i bus, a les principals parades i als accessos a les ciutats, amb capacitat suficient.",
+   "source": "L9_2003",
+   "article": "Art. 2.q"
+  },
+  {
+   "id": "t146q4",
+   "theme": 146,
+   "block": 12,
+   "q": "Quants intercanviadors i punts de correspondència amb almenys un mode ferroviari hi ha al SIMMB segons el pdM 2020-2025?",
+   "options": [
+    "57",
+    "165",
+    "240",
+    "101"
+   ],
+   "correct": 3,
+   "explain": "La diagnosi del pdM 2020-2025 de l'ATM localitza al SIMMB 101 INTERCANVIADORS i punts de correspondència que inclouen almenys un mode ferroviari.",
+   "source": "PDM2020",
+   "article": "Diagnosi"
+  },
+  {
+   "id": "t146q5",
+   "theme": 146,
+   "block": 12,
+   "q": "Quantes places sumen els aparcaments d'intercanvi del SIMMB segons la diagnosi del pdM 2020-2025?",
+   "options": [
+    "13.076",
+    "6.778",
+    "3.500",
+    "25.400"
+   ],
+   "correct": 0,
+   "explain": "El pdM 2020-2025 indica que tots els aparcaments d'intercanvi del SIMMB sumen 13.076 PLACES, i que el 50% es concentren a la segona corona tarifària (6.778 places).",
+   "source": "PDM2020",
+   "article": "Diagnosi"
+  },
+  {
+   "id": "t146q6",
+   "theme": 146,
+   "block": 12,
+   "q": "Quin objectiu fixa el pdM 2020-2025 per al nombre d'aparcaments P&R?",
+   "options": [
+    "Passar de 50 a 80",
+    "Passar de 107 a 165",
+    "Mantenir els 101 actuals",
+    "Passar de 165 a 200"
+   ],
+   "correct": 1,
+   "explain": "Entre les mesures de l'eix de xarxes de mobilitat, el pdM 2020-2025 preveu passar de 107 a 165 P&R, amb una estratègia integral d'aparcaments d'enllaç i un Pla Director Urbanístic.",
+   "source": "PDM2020",
+   "article": "EA2"
+  },
+  {
+   "id": "t146q7",
+   "theme": 146,
+   "block": 12,
+   "q": "Com anomena el pdM 2020-2025 els aparcaments d'intercanvi modal?",
+   "options": [
+    "Nodes de distribució de mercaderies",
+    "Centres de mobilitat compartida",
+    "Portes d'accés metropolitanes",
+    "Aparcaments de rotació regulada"
+   ],
+   "correct": 2,
+   "explain": "Una de les línies del pdM 2020-2025 es titula «Els aparcaments d'intercanvi modal: les PORTES D'ACCÉS metropolitanes a la xarxa de transport públic».",
+   "source": "PDM2020",
+   "article": "Mesura 2.7"
+  },
+  {
+   "id": "t146q8",
+   "theme": 146,
+   "block": 12,
+   "q": "Quina actuació del programa d'intercanviadors del PDI 2021-2030 afecta Cornellà?",
+   "options": [
+    "Ernest Lluch (TRAM)",
+    "Can Amat (FGC)",
+    "Glòries (metro)",
+    "Ribera-Salines (FGC)"
+   ],
+   "correct": 3,
+   "explain": "El PDI 2021-2030 inclou l'actuació IN10 Ribera-Salines (FGC), amb 54,7 M€. El PTVC ja la justificava per millorar la correspondència entre la línia Llobregat-Anoia i el Trambaix.",
+   "source": "PDI2021",
+   "article": "Programa IN"
+  },
+  {
+   "id": "t146q9",
+   "theme": 146,
+   "block": 12,
+   "q": "Quins tipus d'actuacions inclou el programa d'intercanviadors del PDI 2021-2030?",
+   "options": [
+    "Intercanviadors, noves estacions i aparcaments",
+    "Noves línies de metro, tramvia i bus exprés",
+    "Carrils bus, prioritat semafòrica i parades",
+    "Rehabilitació d'estacions de mercaderies"
+   ],
+   "correct": 0,
+   "explain": "El programa IN del PDI 2021-2030 inclou tres tipus d'actuacions: millora d'INTERCANVIADORS existents, construcció de NOVES ESTACIONS sobre línies existents i el subprograma d'APARCAMENTS d'intercanvi modal.",
+   "source": "PDI2021",
+   "article": "Programa IN"
+  },
+  {
+   "id": "t146q10",
+   "theme": 146,
+   "block": 12,
+   "q": "Quins modes coincideixen a l'intercanviador de Cornellà Centre?",
+   "options": [
+    "FGC, metro L1 i bus interurbà",
+    "Metro L5, Rodalies, TRAM i bus",
+    "Només TRAM i FGC",
+    "Rodalies, FGC, metro L9 i bus"
+   ],
+   "correct": 1,
+   "explain": "A Cornellà Centre hi ha parada de la L5 del metro, de Rodalies (R1 i R4), del TRAM (T1 i T2) i línies de bus; al costat, al centre comercial Llobregat, hi ha un P+R de 100 places.",
+   "source": "CORNTP",
+   "article": "Transport públic a Cornellà"
+  },
+  {
+   "id": "t147q1",
+   "theme": 147,
+   "block": 13,
+   "q": "Quin és el límit genèric de velocitat en una via urbana d'un únic carril per sentit segons l'art. 50 del RGC?",
+   "options": [
+    "20 km/h",
+    "40 km/h",
+    "30 km/h",
+    "50 km/h"
+   ],
+   "correct": 2,
+   "explain": "L'art. 50.1 del RGC fixa 20 km/h en vies de plataforma única, 30 km/h en vies d'UN ÚNIC CARRIL PER SENTIT i 50 km/h en vies de dos o més carrils per sentit.",
+   "source": "RGC",
+   "article": "Art. 50.1"
+  },
+  {
+   "id": "t147q2",
+   "theme": 147,
+   "block": 13,
+   "q": "Quin límit genèric de velocitat té una via urbana de plataforma única de calçada i vorera?",
+   "options": [
+    "10 km/h",
+    "30 km/h",
+    "40 km/h",
+    "20 km/h"
+   ],
+   "correct": 3,
+   "explain": "Segons l'art. 50.1.a del RGC, les vies que tenen PLATAFORMA ÚNICA de calçada i vorera tenen un límit genèric de 20 km/h.",
+   "source": "RGC",
+   "article": "Art. 50.1.a"
+  },
+  {
+   "id": "t147q3",
+   "theme": 147,
+   "block": 13,
+   "q": "Per determinar el límit de velocitat urbà segons el nombre de carrils, es compten els carrils bus?",
+   "options": [
+    "No, els carrils reservats no compten",
+    "Sí, sempre es compten tots",
+    "Només si són reservats permanents",
+    "Només en les vies de doble sentit"
+   ],
+   "correct": 0,
+   "explain": "L'art. 50.1 del RGC diu que, a aquests efectes, els carrils reservats a determinats usuaris o d'ús exclusiu del transport públic NO es comptabilitzen.",
+   "source": "RGC",
+   "article": "Art. 50.1"
+  },
+  {
+   "id": "t147q4",
+   "theme": 147,
+   "block": 13,
+   "q": "Pot l'autoritat municipal augmentar el límit d'una via urbana d'un carril per sentit?",
+   "options": [
+    "No, mai no es pot augmentar el límit",
+    "Sí, fins a 50 km/h i senyalitzant-ho",
+    "Sí, fins a 60 km/h sense senyalitzar",
+    "Només amb autorització de la DGT"
+   ],
+   "correct": 1,
+   "explain": "L'art. 50.3 del RGC permet que, excepcionalment, l'autoritat municipal augmenti la velocitat en vies d'un únic carril per sentit fins a un màxim de 50 km/h, prèvia senyalització específica.",
+   "source": "RGC",
+   "article": "Art. 50.3"
+  },
+  {
+   "id": "t147q5",
+   "theme": 147,
+   "block": 13,
+   "q": "Quin és el límit genèric de velocitat a les travessies segons el RGC?",
+   "options": [
+    "30 km/h",
+    "40 km/h",
+    "50 km/h",
+    "60 km/h"
+   ],
+   "correct": 2,
+   "explain": "L'art. 50.5 del RGC fixa un límit genèric de 50 km/h a les travessies per a tot tipus de vehicles, que es pot rebaixar per acord de l'autoritat municipal amb el titular de la via.",
+   "source": "RGC",
+   "article": "Art. 50.5"
+  },
+  {
+   "id": "t147q6",
+   "theme": 147,
+   "block": 13,
+   "q": "Quina administració determina la xarxa viària bàsica metropolitana a l'àrea de Barcelona?",
+   "options": [
+    "La Diputació de Barcelona",
+    "El Servei Català de Trànsit",
+    "El Ministeri de Transports",
+    "L'AMB"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.B.d de la Llei 31/2010 atribueix a l'AMB l'aprovació del PMMU i la determinació de la XARXA VIÀRIA BÀSICA metropolitana.",
+   "source": "L31_2010",
+   "article": "Art. 14.B.d"
+  },
+  {
+   "id": "t147q7",
+   "theme": 147,
+   "block": 13,
+   "q": "Com defineix la xarxa bàsica l'ordenança de circulació de Cornellà (text del 2020)?",
+   "options": [
+    "La que concentra un gran flux de trànsit",
+    "La que té carril bus en tot el recorregut",
+    "La de titularitat de la Generalitat",
+    "La que té límit de 30 km/h"
+   ],
+   "correct": 0,
+   "explain": "L'art. 12 del text de l'ordenança de circulació de Cornellà sotmès a informació pública el 2020 defineix la xarxa bàsica com la que CONCENTRA UN GRAN FLUX DE TRÀNSIT, i hi prohibeix circular amb VMP de tipus A i B.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 12"
+  },
+  {
+   "id": "t147q8",
+   "theme": 147,
+   "block": 13,
+   "q": "Quina longitud té la xarxa viària del SIMMB segons la diagnosi del pdM 2020-2025?",
+   "options": [
+    "850 km",
+    "1.685 km",
+    "3.200 km",
+    "1.220 km"
+   ],
+   "correct": 1,
+   "explain": "El pdM 2020-2025 indica que la xarxa viària del SIMMB fa 1.685 KM, dels quals un 41,6% són autopistes, i que les vies més congestionades són les rondes de Barcelona.",
+   "source": "PDM2020",
+   "article": "Diagnosi"
+  },
+  {
+   "id": "t147q9",
+   "theme": 147,
+   "block": 13,
+   "q": "Quin eix estructurant travessa el barri de Riera de Cornellà segons l'informe de l'AMB del 2022?",
+   "options": [
+    "La carretera d'Esplugues",
+    "La rambla de Sant Ildefons",
+    "L'avinguda del Baix Llobregat",
+    "El passeig dels Ferrocarrils Catalans"
+   ],
+   "correct": 2,
+   "explain": "L'informe sobre la vida pública al barri de Riera (AMB-IERMB-BR, 2022) diu que el barri és travessat per l'eix estructurant de l'AVINGUDA DEL BAIX LLOBREGAT, que connecta amb Almeda, l'Hospitalet i les Rondes.",
+   "source": "RIERA",
+   "article": "Jerarquia viària"
+  },
+  {
+   "id": "t147q10",
+   "theme": 147,
+   "block": 13,
+   "q": "Què dona caràcter pacificat a la zona residencial del barri de Riera de Cornellà segons l'informe del 2022?",
+   "options": [
+    "Les plataformes úniques a tots els carrers",
+    "Els carrils bus a tots els carrers",
+    "Els peatges d'accés al barri",
+    "Sentit únic, un sol carril i cap semàfor"
+   ],
+   "correct": 3,
+   "explain": "Segons l'informe AMB-IERMB-BR (2022), la retícula de carrers de SENTIT ÚNIC i UN SOL CARRIL, amb aparcament en un costat i sense semàfors, dona al barri un caràcter pacificat.",
+   "source": "RIERA",
+   "article": "Jerarquia viària"
+  },
+  {
+   "id": "t148q1",
+   "theme": 148,
+   "block": 13,
+   "q": "Quina és l'amplada habitual dels carrils segons la Norma 3.1-IC Traçat?",
+   "options": [
+    "3,50 m",
+    "3,00 m",
+    "2,75 m",
+    "4,00 m"
+   ],
+   "correct": 0,
+   "explain": "L'apartat 7.3.1 de la Norma 3.1-IC diu que l'amplada habitual dels carrils és de 3,50 m, i que es pot reduir de forma justificada en trams periurbans i urbans considerant alhora una reducció de la velocitat.",
+   "source": "N31IC",
+   "article": "7.3.1"
+  },
+  {
+   "id": "t148q2",
+   "theme": 148,
+   "block": 13,
+   "q": "En quins casos permet la Norma 3.1-IC reduir l'amplada dels carrils?",
+   "options": [
+    "Només a les autopistes de peatge",
+    "En trams urbans, reduint-hi la velocitat",
+    "Mai: és una amplada fixa i obligatòria",
+    "Quan el trànsit de vehicles pesants és alt"
+   ],
+   "correct": 1,
+   "explain": "La Norma 3.1-IC (7.3.1) permet reduir de forma justificada l'amplada de 3,50 m en trams PERIURBANS i URBANS, considerant simultàniament una REDUCCIÓ DE LA VELOCITAT; també en trams interurbans amb IMD inferior a 300.",
+   "source": "N31IC",
+   "article": "7.3.1"
+  },
+  {
+   "id": "t148q3",
+   "theme": 148,
+   "block": 13,
+   "q": "Quin any horitzó fa servir la Norma 3.1-IC per dimensionar la secció transversal?",
+   "options": [
+    "5 anys després de l'entrada en servei",
+    "10 anys després de la redacció",
+    "20 anys després de l'entrada en servei",
+    "L'any de la redacció del projecte"
+   ],
+   "correct": 2,
+   "explain": "La Norma 3.1-IC (7.1) diu que la secció es fixa segons la intensitat i la composició del trànsit previsibles a l'hora de projecte de l'any horitzó, que és el 20 anys posterior a l'entrada en servei.",
+   "source": "N31IC",
+   "article": "7.1"
+  },
+  {
+   "id": "t148q4",
+   "theme": 148,
+   "block": 13,
+   "q": "Quin bombeig mínim fixa la Norma 3.1-IC per a una calçada única de doble sentit en recta?",
+   "options": [
+    "1% cap a un sol costat",
+    "4% cap a cada costat",
+    "0,5% cap al centre",
+    "2% cap a cada costat"
+   ],
+   "correct": 3,
+   "explain": "Segons la Norma 3.1-IC (7.3.3), en carreteres de calçada única de doble sentit, la calçada i els vorals tenen una inclinació transversal mínima del 2% cap a cada costat a partir de l'eix.",
+   "source": "N31IC",
+   "article": "7.3.3"
+  },
+  {
+   "id": "t148q5",
+   "theme": 148,
+   "block": 13,
+   "q": "Quin d'aquests elements NO és objecte de la Norma 3.1-IC Traçat?",
+   "options": [
+    "Les vies ciclistes",
+    "Les seccions transversals",
+    "Les glorietes",
+    "Els trams urbans de carreteres"
+   ],
+   "correct": 0,
+   "explain": "La Norma 3.1-IC exclou expressament els criteris de projecte de les VIES CICLISTES, els camins de servei i els camins agrícoles. Sí que s'aplica a trams urbans i periurbans de carreteres.",
+   "source": "N31IC",
+   "article": "1.2"
+  },
+  {
+   "id": "t148q6",
+   "theme": 148,
+   "block": 13,
+   "q": "Segons l'art. 14 del Codi d'accessibilitat, quina amplada mínima ha de tenir la vorera d'una via existent per tenir un itinerari accessible?",
+   "options": [
+    "1,50 m",
+    "2,40 m",
+    "1,80 m",
+    "3,00 m"
+   ],
+   "correct": 1,
+   "explain": "L'art. 14.1 del Decret 209/2023 exigeix un itinerari de vianants ACCESSIBLE si la vorera fa 2,40 m o més i el pendent no supera el 6%; si fa menys de 2,40 m, l'itinerari ha de ser PRACTICABLE.",
+   "source": "D209_2023",
+   "article": "Art. 14.1"
+  },
+  {
+   "id": "t148q7",
+   "theme": 148,
+   "block": 13,
+   "q": "Què exigeix l'art. 10 del Codi d'accessibilitat als espais urbans viaris de nova creació?",
+   "options": [
+    "Una vorera mínima de 4 m a cada costat",
+    "Un carril bici segregat a cada costat",
+    "Un itinerari accessible a cada costat",
+    "Plataforma única a tots els carrers"
+   ],
+   "correct": 2,
+   "explain": "L'art. 10.a del Decret 209/2023 exigeix que els espais urbans viaris de nova creació tinguin, en general, un ITINERARI DE VIANANTS ACCESSIBLE A CADA COSTAT, llevat dels trams on només es pugui circular per un costat; els passeigs centrals també n'han de tenir.",
+   "source": "D209_2023",
+   "article": "Art. 10.a"
+  },
+  {
+   "id": "t148q8",
+   "theme": 148,
+   "block": 13,
+   "q": "Quines són les tres franges de la vorera segons la guia de facilitats per als vianants?",
+   "options": [
+    "Calçada, aparcament i vorera",
+    "Bici, vianants i càrrega",
+    "Arbrat, enllumenat i serveis",
+    "Parament, circulació i mobiliari"
+   ],
+   "correct": 3,
+   "explain": "La guia de la Generalitat divideix la vorera en la franja de PARAMENT de l'edifici (accessos), la franja de CIRCULACIÓ dels vianants, lliure d'obstacles, i la franja de MOBILIARI (bancs, semàfors, senyals, enllumenat).",
+   "source": "GUIAVIAN",
+   "article": "Voreres"
+  },
+  {
+   "id": "t148q9",
+   "theme": 148,
+   "block": 13,
+   "q": "Quina alçada lliure de branques i obstacles exigeix el Codi d'accessibilitat sobre els espais de vianants?",
+   "options": [
+    "2,20 m",
+    "2,00 m",
+    "2,50 m",
+    "3,00 m"
+   ],
+   "correct": 0,
+   "explain": "L'art. 27.1 del Decret 209/2023 exigeix un manteniment i una poda de la vegetació que garanteixin una alçària lliure de branques o obstacles de 2,20 m sobre la superfície transitable.",
+   "source": "D209_2023",
+   "article": "Art. 27.1"
+  },
+  {
+   "id": "t148q10",
+   "theme": 148,
+   "block": 13,
+   "q": "En quines vies són imprescindibles els illots refugi per a vianants segons la guia de la Generalitat?",
+   "options": [
+    "En totes les vies limitades a 30 km/h",
+    "En vies de 3 o més carrils per sentit",
+    "Només en les vies amb carril bici",
+    "En els carrers de plataforma única"
+   ],
+   "correct": 1,
+   "explain": "La guia de facilitats per als vianants diu que els illots o refugis són imprescindibles en vies d'àmplia secció: TRES O MÉS CARRILS PER SENTIT o més de 20 m d'amplada de calçada.",
+   "source": "GUIAVIAN",
+   "article": "8.5 Illots"
+  },
+  {
+   "id": "t149q1",
+   "theme": 149,
+   "block": 13,
+   "q": "Quin percentatge dels accidents urbans es produeixen en alguna cruïlla segons l'Anuari 2018 del Servei Català de Trànsit citat a la guia de vianants?",
+   "options": [
+    "El 15%",
+    "El 25%",
+    "El 40%",
+    "El 70%"
+   ],
+   "correct": 2,
+   "explain": "La guia de facilitats per als vianants cita l'Anuari de seguretat viària 2018 del Servei Català de Trànsit: el 40% dels accidents en àmbit urbà es produeixen en alguna cruïlla.",
+   "source": "GUIAVIAN",
+   "article": "8.2"
+  },
+  {
+   "id": "t149q2",
+   "theme": 149,
+   "block": 13,
+   "q": "Com defineix la Norma 3.1-IC la glorieta?",
+   "options": [
+    "Cruïlla regulada sempre per semàfors",
+    "Intersecció a diferent nivell amb ramals",
+    "Encreuament en creu amb prioritat de la dreta",
+    "Calçada anular de sentit únic i prioritari"
+   ],
+   "correct": 3,
+   "explain": "La Norma 3.1-IC (10.6.1) defineix la glorieta com una intersecció amb una CALÇADA ANULAR, generalment circular, de SENTIT ÚNIC i PRIORITARI, en què els accessos de les vies que hi conflueixen són interdependents.",
+   "source": "N31IC",
+   "article": "10.6.1"
+  },
+  {
+   "id": "t149q3",
+   "theme": 149,
+   "block": 13,
+   "q": "Quin d'aquests nusos NO funciona com una glorieta segons la Norma 3.1-IC?",
+   "options": [
+    "El que té les entrades semaforitzades",
+    "La mini-glorieta amb illot de 4 m",
+    "La glorieta doble amb unió molt curta",
+    "La glorieta d'un carril de 30 m"
+   ],
+   "correct": 0,
+   "explain": "La Norma 3.1-IC diu que no funcionen com a glorietes, encara que ho semblin, les que tenen les ENTRADES CONTROLADES PER SEMÀFORS, les d'hipòdrom, les partides i les grans calçades anulars col·lectores-distribuïdores.",
+   "source": "N31IC",
+   "article": "10.6.1"
+  },
+  {
+   "id": "t149q4",
+   "theme": 149,
+   "block": 13,
+   "q": "Quin és el diàmetre exterior mínim d'una glorieta d'un carril no semaforitzada segons la Norma 3.1-IC?",
+   "options": [
+    "20 m",
+    "28 m",
+    "35 m",
+    "45 m"
+   ],
+   "correct": 1,
+   "explain": "La Norma 3.1-IC (10.6.4) fixa un diàmetre exterior mínim de 28 m per a la calçada anular d'un carril no regulada per semàfors; en glorietes urbanes es procura que sigui de 30 a 40 m.",
+   "source": "N31IC",
+   "article": "10.6.4"
+  },
+  {
+   "id": "t149q5",
+   "theme": 149,
+   "block": 13,
+   "q": "Entre quins valors es procura que estigui el diàmetre exterior d'una glorieta urbana de dos carrils segons la Norma 3.1-IC?",
+   "options": [
+    "Entre 30 i 40 m",
+    "Entre 55 i 60 m",
+    "Entre 45 i 55 m",
+    "Entre 60 i 80 m"
+   ],
+   "correct": 2,
+   "explain": "Per a calçades anulars de dos carrils concèntrics no semaforitzades, la Norma 3.1-IC fixa un mínim de 35 m i recomana 45-55 m en glorietes urbanes i 55-60 m en periurbanes o interurbanes.",
+   "source": "N31IC",
+   "article": "10.6.4"
+  },
+  {
+   "id": "t149q6",
+   "theme": 149,
+   "block": 13,
+   "q": "Quina separació mínima han de tenir els accessos a una glorieta, mesurada entre puntes d'illots, segons la Norma 3.1-IC?",
+   "options": [
+    "10 m",
+    "5 m",
+    "50 m",
+    "20 m"
+   ],
+   "correct": 3,
+   "explain": "La Norma 3.1-IC (10.6.2) demana un espaiament uniforme dels accessos, amb una separació mesurada sobre la vora exterior de la calçada anular entre puntes d'illots de 20 m com a mínim.",
+   "source": "N31IC",
+   "article": "10.6.2"
+  },
+  {
+   "id": "t149q7",
+   "theme": 149,
+   "block": 13,
+   "q": "Quina inclinació transversal ha de tenir en general la calçada anular d'una glorieta segons la Norma 3.1-IC?",
+   "options": [
+    "2% cap a la vora exterior",
+    "5% cap a l'illot central",
+    "0%, completament plana",
+    "4% cap a la vora interior"
+   ],
+   "correct": 0,
+   "explain": "La Norma 3.1-IC (10.6.2) diu que la calçada anular tindrà, en general, una inclinació transversal constant del 2% cap a la VORA EXTERIOR, cosa que facilita les connexions, el drenatge i la visibilitat.",
+   "source": "N31IC",
+   "article": "10.6.2"
+  },
+  {
+   "id": "t149q8",
+   "theme": 149,
+   "block": 13,
+   "q": "Segons la guia de facilitats per als vianants, quin diàmetre té una rotonda compacta?",
+   "options": [
+    "Menys de 22 m",
+    "Entre 22 i 40 m",
+    "Més de 40 m",
+    "Entre 40 i 60 m"
+   ],
+   "correct": 1,
+   "explain": "La guia classifica les rotondes en minirotondes (menys de 22 m, barris residencials), rotondes COMPACTES (de 22 a 40 m, àmbit urbà) i grans rotondes (més de 40 m, àmbit periurbà o rural, sense vianants).",
+   "source": "GUIAVIAN",
+   "article": "8.7 Rotondes"
+  },
+  {
+   "id": "t149q9",
+   "theme": 149,
+   "block": 13,
+   "q": "Per on han de creuar els vianants una rotonda segons la guia de facilitats per als vianants?",
+   "options": [
+    "Per l'illot central",
+    "Pel punt més ample de l'anell",
+    "Pel perímetre, amb illots refugi",
+    "Per passos soterrats obligatoris"
+   ],
+   "correct": 2,
+   "explain": "La guia diu que els vianants han de creuar les rotondes pel PERÍMETRE, que cal dissuadir de creuar pel centre i que convé posar illots refugi que separin els dos sentits; en rotondes importants, de 5 m d'amplada i 1,5 m d'obertura mínims.",
+   "source": "GUIAVIAN",
+   "article": "8.7 Rotondes"
+  },
+  {
+   "id": "t149q10",
+   "theme": 149,
+   "block": 13,
+   "q": "Per sota de quina intensitat aconsella la guia de vianants implantar rotondes en polígons industrials?",
+   "options": [
+    "5.000 vehicles/dia",
+    "50.000 vehicles/dia",
+    "2.000 vehicles/hora",
+    "20.000 vehicles/dia"
+   ],
+   "correct": 3,
+   "explain": "La guia diu que als polígons les rotondes redueixen la velocitat dels pesants, però han de tenir més de 50 m de diàmetre, i que la seva capacitat aconsella implantar-les només amb intensitats inferiors a 20.000 VEHICLES/DIA.",
+   "source": "GUIAVIAN",
+   "article": "8.7 Rotondes"
+  },
+  {
+   "id": "t150q1",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons l'art. 133 del RGC, quin és l'ordre de preferència entre senyals?",
+   "options": [
+    "Agents, circumstancial, semàfors, verticals, marques",
+    "Semàfors, agents, verticals, marques, circumstancial",
+    "Verticals, semàfors, agents, marques, circumstancial",
+    "Marques, verticals, semàfors, circumstancial, agents"
+   ],
+   "correct": 0,
+   "explain": "L'art. 133 del RGC estableix l'ordre: senyals i ordres dels AGENTS; senyalització CIRCUMSTANCIAL i abalisament; SEMÀFORS; senyals VERTICALS; i MARQUES vials. En contradicció entre senyals del mateix tipus, preval la més restrictiva.",
+   "source": "RGC",
+   "article": "Art. 133"
+  },
+  {
+   "id": "t150q2",
+   "theme": 150,
+   "block": 13,
+   "q": "Quins tipus de semàfors distingeix l'art. 143 del RGC?",
+   "options": [
+    "Fixos, actuats, adaptatius i també manuals",
+    "Vianants, circulars, de carril i reservats",
+    "Urbans, interurbans, d'obres i de túnel",
+    "Verds, ambres, vermells i intermitents"
+   ],
+   "correct": 1,
+   "explain": "L'art. 143 del RGC distingeix els semàfors reservats per a VIANANTS, els CIRCULARS per a vehicles, els QUADRATS o DE CARRIL i els RESERVATS a determinats vehicles. El significat de les llums és a l'apartat 4 de l'annex I.",
+   "source": "RGC",
+   "article": "Art. 143"
+  },
+  {
+   "id": "t150q3",
+   "theme": 150,
+   "block": 13,
+   "q": "Què significa una llum ambre intermitent en un semàfor circular per a vehicles?",
+   "options": [
+    "Aturar-se sempre com amb el vermell fix",
+    "Pas lliure amb prioritat absoluta",
+    "Extremar la precaució i cedir el pas si cal",
+    "Semàfor fora de servei sense cap efecte"
+   ],
+   "correct": 2,
+   "explain": "L'annex I del RGC (4.2.d) diu que l'ambre intermitent obliga els conductors a EXTREMAR LA PRECAUCIÓ i, si escau, CEDIR EL PAS, i que no eximeix de complir altres senyals que obliguin a aturar-se.",
+   "source": "RGC",
+   "article": "Annex I, 4.2.d"
+  },
+  {
+   "id": "t150q4",
+   "theme": 150,
+   "block": 13,
+   "q": "En un pas amb semàfor de vianants, amb quina llum no pot coincidir l'ambre intermitent dels vehicles?",
+   "options": [
+    "Amb el vermell fix dels vianants",
+    "Amb el verd intermitent dels vianants",
+    "Amb cap llum dels vianants",
+    "Amb el verd fix dels vianants"
+   ],
+   "correct": 3,
+   "explain": "Segons l'annex I del RGC (4.2.d), com a norma general, en passos amb semàfor per a vianants, l'ambre intermitent per a vehicles no pot coincidir amb el VERD FIX per a vianants i ha d'anar precedit del vermell fix.",
+   "source": "RGC",
+   "article": "Annex I, 4.2.d"
+  },
+  {
+   "id": "t150q5",
+   "theme": 150,
+   "block": 13,
+   "q": "Què indica el verd intermitent en un semàfor per a vianants?",
+   "options": [
+    "Que s'acaba el temps per acabar de creuar",
+    "Que es pot començar a creuar sense perill",
+    "Que el semàfor està avariat",
+    "Que els vehicles tenen prioritat"
+   ],
+   "correct": 0,
+   "explain": "L'annex I del RGC (4.1.b) diu que quan la llum verda de vianants passa a INTERMITENT, el temps que tenen per acabar de travessar està a punt d'acabar-se i s'encendrà la llum vermella.",
+   "source": "RGC",
+   "article": "Annex I, 4.1"
+  },
+  {
+   "id": "t150q6",
+   "theme": 150,
+   "block": 13,
+   "q": "Qui és responsable de la instal·lació i la conservació de les senyals d'una via segons l'art. 57 del TRLSV?",
+   "options": [
+    "L'empresa que va fer l'obra",
+    "El titular de la via",
+    "La Direcció General de Trànsit",
+    "El Servei Català de Trànsit"
+   ],
+   "correct": 1,
+   "explain": "L'art. 57.1 del RDL 6/2015 atribueix al TITULAR DE LA VIA la responsabilitat del manteniment de la via en les millors condicions de seguretat i de la instal·lació i conservació de les senyals i marques viàries.",
+   "source": "TRLSV",
+   "article": "Art. 57.1"
+  },
+  {
+   "id": "t150q7",
+   "theme": 150,
+   "block": 13,
+   "q": "Què ha de fer el titular de la via amb les senyals deteriorades segons l'art. 58 del TRLSV?",
+   "options": [
+    "Mantenir-les fins al final de la concessió",
+    "Tapar-les amb una lona negra",
+    "Retirar-les i, si escau, substituir-les",
+    "Comunicar-ho només a la DGT"
+   ],
+   "correct": 2,
+   "explain": "L'art. 58.1 del RDL 6/2015 obliga el titular de la via o l'autoritat de trànsit a ordenar la RETIRADA immediata i, quan escaigui, la SUBSTITUCIÓ de les senyals que han perdut l'objecte o que no el compleixen pel seu deteriorament.",
+   "source": "TRLSV",
+   "article": "Art. 58.1"
+  },
+  {
+   "id": "t150q8",
+   "theme": 150,
+   "block": 13,
+   "q": "Quins elements incloïa el contracte de manteniment que Cornellà va licitar el 2015 a més dels semàfors?",
+   "options": [
+    "Enllumenat públic i fonts ornamentals",
+    "Parquímetres i càmeres de control de radar",
+    "Marquesines de bus i papereres de carrer",
+    "Pilones retràctils i senyals lluminosos"
+   ],
+   "correct": 3,
+   "explain": "L'anunci del BOE de 30-5-2015 licitava el manteniment preventiu i correctiu de les instal·lacions SEMAFÒRIQUES, dels dispositius de PILONA RETRÀCTIL de control d'accés i de la senyalització vertical LLUMINOSA de passos de vianants.",
+   "source": "CONTSEM",
+   "article": "Anunci BOE 2015"
+  },
+  {
+   "id": "t150q9",
+   "theme": 150,
+   "block": 13,
+   "q": "Quina durada inicial tenia el contracte de manteniment semafòric de Cornellà licitat el 2015?",
+   "options": [
+    "24 mesos, prorrogables 24 més",
+    "12 mesos sense pròrroga",
+    "48 mesos, prorrogables 12 més",
+    "6 mesos, prorrogables 6 més"
+   ],
+   "correct": 0,
+   "explain": "L'anunci del BOE de 30-5-2015 fixava un termini d'execució de 24 MESOS i admetia una pròrroga de 24 MESOS més, amb un valor estimat de 269.330,67 €.",
+   "source": "CONTSEM",
+   "article": "Anunci BOE 2015"
+  },
+  {
+   "id": "t150q10",
+   "theme": 150,
+   "block": 13,
+   "q": "Què és la fase LPI que descriu la guia de facilitats per als vianants?",
+   "options": [
+    "Una fase exclusiva per a ciclistes",
+    "Verd per als vianants uns segons abans",
+    "Un vermell general de seguretat",
+    "Un ambre intermitent nocturn"
+   ],
+   "correct": 1,
+   "explain": "La guia descriu l'LPI (fase d'encreuament avançat): dona als vianants un senyal per avançar UNS SEGONS ABANS que els automobilistes tinguin verd, de manera que són més visibles quan els vehicles giren.",
+   "source": "GUIAVIAN",
+   "article": "8.6 Semàfors"
   }
  ]
 }
