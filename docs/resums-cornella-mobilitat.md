@@ -2558,3 +2558,281 @@ El MAPA DE CAPACITAT ACÚSTICA és l'instrument que ASSIGNA ELS NIVELLS D'IMMISS
 - **Valors**: Zona A: 60/60/50 dB(A). Zona B: 65/65/55. Zona C: 70/70/60 (Ld/Le/Ln).
 - **Revisió**: Màxim cada 10 ANYS.
 - **ZARE**: +10 dB(A) sobre la zona moderada, 2 cops per setmana, 2 setmanes seguides o 3 alternes en un mes.
+
+---
+
+## Tema 126. Mapa estratègic de soroll (Aglomeració del Baix Llobregat).
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **D176_2009** (Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002 de protecció contra la contaminació acústica); **L16_2002** (Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)); **L37_2003** (Llei 37/2003, del soroll (estatal)); **RD1513_2005** (RD 1513/2005, que desplega la Llei 37/2003 en l'avaluació i gestió del soroll ambiental); **DIR2002_49** (Directiva 2002/49/CE, sobre avaluació i gestió del soroll ambiental).
+
+El MAPA ESTRATÈGIC DE SOROLL (MES) és l'eina europea per avaluar GLOBALMENT l'exposició de la població al soroll ambiental en una zona, i la base dels PLANS D'ACCIÓ. Cornellà forma part de l'AGLOMERACIÓ DEL BAIX LLOBREGAT I, una aglomeració supramunicipal. A l'examen cauen la definició, qui l'elabora i l'aprova, els llindars de les aglomeracions, els índexs, la periodicitat de 5 anys i la relació amb el mapa de capacitat acústica.
+
+### 1. Marc normatiu
+- DIRECTIVA 2002/49/CE, sobre avaluació i gestió del soroll ambiental: crea els MES i els plans d'acció per a aglomeracions i grans infraestructures.
+- LLEI 37/2003, del soroll (art. 14-15), i RD 1513/2005, que la desplega en l'avaluació i gestió del soroll ambiental (requisits mínims dels MES a l'annex IV).
+- LLEI 16/2002, de protecció contra la contaminació acústica (Catalunya); art. 4.p: MES = mapa dissenyat per avaluar globalment l'exposició al soroll de DIFERENTS FONTS en una zona determinada.
+- DECRET 176/2009, Reglament de la Llei 16/2002: arts. 26-32 (mapes) i 33-36 (plans d'acció i plans específics); annexos 12 i C.
+
+### 2. Qui ha de fer un MES (art. 27 Decret 176/2009)
+| Subjecte | Llindar |
+|---|---|
+| Entitats locals que constitueixen una AGLOMERACIÓ | Més de 100.000 habitants |
+| Titulars de grans eixos VIARIS | Més de 3.000.000 de vehicles l'any |
+| Titulars de grans eixos FERROVIARIS | Més de 30.000 trens l'any |
+| Titulars de grans AEROPORTS | Més de 50.000 moviments l'any |
+| Grans PORTS | Els que defineix la normativa |
+*Informació pública mínima d'1 MES; revisió com a mínim cada 5 ANYS. Per a grans infraestructures, l'àmbit arriba fins a Lden 55 i Ln 50 dB(A) (art. 28).*
+
+### 3. Aglomeracions municipals i supramunicipals
+- Art. 29: aglomeració MUNICIPAL si el municipi té més de 100.000 HABITANTS i sectors amb densitat de 3.000 hab/km2 o més, separats entre ells 500 m com a màxim.
+- Art. 29.2: el departament pot declarar una aglomeració SUPRAMUNICIPAL quan la suma de municipis contigus supera els 100.000 habitants.
+- Art. 30: la declaració supramunicipal la fa la persona titular de l'òrgan competent en qualitat ambiental (d'ofici o a petició, amb audiència), que també COORDINA I APROVA el MES.
+- Art. 7: els AJUNTAMENTS aproven els MES i plans d'acció de les aglomeracions MUNICIPALS.
+- L'àmbit d'un MES d'aglomeració és un POLÍGON TANCAT (art. 28); cal tenir en compte els focus externs que hi incideixen (RD 1513/2005).
+
+### 4. Contingut tècnic
+- Índexs: Lden (dia-vespre-nit) i Ln (nit) com a índexs europeus, a més de Ld i Le.
+- Altura d'avaluació: 4 M sobre el sòl, i rangs de 5 dB (annex IV RD 1513/2005).
+- Fonts: trànsit VIARI, FERROVIARI, AERI i ACTIVITAT INDUSTRIAL (inclosos els ports); a Catalunya també es cartografia l'OCI.
+- Resultats: persones, habitatges, escoles i hospitals exposats per franges; mapes de superació de valors límit; cartografia en SIG georeferenciada.
+- Mètodes de càlcul comuns europeus (CNOSSOS-EU).
+
+### 5. L'aglomeració del Baix Llobregat I
+- Segons la documentació pública del MES, l'aglomeració del BAIX LLOBREGAT I inclou CORNELLÀ, ESPLUGUES, SANT FELIU, SANT JOAN DESPÍ i SANT JUST DESVERN; n'hi ha una altra de diferent, el Baix Llobregat II.
+- És SUPRAMUNICIPAL: el MES l'aprova el Departament (Territori/Transició Ecològica) i els municipis elaboren el pla d'acció coordinat.
+- Fases europees cada 5 anys: 2007 (aglomeracions >250.000 hab), 2012, 2017, 2022... La FASE 4 (2022-2027) s'ha sotmès a informació pública.
+- Hi ha mapes de soroll TOTAL, VIARI i d'OCI amb índexs Ld, Le, Ln i Lden; com a la majoria d'aglomeracions, la font principal sol ser el trànsit viari.
+
+### 6. Plans d'acció (arts. 33-36 Decret 176/2009)
+- Objectius: afrontar globalment el soroll, fixar ACCIONS PRIORITÀRIES on se superen els objectius i protegir les ZONES TRANQUIL·LES.
+- Calendari d'actuacions per a 5 ANYS; revisió com a mínim cada 5 anys o si hi ha canvi important (art. 35).
+- Aglomeració supramunicipal: l'elaboren els MUNICIPIS amb coordinació i APROVACIÓ del departament, amb informació pública d'1 mes (art. 34.3).
+- Diferència: els PLANS ESPECÍFICS de mesures (art. 36) s'apliquen a zones concretes on se superen els objectius de qualitat acústica.
+
+### Punts clau
+- **Xifres clau**: Aglomeració: més de 100.000 habitants.; Viari 3 milions de vehicles/any; ferroviari 30.000 trens/any; aeroport 50.000 moviments/any.; Revisió cada 5 anys; informació pública mínima d'1 mes; altura 4 m.
+- **MES vs mapa de capacitat acústica**: El mapa de capacitat acústica (tema 125) assigna objectius de qualitat per zones; el MES DIAGNOSTICA l'exposició de la població i alimenta el pla d'acció.
+- **Competència**: Aglomeració municipal: ajuntament. Aglomeració supramunicipal com el Baix Llobregat I: el departament declara, coordina i aprova.
+
+---
+
+## Tema 127. Ordenança de circulació de vehicles i vianants de Cornellà.
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **RGC** (RD 1428/2003, Reglament general de circulació); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)).
+
+L'ORDENANÇA DE CIRCULACIÓ DE VEHICLES I VIANANTS de Cornellà desenvolupa la competència municipal de trànsit (art. 7 TRLSV) sobre les vies urbanes i travessies. El resum segueix el text que l'Ajuntament va sotmetre a informació pública el 2020 (61 articles, disposicions i annexos); la versió aprovada definitivament pot tenir petits canvis. Des de l'1-10-2026, el nou TÍTOL VI del RGC (RD 518/2026) fixa normes urbanes estatals que l'ordenança no pot contradir.
+
+### 1. Objecte, àmbit i marc
+- Objecte (art. 1): competència municipal en TRÀNSIT, CIRCULACIÓ, ESTACIONAMENT i SEGURETAT VIÀRIA a vies urbanes i travessies.
+- Classifica les vies en ZONES RESIDENCIALS O DE VIANANTS, NUCLI URBÀ i ZONA INDUSTRIAL.
+- Vigilància: GUÀRDIA URBANA; la zona blava la controlen auxiliars amb categoria de VIGILANT.
+- Marc citat: DL 2/2003, Llei 7/1985, RDL 6/2015 (TRLSV), RGC i Llei 9/2003 de la mobilitat.
+- Novetats: zona blava, ZONA VERDA (residents), ZONA VERMELLA (festius), PETÓ I ADÉU, PARK & RIDE i zones de 30, 20 o 10 km/h.
+
+### 2. Vianants i velocitats
+- Art. 9: els vianants creuen pels passos o pels extrems de les illes, perpendicularment; no poden creuar places ni rotondes per la calçada, ni les vies del TRAMVIA fora dels passos.
+- Preferència dels vianants: passos, voreres, mercats i fires, carrers de plataforma única, carrers residencials, illes de vianants i zones de prioritat invertida.
+- Art. 16: 30 KM/H a tot el NUCLI URBÀ; 50 KM/H a travessies i ZONA INDUSTRIAL; 20 km/h a carrers residencials, de plataforma única i àrees de vianants.
+- Art. 46: zones de vianants amb consulta prèvia a les entitats; els vehicles autoritzats, màxim 10 KM/H.
+- Art. 48: zones de prioritat invertida a 20 km/h, i zones on qualsevol vehicle queda limitat a 10 km/h.
+
+### 3. Bicicletes i VMP (arts. 10-12)
+- Bicicletes per calçada, carril bici i zones habilitades; prohibit circular per la VORERA, llevat d'adults que acompanyen menors de 12 anys.
+- Menors de 12 anys amb patins o bicicletes a la vorera, com a màxim a 10 KM/H.
+- Prop de vianants: distància mínima d'1,5 M dels vianants i de les façanes; carril bici en vorera a 10 km/h i en calçada a 25 km/h.
+- VMP tipus A i B: prohibits a les calçades de la XARXA BÀSICA; edat mínima del text: 16 ANYS.
+- RGC des de l'1-10-2026: VMP prohibits a menors de 15 ANYS (art. 155), llum sempre encesa i voreres prohibides a tots els vehicles (art. 152).
+
+### 4. Parada i estacionament
+| Figura | Regla |
+|---|---|
+| Parada (art. 17) | Menys de 2 MINUTS, sense que el conductor abandoni el vehicle |
+| Zona blava (art. 23) | Màxim 2 HORES; vehicles zero emissions 2 h; ECO amb 50 % de descompte |
+| Zona verda (art. 27) | Residents i comerciants, 365 dies i 24 h; barris del Padró i Riera |
+| Càrrega i descàrrega (art. 30) | 8-13 i 16-20 h de dilluns a divendres i 8-13 h dissabtes; no festius ni 22-8 h |
+| Park & Ride (arts. 35-38) | App de l'AMB i títol de transport; màxim 24 HORES |
+*Art. 19: zones de parada escolar PETÓ I ADÉU a l'entrada i sortida de les escoles.*
+
+### 5. Pesants, immobilització i retirada
+- Art. 14: prohibits al nucli urbà els vehicles de més de 10 TONES de MMA, llevat d'autorització (obres, càrrega) o proveïment comercial.
+- Art. 39: immobilització en els casos de l'art. 104 TRLSV i, a més, sense tiquet de zona blava fins a identificar el conductor.
+- Art. 40: retirada en els casos de l'art. 105 TRLSV; les despeses són del titular (art. 43).
+- Art. 44: vehicle ABANDONAT si està més d'1 MES al mateix lloc amb signes d'abandó o sense plaques, o més de 2 MESOS al dipòsit.
+
+### 6. Infraccions i sancions
+- Lleus, greus i molt greus (art. 57); fins a 100, 200 i 500 EUROS (art. 58), com al TRLSV; la velocitat segons l'annex IV del TRLSV.
+- Competència sancionadora: l'ALCALDE, que la pot delegar (art. 60).
+- Procediment: títol V del TRLSV (art. 61).
+- Entrada en vigor 15 DIES després de la publicació al BOPB; avaluació normativa cada 5 ANYS (art. 130 Llei 39/2015).
+
+### Punts clau
+- **Velocitats Cornellà**: 30 km/h al nucli urbà; 50 km/h a la zona industrial i travessies; 20 km/h a residencials i plataforma única; 10 km/h a zones de vianants.
+- **RGC (art. 50)**: Límits urbans genèrics: 20 km/h en plataforma única, 30 km/h amb un carril per sentit i 50 km/h amb dos o més.
+- **Compte**: La redacció de l'ordenança és la del text sotmès a informació pública. Si contradiu el RGC vigent (per exemple, l'edat mínima per als VMP), preval el reglament estatal.
+
+---
+
+## Tema 128. Jerarquització i tipologia de vies de la xarxa de vianants.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **D209_2023** (Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya); **RGC** (RD 1428/2003, Reglament general de circulació); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)).
+
+Jerarquitzar la XARXA DE VIANANTS vol dir classificar els carrers segons la funció que tenen per a qui camina (connexió, estada, accés) i assignar a cada tipus una secció, una velocitat i un grau de convivència amb els vehicles. Les regles surten del DECRET 344/2006 (art. 15), del CODI D'ACCESSIBILITAT (Decret 209/2023), del RGC i del PMU. A l'examen cauen els tipus de via, els itineraris accessible i practicable, les plataformes úniques i les velocitats.
+
+### 1. Xarxa d'itineraris principals (art. 15 Decret 344/2006)
+- Els EAMG han d'establir una XARXA D'ITINERARIS PRINCIPALS PER A VIANANTS, amb PRIORITAT sobre la resta de modes; vianant és qui va a peu o amb cadira de rodes, amb o sense motor.
+- Ha de connectar com a mínim: estacions i nodes de transport col·lectiu, equipaments, mercats i comerç, instal·lacions esportives, espais lliures freqüentats i àrees d'activitat laboral.
+- Per evitar accidents, els carrers més idonis són, EN AQUEST ORDRE: d'ÚS EXCLUSIU per a vianants, de CONVIVÈNCIA i de ZONA 30 (art. 15.3.a).
+- Traçat directe i natural, CONTINU, coordinat amb el transport públic i amb els municipis veïns; fora de població, segregat de la xarxa viària.
+- Tots els itineraris s'han d'adaptar al Codi d'accessibilitat (art. 15.7).
+
+### 2. Tipologies segons el Codi d'accessibilitat
+| Tipus | Característica |
+|---|---|
+| Via amb voreres a diferent nivell | Vorera i calçada separades per vorada; cal un itinerari a cada costat |
+| Via d'ús per a VIANANTS (art. 9.8) | Només vehicles de servei en horari limitat (prohibició 8 H/DIA o més); màxim 10 KM/H |
+| Plataforma única d'ús MIXT | Sense aparcament si fa menys de 8 M d'amplada, o amb aparcament a un costat si en fa menys de 10 M |
+| Passeig central | Ha de tenir un itinerari de vianants accessible |
+| Espais lliures | Els recorreguts principals han de ser accessibles |
+*Art. 8 del Codi: espais viaris i espais lliures, de nova creació o existents, i espais naturals i costaners.*
+
+### 3. Itineraris accessible i practicable
+- Els itineraris accessibles han de complir l'apartat 1.1 i els practicables l'apartat 1.2 de l'annex 2a; tots dos han de connectar amb els PASSOS DE VIANANTS i les PARADES de transport públic (art. 9).
+- Vies NOVES: un itinerari ACCESSIBLE a cada costat (art. 10).
+- Vies EXISTENTS (art. 14): accessible si la vorera fa 2,40 M o més i el pendent no supera el 6 %; practicable si fa menys de 2,40 m.
+- Passos de vianants intermedis com a màxim cada 250 M quan hi ha voreres als dos costats (art. 9.5).
+- Escales i rampes mecàniques NO formen part dels itineraris accessibles (art. 9.7).
+
+### 4. Plataforma única i velocitats
+- En vies NOVES la plataforma única només s'admet en vies d'ús per a VIANANTS (art. 10.c).
+- Plataforma única mixta: 20 KM/H si fa 6 m d'amplada o més, i 10 KM/H si en fa menys (art. 14.1.h).
+- Si la plataforma única mixta nova fa 7 m o més, cal un ESTUDI PREVI DE MOBILITAT (art. 14.1.i).
+- RGC art. 50: 20 km/h en plataforma única, 30 km/h amb un carril per sentit i 50 km/h amb dos carrils o més.
+- RGC art. 152 (des de l'1-10-2026): les VORERES són per als vianants; l'ajuntament pot crear ZONES DE PRIORITAT RESIDENCIAL.
+
+### 5. Aplicació a Cornellà
+- L'ordenança de circulació distingeix zones residencials o de vianants, nucli urbà a 30 km/h i zona industrial a 50 km/h.
+- Preveu carrers residencials o de prioritat invertida (20 km/h) i zones de 10 km/h.
+- El PMUS 2024-2030 (aprovació inicial el 2025) és l'instrument que concreta la xarxa de vianants i les actuacions de pacificació.
+- La jerarquia combina FUNCIÓ (eixos principals, xarxa secundària, carrers d'accés) i FORMA (secció, nivell, velocitat i prioritat).
+
+### Punts clau
+- **Números del Codi**: Vorera de 2,40 m i pendent del 6 % per a l'itinerari accessible; passos cada 250 m; 10 km/h en vies de vianants; 20 o 10 km/h en plataforma única mixta segons si fa 6 m.
+- **Via d'ús per a vianants**: Vehicles de servei (càrrega, taxis, PMR, escombraries) amb prohibició de 8 h/dia o més; les emergències sempre hi poden passar.
+- **Idea clau**: La jerarquia de vianants no és el negatiu de la viària: es planifica com una xarxa contínua, amb nodes (escoles, transport) i eixos.
+
+---
+
+## Tema 129. Codi d'accessibilitat de Catalunya.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **D209_2023** (Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya); **L13_2014** (Llei 13/2014, del 30 d'octubre, d'accessibilitat).
+
+El CODI D'ACCESSIBILITAT DE CATALUNYA l'aprova el DECRET 209/2023, de 28 de novembre (DOGC 9052, de 30-11-2023), i és vigent des del 29-2-2024. Desplega la LLEI 13/2014, del 30 d'octubre, d'accessibilitat, i substitueix el Decret 135/1995 i el Decret 97/2002 (targeta d'aparcament). A l'examen cauen l'estructura, l'àmbit, els ens locals, les regles del territori i els terminis transitoris.
+
+### 1. Estructura i objecte
+- Un ARTICLE ÚNIC aprova el Codi: 11 CAPÍTOLS, 199 ARTICLES i 15 ANNEXOS.
+- Capítols: 1 disposicions generals; 2 territori; 3 edificació; 4 transport; 5 productes; 6 serveis; 7 gestió; 8 targeta d'aparcament; 9 Consell per a la Promoció de l'Accessibilitat; 10 inspecció i sancions; 11 distintiu de qualitat.
+- Objecte (art. 1): condicions d'ACCESSIBILITAT UNIVERSAL física, sensorial i cognitiva; integra el RDL 1/2013 i la Convenció de l'ONU.
+- Entrada en vigor: 3 MESOS després de la publicació al DOGC.
+
+### 2. Àmbit i ens locals
+- Art. 2: actuacions de qualsevol persona, pública o privada, en territori, edificació, transport, productes, serveis i comunicació.
+- Art. 3: s'aplica als ens locals respectant l'AUTONOMIA LOCAL; ordenances, projectes i planejament han de respectar el Codi.
+- Art. 4.2: l'ens local ha d'ordenar la SUSPENSIÓ D'OBRES si detecta incompliments.
+- Art. 7: el planejament i els projectes d'urbanització no s'aproven si tenen mancances d'accessibilitat.
+- Art. 5: elements NOUS i EXISTENTS; les reformes d'elements nous han de complir les condicions d'obra nova.
+
+### 3. Territori (capítol 2)
+| Regla | Contingut |
+|---|---|
+| Itineraris (art. 9) | Accessible (annex 2a, 1.1) i practicable (1.2), connectats amb passos i parades |
+| Passos intermedis (art. 9.5) | Cada 250 M com a màxim en trams llargs |
+| Reurbanització integral (art. 13.2) | Més de 250 M, més del 50 % de la via o 4 carrers transversals |
+| Ampliació de nuclis (art. 12) | Pendent fins al 10 % en terrenys de més del 20 % |
+| Encreuaments (art. 17) | Canvi de nivell per a vianants o per a vehicles (annex 2a) |
+*Els espais urbans existents s'adapten gradualment amb el PLA MUNICIPAL D'ACCESSIBILITAT (art. 13.1).*
+
+### 4. Altres àmbits rellevants per a mobilitat
+- Transport (cap. 4): cada operador ha de fer un PLA D'IMPLANTACIÓ DE L'ACCESSIBILITAT; condicions de parades, estacions i vehicles (annex 4a).
+- Escúters de mobilitat al transport públic: annex 4b.
+- Targeta d'aparcament (cap. 8): places d'ús GENERAL i d'ús INDIVIDUAL; registre municipal de targetes.
+- Taxis accessibles: el nombre adequat ha de formar part del Pla municipal d'accessibilitat.
+
+### 5. Règim transitori i derogació
+- Tràmits presentats abans dels 6 MESOS posteriors a l'entrada en vigor: normativa anterior.
+- Projectes visats abans: normativa del visat si es demana la llicència en 12 MESOS.
+- Projectes d'infraestructures de transport lliurats en 18 MESOS: normativa anterior.
+- DT 9a: l'entrada en vigor inicia els terminis de la DA 1a de la Llei 13/2014 per revisar, elaborar i executar els PLANS D'ACCESSIBILITAT.
+- Deroga el Decret 135/1995 (Codi anterior) i el Decret 97/2002 (targeta d'aparcament).
+
+### 6. Conceptes de la Llei 13/2014
+- ACCESSIBILITAT (art. 3.a): condicions de comprensibilitat i usabilitat perquè tothom pugui fer servir l'entorn amb seguretat, comoditat i la màxima autonomia.
+- DISSENY UNIVERSAL o per a tothom (art. 3.b): dissenyar perquè, SENSE ADAPTACIONS, totes les persones hi puguin accedir.
+- BARRERES (art. 3.c): ARQUITECTÒNIQUES, EN LA COMUNICACIÓ i D'ACTITUD.
+- Espais urbans d'ús públic (art. 6): ESPAIS VIARIS (circulació de vehicles i persones) i ESPAIS LLIURES.
+- Art. 7.2: el planejament, els projectes d'urbanització i els d'obres ordinàries han d'incloure a la memòria un APARTAT JUSTIFICATIU de l'accessibilitat.
+
+### Punts clau
+- **Fitxa**: Decret 209/2023, de 28 de novembre; DOGC 30-11-2023; vigent des del 29-2-2024.; 11 capítols, 199 articles i 15 annexos.
+- **Llei 13/2014**: És la llei d'accessibilitat que el Codi desplega. Defineix els tipus de barreres: arquitectòniques, en la comunicació i d'actitud (art. 3).
+- **Per a l'enginyer de mobilitat**: Capítol 2 (territori), annex 2a (paràmetres), capítol 4 (transport) i capítol 8 (targeta d'aparcament).
+
+---
+
+## Tema 130. Plans d'accessibilitat.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **L13_2014** (Llei 13/2014, del 30 d'octubre, d'accessibilitat); **D209_2023** (Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya).
+
+Els PLANS D'ACCESSIBILITAT són l'instrument per adaptar GRADUALMENT el territori, els edificis, el transport, els productes, els serveis i la comunicació existents. La LLEI 13/2014 (arts. 5, 42-46 i DA 1a) obliga cada municipi a tenir un PLA MUNICIPAL D'ACCESSIBILITAT. El CODI (Decret 209/2023) en fixa els terminis i la relació amb les obres a la via pública.
+
+### 1. Obligació i competència
+- Art. 5.1.b Llei 13/2014: els municipis han d'ELABORAR, APROVAR I EXECUTAR el pla municipal d'accessibilitat i les revisions, i fixar ANUALMENT les actuacions i el pressupost.
+- Art. 5.2: els ens supramunicipals donen assessorament i en fan el seguiment.
+- Art. 42.1: totes les administracions han d'elaborar plans en l'àmbit de les seves competències; es pot incloure en els contractes de concessió.
+- Art. 42.3: cada municipi ha de tenir UN pla municipal que inclogui tots els àmbits de la seva competència.
+
+### 2. Contingut mínim (art. 42.2)
+| Element | Descripció |
+|---|---|
+| Diagnosi | Condicions existents |
+| Actuacions | Les necessàries per fer accessibles els àmbits de competència |
+| Prioritats | Criteris per decidir què s'executa en cada període |
+| Control i manteniment | Mesures de seguiment, manteniment i actualització |
+| Revisió | Termini màxim de revisió |
+*Art. 42.5: cal un PROCÉS PARTICIPATIU, especialment dels col·lectius de persones amb discapacitat, i el document ha de recollir-lo.*
+
+### 3. Integració amb altres plans
+- El pla es pot integrar en el PLA D'ACTUACIÓ MUNICIPAL o en el PLA DE MOBILITAT URBANA (art. 42.3).
+- Pot incorporar el PLA DE MANTENIMENT dels espais i edificis públics (art. 37).
+- Es pot completar amb plans sectorials.
+- Municipis limítrofs de MENYS DE 10.000 HABITANTS: poden fer un pla conjunt, però cada municipi l'aprova i l'executa (art. 42.4).
+- Altres plans: espais naturals (art. 45), serveis i grans centres de treball (art. 46, inclou actualitzar els PDE), transport (art. 21) i conjunts històrics (art. 14.2 del Codi).
+
+### 4. Terminis
+- Codi, art. 13.1: elaborar o revisar el pla municipal en un màxim de 3 ANYS des de l'entrada en vigor del Codi (29-2-2024).
+- DA 1a Llei 13/2014: 3 anys des de l'entrada en vigor del reglament per elaborar o revisar els plans.
+- Execució: 8 ANYS als municipis de més de 50.000 habitants (és el cas de CORNELLÀ), 12 anys entre 20.000 i 50.000 i 15 anys per sota de 20.000.
+- Art. 43.3: els ens locals han de destinar una part del PRESSUPOST ANUAL a suprimir barreres.
+
+### 5. Revisió, publicitat i obres
+- Revisió (art. 43.4): quan venç el termini del pla, si hi ha canvis legislatius significatius o si cal per complir els objectius.
+- Revisió obligatòria també en una REVISIÓ GLOBAL del planejament general (art. 43.5); admet modificacions parcials (art. 43.6).
+- Publicitat (art. 44): a INTERNET; cal informar el departament competent de l'aprovació i les revisions.
+- Codi, art. 13.4: les reformes puntuals són provisionals; la via s'ha d'adaptar globalment segons la programació del Pla municipal d'accessibilitat.
+- Disposar del pla, i tenir-lo executat, puntua per al DISTINTIU DE QUALITAT d'entitats de població (cap. 11 del Codi).
+
+### 6. El pla i les obres a la via pública
+- Art. 8 Llei 13/2014: els espais urbans EXISTENTS s'adapten segons les determinacions del pla municipal d'accessibilitat.
+- REURBANITZACIÓ INTEGRAL (Codi, art. 13.2): afecta tota una via o un tram de més de 250 M, de més del 50 % de la via o amb 4 o més carrers transversals; ha de complir l'art. 14.
+- REFORMA PUNTUAL (art. 13.3): tram més curt; com a mínim, l'apartat 1.3 de l'annex 2a.
+- El manteniment i la substitució de mobiliari no són per si sols reforma puntual, però els elements nous han de complir el Codi (art. 13.10).
+- Solucions alternatives (art. 13.11): amb un INFORME TÈCNIC adjunt al projecte d'urbanització quan l'orografia o l'ús ho justifiquen.
+
+### Punts clau
+- **Terminis**: Elaborar o revisar en 3 anys; executar en 8, 12 o 15 anys segons la població. Cornellà, amb més de 50.000 habitants, té 8 anys.
+- **Contingut**: Diagnosi, actuacions, prioritats, control i manteniment, i termini de revisió, amb participació ciutadana.
+- **Mobilitat**: El pla d'accessibilitat es pot integrar al PMU, i les obres de via pública han de seguir-ne la programació.

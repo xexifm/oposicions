@@ -317,7 +317,15 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   - Ordenança ZBE de Cornellà: BOPB 2-12-2025 (`descargar-pdf/3868490`); el PDF és a dues columnes,
     millor `pdftotext` sense `-layout`.
   - Llei 16/2002 (`eli/es-ct/l/2002/06/28/16/con`) i Decret 176/2009 (annex A: valors per zones).
-- Progrés: lots 101-105, 106-110, 111-115, 116-120 i 121-125 fets (resum + 10 preguntes cadascun).
+  - Mapa estratègic de soroll: Decret 176/2009 (arts. 26-36) i RD 1513/2005 (`BOE-A-2005-20792`,
+    annex IV). La memòria del MES del Baix Llobregat I (sjdespi.cat, sicaweb.cedex.es) no es pot baixar.
+  - Ordenança de circulació de Cornellà: només és accessible el text d'informació pública 2020
+    (`www.cornella.cat/files/contenidos/InfoPublica/2020/CIRCULACIO/ESBORRANY.pdf`, via WebFetch);
+    `arxiu.cornella.cat` i `cido.diba.cat` estan bloquejats. El RGC té des de l'1-10-2026 un títol VI
+    urbà (RD 518/2026, arts. 151-158): preval sobre l'ordenança (p. ex., edat mínima VMP 15 anys).
+  - Codi d'accessibilitat (Decret 209/2023): text publicat a `eli/es-ct/d/2023/11/28/209/dof/cat/pdf`;
+    els annexos (2a amb els paràmetres) són PDF a part i no surten al text. Llei 13/2014: ruta `con`.
+- Progrés: lots 101-105, 106-110, 111-115, 116-120, 121-125 i 126-130 fets (resum + 10 preguntes cadascun).
 
 ---
 

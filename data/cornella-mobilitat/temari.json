@@ -259,6 +259,26 @@
   "ORDZBECORN": {
    "name": "Ordenança de restricció de vehicles per la qualitat de l'aire (ZBE) de Cornellà de Llobregat (BOPB 2-12-2025)",
    "url": "https://bop.diba.cat/anuncio/descargar-pdf/3868490"
+  },
+  "L13_2014": {
+   "name": "Llei 13/2014, del 30 d'octubre, d'accessibilitat",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2014/10/30/13"
+  },
+  "D209_2023": {
+   "name": "Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2023/11/28/209"
+  },
+  "RD1513_2005": {
+   "name": "RD 1513/2005, que desplega la Llei 37/2003 en l'avaluació i gestió del soroll ambiental",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-20792"
+  },
+  "DIR2002_49": {
+   "name": "Directiva 2002/49/CE, sobre avaluació i gestió del soroll ambiental",
+   "url": "https://eur-lex.europa.eu/eli/dir/2002/49/oj"
+  },
+  "ORDCIRCCORN": {
+   "name": "Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)",
+   "url": "https://www.cornella.cat/files/contenidos/InfoPublica/2020/CIRCULACIO/ESBORRANY.pdf"
   }
  },
  "blocks": {
@@ -762,7 +782,11 @@
    "block": 9,
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
-    "L9_2003"
+    "D176_2009",
+    "L16_2002",
+    "L37_2003",
+    "RD1513_2005",
+    "DIR2002_49"
    ]
   },
   {
@@ -771,8 +795,10 @@
    "block": 9,
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
+    "ORDCIRCCORN",
     "TRLSV",
-    "RGC"
+    "RGC",
+    "RD518_2026"
    ]
   },
   {
@@ -781,6 +807,10 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
+    "D344_2006",
+    "D209_2023",
+    "RGC",
+    "RD518_2026",
     "L9_2003"
    ]
   },
@@ -790,7 +820,8 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
-    "L9_2003"
+    "D209_2023",
+    "L13_2014"
    ]
   },
   {
@@ -799,7 +830,8 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
-    "L9_2003"
+    "L13_2014",
+    "D209_2023"
    ]
   },
   {

@@ -6882,6 +6882,806 @@
    "explain": "L'annex A del Decret 176/2009 diu que, en les zones urbanitzades existents i per a determinats usos (A2, A4, B2, C1, C2) i habitatges rurals (A3), el VALOR D'ATENCIÓ és el valor límit d'immissió incrementat en 5 dB(A).",
    "source": "D176_2009",
    "article": "Annex A Decret 176/2009"
+  },
+  {
+   "id": "t126q1",
+   "theme": 126,
+   "block": 9,
+   "q": "Com defineix l'art. 4 de la Llei 16/2002 el mapa estratègic de soroll?",
+   "options": [
+    "Mapa per avaluar globalment l'exposició al soroll de diverses fonts",
+    "Plànol que zonifica el municipi segons els usos del sòl previstos",
+    "Registre de les denúncies veïnals per molèsties de soroll",
+    "Inventari de les activitats sotmeses a llicència ambiental"
+   ],
+   "correct": 0,
+   "explain": "La Llei 16/2002 defineix el MES com el mapa dissenyat per AVALUAR GLOBALMENT l'EXPOSICIÓ AL SOROLL produït per DIFERENTS FONTS en una zona determinada. La zonificació per usos és pròpia del mapa de capacitat acústica.",
+   "source": "L16_2002",
+   "article": "Art. 4 Llei 16/2002"
+  },
+  {
+   "id": "t126q2",
+   "theme": 126,
+   "block": 9,
+   "q": "A partir de quants habitants un municipi constitueix una aglomeració que ha de fer mapa estratègic de soroll?",
+   "options": [
+    "Més de 20.000 habitants",
+    "Més de 100.000 habitants",
+    "Més de 50.000 habitants",
+    "Més de 500.000 habitants"
+   ],
+   "correct": 1,
+   "explain": "L'art. 29 del Decret 176/2009 i el RD 1513/2005 consideren aglomeració la porció de territori de MÉS DE 100.000 HABITANTS considerada zona urbanitzada. Si la suma de municipis contigus supera aquesta xifra, es pot declarar una aglomeració supramunicipal.",
+   "source": "D176_2009",
+   "article": "Art. 29 Decret 176/2009"
+  },
+  {
+   "id": "t126q3",
+   "theme": 126,
+   "block": 9,
+   "q": "Quin trànsit anual fa que el titular d'una carretera hagi d'elaborar mapa estratègic de soroll?",
+   "options": [
+    "Més de 300.000 vehicles l'any",
+    "Més de 30.000 vehicles l'any",
+    "Més de 3 milions de vehicles l'any",
+    "Més de 30 milions de vehicles l'any"
+   ],
+   "correct": 2,
+   "explain": "L'art. 27 del Decret 176/2009 obliga els titulars d'eixos viaris de més de 3.000.000 DE VEHICLES L'ANY, de ferrocarrils de més de 30.000 trens l'any i d'aeroports de més de 50.000 moviments l'any a fer mapa estratègic.",
+   "source": "D176_2009",
+   "article": "Art. 27 Decret 176/2009"
+  },
+  {
+   "id": "t126q4",
+   "theme": 126,
+   "block": 9,
+   "q": "Cada quant s'han de revisar els mapes estratègics de soroll?",
+   "options": [
+    "Cada any",
+    "Cada deu anys",
+    "Només quan canvia el planejament general",
+    "Com a mínim cada cinc anys"
+   ],
+   "correct": 3,
+   "explain": "L'art. 27 del Decret 176/2009 diu que els MES s'han de revisar, com a mínim, CADA 5 ANYS. El RD 1513/2005 també fixa fases quinquennals (2007, 2012, 2017, 2022...).",
+   "source": "D176_2009",
+   "article": "Art. 27 Decret 176/2009"
+  },
+  {
+   "id": "t126q5",
+   "theme": 126,
+   "block": 9,
+   "q": "Qui aprova el mapa estratègic de soroll d'una aglomeració supramunicipal com el Baix Llobregat I?",
+   "options": [
+    "L'òrgan de la Generalitat competent en qualitat ambiental",
+    "L'ajuntament de cada municipi, per separat",
+    "L'Àrea Metropolitana de Barcelona",
+    "El Ministeri per a la Transició Ecològica"
+   ],
+   "correct": 0,
+   "explain": "Segons l'art. 30 del Decret 176/2009, l'òrgan competent en qualitat ambiental de la GENERALITAT declara les aglomeracions supramunicipals i en COORDINA I APROVA el MES. Els ajuntaments aproven els de les aglomeracions municipals (art. 7).",
+   "source": "D176_2009",
+   "article": "Art. 30 Decret 176/2009"
+  },
+  {
+   "id": "t126q6",
+   "theme": 126,
+   "block": 9,
+   "q": "A quina altura sobre el sòl es calculen els índexs dels mapes estratègics de soroll?",
+   "options": [
+    "A 1,5 metres",
+    "A 4 metres",
+    "A 10 metres",
+    "A 12 metres"
+   ],
+   "correct": 1,
+   "explain": "L'annex IV del RD 1513/2005 diu que els MES es fan a una ALTURA D'AVALUACIÓ DE 4 M sobre el nivell del sòl i en rangs de 5 dB de Lden i Ln.",
+   "source": "L37_2003",
+   "article": "Annex IV RD 1513/2005"
+  },
+  {
+   "id": "t126q7",
+   "theme": 126,
+   "block": 9,
+   "q": "Quin termini mínim d'informació pública té el tràmit dels mapes estratègics de soroll al Decret 176/2009?",
+   "options": [
+    "Deu dies",
+    "Quinze dies hàbils",
+    "Un mes",
+    "Tres mesos"
+   ],
+   "correct": 2,
+   "explain": "L'art. 27 del Decret 176/2009 exigeix un tràmit d'informació pública d'un termini no inferior a UN MES. El mateix termini s'aplica als plans d'acció (art. 34).",
+   "source": "D176_2009",
+   "article": "Art. 27 Decret 176/2009"
+  },
+  {
+   "id": "t126q8",
+   "theme": 126,
+   "block": 9,
+   "q": "Per a quin període han de programar actuacions els plans d'acció en matèria de contaminació acústica?",
+   "options": [
+    "Dos anys",
+    "Deu anys",
+    "Quinze anys",
+    "Cinc anys"
+   ],
+   "correct": 3,
+   "explain": "L'art. 35.2 del Decret 176/2009 diu que els plans d'acció han de fixar les actuacions i el seu calendari durant un període de CINC ANYS, i s'han de revisar com a mínim cada cinc anys.",
+   "source": "D176_2009",
+   "article": "Art. 35 Decret 176/2009"
+  },
+  {
+   "id": "t126q9",
+   "theme": 126,
+   "block": 9,
+   "q": "Qui elabora el pla d'acció contra el soroll d'una aglomeració supramunicipal?",
+   "options": [
+    "Els municipis que la integren, amb coordinació del departament",
+    "Només el consell comarcal",
+    "La Diputació de Barcelona",
+    "L'empresa titular de la infraestructura més sorollosa"
+   ],
+   "correct": 0,
+   "explain": "L'art. 34.3 del Decret 176/2009 diu que els plans d'acció de les aglomeracions supramunicipals els elaboren els MUNICIPIS que la integren, amb la COORDINACIÓ I APROVACIÓ del departament competent.",
+   "source": "D176_2009",
+   "article": "Art. 34.3 Decret 176/2009"
+  },
+  {
+   "id": "t126q10",
+   "theme": 126,
+   "block": 9,
+   "q": "Quina directiva europea va crear els mapes estratègics de soroll i els plans d'acció?",
+   "options": [
+    "La Directiva 2008/50/CE",
+    "La Directiva 2002/49/CE",
+    "La Directiva 2010/31/UE",
+    "La Directiva 2024/2881"
+   ],
+   "correct": 1,
+   "explain": "La DIRECTIVA 2002/49/CE, sobre avaluació i gestió del soroll ambiental, crea els MES i els plans d'acció. L'Estat la transposa amb la Llei 37/2003 i el RD 1513/2005. La 2008/50/CE i la 2024/2881 són de qualitat de l'aire.",
+   "source": "L37_2003",
+   "article": "Directiva 2002/49/CE"
+  },
+  {
+   "id": "t127q1",
+   "theme": 127,
+   "block": 9,
+   "q": "Quina velocitat màxima fixa l'ordenança de circulació per al nucli urbà de Cornellà?",
+   "options": [
+    "20 km/h",
+    "40 km/h",
+    "30 km/h",
+    "50 km/h"
+   ],
+   "correct": 2,
+   "explain": "L'art. 16.1 de l'ordenança diu que dins del NUCLI URBÀ cap vehicle pot superar els 30 KM/H, llevat de regulacions específiques senyalitzades. A travessies i a la zona industrial, el límit és de 50 km/h.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 16 Ordenança de circulació"
+  },
+  {
+   "id": "t127q2",
+   "theme": 127,
+   "block": 9,
+   "q": "Quina velocitat màxima tenen els vehicles autoritzats en una zona de vianants de Cornellà?",
+   "options": [
+    "20 km/h",
+    "30 km/h",
+    "5 km/h",
+    "10 km/h"
+   ],
+   "correct": 3,
+   "explain": "L'art. 46 de l'ordenança diu que els vehicles autoritzats a les ZONES DE VIANANTS no poden passar de 10 KM/H i han d'adaptar la velocitat a la dels vianants.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 46 Ordenança de circulació"
+  },
+  {
+   "id": "t127q3",
+   "theme": 127,
+   "block": 9,
+   "q": "Quina durada màxima té l'estacionament a la zona blava segons l'ordenança?",
+   "options": [
+    "Dues hores",
+    "Una hora",
+    "Tres hores",
+    "Sense límit amb tiquet"
+   ],
+   "correct": 0,
+   "explain": "L'art. 23 de l'ordenança diu que la durada màxima de l'estacionament a la ZONA BLAVA no pot superar les DUES HORES dins de l'horari de limitació. Els vehicles ECO hi tenen un 50 % de descompte.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 23 Ordenança de circulació"
+  },
+  {
+   "id": "t127q4",
+   "theme": 127,
+   "block": 9,
+   "q": "Com defineix l'ordenança la parada d'un vehicle?",
+   "options": [
+    "Estacionament de fins a quinze minuts en zona de càrrega",
+    "Immobilització de menys de dos minuts sense deixar el vehicle",
+    "Qualsevol aturada a menys de 5 metres d'una cruïlla",
+    "Immobilització de fins a cinc minuts amb el motor apagat"
+   ],
+   "correct": 1,
+   "explain": "L'art. 17 defineix la PARADA com la immobilització voluntària d'un vehicle durant MENYS DE DOS MINUTS per recollir o deixar persones o carregar coses, SENSE que el conductor ABANDONI el vehicle.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 17 Ordenança de circulació"
+  },
+  {
+   "id": "t127q5",
+   "theme": 127,
+   "block": 9,
+   "q": "Quina massa màxima autoritzada no poden superar, en general, els vehicles que circulen pel nucli urbà de Cornellà?",
+   "options": [
+    "3,5 tones",
+    "20 tones",
+    "10 tones",
+    "40 tones"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14 de l'ordenança prohibeix al nucli urbà els vehicles de MMA superior a 10 TONES, llevat d'autorització municipal per a obres o càrrega i descàrrega, o del proveïment habitual de superfícies comercials.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 14 Ordenança de circulació"
+  },
+  {
+   "id": "t127q6",
+   "theme": 127,
+   "block": 9,
+   "q": "Quina distància mínima han de mantenir bicicletes i VMP respecte dels vianants a les zones de vianants?",
+   "options": [
+    "0,5 metres",
+    "3 metres",
+    "5 metres",
+    "1,5 metres"
+   ],
+   "correct": 3,
+   "explain": "L'art. 12.11 de l'ordenança obliga ciclistes i usuaris de VMP a mantenir una separació mínima d'1,5 M dels vianants i a no circular a menys d'1,5 m de les façanes.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 12 Ordenança de circulació"
+  },
+  {
+   "id": "t127q7",
+   "theme": 127,
+   "block": 9,
+   "q": "Quant de temps pot romandre un vehicle en un aparcament Park & Ride de Cornellà?",
+   "options": [
+    "Com a màxim 24 hores",
+    "Com a màxim 2 hores",
+    "Com a màxim 72 hores",
+    "Una setmana"
+   ],
+   "correct": 0,
+   "explain": "L'art. 37 de l'ordenança diu que l'horari va de 30 minuts abans del primer tren a 30 minuts després del darrer, i que cap vehicle hi pot estar més de 24 HORES. Cal alta a l'app de l'AMB i un títol de transport vàlid.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 37 Ordenança de circulació"
+  },
+  {
+   "id": "t127q8",
+   "theme": 127,
+   "block": 9,
+   "q": "Qui té la competència sancionadora per les infraccions de l'ordenança de circulació?",
+   "options": [
+    "El cap de la Guàrdia Urbana",
+    "L'alcalde, que la pot delegar",
+    "El Servei Català de Trànsit",
+    "El ple municipal"
+   ],
+   "correct": 1,
+   "explain": "L'art. 60 de l'ordenança atribueix la competència sancionadora a l'ALCALDE, que la pot DELEGAR. El procediment és el del títol V del TRLSV (art. 61).",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 60 Ordenança de circulació"
+  },
+  {
+   "id": "t127q9",
+   "theme": 127,
+   "block": 9,
+   "q": "Quan es presumeix abandonat un vehicle estacionat sense plaques de matrícula?",
+   "options": [
+    "Quan porta més de 48 hores al mateix lloc",
+    "Quan porta més d'una setmana al mateix lloc",
+    "Quan porta més d'un mes al mateix lloc",
+    "Quan porta més de sis mesos al mateix lloc"
+   ],
+   "correct": 2,
+   "explain": "L'art. 44 de l'ordenança considera ABANDONAT el vehicle que està més d'UN MES al mateix lloc amb desperfectes que li impedeixen moure's o sense plaques. També el que porta més de dos mesos al dipòsit.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 44 Ordenança de circulació"
+  },
+  {
+   "id": "t127q10",
+   "theme": 127,
+   "block": 9,
+   "q": "Segons el RGC reformat pel RD 518/2026, quina és l'edat mínima per conduir un vehicle de mobilitat personal?",
+   "options": [
+    "12 anys",
+    "14 anys",
+    "18 anys",
+    "15 anys"
+   ],
+   "correct": 3,
+   "explain": "L'art. 155.3 del RGC, en vigor des de l'1-10-2026, diu que els MENORS DE 15 ANYS no poden conduir VMP. Si una ordenança anterior en diu una altra cosa, preval el reglament estatal.",
+   "source": "RD518_2026",
+   "article": "Art. 155 RGC"
+  },
+  {
+   "id": "t128q1",
+   "theme": 128,
+   "block": 10,
+   "q": "Quins carrers considera més idonis el Decret 344/2006 per a la xarxa d'itineraris principals per a vianants, per ordre?",
+   "options": [
+    "D'ús exclusiu, de convivència i de zona 30",
+    "De zona 30, de convivència i d'ús exclusiu",
+    "Els de la xarxa bàsica, amb voreres àmplies",
+    "De convivència, de zona 50 i d'ús exclusiu"
+   ],
+   "correct": 0,
+   "explain": "L'art. 15.3.a del Decret 344/2006 diu que es consideren més idonis, EN AQUEST ORDRE, els carrers d'ÚS EXCLUSIU per a vianants, els de CONVIVÈNCIA i els de ZONA 30.",
+   "source": "D344_2006",
+   "article": "Art. 15.3 Decret 344/2006"
+  },
+  {
+   "id": "t128q2",
+   "theme": 128,
+   "block": 10,
+   "q": "Qui té la consideració de vianant a efectes del Decret 344/2006?",
+   "options": [
+    "Només qui es desplaça a peu sense cap ajuda",
+    "Qui es desplaça a peu o amb cadira de rodes",
+    "Qui circula amb patinet a menys de 10 km/h",
+    "Qui travessa la calçada per un pas senyalitzat"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15.1 del Decret 344/2006 diu que vianant és la persona que es desplaça A PEU o amb CADIRA DE RODES, amb motor o sense.",
+   "source": "D344_2006",
+   "article": "Art. 15.1 Decret 344/2006"
+  },
+  {
+   "id": "t128q3",
+   "theme": 128,
+   "block": 10,
+   "q": "Amb quina amplada de vorera ha de tenir un itinerari accessible una via existent amb pendent de fins al 6 %?",
+   "options": [
+    "1,20 metres o més",
+    "1,50 metres o més",
+    "2,40 metres o més",
+    "3,00 metres o més"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14.1.a del Codi d'accessibilitat diu que les vies existents amb vorera de 2,40 M o més i pendent no superior al 6 % han de tenir un itinerari ACCESSIBLE. Si la vorera és més estreta, n'hi ha prou amb un itinerari practicable.",
+   "source": "D209_2023",
+   "article": "Art. 14 Codi d'accessibilitat"
+  },
+  {
+   "id": "t128q4",
+   "theme": 128,
+   "block": 10,
+   "q": "Cada quants metres, com a màxim, cal un pas de vianants accessible intermedi en trams de vorera llargs?",
+   "options": [
+    "100 metres",
+    "150 metres",
+    "500 metres",
+    "250 metres"
+   ],
+   "correct": 3,
+   "explain": "L'art. 9.5 del Codi d'accessibilitat diu que les vies amb vorera als dos costats i trams de més de 250 m han de tenir passos de vianants accessibles intermedis COM A MÀXIM CADA 250 M.",
+   "source": "D209_2023",
+   "article": "Art. 9.5 Codi d'accessibilitat"
+  },
+  {
+   "id": "t128q5",
+   "theme": 128,
+   "block": 10,
+   "q": "Quan es considera una via d'ús per a vianants segons el Codi d'accessibilitat?",
+   "options": [
+    "Quan només hi circulen vehicles de servei en horari limitat",
+    "Quan té voreres de més de 3 metres d'amplada",
+    "Quan la velocitat màxima és de 30 km/h",
+    "Quan està dins d'una zona de baixes emissions"
+   ],
+   "correct": 0,
+   "explain": "L'art. 9.8 del Codi diu que una via és d'ÚS PER A VIANANTS quan es destina principalment a les persones i només hi circulen VEHICLES DE SERVEI en HORARI LIMITAT (prohibició de 8 h diàries o més). La velocitat màxima és de 10 km/h.",
+   "source": "D209_2023",
+   "article": "Art. 9.8 Codi d'accessibilitat"
+  },
+  {
+   "id": "t128q6",
+   "theme": 128,
+   "block": 10,
+   "q": "A quina velocitat màxima es pot circular en una via de plataforma única d'ús mixt de menys de 6 metres?",
+   "options": [
+    "20 km/h",
+    "10 km/h",
+    "30 km/h",
+    "5 km/h"
+   ],
+   "correct": 1,
+   "explain": "L'art. 14.1.h del Codi d'accessibilitat fixa 20 KM/H a les vies de plataforma única mixta de 6 m o més i 10 KM/H a les de menys de 6 m.",
+   "source": "D209_2023",
+   "article": "Art. 14 Codi d'accessibilitat"
+  },
+  {
+   "id": "t128q7",
+   "theme": 128,
+   "block": 10,
+   "q": "En quines vies de nova creació admet el Codi d'accessibilitat la plataforma única?",
+   "options": [
+    "En qualsevol via de menys de 10 metres",
+    "En vies de la xarxa bàsica amb carril bus",
+    "Només en vies d'ús per a vianants",
+    "En totes les vies de zona 30"
+   ],
+   "correct": 2,
+   "explain": "L'art. 10.c del Codi diu que, en els espais viaris de NOVA CREACIÓ, la plataforma única només s'admet en vies d'ÚS PER A VIANANTS (art. 9.8). En vies existents s'admet en més supòsits (art. 14.1.c).",
+   "source": "D209_2023",
+   "article": "Art. 10 Codi d'accessibilitat"
+  },
+  {
+   "id": "t128q8",
+   "theme": 128,
+   "block": 10,
+   "q": "Quin límit genèric de velocitat fixa el RGC en vies urbanes d'un únic carril per sentit?",
+   "options": [
+    "20 km/h",
+    "40 km/h",
+    "50 km/h",
+    "30 km/h"
+   ],
+   "correct": 3,
+   "explain": "L'art. 50 del RGC fixa 20 km/h en plataforma única, 30 KM/H en vies d'UN ÚNIC CARRIL per sentit i 50 km/h en vies de dos o més carrils per sentit.",
+   "source": "RGC",
+   "article": "Art. 50 RGC"
+  },
+  {
+   "id": "t128q9",
+   "theme": 128,
+   "block": 10,
+   "q": "Formen part dels itineraris accessibles les escales i rampes mecàniques segons el Codi d'accessibilitat?",
+   "options": [
+    "No, però han de complir condicions d'ús segur",
+    "Sí, si tenen una amplada mínima d'1 metre",
+    "Sí, sempre que funcionin les 24 hores",
+    "Només en estacions de transport públic"
+   ],
+   "correct": 0,
+   "explain": "L'art. 9.7 del Codi diu que les escales, les escales mecàniques i les rampes mecàniques NO formen part dels itineraris accessibles o practicables, però han de complir els apartats 6 i 7 de l'annex 2a.",
+   "source": "D209_2023",
+   "article": "Art. 9.7 Codi d'accessibilitat"
+  },
+  {
+   "id": "t128q10",
+   "theme": 128,
+   "block": 10,
+   "q": "Què pot crear l'ajuntament segons l'art. 152.3 del RGC, en vigor des de l'1-10-2026?",
+   "options": [
+    "Carrils reservats per a vehicles de més de 3,5 tones",
+    "Zones o àrees de prioritat residencial",
+    "Zones de velocitat lliure",
+    "Àrees de peatge urbà per a turismes"
+   ],
+   "correct": 1,
+   "explain": "L'art. 152.3 del RGC permet a les autoritats municipals establir ZONES O ÀREES DE PRIORITAT RESIDENCIAL, amb restriccions d'accés, circulació o estacionament, càrrega i descàrrega i límits de velocitat.",
+   "source": "RD518_2026",
+   "article": "Art. 152 RGC"
+  },
+  {
+   "id": "t129q1",
+   "theme": 129,
+   "block": 10,
+   "q": "Quina norma aprova el Codi d'accessibilitat de Catalunya vigent?",
+   "options": [
+    "El Decret 135/1995, de 24 de març",
+    "La Llei 20/1991, de 25 de novembre",
+    "El Decret 209/2023, de 28 de novembre",
+    "El Decret 97/2002, de 5 de març"
+   ],
+   "correct": 2,
+   "explain": "El DECRET 209/2023, de 28 de novembre, aprova el Codi d'accessibilitat i deroga el Decret 135/1995 (codi anterior) i el Decret 97/2002 (targeta d'aparcament).",
+   "source": "D209_2023",
+   "article": "Article únic Decret 209/2023"
+  },
+  {
+   "id": "t129q2",
+   "theme": 129,
+   "block": 10,
+   "q": "Quina llei desplega el Codi d'accessibilitat de Catalunya?",
+   "options": [
+    "La Llei 9/2003, de 13 de juny",
+    "La Llei 18/2007, del dret a l'habitatge",
+    "La Llei 16/2017, del canvi climàtic",
+    "La Llei 13/2014, del 30 d'octubre"
+   ],
+   "correct": 3,
+   "explain": "L'art. 1 del Codi diu que desplega la LLEI 13/2014, del 30 d'octubre, d'accessibilitat, i integra les condicions bàsiques del RDL 1/2013.",
+   "source": "L13_2014",
+   "article": "Art. 1 Codi d'accessibilitat"
+  },
+  {
+   "id": "t129q3",
+   "theme": 129,
+   "block": 10,
+   "q": "Quants capítols, articles i annexos té el Codi d'accessibilitat?",
+   "options": [
+    "11 capítols, 199 articles i 15 annexos",
+    "9 capítols, 150 articles i 10 annexos",
+    "5 capítols, 99 articles i 5 annexos",
+    "12 capítols, 250 articles i 20 annexos"
+   ],
+   "correct": 0,
+   "explain": "El preàmbul del Decret 209/2023 diu que el Codi es compon d'11 CAPÍTOLS, amb 199 ARTICLES i 15 ANNEXOS. Alguns capítols i annexos es divideixen en seccions; el capítol 3 (edificació), també en subseccions.",
+   "source": "D209_2023",
+   "article": "Preàmbul Decret 209/2023"
+  },
+  {
+   "id": "t129q4",
+   "theme": 129,
+   "block": 10,
+   "q": "Quan va entrar en vigor el Decret 209/2023?",
+   "options": [
+    "L'endemà de la publicació al DOGC",
+    "Tres mesos després de la publicació al DOGC",
+    "Vint dies després de la publicació",
+    "Un any després de la publicació"
+   ],
+   "correct": 1,
+   "explain": "La DF 2a del Decret 209/2023 diu que entra en vigor al cap de TRES MESOS de la publicació al DOGC (DOGC de 30-11-2023), és a dir, a finals de febrer de 2024.",
+   "source": "D209_2023",
+   "article": "DF 2a Decret 209/2023"
+  },
+  {
+   "id": "t129q5",
+   "theme": 129,
+   "block": 10,
+   "q": "Què ha de fer l'ens local si detecta obres que poden incomplir la normativa d'accessibilitat?",
+   "options": [
+    "Imposar una multa sense aturar-les",
+    "Comunicar-ho al Síndic de Greuges",
+    "Ordenar-ne la suspensió",
+    "Demanar un informe al col·legi professional"
+   ],
+   "correct": 2,
+   "explain": "L'art. 4.2 del Codi diu que l'ens local ordenarà la SUSPENSIÓ D'OBRES si detecta possibles incompliments i la continuació pot perjudicar les mesures posteriors. La suspensió dura fins que s'acrediti el compliment.",
+   "source": "D209_2023",
+   "article": "Art. 4.2 Codi d'accessibilitat"
+  },
+  {
+   "id": "t129q6",
+   "theme": 129,
+   "block": 10,
+   "q": "Quins tipus de barreres a l'accessibilitat distingeix l'art. 3 de la Llei 13/2014?",
+   "options": [
+    "Urbanístiques, de transport i d'edificació",
+    "Físiques, econòmiques i socials",
+    "Permanents, temporals i ocasionals",
+    "Arquitectòniques, en la comunicació i d'actitud"
+   ],
+   "correct": 3,
+   "explain": "L'art. 3.c de la Llei 13/2014 classifica les barreres en ARQUITECTÒNIQUES (físiques), EN LA COMUNICACIÓ i D'ACTITUD (actituds que generen discriminació per acció o per omissió).",
+   "source": "L13_2014",
+   "article": "Art. 3 Llei 13/2014"
+  },
+  {
+   "id": "t129q7",
+   "theme": 129,
+   "block": 10,
+   "q": "Què és el disseny universal segons la Llei 13/2014?",
+   "options": [
+    "Dissenyar perquè tothom hi accedeixi sense adaptacions",
+    "Adaptar cada edifici existent a la discapacitat de qui l'usa",
+    "Aplicar els paràmetres mínims del Codi tècnic de l'edificació",
+    "Reservar un percentatge fix d'espais per a persones amb discapacitat"
+   ],
+   "correct": 0,
+   "explain": "L'art. 3.b de la Llei 13/2014 defineix el DISSENY UNIVERSAL o per a tothom com el disseny que garanteix que, SENSE ADAPTACIONS, totes les persones hi puguin accedir, sense excloure els productes de suport.",
+   "source": "L13_2014",
+   "article": "Art. 3 Llei 13/2014"
+  },
+  {
+   "id": "t129q8",
+   "theme": 129,
+   "block": 10,
+   "q": "Quan es considera reurbanització integral una actuació en una via existent?",
+   "options": [
+    "Si es renova el paviment de més de 50 m de vorera",
+    "Si afecta més de 250 m o més del 50 % de la via",
+    "Si es canvia tot el mobiliari urbà de la via",
+    "Si l'obra dura més de tres mesos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 13.2 del Codi considera REURBANITZACIÓ INTEGRAL la que afecta tota una via o un tram de més de 250 M, de més del 50 % de la via, o que conté interseccions amb 4 carrers transversals o més.",
+   "source": "D209_2023",
+   "article": "Art. 13.2 Codi d'accessibilitat"
+  },
+  {
+   "id": "t129q9",
+   "theme": 129,
+   "block": 10,
+   "q": "Quin pendent poden tenir les vies noves en ampliacions de nuclis amb terrenys de més del 20 %?",
+   "options": [
+    "Fins al 6 %",
+    "Fins al 15 %",
+    "Fins al 10 %",
+    "Fins al 20 %"
+   ],
+   "correct": 2,
+   "explain": "L'art. 12.1 del Codi admet, en ampliacions de nuclis sobre terrenys amb pendent natural de més del 20 %, pendents longitudinals superiors als de l'annex 2a, sempre que NO SUPERIN EL 10 %.",
+   "source": "D209_2023",
+   "article": "Art. 12 Codi d'accessibilitat"
+  },
+  {
+   "id": "t129q10",
+   "theme": 129,
+   "block": 10,
+   "q": "Quines dues modalitats de places d'aparcament reservades per a persones amb discapacitat preveu el Codi?",
+   "options": [
+    "Places de rotació i places de residents",
+    "Places de superfície i places soterrades",
+    "Places permanents i places temporals",
+    "Places d'ús general i d'ús individual"
+   ],
+   "correct": 3,
+   "explain": "El capítol 8 del Codi identifica dues modalitats de places reservades per a persones amb discapacitat: les d'ÚS GENERAL i les d'ÚS INDIVIDUAL, i n'estableix les condicions d'ús.",
+   "source": "D209_2023",
+   "article": "Cap. 8 Codi d'accessibilitat"
+  },
+  {
+   "id": "t130q1",
+   "theme": 130,
+   "block": 10,
+   "q": "A qui correspon elaborar, aprovar i executar el pla municipal d'accessibilitat?",
+   "options": [
+    "Al municipi",
+    "Al consell comarcal",
+    "Al departament de drets socials",
+    "A la diputació provincial"
+   ],
+   "correct": 0,
+   "explain": "L'art. 5.1.b de la Llei 13/2014 atribueix als MUNICIPIS elaborar, aprovar i executar el pla municipal d'accessibilitat i les revisions, i fixar anualment les actuacions i el pressupost.",
+   "source": "L13_2014",
+   "article": "Art. 5 Llei 13/2014"
+  },
+  {
+   "id": "t130q2",
+   "theme": 130,
+   "block": 10,
+   "q": "En quin termini ha d'executar el pla d'accessibilitat un municipi de més de 50.000 habitants com Cornellà?",
+   "options": [
+    "Quatre anys",
+    "Vuit anys",
+    "Dotze anys",
+    "Quinze anys"
+   ],
+   "correct": 1,
+   "explain": "La DA 1a de la Llei 13/2014 fixa VUIT ANYS per als municipis de més de 50.000 habitants, dotze per als d'entre 20.000 i 50.000, i quinze per als de menys de 20.000, a comptar del reglament de desplegament.",
+   "source": "L13_2014",
+   "article": "DA 1a Llei 13/2014"
+  },
+  {
+   "id": "t130q3",
+   "theme": 130,
+   "block": 10,
+   "q": "En quin termini han d'elaborar o revisar els ens locals el pla municipal d'accessibilitat segons el Codi?",
+   "options": [
+    "Sis mesos des de l'entrada en vigor del Codi",
+    "Un any des de l'entrada en vigor del Codi",
+    "Tres anys des de l'entrada en vigor del Codi",
+    "Cinc anys des de l'entrada en vigor del Codi"
+   ],
+   "correct": 2,
+   "explain": "L'art. 13.1 del Codi obliga els ens locals a elaborar o revisar els plans municipals d'accessibilitat en un termini no superior a TRES ANYS des de l'entrada en vigor del Codi.",
+   "source": "D209_2023",
+   "article": "Art. 13.1 Codi d'accessibilitat"
+  },
+  {
+   "id": "t130q4",
+   "theme": 130,
+   "block": 10,
+   "q": "Quin d'aquests elements no forma part del contingut mínim d'un pla d'accessibilitat (art. 42.2 Llei 13/2014)?",
+   "options": [
+    "Una diagnosi de les condicions existents",
+    "Criteris de prioritat de les actuacions",
+    "Les mesures de control i manteniment",
+    "Un estudi d'impacte acústic"
+   ],
+   "correct": 3,
+   "explain": "L'art. 42.2 de la Llei 13/2014 exigeix diagnosi, actuacions, CRITERIS DE PRIORITAT, mesures de CONTROL, seguiment i MANTENIMENT, i termini de revisió. L'estudi acústic no hi és.",
+   "source": "L13_2014",
+   "article": "Art. 42.2 Llei 13/2014"
+  },
+  {
+   "id": "t130q5",
+   "theme": 130,
+   "block": 10,
+   "q": "En quin pla sectorial es pot integrar el pla municipal d'accessibilitat segons la Llei 13/2014?",
+   "options": [
+    "En el Pla de mobilitat urbana",
+    "En el pla d'acció contra el soroll",
+    "En el pla de protecció civil",
+    "En el pla local d'habitatge"
+   ],
+   "correct": 0,
+   "explain": "L'art. 42.3 de la Llei 13/2014 permet integrar el pla en altres documents anàlegs, generals com el PLA D'ACTUACIÓ MUNICIPAL o sectorials com el PLA DE MOBILITAT URBANA.",
+   "source": "L13_2014",
+   "article": "Art. 42.3 Llei 13/2014"
+  },
+  {
+   "id": "t130q6",
+   "theme": 130,
+   "block": 10,
+   "q": "Quins municipis poden fer un pla d'accessibilitat conjunt supramunicipal?",
+   "options": [
+    "Municipis de la mateixa comarca, sigui quina sigui la població",
+    "Municipis limítrofs de menys de 10.000 habitants",
+    "Municipis de més de 50.000 habitants",
+    "Qualsevol municipi de l'Àrea Metropolitana"
+   ],
+   "correct": 1,
+   "explain": "L'art. 42.4 de la Llei 13/2014 permet que municipis LIMÍTROFS amb MENYS DE 10.000 HABITANTS cadascun facin un pla conjunt. Cada municipi l'aprova i executa les actuacions del seu territori.",
+   "source": "L13_2014",
+   "article": "Art. 42.4 Llei 13/2014"
+  },
+  {
+   "id": "t130q7",
+   "theme": 130,
+   "block": 10,
+   "q": "Què ha de garantir l'administració local en l'elaboració del pla municipal d'accessibilitat?",
+   "options": [
+    "Un informe vinculant de l'ONCE",
+    "L'aprovació per majoria absoluta del ple",
+    "Un procés participatiu de la ciutadania",
+    "Un dictamen de la Comissió Jurídica Assessora"
+   ],
+   "correct": 2,
+   "explain": "L'art. 42.5 de la Llei 13/2014 exigeix un PROCÉS PARTICIPATIU, especialment dels col·lectius de persones amb discapacitat. El document aprovat ha d'informar d'aquest procés.",
+   "source": "L13_2014",
+   "article": "Art. 42.5 Llei 13/2014"
+  },
+  {
+   "id": "t130q8",
+   "theme": 130,
+   "block": 10,
+   "q": "En quin cas s'ha de revisar el pla municipal d'accessibilitat segons l'art. 43.5 de la Llei 13/2014?",
+   "options": [
+    "Cada vegada que canvia l'alcalde",
+    "Quan s'aprova el pressupost municipal anual",
+    "Quan es renova el contracte de neteja viària",
+    "En una revisió global del planejament general"
+   ],
+   "correct": 3,
+   "explain": "L'art. 43.5 de la Llei 13/2014 obliga a revisar els plans municipals d'accessibilitat en cas de REVISIÓ GLOBAL DEL PLANEJAMENT URBANÍSTIC GENERAL. L'art. 43.4 hi afegeix el venciment del termini, els canvis legislatius i les necessitats dels objectius.",
+   "source": "L13_2014",
+   "article": "Art. 43.5 Llei 13/2014"
+  },
+  {
+   "id": "t130q9",
+   "theme": 130,
+   "block": 10,
+   "q": "Com s'han de fer públics els plans d'accessibilitat?",
+   "options": [
+    "Per Internet o un altre mitjà accessible",
+    "Només al tauler d'edictes de l'ajuntament",
+    "Al BOE i al DOGC íntegrament",
+    "No cal fer-los públics, són interns"
+   ],
+   "correct": 0,
+   "explain": "L'art. 44 de la Llei 13/2014 obliga a fer públics els plans PER INTERNET o, si hi ha una dificultat motivada, per qualsevol altre mitjà. Els ens locals n'informen el departament competent.",
+   "source": "L13_2014",
+   "article": "Art. 44 Llei 13/2014"
+  },
+  {
+   "id": "t130q10",
+   "theme": 130,
+   "block": 10,
+   "q": "Quin caràcter tenen les reformes puntuals que no assoleixen les condicions de l'art. 14 del Codi?",
+   "options": [
+    "Definitiu, perquè ja compleixen l'annex 2a",
+    "Provisional, fins a l'adaptació global segons el pla",
+    "Il·legal, i s'han de desfer sempre",
+    "Experimental, durant un màxim de dos anys"
+   ],
+   "correct": 1,
+   "explain": "L'art. 13.4 del Codi diu que aquestes obres tenen CARÀCTER PROVISIONAL: continua vigent l'obligació d'adaptar tota la via quan ho prevegi la programació del PLA MUNICIPAL D'ACCESSIBILITAT.",
+   "source": "D209_2023",
+   "article": "Art. 13.4 Codi d'accessibilitat"
   }
  ]
 }
