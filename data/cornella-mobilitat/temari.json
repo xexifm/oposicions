@@ -283,6 +283,22 @@
   "MESBLLI": {
    "name": "Mapa estratègic de soroll de l'aglomeració del Baix Llobregat I (memòria, Generalitat, juliol 2015)",
    "url": "https://sjdespi.cat/sites/default/files/memoria_mapa_estrategic_de_soroll_baix_llobregat_i.pdf"
+  },
+  "DGTCORN": {
+   "name": "Camins escolars de Cornellà de Llobregat (fitxa del catàleg d'experiències urbanes, DGT 2022)",
+   "url": "https://www.dgt.es/.galleries/downloads/conoce_la_dgt/que-hacemos/estrategias-y-planes/Experiencias-urbanas/pdf/88300-Cornella.pdf"
+  },
+  "PAMEC": {
+   "name": "Pla d'acció de mobilitat escolar de Catalunya (PAMEC 2020-2021, School Chance)",
+   "url": "https://territori.gencat.cat/ca/03_infraestructures_i_mobilitat/mobilitat-escolar/pla-accio/"
+  },
+  "GUIAVIAN": {
+   "name": "Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)",
+   "url": "https://territori.gencat.cat/web/.content/home/03_infraestructures_i_mobilitat/mobilitat-vianants/guia-practica-facilitats-vianants.pdf"
+  },
+  "ECB2025": {
+   "name": "Estratègia catalana de la bicicleta 2025 (Acord GOV/160/2019) i Programa d'actuació 2026-2030 (Acord GOV/74/2026)",
+   "url": "https://territori.gencat.cat/ca/03_infraestructures_i_mobilitat/bicicleta/"
   }
  },
  "blocks": {
@@ -845,7 +861,10 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
-    "L9_2003"
+    "PAMEC",
+    "L9_2025",
+    "RD518_2026",
+    "DGTCORN"
    ]
   },
   {
@@ -854,7 +873,10 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
-    "L9_2003"
+    "DGTCORN",
+    "ORDCIRCCORN",
+    "RD518_2026",
+    "CORNNAT"
    ]
   },
   {
@@ -863,7 +885,10 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
-    "L9_2003"
+    "GUIAVIAN",
+    "ORDCIRCCORN",
+    "RGC",
+    "RD518_2026"
    ]
   },
   {
@@ -872,7 +897,11 @@
    "block": 10,
    "blockName": "Específic · Vianants, accessibilitat, camins escolars i pacificació",
    "sources": [
-    "L9_2003"
+    "GUIAVIAN",
+    "L9_2025",
+    "D209_2023",
+    "L13_2014",
+    "RD518_2026"
    ]
   },
   {
@@ -881,7 +910,8 @@
    "block": 11,
    "blockName": "Específic · La bicicleta",
    "sources": [
-    "L9_2003"
+    "ECB2025",
+    "L9_2025"
    ]
   },
   {

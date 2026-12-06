@@ -2839,3 +2839,277 @@ Els PLANS D'ACCESSIBILITAT són l'instrument per adaptar GRADUALMENT el territor
 - **Terminis**: Elaborar o revisar en 3 anys; executar en 8, 12 o 15 anys segons la població. Cornellà, amb més de 50.000 habitants, té 8 anys.
 - **Contingut**: Diagnosi, actuacions, prioritats, control i manteniment, i termini de revisió, amb participació ciutadana.
 - **Mobilitat**: El pla d'accessibilitat es pot integrar al PMU, i les obres de via pública han de seguir-ne la programació.
+
+---
+
+## Tema 131. Disseny i gestió de camins escolars.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **PAMEC** (Pla d'acció de mobilitat escolar de Catalunya (PAMEC 2020-2021, School Chance)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **DGTCORN** (Camins escolars de Cornellà de Llobregat (fitxa del catàleg d'experiències urbanes, DGT 2022)).
+
+Un CAMÍ ESCOLAR és una xarxa d'itineraris segurs i saludables perquè els infants vagin a l'escola a peu o en bicicleta, amb AUTONOMIA. No és només una obra: combina URBANISME (entorns i recorreguts), EDUCACIÓ (escola i famílies) i COMUNICACIÓ i PARTICIPACIÓ (comerç, veïns). Des de 2025-2026 té base legal estatal (Llei 9/2025 i art. 158 RGC). A l'examen cauen el marc normatiu, les fases d'un projecte, els actors i les mesures de disseny.
+
+### 1. Marc normatiu i estratègic
+- LLEI 9/2025, de mobilitat sostenible: art. 29.3.e (ENTORNS ESCOLARS segurs i CAMINS ESCOLARS per anar-hi de forma activa i autònoma) i art. 29.4.h (política de MOBILITAT INFANTIL).
+- Art. 21.4: les administracions educatives garanteixen entorns escolars segurs i camins escolars; art. 18.2.d: recomanacions metodològiques per als PLANS DE MOBILITAT ESCOLAR.
+- RGC art. 158 (RD 518/2026, des de l'1-10-2026): els ajuntaments poden establir CAMINS O ZONES ESCOLARS SEGURS amb reducció de velocitat, calmat del trànsit o restriccions als vehicles.
+- PAMEC: Pla d'acció de mobilitat escolar de Catalunya 2020-2021 (projecte europeu SCHOOL CHANCE, amb l'Ajuntament de Girona).
+- Dades del PAMEC: la mobilitat escolar és el 15 % de la mobilitat urbana i entre un 25 i un 55 % dels alumnes van en transport privat motoritzat.
+
+### 2. Objectius
+- Mobilitat AUTÒNOMA: apodera l'infant i en redueix la dependència.
+- Mobilitat SEGURA: cooperació ciutadana i educació viària.
+- Mobilitat SOSTENIBLE i SALUDABLE: menys cotxe, menys emissions i soroll, més activitat física.
+- Recuperar l'espai públic de l'entorn escolar com a lloc d'estada, joc i aprenentatge.
+- Implicar FAMÍLIES, ALUMNAT, PROFESSORAT i COMERÇ en la pacificació de l'entorn.
+
+### 3. Fases d'un projecte
+| Fase | Contingut |
+|---|---|
+| Diagnosi | Entrevistes amb l'AMPA/AFA i la direcció, ENQUESTA de mobilitat a famílies, alumnat i personal, observació i aforaments a les entrades i sortides |
+| Propostes | Mesures URBANÍSTIQUES, EDUCATIVES i COMUNICATIVES |
+| Consens | Validació tècnica i política i presentació al centre amb un calendari |
+| Implantació | Obres, senyalització i activitats educatives |
+| Seguiment | Indicadors (repartiment modal, autonomia, velocitats) i revisió |
+*El treball ha de ser TRANSVERSAL entre departaments: espai públic, mobilitat, educació i famílies.*
+
+### 4. Mesures de disseny
+- Entorn escolar senyalitzat i limitat a 20 o 30 km/h; elements reductors (passos elevats, coixins berlinesos, plataformes).
+- Ampliació de voreres i places d'accés al centre; reducció de carrils i d'aparcament; pilones contra l'estacionament il·legal.
+- Passos de vianants protegits, amb semàfors o fases específiques; itineraris ACCESSIBLES segons el Codi d'accessibilitat.
+- Restricció del trànsit a les hores d'entrada i sortida; espais de PARADA RÀPIDA (a Cornellà, PETÓ I ADÉU) lluny de la porta.
+- Aparcament de bicicletes i connexió amb carrils bici; senyalització pròpia del camí (marques al paviment, pictogrames).
+- Xarxa de COMERÇOS AMICS que ofereixen ajuda als infants.
+
+### 5. Gestió i governança
+- PAMEC, acció 3: figura de COORDINADOR/A de mobilitat escolar a cada centre; hi ha una Xarxa de coordinadors amb guia metodològica (2021).
+- PAMEC, acció 5: redactar projectes de camins escolars i buscar-ne finançament; acció 6: DISTINTIU de mobilitat escolar.
+- Integrar la mobilitat al PROJECTE EDUCATIU del centre i a les campanyes (Setmana Europea de la Mobilitat).
+- Finançament: l'AMB subvenciona actuacions per al vianant (mesura 95 del PMMU: projectes de camins escolars).
+- Lliçó habitual: cal passar del concepte de «camí» al de MOBILITAT ESCOLAR global i incidir en les FAMÍLIES, que són qui decideix.
+
+### Punts clau
+- **Tres potes**: Urbanisme (entorns i itineraris), educació (centre i famílies) i comunicació i participació.
+- **Normes**: Llei 9/2025 arts. 21.4 i 29.3.e; RGC art. 158 des de l'1-10-2026; PAMEC 2020-2021.
+- **Diagnosi**: Entrevistes, enquesta de mobilitat i observació de les entrades i sortides.
+
+---
+
+## Tema 132. Els camins escolars a Cornellà.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **DGTCORN** (Camins escolars de Cornellà de Llobregat (fitxa del catàleg d'experiències urbanes, DGT 2022)); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **CORNNAT** (Projecte estratègic Cornellà Natura (Ajuntament de Cornellà)).
+
+El projecte CAMINS ESCOLARS DE CORNELLÀ va començar el 2010 i forma part del projecte estratègic CORNELLÀ NATURA. Segons la fitxa de la DGT (catàleg d'experiències urbanes, 2022), hi participen 20 dels 36 centres educatius de la ciutat. Tots els entorns escolars són a 20 km/h. A l'examen cauen les dades, les mesures aplicades, el mètode i l'encaix amb altres programes municipals.
+
+### 1. Dades bàsiques
+- Inici: any 2010.
+- Abast: 20 CENTRES EDUCATIUS (escoles i instituts) dels 36 de la ciutat tenen un itinerari segur.
+- Barris amb itineraris senyalitzats: ALMEDA, SANT ILDEFONS, LINDAVISTA, PEDRÓ, RIERA i CENTRE.
+- Tots els ENTORNS ESCOLARS estan senyalitzats i limitats a 20 KM/H.
+- La majoria de carrers de Cornellà són a 30 km/h des de fa anys; l'ordenança de circulació fixa 30 km/h al nucli urbà.
+
+### 2. Mesures executades
+| Tipus | Exemples |
+|---|---|
+| Moderació de velocitat | Semàfors específics, passos elevats, coixins berlinesos |
+| Gestió del trànsit | Restricció a les hores d'entrada i sortida; espais de ROTACIÓ RÀPIDA sense estacionament |
+| Espai públic | Ampliació de voreres, reducció de carrils, eliminació de places d'aparcament |
+| Disciplina | Pilones per impedir l'aparcament il·legal |
+| Bicicleta i bus | Aparcaments de bicicletes, connexió amb carrils bici, accessibilitat dels autocars escolars |
+*Ordenança de circulació, art. 19: zones de parada escolar PETÓ I ADÉU, amb senyalització vertical i horitzontal.*
+
+### 3. Mètode de treball
+- DIAGNOSI INICIAL de cada centre: entrevistes amb l'AMPA i la direcció, enquesta de mobilitat a famílies, alumnat i personal, i observacions i mesures a les entrades i sortides.
+- Propostes de millora URBANÍSTIQUES, EDUCATIVES i COMUNICATIVES.
+- Consens TÈCNIC i POLÍTIC i presentació als centres amb un calendari d'actuacions.
+- Lideratge: Àrea d'Estudis i Actuacions Ambientals, amb Polítiques de Família; treball transversal entre departaments.
+
+### 4. Encaix amb altres programes
+- CORNELLÀ NATURA: projecte estratègic que promou la mobilitat activa i sostenible, més verd urbà i consum eficient.
+- Cornellà, CIUTAT EDUCADORA; Xarxa d'Escoles per la Sostenibilitat (XESCO).
+- Programa d'EDUCACIÓ VIÀRIA i Pla local d'infància i joventut.
+- Activitats educatives complementàries: bicicleta, transport públic, qualitat ambiental i salut.
+- Model de la «CIUTAT DELS 15 MINUTS»: accedir a peu o en bicicleta als serveis en 15 minuts.
+
+### 5. Resultats i lliçons
+- La majoria de l'alumnat va a peu perquè viu a prop de l'escola: el repte és sobretot l'AUTONOMIA.
+- Cal evolucionar de «camins o itineraris» a una política de MOBILITAT ESCOLAR global.
+- Cal implicar més les FAMÍLIES, que són qui pren les decisions de mobilitat.
+- El PMUS 2024-2030 i les subvencions de l'AMB per a la mobilitat a peu (PMMU, mesura 95) són vies per continuar-lo.
+
+### 6. Marc normatiu aplicable a Cornellà
+- Ordenança de circulació: art. 19 (zones PETÓ I ADÉU a les hores d'entrada i sortida), art. 48 (zones de 20 i 10 km/h) i art. 49 (elements reductors).
+- RGC art. 50: genèric de 30 km/h en vies d'un carril per sentit; l'ajuntament el pot rebaixar amb senyalització.
+- RGC art. 158 (des de l'1-10-2026): camins o zones escolars segurs i mesures específiques prop d'escoles, hospitals i centres de gent gran.
+- Llei 9/2025, art. 29.3.e: entorns escolars segurs, saludables i sostenibles i camins escolars.
+- Codi d'accessibilitat: els itineraris escolars han de ser accessibles i connectar amb els passos i les parades.
+
+### Punts clau
+- **Xifres**: Des de 2010; 20 de 36 centres; entorns a 20 km/h; sis barris amb itineraris senyalitzats.
+- **Mesures**: Passos elevats, coixins berlinesos, semàfors, restriccions horàries, rotació ràpida o petó i adéu, voreres més amples i pilones.
+- **Marc**: Projecte integrat a Cornellà Natura i coordinat amb Ciutat Educadora, XESCO i educació viària.
+
+---
+
+## Tema 133. Mesures de pacificació del trànsit.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **GUIAVIAN** (Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **RGC** (RD 1428/2003, Reglament general de circulació); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)).
+
+La PACIFICACIÓ DEL TRÀNSIT és el conjunt de mesures per reduir la INTENSITAT i la VELOCITAT dels vehicles i fer l'espai públic més amable i segur per a vianants i ciclistes. La Guia pràctica de facilitats per a la circulació de vianants (Generalitat, 2020) en fixa els criteris, i el RGC, l'ordenança de Cornellà i la Llei 9/2025 en donen la base. A l'examen cauen els efectes de la velocitat, els tipus de mesures, les distàncies i la zona 30.
+
+### 1. Per què reduir la velocitat
+- Un xoc a 50 km/h equival a una caiguda de 14,40 m; a 20 km/h, de 3,60 m.
+- A 30 km/h el camp visual del conductor s'eixampla i la distància de parada es redueix molt.
+- Baixar de 50 a 30 km/h redueix les emissions de NOx entre un 27 i un 50 %; reduir 3 dB(A) sense baixar la velocitat exigiria reduir el trànsit a la meitat.
+- La capacitat d'una via urbana és pràcticament la mateixa entre 30 i 60 km/h; el flux lliure màxim es dona a uns 45 km/h.
+- Llei 9/2025, art. 29.3.a: extensió generalitzada del CALMAT DEL TRÀNSIT a les vies urbanes.
+
+### 2. Criteris d'aplicació
+- Abans: registre de velocitats, aforaments, accidents, llocs sensibles (escoles, hospitals) i itineraris de vianants i ciclistes.
+- Mesures pensades per a la XARXA SECUNDÀRIA; a la xarxa bàsica, excepcionalment i preferint reduir la secció.
+- Han de deixar passar els vehicles de SERVEIS MUNICIPALS i d'EMERGÈNCIA, i han de ser visibles i senyalitzades.
+- Separació entre elements reductors: NO MENYS DE 30 M ni MÉS DE 150 M, per evitar acceleracions.
+
+### 3. Tipus de mesures
+| Grup | Mesures |
+|---|---|
+| Reduir el VOLUM | Canvis de sentit, barreres diagonals a les cruïlles, model de SUPERILLES |
+| Canviar la TRAJECTÒRIA | Desplaçament de l'eix (zig-zag), estrenyiments, avançaments de vorera, mini-rotondes, radis de gir petits |
+| Elements REDUCTORS | Elevacions de calçada (rampes del 5-10 %), plataformes de 10 a 30 m, passos elevats, coixins berlinesos |
+| Regulació | Zones 30, carrers de convivència (20 km/h), carrers de vianants |
+*Mini-rotonda: illot d'uns 4 m de diàmetre, franquejable per vehicles grans. Radi de gir de 4 m en carrers residencials i d'uns 7 m en arterials amb bus o camions.*
+
+### 4. Coixí berlinès i reductors
+- El COIXÍ BERLINÈS no ocupa tota l'amplada: el bus i els camions el passen sense notar-lo; motos i bicicletes l'esquiven.
+- No és convenient amb més de 6.000 VEHICLES/DIA i mai no pot coincidir amb un pas de vianants; mides de referència 3,2 x 1,7 m i 7,5 cm d'alçada.
+- Els prefabricats (formigó, plàstic, cautxú) han de ser pesats, ben fixats, rígids, visibles i antilliscants; cal resoldre el drenatge.
+- La instrucció tècnica estatal de reductors de velocitat i bandes transversals d'alerta en regula les toleràncies.
+- Els ressalts són una solució a curt termini: a llarg termini cal canviar la fisonomia del carrer.
+
+### 5. Zona 30 i convivència
+- ZONA 30: senyal S-30 després de cada cruïlla i marca MC-406 com a mínim cada 50 M; extensió recomanada de 1 KM2 com a màxim.
+- És per a trànsit de DESTINACIÓ, no de pas, i no forma part de la xarxa principal; una zona 30 no és una zona de vianants.
+- Carrers de zona 30 d'un carril i un sentit: es poden convertir en CICLOCARRERS (la bici circula pel centre del carril).
+- CARRERS DE CONVIVÈNCIA (S-28/S-29): els vianants poden fer servir tota la calçada; màxim 20 km/h; cal guiatge per a persones cegues.
+- Cornellà: ordenança art. 49 (bandes reductores, coixins berlinesos, passos elevats) i 30 km/h al nucli urbà.
+
+### Punts clau
+- **Números**: Separació de reductors: entre 30 i 150 m. Coixí berlinès fins a 6.000 veh/dia. Zona 30 de fins a 1 km2 i marca cada 50 m. Plataformes de 10 a 30 m.
+- **Física**: 50 km/h equival a caure de 14,40 m; 20 km/h, de 3,60 m.
+- **Regla d'or**: Pacificar la xarxa secundària i mantenir la funció de la xarxa bàsica, sempre deixant passar emergències i bus.
+
+---
+
+## Tema 134. Urbanisme tàctic aplicat a la mobilitat.
+*Bloc 10 · Específic · Vianants, accessibilitat, camins escolars i pacificació*
+
+Normes: **GUIAVIAN** (Guia pràctica de facilitats per als vianants (Generalitat, setembre 2020)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **D209_2023** (Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya); **L13_2014** (Llei 13/2014, del 30 d'octubre, d'accessibilitat); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)).
+
+L'URBANISME TÀCTIC és la transformació ràpida, de BAIX COST i REVERSIBLE de l'espai públic amb pintura, mobiliari, jardineres i elements prefabricats, per provar un canvi abans de fer l'obra definitiva. En mobilitat serveix per pacificar cruïlles, guanyar espai per al vianant, crear carrils bici provisionals o protegir entorns escolars. A l'examen cauen la definició, els avantatges i riscos, el procés i els límits normatius.
+
+### 1. Concepte
+- Actuacions TEMPORALS, RÀPIDES, ECONÒMIQUES i REVERSIBLES, a escala de carrer o de cruïlla.
+- Lògica de PROVA PILOT: implantar, mesurar, ajustar i, si funciona, consolidar amb obra.
+- Sovint és PARTICIPATIU: veïns, escoles i comerç hi intervenen.
+- Encaixa amb la Llei 9/2025 (art. 29.3: repartiment equilibrat de l'espai, calmat del trànsit, entorns escolars) i amb el model de SUPERILLES.
+- Es va estendre molt el 2020 (pandèmia) per guanyar espai per a vianants i bicicletes.
+
+### 2. Elements habituals
+| Element | Ús |
+|---|---|
+| Pintura i marques viàries | Ampliar voreres, delimitar places, avançaments de vorera, pacificar cruïlles |
+| Jardineres i mobiliari | Bancs, taules i jocs; protegir l'espai guanyat |
+| Pilones i separadors | Segregar carrils bici o zones d'estada |
+| Prefabricats | Reductors, illots, mini-rotondes provisionals |
+| Senyalització | Vertical i horitzontal reglamentària |
+*Exemples: superilla del Poblenou (Barcelona, 2016), «Protegim les escoles» i carrils bici provisionals del 2020.*
+
+### 3. Procés de treball
+- DIAGNOSI: velocitats, aforaments, accidents, usos de l'espai i demandes veïnals.
+- DISSENY de la intervenció i dels INDICADORS d'avaluació abans d'implantar-la.
+- IMPLANTACIÓ ràpida amb brigades municipals o contractes de manteniment.
+- AVALUACIÓ: dades abans i després (velocitat, trànsit, ús de l'espai, satisfacció) i ajustos.
+- CONSOLIDACIÓ amb projecte d'urbanització definitiu o retirada si no funciona.
+
+### 4. Avantatges i riscos
+- Avantatges: rapidesa, cost baix, aprenentatge, participació, reversibilitat i visualització del canvi.
+- Riscos: imatge de provisionalitat, manteniment (pintura, elements desplaçats), conflictes amb la càrrega i descàrrega i els serveis.
+- Cal garantir el pas d'EMERGÈNCIES, del bus i dels serveis de neteja i recollida.
+- Cal ACCESSIBILITAT: el nou mobiliari ha de complir el Codi d'accessibilitat (art. 13.10) i respectar les amplades lliures de pas.
+- Perill per a persones cegues si desapareixen referències (vorades, línia de façana).
+
+### 5. Marc normatiu i gestió
+- La senyalització ha de seguir el CATÀLEG DEL RGC (annex I) i el manual de senyalització municipal.
+- Ordenança de circulació: l'ajuntament pot crear zones de 30, 20 o 10 km/h, zones de vianants i elements reductors (arts. 46-49).
+- RGC art. 152.3 (des de l'1-10-2026): ZONES DE PRIORITAT RESIDENCIAL amb restriccions d'accés i velocitat.
+- Si l'actuació es consolida, cal projecte d'obres ordinàries o d'urbanització amb l'apartat justificatiu d'accessibilitat (Llei 13/2014, art. 7.2).
+
+### 6. Aplicacions típiques en mobilitat
+- CRUÏLLES: reduir radis de gir i distàncies de creuament amb pintura i pilones; guanyar espai d'estada.
+- ENTORNS ESCOLARS: tallar o restringir el trànsit davant la porta i crear una plaça amb jardineres i bancs.
+- CARRILS BICI PROVISIONALS: segregar amb separadors i provar la demanda abans de l'obra.
+- PARADES DE BUS: plataformes d'embarcament prefabricades per evitar que el bus surti del carril.
+- INDICADORS d'avaluació: velocitat mitjana i percentil 85, intensitat de trànsit, comptatges de vianants i bicicletes, accidents, ús de l'espai i enquestes de satisfacció.
+
+### Punts clau
+- **Definició**: Ràpid, barat, reversible i participatiu: provar abans de construir.
+- **Cicle**: Diagnosi, disseny amb indicadors, implantació, avaluació i consolidació o retirada.
+- **Límits**: Accessibilitat, emergències i bus, senyalització reglamentària i manteniment.
+
+---
+
+## Tema 135. Estratègia catalana de la bicicleta.
+*Bloc 11 · Específic · La bicicleta*
+
+Normes: **ECB2025** (Estratègia catalana de la bicicleta 2025 (Acord GOV/160/2019) i Programa d'actuació 2026-2030 (Acord GOV/74/2026)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+L'ESTRATÈGIA CATALANA DE LA BICICLETA 2025 (ECB2025) la va aprovar el Govern amb l'ACORD GOV/160/2019, de 5 de novembre, en el marc de la MESA DE LA BICICLETA. Té tres pilars i més de 80 accions, i vol arribar al 8 % de desplaçaments en bicicleta a Catalunya. El 2026 el Govern ha aprovat el PROGRAMA D'ACTUACIÓ DE LA BICICLETA 2026-2030 (Acord GOV/74/2026), que en concreta el desplegament.
+
+### 1. Aprovació i naturalesa
+- ACORD GOV/160/2019, de 5 de novembre; impulsada pel Departament de Territori i Sostenibilitat amb altres departaments.
+- És el FULL DE RUTA del Govern, obert a l'ADHESIÓ d'ajuntaments, entitats i empreses.
+- Neix de jornades participatives i sessions de treball fetes des de 2018.
+- Lema: «Unim forces per una Catalunya PEDALABLE i PEDALADA».
+- Recull MÉS DE 80 ACCIONS.
+
+### 2. Els tres pilars
+| Pilar | Contingut |
+|---|---|
+| 1. Mobilitat quotidiana | Ús quotidià en àrees urbanes i metropolitanes; complement del transport públic; objectiu del 8 % |
+| 2. Turisme, oci i esport | Cicloturisme i activitat econòmica en el territori |
+| 3. Governança i formació | Coordinació entre administracions, formació, seguiment i finançament |
+*També vol millorar la seguretat, la connectivitat i la intermodalitat amb el transport públic.*
+
+### 3. Objectius quantificats
+- Quota modal de la bicicleta del 8 % dels desplaçaments a Catalunya.
+- A Barcelona: passar de 300.000 a 600.000 DESPLAÇAMENTS DIARIS en bicicleta.
+- Connectar zones urbanes i d'activitat econòmica a MENYS DE 10 KM.
+- Més espais segurs per a la bicicleta, com aparcaments i vies protegides.
+
+### 4. Programa d'actuació 2026-2030
+- Aprovat per l'ACORD GOV/74/2026: més d'un centenar d'accions i 240,2 M€ d'inversió.
+- Quatre eixos: vies ciclistes quotidianes, rutes CICLOTURÍSTIQUES de llarg recorregut, INTERMODALITAT bici-transport públic i promoció i governança.
+- Dades: 266,5 km de vies ciclistes (222,2 M€), 428,1 km de rutes cicloturístiques (7,4 M€), 40 BICITANCATS a estacions (3,5 M€), 3,1 M€ de manteniment i 4,0 M€ de promoció.
+- En total, 694,6 km d'actuacions; prioritza trajectes de fins a 10 km i corredors d'alta demanda.
+- Rutes: Eix Ciclista del Berguedà, Congost-Ter, Eix Diagonal Intercatalunya, Ruta del Sió i EUROVELO 8.
+
+### 5. Governança i marc
+- MESA DE LA BICICLETA: òrgan de GOVERNANÇA PARTICIPATIVA amb departaments, ens locals i entitats del món de la bicicleta.
+- Precedent: Pla estratègic de la bicicleta a Catalunya 2008-2012.
+- Encaix: Llei 9/2003 (prioritat dels modes no motoritzats) i DNM (Decret 362/2006).
+- Àmbit estatal: Llei 9/2025, DA 6a, ESTRATÈGIA ESTATAL d'impuls de l'ús de la bicicleta (l'aprova el Consell de Ministres).
+- Àmbit metropolità: BICIVIA (AMB) i aparcaments segurs, temes 137-140.
+
+### 6. Instruments que la desenvolupen
+- Llei 9/2025, art. 29.4: xarxa cohesionada d'infraestructures ciclistes PROTEGIDES i connectades, CORREDORS periurbans entre polígons i municipis, i sistemes de PRÉSTEC de bicicletes.
+- Art. 29.4.e: normativa municipal que reservi ESTACIONAMENT SEGUR de bicicletes en edificis residencials, equipaments, terminals i entorns escolars.
+- Art. 29.4.f: intermodalitat, amb aparcament de bicicletes a les parades i estacions de transport públic.
+- BICITANCATS a les estacions: el programa 2026-2030 en preveu 40 al costat d'estacions ferroviàries.
+- Seguiment: ENQUESTA BARÒMETRE DE LA BICICLETA i publicacions del Departament.
+
+### Punts clau
+- **Fitxa ECB2025**: Acord GOV/160/2019, de 5 de novembre; tres pilars; més de 80 accions; objectiu del 8 %.
+- **Programa 2026-2030**: Acord GOV/74/2026; 240,2 M€; quatre eixos; 266,5 km de vies ciclistes i 40 bicitancats.
+- **Governança**: Mesa de la Bicicleta, oberta a l'adhesió d'ajuntaments i entitats. A escala estatal, la Llei 9/2025 (DA 6a) preveu una Estratègia Estatal d'impuls de la bicicleta.

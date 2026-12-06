@@ -325,7 +325,8 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
     urbà (RD 518/2026, arts. 151-158): preval sobre l'ordenança (p. ex., edat mínima VMP 15 anys).
   - Codi d'accessibilitat (Decret 209/2023): text publicat a `eli/es-ct/d/2023/11/28/209/dof/cat/pdf`;
     els annexos (2a amb els paràmetres) són PDF a part i no surten al text. Llei 13/2014: ruta `con`.
-- Progrés: lots 101-105, 106-110, 111-115, 116-120, 121-125 i 126-130 fets (resum + 10 preguntes cadascun).
+- Camins escolars, pacificació i bici (131-135): fonts verificades: fitxa DGT «Camins escolars Cornellà» (2022; inici 2010, 20 de 36 centres, entorns a 20 km/h), PAMEC (School Chance), Guia pràctica de facilitats per als vianants (Generalitat 2020; reductors cada 30-150 m, coixí berlinès ≤6.000 veh/dia, zona 30 ≤1 km2) i pàgina de la bicicleta de territori.gencat.cat (ECB2025 per Acord GOV/160/2019; Programa 2026-2030 per Acord GOV/74/2026, 240,2 M€). Novetat: art. 158 RGC (RD 518/2026) sobre camins i zones escolars segurs.
+- Progrés: lots 101-105, 106-110, 111-115, 116-120, 121-125, 126-130 i 131-135 fets (resum + 10 preguntes cadascun).
 
 ---
 

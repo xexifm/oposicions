@@ -347,6 +347,7 @@ const LAW_TOKENS = [
   ['Guia ATM','GUIAPMUS'], ['Edicte BOPB 3-10-2025','PMUSCORN'],
   ['Decret 132/2024','D132_2024'], ['Decret 176/2009','D176_2009'], ['Ordenança ZBE Cornellà','ORDZBECORN'],
   ['Decret 209/2023','D209_2023'], ['Llei 13/2014','L13_2014'], ['RD 1513/2005','RD1513_2005'], ['Directiva 2002/49','DIR2002_49'],
+  ['Guia pràctica de facilitats per als vianants','GUIAVIAN'], ['Acord GOV/160/2019','ECB2025'], ['Acord GOV/74/2026','ECB2025'], ['PAMEC','PAMEC'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
