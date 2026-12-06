@@ -345,6 +345,7 @@ const LAW_TOKENS = [
   ['Llei 31/2010','L31_2010'], ['Llei 9/2025','L9_2025'], ['Llei 6/2009','L6_2009'],
   ['PMMU','PMMU2019'], ['pdM 2020-2025','PDM2020'], ['Cornellà Natura','CORNNAT'], ['EMEF','EMEF'],
   ['Guia ATM','GUIAPMUS'], ['Edicte BOPB 3-10-2025','PMUSCORN'],
+  ['Decret 132/2024','D132_2024'], ['Decret 176/2009','D176_2009'], ['Ordenança ZBE Cornellà','ORDZBECORN'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

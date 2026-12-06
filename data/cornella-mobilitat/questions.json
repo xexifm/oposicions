@@ -5991,17 +5991,17 @@
    "id": "t120q5",
    "theme": 120,
    "block": 8,
-   "q": "Qui aprova el pla de mobilitat sostenible al treball en una cooperativa?",
+   "q": "Segons l'art. 12 del Decret 132/2024, quin òrgan ha d'informar els plans de desplaçament d'empresa dels centres situats en zones amb superacions?",
    "options": [
-    "El Consell Rector",
-    "L'assemblea general amb majoria de dos terços",
-    "L'ajuntament del municipi",
-    "La inspecció de treball"
+    "L'autoritat territorial de la mobilitat",
+    "L'Agència Catalana del Consum",
+    "El Consell de Treball, Econòmic i Social",
+    "La inspecció de treball i seguretat social"
    ],
    "correct": 0,
-   "explain": "L'art. 26.2 de la Llei 9/2025 preveu que, en el cas de les COOPERATIVES, el pla de mobilitat l'aprova el CONSELL RECTOR.",
-   "source": "L9_2025",
-   "article": "Art. 26.2 Llei 9/2025"
+   "explain": "L'art. 12.2 del Decret 132/2024 sotmet els plans de desplaçament d'empresa a l'INFORME de l'AUTORITAT TERRITORIAL DE LA MOBILITAT (a l'àrea de Barcelona, l'ATM). Els centres obligats l'han d'adoptar en 12 mesos i han de presentar-hi un informe de seguiment biennal.",
+   "source": "D132_2024",
+   "article": "Art. 12.2 Decret 132/2024"
   },
   {
    "id": "t120q6",
@@ -6082,6 +6082,806 @@
    "explain": "L'art. 26.3 de la Llei 9/2025 diu que s'han de tenir en compte no només les persones treballadores del centre, sinó també els VISITANTS, PROVEÏDORS i qualsevol altra persona que hagi d'accedir al centre de treball.",
    "source": "L9_2025",
    "article": "Art. 26.3 Llei 9/2025"
+  },
+  {
+   "id": "t121q1",
+   "theme": 121,
+   "block": 9,
+   "q": "Quins contaminants són objecte del Pla de qualitat de l'aire, horitzó 2027, segons l'art. 2 del Decret 132/2024?",
+   "options": [
+    "NO2, PM10, PM2,5, benzo(a)pirè i ozó",
+    "Només el CO2 i el metà",
+    "SO2, plom i monòxid de carboni",
+    "Els compostos orgànics volàtils i el soroll"
+   ],
+   "correct": 0,
+   "explain": "L'art. 2.1 del Decret 132/2024 fixa com a objecte complir els valors límit i objectiu del RD 102/2011 per al DIÒXID DE NITROGEN, les PARTÍCULES PM10 i PM2,5, el BENZO(A)PIRÈ i l'OZÓ. El pla també tracta els NOx.",
+   "source": "D132_2024",
+   "article": "Art. 2.1 Decret 132/2024"
+  },
+  {
+   "id": "t121q2",
+   "theme": 121,
+   "block": 9,
+   "q": "Quin és l'àmbit d'aplicació del Pla de qualitat de l'aire, horitzó 2027?",
+   "options": [
+    "Només els 40 municipis de la zona de protecció especial",
+    "Tot Catalunya, amb mesures pròpies on hi ha superacions",
+    "Només l'àrea metropolitana de Barcelona i el Vallès",
+    "Només els municipis de més de 50.000 habitants"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3 del Decret 132/2024 diu que l'àmbit és TOT EL TERRITORI DE CATALUNYA, tot i que hi ha mesures que només s'apliquen a les ZONES AMB SUPERACIONS dels valors límit o objectiu del RD 102/2011.",
+   "source": "D132_2024",
+   "article": "Art. 3 Decret 132/2024"
+  },
+  {
+   "id": "t121q3",
+   "theme": 121,
+   "block": 9,
+   "q": "Fins quan és vigent el Pla de qualitat de l'aire, horitzó 2027?",
+   "options": [
+    "Fins al 31 de desembre de 2030",
+    "Fins que el Parlament l'aprovi com a llei",
+    "Fins al 31-12-2027, prorrogable fins als nous plans",
+    "Quatre anys des de la publicació al DOGC, sense pròrroga"
+   ],
+   "correct": 2,
+   "explain": "La DF 1a del Decret 132/2024 diu que el pla i el pla d'acció a curt termini són vigents fins al 31 DE DESEMBRE DE 2027. Si en aquella data no s'han aprovat nous plans, la vigència es PRORROGA fins que comencin els nous.",
+   "source": "D132_2024",
+   "article": "DF 1a Decret 132/2024"
+  },
+  {
+   "id": "t121q4",
+   "theme": 121,
+   "block": 9,
+   "q": "Qui presideix la Comissió Rectora del Pla de Qualitat de l'Aire, horitzó 2027?",
+   "options": [
+    "El president o presidenta de la Generalitat de Catalunya",
+    "El conseller o consellera competent en salut pública",
+    "La persona que presideix l'Àrea Metropolitana",
+    "La direcció general de qualitat de l'aire"
+   ],
+   "correct": 3,
+   "explain": "L'art. 30.2 del Decret 132/2024 atribueix la presidència de la COMISSIÓ RECTORA a la persona titular de la DIRECCIÓ GENERAL competent en qualitat de l'aire. La Taula de Qualitat de l'Aire de Catalunya, en canvi, la presideix el conseller d'acció climàtica.",
+   "source": "D132_2024",
+   "article": "Art. 30.2 Decret 132/2024"
+  },
+  {
+   "id": "t121q5",
+   "theme": 121,
+   "block": 9,
+   "q": "Amb quina periodicitat s'avalua la implantació del Pla de qualitat de l'aire segons l'art. 5 del Decret 132/2024?",
+   "options": [
+    "Anualment",
+    "Cada sis mesos",
+    "Cada tres anys",
+    "Només al final de la vigència"
+   ],
+   "correct": 0,
+   "explain": "L'art. 5 del Decret 132/2024 obliga la direcció general competent en qualitat de l'aire a fer ANUALMENT una avaluació del grau d'aplicació de les mesures i de la seva incidència en la millora de la qualitat de l'aire.",
+   "source": "D132_2024",
+   "article": "Art. 5 Decret 132/2024"
+  },
+  {
+   "id": "t121q6",
+   "theme": 121,
+   "block": 9,
+   "q": "Quina sentència va declarar l'incompliment del valor límit de NO2 a les zones Àrea de Barcelona i Vallès-Baix Llobregat?",
+   "options": [
+    "La del Tribunal Constitucional de 2019 sobre la ZBE",
+    "La del TJUE de 22 de desembre de 2022 (C-125/20)",
+    "La del Tribunal Suprem de 2021 sobre Madrid Central",
+    "La del TSJC de 2017 sobre els peatges"
+   ],
+   "correct": 1,
+   "explain": "El preàmbul del Decret 132/2024 recorda que el TRIBUNAL DE JUSTÍCIA DE LA UNIÓ EUROPEA, en la sentència de 22-12-2022 (C-125/20), va declarar l'incompliment de la Directiva 2008/50/CE pel NO2 a les zones ES0901 i ES0902.",
+   "source": "D132_2024",
+   "article": "Preàmbul Decret 132/2024"
+  },
+  {
+   "id": "t121q7",
+   "theme": 121,
+   "block": 9,
+   "q": "A partir de quina superfície de venda un establiment comercial és implantació singular als efectes de l'EAMG en zones amb superacions?",
+   "options": [
+    "500 m2",
+    "1.300 m2",
+    "2.500 m2",
+    "10.000 m2"
+   ],
+   "correct": 2,
+   "explain": "L'art. 11.1.a del Decret 132/2024 considera implantacions singulars, en zones amb superacions, els establiments comercials amb una superfície de venda IGUAL O SUPERIOR A 2.500 m2. Per a usos industrials o logístics, el llindar és de més de 25.000 m2 de sostre.",
+   "source": "D132_2024",
+   "article": "Art. 11.1 Decret 132/2024"
+  },
+  {
+   "id": "t121q8",
+   "theme": 121,
+   "block": 9,
+   "q": "Què exigeix l'art. 14 del Decret 132/2024 als nous punts de recàrrega d'accés públic de 43 kW o més des de l'1 de gener de 2025?",
+   "options": [
+    "Que siguin gratuïts durant el primer any",
+    "Que estiguin situats dins d'una ZBE",
+    "Que només els puguin fer servir els taxis",
+    "Que es pugui pagar amb targeta bancària"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14 del Decret 132/2024 exigeix que en els nous punts de recàrrega d'accés públic de potència igual o superior a 43 kW es pugui pagar amb TARGETA BANCÀRIA. Les administracions titulars n'han de garantir la interoperabilitat amb el protocol OCPI.",
+   "source": "D132_2024",
+   "article": "Art. 14 Decret 132/2024"
+  },
+  {
+   "id": "t121q9",
+   "theme": 121,
+   "block": 9,
+   "q": "Què han d'incloure els plans de mobilitat urbana de municipis de més de 20.000 habitants en zones amb superacions com a actuació prioritària, segons l'art. 13.c del Decret 132/2024?",
+   "options": [
+    "Places regulades a menys de 500 m de les estacions",
+    "Aparcament gratuït i il·limitat als centres urbans",
+    "La supressió de tots els carrils bici del nucli urbà",
+    "Un peatge urbà a totes les entrades del municipi"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13.c del Decret 132/2024 demana implantar, com a actuació prioritària, PLACES D'ESTACIONAMENT REGULADES en un radi inferior a 500 METRES de les ESTACIONS FERROVIÀRIES, per promoure la intermodalitat entre vehicle privat i transport públic.",
+   "source": "D132_2024",
+   "article": "Art. 13.c Decret 132/2024"
+  },
+  {
+   "id": "t121q10",
+   "theme": 121,
+   "block": 9,
+   "q": "Com s'incorpora el Pla d'acció a curt termini per alts nivells de contaminació dins del Pla de qualitat de l'aire?",
+   "options": [
+    "Com un annex sense valor normatiu",
+    "Com la mesura EA1 del capítol 5",
+    "Com una ordenança municipal tipus",
+    "Com un pla independent aprovat pel Parlament"
+   ],
+   "correct": 1,
+   "explain": "L'art. 8.1 del Decret 132/2024 diu que el Pla d'acció a curt termini per alts nivells de contaminació s'incorpora com a MESURA EA1 al capítol 5 del Pla de qualitat de l'aire, horitzó 2027. Té set apartats i quatre annexos.",
+   "source": "D132_2024",
+   "article": "Art. 8.1 Decret 132/2024"
+  },
+  {
+   "id": "t122q1",
+   "theme": 122,
+   "block": 9,
+   "q": "Quins municipis havien d'establir una zona de baixes emissions abans de 2023 segons l'art. 14.3 de la Llei 7/2021?",
+   "options": [
+    "Tots els municipis, sense cap llindar de població",
+    "Només les capitals de província i les illes",
+    "Els de més de 50.000 habitants i els insulars",
+    "Només els de més de 100.000 habitants"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14.3 de la Llei 7/2021 obliga els MUNICIPIS DE MÉS DE 50.000 HABITANTS i els TERRITORIS INSULARS a adoptar abans de 2023 plans de mobilitat urbana sostenible amb una ZBE. També els de més de 20.000 si superen els valors límit del RD 102/2011.",
+   "source": "L7_2021",
+   "article": "Art. 14.3 Llei 7/2021"
+  },
+  {
+   "id": "t122q2",
+   "theme": 122,
+   "block": 9,
+   "q": "Quin requisit exigeix l'art. 14.3 de la Llei 7/2021 per a qualsevol mesura que suposi una regressió d'una ZBE existent?",
+   "options": [
+    "L'autorització prèvia del Consell de Ministres",
+    "Un referèndum municipal amb majoria absoluta",
+    "L'acord unànime del Ple de l'ajuntament",
+    "L'informe previ de l'òrgan autonòmic ambiental"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.3 de la Llei 7/2021 diu que qualsevol mesura que suposi una REGRESSIÓ de les zones de baixes emissions ja existents ha de comptar amb l'INFORME PREVI de l'ÒRGAN AUTONÒMIC competent en protecció del medi ambient.",
+   "source": "L7_2021",
+   "article": "Art. 14.3 Llei 7/2021"
+  },
+  {
+   "id": "t122q3",
+   "theme": 122,
+   "block": 9,
+   "q": "Quin termini mínim d'informació pública exigeix el RD 1052/2022 per al projecte de ZBE?",
+   "options": [
+    "30 dies",
+    "10 dies",
+    "45 dies",
+    "2 mesos"
+   ],
+   "correct": 0,
+   "explain": "L'art. 11 del RD 1052/2022 obliga les entitats locals a sotmetre el projecte de ZBE a INFORMACIÓ PÚBLICA durant un termini NO INFERIOR A TRENTA DIES, amb anunci al web institucional, en els termes de la Llei 27/2006.",
+   "source": "RD1052_2022",
+   "article": "Art. 11 RD 1052/2022"
+  },
+  {
+   "id": "t122q4",
+   "theme": 122,
+   "block": 9,
+   "q": "Cada quant s'ha de revisar el projecte de ZBE segons l'art. 10.4 del RD 1052/2022?",
+   "options": [
+    "Cada any, abans del 31 de desembre",
+    "Als tres anys i després cada quatre",
+    "Cada deu anys des de l'aprovació",
+    "Només si canvia el govern municipal"
+   ],
+   "correct": 1,
+   "explain": "L'art. 10.4 del RD 1052/2022 obliga a revisar el projecte de ZBE com a mínim als TRES ANYS de l'establiment i després, com a mínim, CADA QUATRE ANYS, per comprovar que s'assoleixen els objectius.",
+   "source": "RD1052_2022",
+   "article": "Art. 10.4 RD 1052/2022"
+  },
+  {
+   "id": "t122q5",
+   "theme": 122,
+   "block": 9,
+   "q": "On recomana el RD 1052/2022 establir prioritàriament les zones d'especial sensibilitat dins de les ZBE?",
+   "options": [
+    "A les autopistes d'accés a la ciutat",
+    "Als polígons industrials i logístics",
+    "A prop d'escoles, hospitals i residències",
+    "Als aparcaments d'enllaç perifèrics"
+   ],
+   "correct": 2,
+   "explain": "L'art. 4.3 del RD 1052/2022 preveu ZONES D'ESPECIAL SENSIBILITAT per protegir la població vulnerable, prioritàriament a prop d'EQUIPAMENTS ESCOLARS, SANITARIS, HOSPITALARIS i de RESIDÈNCIES de gent gran, amb requisits més exigents.",
+   "source": "RD1052_2022",
+   "article": "Art. 4.3 RD 1052/2022"
+  },
+  {
+   "id": "t122q6",
+   "theme": 122,
+   "block": 9,
+   "q": "Quina etiqueta ambiental de la DGT correspon a un turisme dièsel Euro 6?",
+   "options": [
+    "B",
+    "ECO",
+    "0 emissions",
+    "C"
+   ],
+   "correct": 3,
+   "explain": "Segons l'annex II.E del Reglament general de vehicles, els turismes i furgonetes de GASOLINA EURO 4, 5 o 6 i DIÈSEL EURO 6 tenen l'etiqueta C. Els dièsel Euro 4 i 5 i els gasolina Euro 3 tenen l'etiqueta B.",
+   "source": "RGV",
+   "article": "Annex II.E RGV"
+  },
+  {
+   "id": "t122q7",
+   "theme": 122,
+   "block": 9,
+   "q": "Quina etiqueta ambiental té un turisme híbrid endollable amb una autonomia elèctrica de 50 km?",
+   "options": [
+    "0 emissions",
+    "ECO",
+    "C",
+    "B, per ser endollable"
+   ],
+   "correct": 0,
+   "explain": "L'annex II.E del RGV classifica com a 0 EMISSIONS els vehicles elèctrics de bateria, d'autonomia estesa, d'hidrogen i els HÍBRIDS ENDOLLABLES amb una autonomia mínima de 40 KM. Els endollables de menys de 40 km són ECO.",
+   "source": "RGV",
+   "article": "Annex II.E RGV"
+  },
+  {
+   "id": "t122q8",
+   "theme": 122,
+   "block": 9,
+   "q": "Quina superfície mínima ha de tenir una ZBE segons l'art. 19 del Decret 132/2024?",
+   "options": [
+    "El 10 % de tot el terme municipal",
+    "El 25 % del sòl urbà residencial",
+    "Tot el terme municipal, sense excepció",
+    "El 50 % del sòl urbanitzable delimitat"
+   ],
+   "correct": 1,
+   "explain": "L'art. 19.1 del Decret 132/2024 exigeix una superfície mínima del 25 % DEL SÒL URBÀ MAJORITÀRIAMENT D'ÚS RESIDENCIAL. Es pot començar amb menys superfície i arribar-hi progressivament en un termini de QUATRE ANYS.",
+   "source": "D132_2024",
+   "article": "Art. 19.1 Decret 132/2024"
+  },
+  {
+   "id": "t122q9",
+   "theme": 122,
+   "block": 9,
+   "q": "Abans de quina data els municipis catalans de més de 50.000 habitants han d'incloure els vehicles amb etiqueta B a les restriccions de la ZBE?",
+   "options": [
+    "Abans de l'1 de gener de 2025",
+    "Abans de l'1 de gener de 2035",
+    "Abans de l'1 de gener de 2028",
+    "No cal restringir mai l'etiqueta B"
+   ],
+   "correct": 2,
+   "explain": "L'art. 21.1.a del Decret 132/2024 diu que, en municipis de més de 50.000 habitants, les restriccions afecten els vehicles SENSE ETIQUETA des de la implantació i han d'incloure tots els vehicles amb ETIQUETA B ABANS DE L'1 DE GENER DE 2028.",
+   "source": "D132_2024",
+   "article": "Art. 21.1 Decret 132/2024"
+  },
+  {
+   "id": "t122q10",
+   "theme": 122,
+   "block": 9,
+   "q": "Quants dies l'any poden accedir a les ZBE els vehicles que no compleixen els requisits ambientals, segons l'art. 21.5 del Decret 132/2024?",
+   "options": [
+    "Un màxim de 10 dies",
+    "Un màxim de 52 dies sempre",
+    "Cap dia, sense excepcions",
+    "Un màxim de 24 dies"
+   ],
+   "correct": 3,
+   "explain": "L'art. 21.5 del Decret 132/2024 permet que els vehicles que no compleixen els requisits accedeixin a les ZBE un MÀXIM DE 24 DIES L'ANY. Les persones residents poden arribar a 52 dies l'any durant el primer any des de la implantació.",
+   "source": "D132_2024",
+   "article": "Art. 21.5 Decret 132/2024"
+  },
+  {
+   "id": "t123q1",
+   "theme": 123,
+   "block": 9,
+   "q": "Com qualifica el TRLSV la infracció de no respectar les restriccions de circulació d'una ZBE?",
+   "options": [
+    "Greu",
+    "Lleu",
+    "Molt greu",
+    "Administrativa no sancionable"
+   ],
+   "correct": 0,
+   "explain": "L'art. 76.z3 del TRLSV, afegit per la Llei 18/2021 amb efectes de 21-3-2022, tipifica com a infracció GREU no respectar les restriccions de circulació derivades dels protocols d'episodis de contaminació i de les ZONES DE BAIXES EMISSIONS.",
+   "source": "TRLSV",
+   "article": "Art. 76.z3 TRLSV"
+  },
+  {
+   "id": "t123q2",
+   "theme": 123,
+   "block": 9,
+   "q": "Quina és la quantia de la multa per una infracció greu de trànsit, com accedir indegudament a una ZBE?",
+   "options": [
+    "100 euros",
+    "200 euros",
+    "500 euros",
+    "1.000 euros"
+   ],
+   "correct": 1,
+   "explain": "L'art. 80.1 del TRLSV sanciona les infraccions LLEUS amb fins a 100 euros, les GREUS amb 200 EUROS i les MOLT GREUS amb 500 euros. L'ordenança ZBE de Cornellà aplica la multa de 200 euros.",
+   "source": "TRLSV",
+   "article": "Art. 80.1 TRLSV"
+  },
+  {
+   "id": "t123q3",
+   "theme": 123,
+   "block": 9,
+   "q": "Quina reducció s'aplica si la multa de trànsit es paga voluntàriament en 20 dies naturals?",
+   "options": [
+    "El 20 %",
+    "El 30 %",
+    "El 50 %",
+    "Cap reducció"
+   ],
+   "correct": 2,
+   "explain": "L'art. 94 del TRLSV (procediment sancionador abreujat) preveu una REDUCCIÓ DEL 50 % de l'import si es paga en el termini de VINT DIES NATURALS, amb renúncia a formular al·legacions i fi del procediment.",
+   "source": "TRLSV",
+   "article": "Art. 94 TRLSV"
+  },
+  {
+   "id": "t123q4",
+   "theme": 123,
+   "block": 9,
+   "q": "Quin senyal s'ha d'utilitzar als accessos d'una ZBE segons l'art. 14 del RD 1052/2022?",
+   "options": [
+    "Un senyal municipal de disseny lliure",
+    "El senyal de zona 30",
+    "El senyal de carrer residencial",
+    "El de la Instrucció MOV 21/3 de la DGT"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14 del RD 1052/2022 obliga a senyalitzar les ZBE als punts d'accés amb el senyal regulat a la INSTRUCCIÓ MOV 21/3 de la Direcció General de Trànsit, de 2 de juny de 2021, fins que s'incorpori al catàleg oficial.",
+   "source": "RD1052_2022",
+   "article": "Art. 14 RD 1052/2022"
+  },
+  {
+   "id": "t123q5",
+   "theme": 123,
+   "block": 9,
+   "q": "En quin termini cal informar la DGT del contorn, l'horari i els vehicles permesos d'una ZBE?",
+   "options": [
+    "Un mes",
+    "Una setmana",
+    "Sis mesos",
+    "Un any natural"
+   ],
+   "correct": 0,
+   "explain": "L'art. 10.2 del RD 1052/2022 obliga a informar la DGT i les autoritats autonòmiques de trànsit del contorn, l'horari i els vehicles permesos en el termini màxim d'UN MES. La DGT ho difon pel Punt d'Accés Nacional de Trànsit i Mobilitat.",
+   "source": "RD1052_2022",
+   "article": "Art. 10.2 RD 1052/2022"
+  },
+  {
+   "id": "t123q6",
+   "theme": 123,
+   "block": 9,
+   "q": "Quin d'aquests indicadors de seguiment és obligatori per a les ZBE segons l'art. 12.3 del RD 1052/2022?",
+   "options": [
+    "El nombre de llicències d'obres concedides",
+    "El percentatge de vehicles zero emissions",
+    "La recaptació anual de l'IBI urbà",
+    "El nombre de places hoteleres de la ZBE"
+   ],
+   "correct": 1,
+   "explain": "L'art. 12.3 del RD 1052/2022 inclou com a mínim la concentració de NO2 (valor límit horari i anual), el REPARTIMENT MODAL del cotxe i el PERCENTATGE DE VEHICLES ZERO EMISSIONS sobre la flota privada, de mercaderies i col·lectiva.",
+   "source": "RD1052_2022",
+   "article": "Art. 12.3 RD 1052/2022"
+  },
+  {
+   "id": "t123q7",
+   "theme": 123,
+   "block": 9,
+   "q": "Cada quant ha de publicar l'entitat local un informe de compliment dels objectius de la ZBE?",
+   "options": [
+    "Cada any",
+    "Cada dos anys",
+    "Cada quatre anys",
+    "Cada deu anys naturals"
+   ],
+   "correct": 2,
+   "explain": "L'art. 12.4 del RD 1052/2022 obliga a publicar CADA QUATRE ANYS des de l'aprovació de la normativa de la ZBE un informe que valori el compliment dels objectius amb els resultats dels indicadors de seguiment.",
+   "source": "RD1052_2022",
+   "article": "Art. 12.4 RD 1052/2022"
+  },
+  {
+   "id": "t123q8",
+   "theme": 123,
+   "block": 9,
+   "q": "Per què el sistema de seguiment d'una ZBE ha de mesurar també les zones colindants?",
+   "options": [
+    "Per cobrar una taxa als municipis veïns",
+    "Perquè la llei prohibeix mesurar dins la ZBE",
+    "Per ampliar la ZBE de manera automàtica",
+    "Per evitar efectes negatius en altres àrees"
+   ],
+   "correct": 3,
+   "explain": "L'art. 12.2 del RD 1052/2022 exigeix que el sistema permeti seguir la qualitat de l'aire i el soroll també a les ZONES COLINDANTS, per evitar que les mesures repercuteixin negativament en altres àrees. L'art. 4.1 parla d'evitar la concentració de vehicles a les àrees adjacents.",
+   "source": "RD1052_2022",
+   "article": "Art. 12.2 RD 1052/2022"
+  },
+  {
+   "id": "t123q9",
+   "theme": 123,
+   "block": 9,
+   "q": "Com es controla el compliment de l'ordenança ZBE a Cornellà segons el seu art. 12?",
+   "options": [
+    "Amb lectura automàtica de matrícules i la plataforma AMB",
+    "Només amb controls manuals de la Policia Local",
+    "Amb un peatge físic a cada accés",
+    "Amb adhesius de colors revisats per vigilants privats"
+   ],
+   "correct": 0,
+   "explain": "L'art. 12 de l'ordenança ZBE de Cornellà diu que el control es fa AUTOMÀTICAMENT mitjançant un SISTEMA DE LECTURA DE MATRÍCULES i la PLATAFORMA TECNOLÒGICA DE L'AMB, sens perjudici de les facultats de la Guàrdia Urbana.",
+   "source": "ORDZBECORN",
+   "article": "Art. 12 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t123q10",
+   "theme": 123,
+   "block": 9,
+   "q": "Quins contaminants ha d'incloure com a mínim el seguiment de la qualitat de l'aire a les ZBE segons l'art. 24 del Decret 132/2024?",
+   "options": [
+    "Només el CO2 i el metà",
+    "NO2, PM10, PM2,5 i ozó",
+    "Diòxid de sofre, plom i arsènic",
+    "Benzè, monòxid de carboni i soroll"
+   ],
+   "correct": 1,
+   "explain": "L'art. 24 del Decret 132/2024 demana indicadors de l'evolució de la concentració de DIÒXID DE NITROGEN, PM10, PM2,5 i OZÓ TROPOSFÈRIC, amb dades de la XVPCA, modelització o mesuraments indicatius.",
+   "source": "D132_2024",
+   "article": "Art. 24 Decret 132/2024"
+  },
+  {
+   "id": "t124q1",
+   "theme": 124,
+   "block": 9,
+   "q": "Quin és l'àmbit territorial de la ZBE de Cornellà segons l'annex 1 de l'ordenança?",
+   "options": [
+    "Només el centre històric",
+    "Només els barris de Sant Ildefons i Almeda",
+    "Tot el terme municipal",
+    "Només les vies de més de 50 km/h"
+   ],
+   "correct": 2,
+   "explain": "L'annex 1 de l'ordenança diu que l'àmbit de la zona de baixes emissions de Cornellà comprèn TOT EL TERME MUNICIPAL de Cornellà de Llobregat. Per decret d'alcaldia es pot modificar per motius excepcionals i motivats.",
+   "source": "ORDZBECORN",
+   "article": "Annex 1 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q2",
+   "theme": 124,
+   "block": 9,
+   "q": "En quin horari s'aplica la restricció de la ZBE de Cornellà?",
+   "options": [
+    "Tots els dies de l'any, les 24 hores del dia",
+    "Només els dissabtes, diumenges i festius",
+    "De dilluns a dissabte, de 8 a 22 h",
+    "De dilluns a divendres laborables, de 7 a 20 h"
+   ],
+   "correct": 3,
+   "explain": "L'art. 7 de l'ordenança diu que la restricció de l'art. 6 s'aplica TOTS ELS DIES LABORABLES, DE DILLUNS A DIVENDRES, de 7.00 a 20.00 hores. Coincideix amb l'horari preferent de l'art. 20 del Decret 132/2024.",
+   "source": "ORDZBECORN",
+   "article": "Art. 7 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q3",
+   "theme": 124,
+   "block": 9,
+   "q": "Quins vehicles són «més contaminants» segons l'annex 2 de l'ordenança ZBE de Cornellà?",
+   "options": [
+    "Els de categoria L, M o N sense distintiu ambiental",
+    "Tots els vehicles dièsel",
+    "Els vehicles amb etiqueta C",
+    "Els vehicles de més de 3,5 tones, siguin quins siguin"
+   ],
+   "correct": 0,
+   "explain": "L'annex 2 de l'ordenança considera vehicles més contaminants els que compleixen dos requisits: ser de les CATEGORIES L, M o N i NO TENIR ASSIGNAT CAP DISTINTIU AMBIENTAL segons l'annex II del Reglament general de vehicles.",
+   "source": "ORDZBECORN",
+   "article": "Annex 2 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q4",
+   "theme": 124,
+   "block": 9,
+   "q": "Quantes autoritzacions diàries per a accessos esporàdics es poden obtenir com a màxim cada any a la ZBE de Cornellà?",
+   "options": [
+    "12",
+    "24",
+    "52",
+    "100"
+   ],
+   "correct": 1,
+   "explain": "L'art. 11.3 de l'ordenança fixa un màxim de 24 AUTORITZACIONS DIÀRIES ANUALS per accedir esporàdicament a la ZBE, llevat que un decret d'alcaldia ho modifiqui per circumstàncies motivades.",
+   "source": "ORDZBECORN",
+   "article": "Art. 11.3 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q5",
+   "theme": 124,
+   "block": 9,
+   "q": "Fins quan es pot sol·licitar l'autorització diària d'accés a la ZBE de Cornellà després d'haver-hi entrat?",
+   "options": [
+    "Fins a un mes després de l'accés a la zona",
+    "Només abans d'entrar, mai després de l'accés",
+    "Fins a 24 hores després (3 dies si és urgència mèdica)",
+    "Fins al 31 de desembre de l'any en curs"
+   ],
+   "correct": 2,
+   "explain": "L'art. 11 de l'ordenança permet sol·licitar l'autorització com a màxim 24 HORES DESPRÉS de l'accés. Si l'accés ha estat per una URGÈNCIA MÈDICA acreditada, el termini és de TRES DIES. Cal la inscripció prèvia al Registre metropolità.",
+   "source": "ORDZBECORN",
+   "article": "Art. 11 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q6",
+   "theme": 124,
+   "block": 9,
+   "q": "Quin llindar d'ingressos dona dret a autorització per rendes baixes en una unitat familiar d'una sola persona, segons l'ordenança de Cornellà?",
+   "options": [
+    "Menys d'1 vegada el salari mínim",
+    "Menys de 3 vegades l'IPREM",
+    "Menys de 4 vegades l'IPREM",
+    "Menys de 2 vegades l'IPREM"
+   ],
+   "correct": 3,
+   "explain": "L'art. 11 de l'ordenança autoritza els titulars amb ingressos anuals inferiors a 2 VEGADES L'IPREM, multiplicador que puja segons els membres de la unitat familiar: 2,5 per a dues persones, 2,9 per a tres i fins a 4 per a sis o més.",
+   "source": "ORDZBECORN",
+   "article": "Art. 11 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q7",
+   "theme": 124,
+   "block": 9,
+   "q": "Quin requisit d'edat laboral preveu l'ordenança de Cornellà per a l'autorització de professionals amb vehicle no apte?",
+   "options": [
+    "Que els faltin 5 anys o menys per jubilar-se",
+    "Tenir més de 50 anys en el moment de la sol·licitud",
+    "Tenir més de 30 anys cotitzats en qualsevol règim",
+    "Ser treballador autònom des de fa 10 anys"
+   ],
+   "correct": 0,
+   "explain": "L'art. 11.1.c de l'ordenança autoritza els titulars si el vehicle és necessari per a la seva activitat professional i els MANQUEN COM A MÀXIM 5 ANYS DE COTITZACIÓ per arribar a l'edat de jubilació. La DT 1a limita aquest règim fins a l'1-1-2031.",
+   "source": "ORDZBECORN",
+   "article": "Art. 11.1.c Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q8",
+   "theme": 124,
+   "block": 9,
+   "q": "Quin increment de la sanció preveu l'ordenança de Cornellà en cas de reincidència?",
+   "options": [
+    "El doble de la sanció",
+    "Un 30 % de la quantia mínima",
+    "Un 10 %",
+    "La retirada del permís de conduir"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15 de l'ordenança permet incrementar la sanció un 30 PER CENT de la seva quantia mínima en cas de REINCIDÈNCIA, és a dir, quan en un any s'ha comès més d'una infracció de la mateixa naturalesa declarada per resolució ferma.",
+   "source": "ORDZBECORN",
+   "article": "Art. 15 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q9",
+   "theme": 124,
+   "block": 9,
+   "q": "Quin registre s'ha d'utilitzar per inscriure els vehicles exempts o autoritzats a la ZBE de Cornellà?",
+   "options": [
+    "El Registre de la propietat de Cornellà",
+    "Un registre municipal en paper a l'OAC",
+    "El Registre metropolità de l'AMB",
+    "El Registre de vehicles de la Generalitat"
+   ],
+   "correct": 2,
+   "explain": "L'art. 9 de l'ordenança remet al REGISTRE METROPOLITÀ DE VEHICLES ESTRANGERS I ALTRES VEHICLES AUTORITZATS a les zones de baixes emissions, gestionat per l'AMB i regulat pel reglament aprovat el 21 de maig de 2019.",
+   "source": "ORDZBECORN",
+   "article": "Art. 9 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t124q10",
+   "theme": 124,
+   "block": 9,
+   "q": "A què s'han de destinar els ingressos de les sancions de l'ordenança ZBE de Cornellà?",
+   "options": [
+    "Al pressupost general sense cap afectació",
+    "A la Generalitat, per a la XVPCA",
+    "A l'Agència Tributària de Catalunya",
+    "A actuacions de mobilitat sostenible"
+   ],
+   "correct": 3,
+   "explain": "L'art. 15 de l'ordenança diu que els ingressos obtinguts per les sancions es destinen a FINANÇAR ACTUACIONS ORIENTADES A IMPULSAR LA MOBILITAT SOSTENIBLE.",
+   "source": "ORDZBECORN",
+   "article": "Art. 15 Ordenança ZBE Cornellà"
+  },
+  {
+   "id": "t125q1",
+   "theme": 125,
+   "block": 9,
+   "q": "Com defineix la Llei 16/2002 el mapa de capacitat acústica?",
+   "options": [
+    "Instrument que assigna els objectius de qualitat acústica",
+    "Mapa que avalua globalment l'exposició al soroll de diverses fonts",
+    "Inventari de les activitats sotmeses a llicència ambiental",
+    "Plànol de les xarxes de transport públic"
+   ],
+   "correct": 0,
+   "explain": "L'art. 4.o de la Llei 16/2002 defineix el MAPA DE CAPACITAT ACÚSTICA com l'instrument que ASSIGNA ELS NIVELLS D'IMMISSIÓ fixats com a OBJECTIUS DE QUALITAT en un territori. El mapa que avalua l'exposició és el mapa estratègic de soroll (art. 4.p).",
+   "source": "L16_2002",
+   "article": "Art. 4.o Llei 16/2002"
+  },
+  {
+   "id": "t125q2",
+   "theme": 125,
+   "block": 9,
+   "q": "Qui ha d'elaborar i aprovar el mapa de capacitat acústica?",
+   "options": [
+    "El departament de medi ambient",
+    "L'ajuntament",
+    "L'Agència Catalana de l'Aigua",
+    "El consell comarcal en tots els casos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 9 de la Llei 16/2002 i l'art. 7.4 del Decret 176/2009 atribueixen als AJUNTAMENTS l'elaboració i l'aprovació del mapa de capacitat acústica. Els municipis de menys de 1.000 habitants poden delegar-ne la gestió al consell comarcal.",
+   "source": "L16_2002",
+   "article": "Art. 9 Llei 16/2002"
+  },
+  {
+   "id": "t125q3",
+   "theme": 125,
+   "block": 9,
+   "q": "Quin és el valor límit d'immissió nocturn (Ln) en una zona A4 de predomini residencial?",
+   "options": [
+    "45 dB(A)",
+    "55 dB(A)",
+    "50 dB(A)",
+    "60 dB(A)"
+   ],
+   "correct": 2,
+   "explain": "L'annex A del Decret 176/2009 fixa per a la zona A4 (predomini del sòl d'ús residencial) 60 dB(A) de dia (Ld), 60 al vespre (Le) i 50 dB(A) DE NIT (Ln).",
+   "source": "D176_2009",
+   "article": "Annex A Decret 176/2009"
+  },
+  {
+   "id": "t125q4",
+   "theme": 125,
+   "block": 9,
+   "q": "Quins són els valors límit Ld, Le i Ln d'una zona de sensibilitat acústica moderada (B)?",
+   "options": [
+    "60, 60 i 50 dB(A)",
+    "70, 70 i 60 dB(A)",
+    "55, 55 i 45 dB(A)",
+    "65, 65 i 55 dB(A)"
+   ],
+   "correct": 3,
+   "explain": "L'annex A del Decret 176/2009 assigna a la zona de sensibilitat MODERADA (B) 65 dB(A) de dia, 65 al vespre i 55 de nit. La zona alta (A) té 60/60/50 i la baixa (C), 70/70/60.",
+   "source": "D176_2009",
+   "article": "Annex A Decret 176/2009"
+  },
+  {
+   "id": "t125q5",
+   "theme": 125,
+   "block": 9,
+   "q": "Quin horari correspon a l'índex Le (vespre) en la normativa acústica catalana?",
+   "options": [
+    "De 21 h a 23 h",
+    "De 7 h a 21 h",
+    "De 23 h a 7 h",
+    "De 19 h a 23 h"
+   ],
+   "correct": 0,
+   "explain": "Segons l'annex A del Decret 176/2009, Ld és el període de DIA (7 h-21 h), Le el de VESPRE (21 h-23 h) i Ln el de NIT (23 h-7 h).",
+   "source": "D176_2009",
+   "article": "Annex A Decret 176/2009"
+  },
+  {
+   "id": "t125q6",
+   "theme": 125,
+   "block": 9,
+   "q": "Cada quant s'ha de revisar com a màxim la zonificació acústica d'un municipi?",
+   "options": [
+    "Cada any",
+    "Cada deu anys",
+    "Cada cinc anys",
+    "Cada vint anys"
+   ],
+   "correct": 1,
+   "explain": "L'art. 5.3 de la Llei 16/2002 i l'art. 11 del Decret 176/2009 diuen que la zonificació acústica s'ha de revisar com a màxim CADA DEU ANYS. També s'ha de revisar quan el planejament canviï els usos del sòl.",
+   "source": "L16_2002",
+   "article": "Art. 5.3 Llei 16/2002"
+  },
+  {
+   "id": "t125q7",
+   "theme": 125,
+   "block": 9,
+   "q": "Quan es pot modificar el mapa de capacitat acústica segons l'art. 9.5 de la Llei 16/2002?",
+   "options": [
+    "Cada vegada que ho demani qualsevol veí",
+    "Quan canviï el govern municipal després d'eleccions",
+    "Quan canviï el planejament urbanístic o viari",
+    "Mai, perquè és un document inalterable"
+   ],
+   "correct": 2,
+   "explain": "L'art. 9.5 de la Llei 16/2002 diu que el mapa de capacitat acústica NOMÉS es pot modificar quan es produeixin canvis en l'ORDENACIÓ URBANÍSTICA o el PLANEJAMENT VIARI.",
+   "source": "L16_2002",
+   "article": "Art. 9.5 Llei 16/2002"
+  },
+  {
+   "id": "t125q8",
+   "theme": 125,
+   "block": 9,
+   "q": "Qui determina i delimita les zones de soroll de les infraestructures de transport existents?",
+   "options": [
+    "L'ajuntament del municipi per on passa",
+    "Els veïns afectats, per mitjà d'una enquesta",
+    "La Direcció General de Trànsit (DGT)",
+    "L'administració titular de la infraestructura"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.1 del Decret 176/2009 diu que les zones de soroll de les infraestructures existents les determina i delimita l'ADMINISTRACIÓ TITULAR de la infraestructura. La zona de soroll s'incorpora al mapa de capacitat acústica municipal a TÍTOL INFORMATIU.",
+   "source": "D176_2009",
+   "article": "Art. 14.1 Decret 176/2009"
+  },
+  {
+   "id": "t125q9",
+   "theme": 125,
+   "block": 9,
+   "q": "Quins nivells no ha de superar una ZEPQA en entorn urbà segons l'art. 7 de la Llei 16/2002?",
+   "options": [
+    "Ld i Le de 55 dB(A) i Ln de 45 dB(A)",
+    "Ld de 70 dB(A) i Ln de 60 dB(A)",
+    "Ld i Le de 65 dB(A) i Ln de 55 dB(A)",
+    "Ld de 40 dB(A) i Ln de 30 dB(A)"
+   ],
+   "correct": 0,
+   "explain": "L'art. 7 de la Llei 16/2002 diu que les zones d'especial protecció de la qualitat acústica (ZEPQA) en ENTORN URBÀ no poden superar Ld i Le de 55 dB(A) ni Ln de 45 dB(A). En camp obert, 50 i 40 dB(A).",
+   "source": "L16_2002",
+   "article": "Art. 7 Llei 16/2002"
+  },
+  {
+   "id": "t125q10",
+   "theme": 125,
+   "block": 9,
+   "q": "Quant s'incrementa el valor límit d'immissió com a valor d'atenció en zones urbanitzades existents?",
+   "options": [
+    "3 dB(A)",
+    "5 dB(A)",
+    "10 dB(A)",
+    "15 dB(A)"
+   ],
+   "correct": 1,
+   "explain": "L'annex A del Decret 176/2009 diu que, en les zones urbanitzades existents i per a determinats usos (A2, A4, B2, C1, C2) i habitatges rurals (A3), el VALOR D'ATENCIÓ és el valor límit d'immissió incrementat en 5 dB(A).",
+   "source": "D176_2009",
+   "article": "Annex A Decret 176/2009"
   }
  ]
 }

@@ -310,7 +310,14 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
     Els PLANS DE MOBILITAT URBANA són a l'annex 1 (3.4.g): avaluació ambiental obligatòria.
   - Guia de gènere als PMUS (ATM, 2023): PDF a `www.atm.cat/documents/...` (clau `GUIAPMUS`);
     `ce.atm.cat` està bloquejat, però la mateixa ruta funciona a `www.atm.cat`.
-- Progrés: lots 101-105, 106-110, 111-115 i 116-120 fets (resum + 10 preguntes cadascun).
+  - Decret 132/2024 (Pla de qualitat de l'aire): al portal jurídic només hi ha el text publicat, a
+    `eli/es-ct/d/2024/07/30/132/dof/cat/pdf` (la ruta `con` torna una pàgina HTML). L'art. 12 ja obliga
+    a fer PDE en zones amb superacions: cal tenir-ho present als temes de mobilitat laboral.
+  - RD 1052/2022 (ZBE) és `BOE-A-2022-22689`. L'API del BOE exigeix la capçalera `Accept: application/xml`.
+  - Ordenança ZBE de Cornellà: BOPB 2-12-2025 (`descargar-pdf/3868490`); el PDF és a dues columnes,
+    millor `pdftotext` sense `-layout`.
+  - Llei 16/2002 (`eli/es-ct/l/2002/06/28/16/con`) i Decret 176/2009 (annex A: valors per zones).
+- Progrés: lots 101-105, 106-110, 111-115, 116-120 i 121-125 fets (resum + 10 preguntes cadascun).
 
 ---
 

@@ -138,7 +138,7 @@
   },
   "RD1052_2022": {
    "name": "RD 1052/2022, pel qual es regulen les zones de baixes emissions",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22690"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22689"
   },
   "L34_2007": {
    "name": "Llei 34/2007, de qualitat de l'aire i protecció de l'atmosfera",
@@ -247,6 +247,18 @@
   "PMUSCORN": {
    "name": "PMUS de Cornellà de Llobregat 2024-2030, aprovació inicial (edicte BOPB 3-10-2025)",
    "url": "https://bop.diba.cat/anuncio/descargar-pdf/3820183"
+  },
+  "D132_2024": {
+   "name": "Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2024/07/30/132"
+  },
+  "D176_2009": {
+   "name": "Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002 de protecció contra la contaminació acústica",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2009/11/10/176"
+  },
+  "ORDZBECORN": {
+   "name": "Ordenança de restricció de vehicles per la qualitat de l'aire (ZBE) de Cornellà de Llobregat (BOPB 2-12-2025)",
+   "url": "https://bop.diba.cat/anuncio/descargar-pdf/3868490"
   }
  },
  "blocks": {
@@ -683,6 +695,7 @@
    "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
    "sources": [
     "L9_2025",
+    "D132_2024",
     "L9_2003",
     "PDM2020"
    ]
@@ -693,7 +706,8 @@
    "block": 9,
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
-    "L9_2003"
+    "D132_2024",
+    "L34_2007"
    ]
   },
   {
@@ -703,7 +717,9 @@
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
     "L7_2021",
-    "RD1052_2022"
+    "RD1052_2022",
+    "D132_2024",
+    "RGV"
    ]
   },
   {
@@ -712,7 +728,10 @@
    "block": 9,
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
-    "L9_2003"
+    "RD1052_2022",
+    "TRLSV",
+    "D132_2024",
+    "ORDZBECORN"
    ]
   },
   {
@@ -721,8 +740,10 @@
    "block": 9,
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
-    "L7_2021",
-    "RD1052_2022"
+    "ORDZBECORN",
+    "D132_2024",
+    "TRLSV",
+    "L7_2021"
    ]
   },
   {
@@ -731,7 +752,8 @@
    "block": 9,
    "blockName": "Específic · Qualitat de l'aire, ZBE, soroll i ordenances",
    "sources": [
-    "L9_2003"
+    "L16_2002",
+    "D176_2009"
    ]
   },
   {

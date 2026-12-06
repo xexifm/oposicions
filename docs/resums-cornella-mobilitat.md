@@ -2223,9 +2223,9 @@ Els indicadors permeten saber si un PMUS s'està executant i si aconsegueix els 
 ## Tema 120. Plans de desplaçament empresa. Objectius i contingut.
 *Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
 
-Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)).
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)).
 
-Un PLA DE DESPLAÇAMENT D'EMPRESA (PDE) és el conjunt de mesures que una empresa o entitat adopta per fer més SOSTENIBLES, SEGURS i EFICIENTS els desplaçaments de les persones treballadores i visitants al seu centre de treball. Fins ara a Catalunya eren sobretot voluntaris i subvencionats; la LLEI 9/2025, de mobilitat sostenible, els fa OBLIGATORIS (art. 26, «planes de movilidad sostenible al trabajo») per als centres de més de 200 PERSONES TREBALLADORES o 100 PER TORN. A l'examen cauen els llindars, els terminis, la negociació i el contingut mínim.
+Un PLA DE DESPLAÇAMENT D'EMPRESA (PDE) és el conjunt de mesures que una empresa o entitat adopta per fer més SOSTENIBLES, SEGURS i EFICIENTS els desplaçaments de les persones treballadores i visitants al seu centre de treball. A Catalunya, el DECRET 132/2024 (art. 12) ja els exigeix en les ZONES AMB SUPERACIONS de contaminació, i la LLEI 9/2025, de mobilitat sostenible, els fa OBLIGATORIS a tot l'Estat (art. 26, «planes de movilidad sostenible al trabajo») per als centres de més de 200 PERSONES TREBALLADORES o 100 PER TORN. A l'examen cauen els llindars, els terminis, la negociació i el contingut mínim.
 
 ### 1. Obligació (art. 26.1 Llei 9/2025)
 - Empreses i entitats del SECTOR PÚBLIC han de tenir un pla per als centres de treball amb MÉS DE 200 PERSONES TREBALLADORES o 100 PER TORN.
@@ -2266,8 +2266,11 @@ Un PLA DE DESPLAÇAMENT D'EMPRESA (PDE) és el conjunt de mesures que una empres
 - COMUNICACIÓ i implantació; SEGUIMENT amb indicadors.
 
 ### 6. Marc català
+- DECRET 132/2024, art. 9.j: el PDE és el conjunt de mesures que racionalitzen els desplaçaments al centre de treball per reduir l'ús ineficient del vehicle privat de treballadors, proveïdors, visites i clients.
+- Art. 12 Decret 132/2024 (ZONES AMB SUPERACIONS): centres de més de 500 persones treballadores, pròpies o externes, o 250 per torn, i centres de més de 200 persones treballadores. Elaboració amb PARTICIPACIÓ de la plantilla i adopció en 12 MESOS.
+- El PDE necessita INFORME de l'AUTORITAT TERRITORIAL DE LA MOBILITAT (l'ATM a l'àrea de Barcelona), i s'hi ha de presentar un INFORME DE SEGUIMENT BIENNAL. En tramitar permisos d'activitat, es comprova que el centre en tingui.
 - DA 3a LLEI 9/2003: pla de mobilitat específic per a POLÍGONS INDUSTRIALS i zones d'activitat econòmica, amb un GESTOR DE MOBILITAT finançat per les empreses.
-- pdM 2020-2025 de l'ATM, eix EA6: arribar a 160 PDE i 30 PLANS DE MOBILITAT ESPECÍFICS en grans centres generadors, 10 PME en hospitals i universitats, una LÍNIA D'AJUTS per redactar PDE i un nou decret de mobilitat a zones d'activitat econòmica.
+- pdM 2020-2025 de l'ATM, eix EA6: arribar a 160 PDE i 30 PLANS DE MOBILITAT ESPECÍFICS en grans centres generadors i una LÍNIA D'AJUTS per redactar PDE.
 
 ### Punts clau
 - **Llindar**: MÉS DE 200 treballadors o 100 PER TORN (art. 26.1 Llei 9/2025). Termini: 12 MESOS.
@@ -2275,3 +2278,283 @@ Un PLA DE DESPLAÇAMENT D'EMPRESA (PDE) és el conjunt de mesures que una empres
 - **Seguiment**: Informe als 2 ANYS i cada 2 ANYS.
 - **Alta ocupació**: Més de 1.000 treballadors en municipis o àrees de més de 500.000 habitants.
 - **pdM 2020-2025**: Objectiu: 160 PDE i 30 PME aprovats.
+- **Decret 132/2024**: Zones amb superacions: PDE en 12 MESOS, informe de l'ATM i seguiment BIENNAL.
+
+---
+
+## Tema 121. Decret 132/2024 referent al Pla de Qualitat de l'Aire amb horitzó a 2027.
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **L34_2007** (Llei 34/2007, de qualitat de l'aire i protecció de l'atmosfera).
+
+El DECRET 132/2024, de 30 de juliol (DOGC 9223, de 9-8-2024; vigent des del 10-8-2024), aprova tres coses: el PLA DE QUALITAT DE L'AIRE, HORITZÓ 2027, el PLA D'ACCIÓ A CURT TERMINI per alts nivells de contaminació i unes DETERMINACIONS NORMATIVES d'obligat compliment (mobilitat, planejament, ZBE, indústria i òrgans). Respon a les superacions de NO2 i d'ozó i a les condemnes del TJUE i del TSJC. A l'examen cauen els contaminants, l'àmbit, les obligacions per a municipis i empreses, els òrgans i la vigència.
+
+### 1. Antecedents i motius
+- Marc: DIRECTIVA 2008/50/CE, RD 102/2011 (valors límit i objectiu) i LLEI 34/2007, de qualitat de l'aire.
+- Plans anteriors: Decret 152/2007 (pla 2007-2010) i Acord GOV/127/2014 (pla horitzó 2020).
+- STJUE de 22-12-2022 (C-125/20): incompliment del valor límit de NO2 a les zones ES0901 ÀREA DE BARCELONA i ES0902 VALLÈS-BAIX LLOBREGAT.
+- STSJC 4365/2022: obligació d'aprovar plans per a l'OZÓ troposfèric.
+- Fruit de la TERCERA CIMERA DE LA QUALITAT DE L'AIRE (18-3-2022): mesures en 11 SECTORS.
+
+### 2. Objecte, àmbit i contingut
+- Objecte (art. 2): complir els valors límit i objectiu del RD 102/2011 per a NO2, PM10, PM2,5, BENZO(A)PIRÈ i OZÓ; finalitat: apropar-se als VALORS GUIA DE L'OMS.
+- Àmbit (art. 3): TOT EL TERRITORI DE CATALUNYA, amb mesures específiques per a les ZONES AMB SUPERACIONS (annex 4).
+- El pla té un capítol de mesures (cap. 5) per blocs: transport terrestre i mobilitat, indústria i energia, domèstic, ramader i agrícola, planificació, transport marítim i aeri, fiscalitat, sensibilització i innovació.
+- El capítol 8 compara l'ESCENARI TENDENCIAL i l'ESCENARI PROPOSTA.
+- Estructura del decret: 3 capítols, 31 articles, 4 DA, 3 DT, 2 DF i 5 annexos.
+
+### 3. Determinacions de mobilitat
+| Article | Obligació |
+|---|---|
+| Art. 11 (EAMG) | En zones amb superacions, són implantacions singulars els comerços de 2.500 m2 de venda o més i les naus industrials o logístiques de més de 25.000 m2 de sostre; cal avaluar NOx, PM10 i PM2,5 |
+| Art. 12 (PDE) | Plans de desplaçament d'empresa en zones amb superacions, en 12 MESOS, amb informe de l'autoritat territorial de la mobilitat i seguiment BIENNAL |
+| Art. 13 (aparcament) | PMU de municipis de més de 20.000 habitants en zones amb superacions: menys places no regulades, places regulades a menys de 500 m de les estacions, tarifes en episodis |
+| Art. 14 (recàrrega) | Des de l'1-1-2025, punts públics de 43 kW o més: pagament amb TARGETA BANCÀRIA i interoperabilitat OCPI |
+*Art. 15: el planejament ha d'incorporar mesures en sectors residencials, sanitaris o docents a prop de vies de més de 50 km/h.*
+
+### 4. Zones de baixes emissions (secció quarta)
+- Art. 18: OBLIGATÒRIES en municipis de MÉS DE 50.000 HABITANTS i de més de 20.000 en zones amb superacions.
+- Art. 19: superfície mínima del 25 % del sòl urbà majoritàriament RESIDENCIAL (es pot arribar-hi en 4 anys).
+- Art. 21: en municipis de més de 50.000, restricció dels vehicles SENSE ETIQUETA des de la implantació i de l'ETIQUETA B abans de l'1-1-2028.
+- Art. 21.4: exempció per renda inferior a 2 VEGADES L'IPREM; art. 21.5: màxim 24 DIES l'any per als vehicles no aptes.
+- Art. 23: plataforma de la Generalitat per a les autoritzacions excepcionals.
+
+### 5. Òrgans, seguiment i vigència
+- COMISSIÓ RECTORA (art. 30): la presideix la persona titular de la DG de qualitat de l'aire; 11 vocals (ATM, FMC, ACM...). Proposa la revisió.
+- TAULA DE QUALITAT DE L'AIRE DE CATALUNYA (art. 31): òrgan transversal presidit pel CONSELLER d'acció climàtica.
+- Avaluació ANUAL de la implantació per la direcció general (art. 5); revisió si hi ha nova normativa més exigent o si l'avaluació de 2025 ho aconsella (art. 6).
+- El Pla d'acció a curt termini és la mesura EA1 del pla (art. 8).
+- Vigència fins al 31 DE DESEMBRE DE 2027, prorrogada fins que s'aprovin nous plans (DF 1a).
+
+### Punts clau
+- **Contaminants**: NO2, PM10, PM2,5, benzo(a)pirè i ozó.
+- **Obligacions clau**: ZBE: més de 50.000 hab. (i més de 20.000 en zones amb superacions). PDE en zones amb superacions en 12 mesos.
+- **Òrgans**: Comissió Rectora (DG) i Taula de Qualitat de l'Aire (conseller).
+- **Vigència**: Fins al 31-12-2027, prorrogable.
+
+---
+
+## Tema 122. Zones de Baixes Emissions. Marc normatiu i estratègies per al seu desenvolupament.
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)); **RD1052_2022** (RD 1052/2022, pel qual es regulen les zones de baixes emissions); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **RGV** (RD 2822/1998, Reglament general de vehicles).
+
+Una ZONA DE BAIXES EMISSIONS (ZBE) és un àmbit CONTINU on es restringeix l'accés, la circulació i l'estacionament de vehicles segons el seu nivell d'emissions, per millorar la qualitat de l'aire i mitigar el canvi climàtic. El marc té tres capes: la LLEI 7/2021 (art. 14.3) imposa l'obligació, el RD 1052/2022 fixa els requisits mínims bàsics i, a Catalunya, el DECRET 132/2024 hi afegeix superfície, calendari i exempcions comunes. A l'examen cauen els llindars de població, el contingut del projecte, els terminis i les etiquetes ambientals.
+
+### 1. Llei 7/2021, de canvi climàtic (art. 14.3)
+- Municipis de MÉS DE 50.000 HABITANTS i territoris insulars: PMUS amb mesures de mitigació, inclosa una ZBE, ABANS DE 2023.
+- També els de MÉS DE 20.000 habitants quan superin els valors límit del RD 102/2011.
+- Definició: àmbit delimitat, de CARÀCTER CONTINU, amb restriccions segons la classificació del Reglament general de vehicles.
+- Qualsevol REGRESSIÓ d'una ZBE existent necessita l'INFORME PREVI de l'òrgan autonòmic de medi ambient.
+
+### 2. RD 1052/2022: requisits mínims
+- Objectius principals (art. 3): MILLORAR LA QUALITAT DE L'AIRE i MITIGAR EL CANVI CLIMÀTIC; també soroll, canvi modal i eficiència.
+- Delimitació (art. 4): segons orígens i destinacions, evitant que el trànsit es concentri a les àrees ADJACENTS i buscant un «EFECTE CONTAGI».
+- ZONES D'ESPECIAL SENSIBILITAT a prop d'escoles, hospitals i residències de gent gran (art. 4.3).
+- Restriccions segons l'ANNEX II.E del Reglament general de vehicles (art. 5).
+- INFORMACIÓ PÚBLICA de 30 DIES com a mínim (art. 11).
+- REVISIÓ als TRES ANYS i després cada QUATRE (art. 10.4).
+- És legislació BÀSICA de medi ambient (art. 149.1.23a CE).
+
+### 3. Etiquetes ambientals (RGV, annex II.E)
+| Etiqueta | Turismes i furgonetes (M1, N1) |
+|---|---|
+| 0 EMISSIONS | Elèctrics de bateria, autonomia estesa, hidrogen, endollables amb 40 km o més |
+| ECO | Endollables de menys de 40 km, híbrids no endollables, gas natural i GLP |
+| C | Gasolina EURO 4, 5 o 6 i dièsel EURO 6 |
+| B | Gasolina EURO 3 i dièsel EURO 4 o 5 |
+| A (sense etiqueta) | La resta |
+*Les restriccions afecten primer els vehicles amb més potencial contaminant.*
+
+### 4. Decret 132/2024: regles catalanes
+- Obligació (art. 18): més de 50.000 habitants i més de 20.000 en ZONES AMB SUPERACIONS. Es poden fer ZBE SUPRAMUNICIPALS.
+- Superfície mínima (art. 19): 25 % del sòl urbà majoritàriament residencial, assolible en 4 ANYS.
+- Horari preferent (art. 20): dies laborables de 7 A 20 H.
+- Calendari (art. 21): més de 50.000 hab., SENSE ETIQUETA des de l'inici i ETIQUETA B abans de l'1-1-2028; més de 20.000, sense etiqueta abans de l'1-1-2026.
+- Exempcions: renda inferior a 2 VEGADES L'IPREM; 24 DIES l'any; residents, 52 dies el primer any; furgonetes de repartiment N1, 2 anys, i N2 i N3, 3 anys.
+
+### 5. Estratègies per desplegar-la
+- Integrar la ZBE al PMUS i al pla de qualitat de l'aire.
+- Mesures complementàries (art. 20.4 Decret 132/2024): aparcament amb criteris ambientals, APARCAMENTS D'ENLLAÇ, més transport públic, infraestructura per a vianants i bicicletes, ZONES PACIFICADES, gestió de mercaderies i ajuts a la renovació del parc.
+- Distribució de mercaderies cap a zero emissions i CICLOLOGÍSTICA (art. 5.1 RD 1052/2022).
+- Coordinació metropolitana i criteris homogenis de DUM (art. 13 RD 1052/2022).
+
+### 6. Contingut mínim del projecte (annex I.A RD 1052/2022)
+- DELIMITACIÓ del perímetre i estacions de mesura de la qualitat de l'aire.
+- Informació general: tipus de zona, superfície contaminada, POBLACIÓ EXPOSADA i autoritats responsables.
+- Anàlisi de COHERÈNCIA amb els instruments de planificació existents.
+- Naturalesa i ORIGEN de la contaminació, amb caracterització del PARC CIRCULANT.
+- OBJECTIUS QUANTIFICABLES, mesures amb calendari i anàlisi d'alternatives a les restriccions absolutes (modulació horària, règims transitoris).
+- SISTEMA DE CONTROL d'accessos i ANÀLISI JURÍDICA (competència i potestat sancionadora).
+- El Decret 132/2024 (art. 20) hi afegeix CRONOGRAMA, tipologia de vehicles afectats, HORARI i mesures complementàries.
+
+### Punts clau
+- **Llei 7/2021**: ZBE obligatòria en municipis de més de 50.000 habitants abans de 2023.
+- **RD 1052/2022**: Informació pública: 30 DIES. Revisió: 3 ANYS i després cada 4.
+- **Decret 132/2024**: 25 % del sòl urbà residencial. Sense etiqueta des de l'inici i B abans de 2028 (més de 50.000 hab.).
+
+---
+
+## Tema 123. Control de les Zones de Baixes Emissions.
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **RD1052_2022** (RD 1052/2022, pel qual es regulen les zones de baixes emissions); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **ORDZBECORN** (Ordenança de restricció de vehicles per la qualitat de l'aire (ZBE) de Cornellà de Llobregat (BOPB 2-12-2025)).
+
+Una ZBE només és efectiva si es CONTROLA. El control combina la COMPETÈNCIA MUNICIPAL de trànsit, un SISTEMA AUTOMÀTIC de lectura de matrícules connectat a un REGISTRE d'autoritzacions, la SENYALITZACIÓ oficial, un RÈGIM SANCIONADOR estatal i un SEGUIMENT dels efectes amb indicadors. A l'examen cauen la infracció (art. 76.z3 TRLSV), la multa, el senyal, els indicadors mínims i qui gestiona les autoritzacions a l'àrea metropolitana.
+
+### 1. Base competencial
+- Art. 7 TRLSV: els municipis regulen, gestionen, vigilen i sancionen el trànsit en les VIES URBANES.
+- Art. 18 TRLSV: per MOTIUS MEDIAMBIENTALS es pot prohibir total o parcialment l'accés a parts de la via, amb caràcter general o per a determinats vehicles.
+- Art. 16.4 Llei 34/2007: les entitats locals poden restringir el trànsit per complir els nivells de qualitat de l'aire.
+
+### 2. Sistema de control d'accessos
+- El projecte de ZBE ha d'incloure el SISTEMA DE CONTROL d'accessos, circulació i estacionament (annex I.A.8 RD 1052/2022).
+- Habitualment, CÀMERES DE LECTURA DE MATRÍCULES que contrasten cada vehicle amb la base de dades de la DGT i amb el registre d'autoritzacions.
+- Àrea metropolitana: REGISTRE METROPOLITÀ DE VEHICLES ESTRANGERS I ALTRES VEHICLES AUTORITZATS de l'AMB, reconegut per la DA 2a del Decret 132/2024.
+- Art. 23 Decret 132/2024: la Generalitat posa a disposició dels ens locals una PLATAFORMA d'autoritzacions excepcionals, interoperable amb les municipals.
+- Cornellà (art. 12 de l'ordenança): control automàtic amb lectura de matrícules i la plataforma de l'AMB, sens perjudici de la GUÀRDIA URBANA.
+- Les autoritzacions diàries de Cornellà es poden demanar fins a 24 HORES DESPRÉS de l'accés (tres dies si és una urgència mèdica): el sistema creua l'accés amb el registre abans de denunciar.
+
+### 6. Obligacions d'informació (art. 10.3 i 12 RD 1052/2022)
+- En UN MES des de l'establiment, informar el Ministeri per a la Transició Ecològica i l'òrgan autonòmic de medi ambient: delimitació, superfície, mesures, calendari i indicadors.
+- Trametre també la NORMATIVA municipal en un mes des que entri en vigor i la documentació que acrediti el control i les sancions.
+- Mentre no es rebi aquesta documentació, la ZBE NO es considera correctament implantada.
+- Les dades de seguiment s'han de publicar com a DADES OBERTES (Llei 37/2007).
+
+### 3. Senyalització i informació
+- Art. 14 RD 1052/2022: senyal de la INSTRUCCIÓ MOV 21/3 de la DGT (2 de juny de 2021) als punts d'accés.
+- Art. 10.2: informar la DGT del contorn, l'horari i els vehicles permesos en UN MES; la DGT ho difon pel PUNT D'ACCÉS NACIONAL de trànsit i mobilitat.
+- Art. 10.3: per considerar la ZBE correctament implantada cal acreditar el sistema de control i l'aplicació efectiva del règim sancionador, SENSE SISTEMES TRANSITORIS D'AVISOS.
+
+### 4. Règim sancionador
+| Element | Regla |
+|---|---|
+| Infracció | GREU: no respectar les restriccions de les ZBE i dels episodis de contaminació (art. 76.z3 TRLSV, afegit per la Llei 18/2021) |
+| Multa | 200 EUROS (art. 80.1 TRLSV) |
+| Pagament voluntari | REDUCCIÓ DEL 50 % si es paga en 20 DIES NATURALS (art. 94 TRLSV) |
+| Procediment | Títol V del TRLSV (art. 15 RD 1052/2022) |
+*A Cornellà, reincidència: +30 % de la quantia mínima, i els ingressos es destinen a la mobilitat sostenible.*
+
+### 5. Seguiment dels efectes
+- Art. 12 RD 1052/2022: indicadors mínims: NO2 (VALOR LÍMIT HORARI I ANUAL), REPARTIMENT MODAL del cotxe i % de VEHICLES ZERO EMISSIONS.
+- El seguiment ha de cobrir també les ZONES COLINDANTS, per evitar efectes negatius fora de la ZBE.
+- INFORME cada QUATRE ANYS publicat al web municipal i dades obertes.
+- Art. 24 Decret 132/2024: indicadors de NO2, PM10, PM2,5 i OZÓ, amb dades de la XARXA DE VIGILÀNCIA (XVPCA), modelització o mesuraments indicatius.
+
+### Punts clau
+- **Sanció**: Infracció GREU (art. 76.z3 TRLSV): 200 EUROS; 100 euros amb pagament en 20 dies.
+- **Senyal**: Instrucció MOV 21/3 de la DGT.
+- **Indicadors mínims**: NO2, repartiment modal del cotxe i % de vehicles zero emissions; informe cada 4 anys.
+
+---
+
+## Tema 124. Ordenança relativa a la restricció de l'accés, circulació i estacionament de determinats vehicles a la ciutat de Cornellà de Llobregat amb l'objectiu de preservar i millorar la qualitat d'aire.
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **ORDZBECORN** (Ordenança de restricció de vehicles per la qualitat de l'aire (ZBE) de Cornellà de Llobregat (BOPB 2-12-2025)); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)).
+
+L'ORDENANÇA relativa a la restricció de l'accés, circulació i estacionament de determinats vehicles a Cornellà de Llobregat per preservar i millorar la qualitat de l'aire es va aprovar definitivament i es va publicar íntegrament al BOPB del 2 DE DESEMBRE DE 2025 (edicte de l'1-12-2025). Regula la ZBE municipal dins de les ZBE de la metròpolis, en compliment de l'art. 14 de la Llei 7/2021 i del Decret 132/2024. A l'examen cauen l'àmbit, els vehicles afectats, l'horari, les exempcions, les autoritzacions i la sanció.
+
+### 1. Estructura i fonaments
+- QUATRE CAPÍTOLS, QUINZE ARTICLES, una disposició transitòria, disposicions finals i QUATRE ANNEXOS.
+- Competència: TRLSV (arts. 7 i 18), Llei 34/2007 (art. 16.4), LRBRL (art. 25.2) i Estatut (art. 84.2).
+- Cornellà és a la ZONA DE QUALITAT DE L'AIRE 1 i va ser declarada zona de protecció especial pel Decret 226/2006 (NO2 i PM10).
+- Antecedent: condicions de la ZBE RONDES DE BARCELONA en episodis (AMB, 2017), consensuades amb Barcelona, l'Hospitalet, Sant Adrià, Esplugues i Cornellà.
+- Entrada en vigor: QUINZE DIES després de la publicació íntegra (art. 70.2 LRBRL).
+
+### 2. Àmbit, vehicles i horari
+| Aspecte | Regla |
+|---|---|
+| Àmbit (annex 1) | TOT EL TERME MUNICIPAL de Cornellà |
+| Vehicles més contaminants (annex 2) | Categories L, M o N SENSE DISTINTIU AMBIENTAL de la DGT |
+| Horari (art. 7) | Dies LABORABLES, de dilluns a divendres, de 7.00 A 20.00 H |
+| Episodis (art. 8) | La declaració d'episodi activa el protocol i el decret d'alcaldia corresponent |
+*Per decret d'alcaldia es pot modificar la delimitació per motius excepcionals i motivats.*
+
+### 3. Exempcions (art. 10)
+- Vehicles per a PERSONES AMB MOBILITAT REDUÏDA.
+- Vehicles de SERVEIS D'EMERGÈNCIA I ESSENCIALS.
+- Vehicles que transporten persones amb malalties o discapacitats que impedeixen el transport públic.
+- Vehicles ESTRANGERS amb requisits equivalents a les etiquetes.
+- Cal sempre la inscripció al REGISTRE METROPOLITÀ de l'AMB (art. 9; reglament de 21-5-2019).
+
+### 4. Autoritzacions (art. 11)
+- DIÀRIES per a accessos esporàdics (també clàssics i històrics): màxim 24 L'ANY, sol·licitades com a molt 24 HORES després de l'accés (3 dies per urgència mèdica).
+- TEMPORALS per a vehicles singulars (annex 3) i activitats o esdeveniments autoritzats.
+- PROFESSIONALS a qui manquen com a màxim 5 ANYS DE COTITZACIÓ per jubilar-se, si el vehicle és necessari per a la feina (règim transitori fins a l'1-1-2031).
+- RENDES BAIXES: ingressos inferiors a 2 VEGADES L'IPREM (2,5 amb 2 persones; 2,9 amb 3; 3,3 amb 4; 3,7 amb 5; 4 amb 6 o més).
+- També: persones amb tractaments mèdics periòdics, compra de vehicle nou apte i proves de taller.
+- Vigència d'UN ANY, renovable.
+
+### 5. Control, seguiment i sancions
+- Control automàtic amb LECTURA DE MATRÍCULES i la plataforma de l'AMB; senyalització de la DGT (art. 12).
+- L'AJUNTAMENT analitza els efectes de la mesura en la qualitat de l'aire (art. 13).
+- Infracció GREU de l'art. 76.z3 TRLSV: multa de 200 EUROS (art. 15).
+- REINCIDÈNCIA (més d'una infracció en un any declarada per resolució ferma): +30 %.
+- Els ingressos de les multes es destinen a la MOBILITAT SOSTENIBLE.
+- AVALUACIÓ NORMATIVA com a mínim cada 5 ANYS (art. 130 LPAC).
+
+### 6. Encaix metropolità i català
+- La ZBE de Cornellà forma part de les ZBE DE LA METRÒPOLIS: el conjunt de ZBE dels municipis de l'AMB (art. 4.1.b).
+- S'aplica en coordinació amb l'AMB, l'Administració General de l'Estat i la Generalitat (art. 5). La XARXA DE VIGILÀNCIA I PREVISIÓ DE LA CONTAMINACIÓ ATMOSFÈRICA (XVPCA) depèn de la Generalitat.
+- L'accés pot estar subjecte a una TAXA si ho preveu l'ordenança fiscal (Text refós de la Llei d'hisendes locals).
+- Acord per a la millora de la qualitat de l'aire a Catalunya: ZBE a tots els municipis de MÉS DE 20.000 HABITANTS abans d'acabar 2025.
+- Primera Cimera de la Qualitat de l'Aire (6-3-2017): objectiu de reduir un 30 % les emissions de contaminants locals en 15 anys.
+
+### Punts clau
+- **Publicació**: BOPB del 2-12-2025; vigent 15 dies després.
+- **Regla bàsica**: Tot el terme municipal; vehicles L, M i N sense etiqueta; dies laborables de 7 a 20 h.
+- **Autoritzacions**: Màxim 24 diàries l'any; renda inferior a 2 IPREM; professionals a 5 anys de la jubilació.
+- **Sanció**: 200 euros; +30 % per reincidència.
+
+---
+
+## Tema 125. Mapa de capacitat acústica.
+*Bloc 9 · Específic · Qualitat de l'aire, ZBE, soroll i ordenances*
+
+Normes: **L16_2002** (Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)); **D176_2009** (Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002 de protecció contra la contaminació acústica).
+
+El MAPA DE CAPACITAT ACÚSTICA és l'instrument que ASSIGNA ELS NIVELLS D'IMMISSIÓ fixats com a OBJECTIUS DE QUALITAT en un territori (art. 4.o LLEI 16/2002, de protecció contra la contaminació acústica). Divideix el municipi en zones de sensibilitat acústica i fixa els valors límit de cada zona. L'elaboren i aproven els AJUNTAMENTS. El desenvolupen el DECRET 245/2005 (criteris d'elaboració) i el DECRET 176/2009 (Reglament de la Llei 16/2002). A l'examen cauen les zones, els valors en dB(A), els períodes i les diferències amb el mapa estratègic de soroll.
+
+### 1. Obligació i contingut (art. 9 Llei 16/2002)
+- Els AJUNTAMENTS l'han d'elaborar i aprovar; poden demanar suport tècnic al departament.
+- Els municipis de MENYS DE 1.000 HABITANTS poden delegar-ne la gestió al consell comarcal o a un altre ens supramunicipal.
+- Contingut: immissió calculada o mesurada, models de càlcul, dades d'entrada, afectació dels sectors exposats, ZONES DE SENSIBILITAT atribuïdes i VALORS LÍMIT I D'ATENCIÓ de cada zona.
+- Ha d'incloure les limitacions de les SERVITUDS AERONÀUTIQUES.
+- Només es pot modificar quan canvia l'ORDENACIÓ URBANÍSTICA o el PLANEJAMENT VIARI.
+- El PLANEJAMENT URBANÍSTIC ha de tenir en compte les zones de sensibilitat del mapa.
+
+### 2. Zones de sensibilitat acústica
+| Zona i ús | Ld (7-21 h) | Le (21-23 h) | Ln (23-7 h) |
+|---|---|---|---|
+| A2 sanitari, docent i cultural | 55 | 55 | 45 |
+| A3 habitatges en medi rural | 57 | 57 | 47 |
+| A4 predomini RESIDENCIAL | 60 | 60 | 50 |
+| B1, B2, B3 (moderada) | 65 | 65 | 55 |
+| C1 recreatiu i espectacles | 68 | 68 | 58 |
+| C2 predomini INDUSTRIAL | 70 | 70 | 60 |
+*Valors límit d'immissió en dB(A) (annex A Decret 176/2009). A1 (espais naturals) i C3 (sistemes d'infraestructures) no tenen valor fix. VALORS D'ATENCIÓ: +5 dB(A) en zones urbanitzades existents.*
+
+### 3. Regles de zonificació (Decret 176/2009)
+- Cap punt pot pertànyer a DUES ZONES alhora (art. 10.4).
+- Si hi concorren diversos usos, es classifica segons l'ÚS PREDOMINANT (art. 10.5).
+- El pas entre zones ha de ser PROGRESSIU: de C a A s'ha de passar per B.
+- Cal AUDIÈNCIA als municipis limítrofs (art. 10.6).
+- REVISIÓ com a màxim cada DEU ANYS (art. 5.3 Llei; art. 11 Reglament) i sempre que canviïn els usos del sòl.
+- Cada zona té un COLOR al plànol: A verd, B groc, C vermell.
+
+### 4. Zones especials
+- ZONES DE SOROLL: entorn de les infraestructures de transport, delimitat per la corba ISÒFONA; les delimita l'ADMINISTRACIÓ TITULAR de la infraestructura i s'incorporen al mapa a títol informatiu.
+- ZEPQA (zona d'especial protecció de la qualitat acústica): en entorn urbà no superar Ld i Le de 55 i Ln de 45 dB(A); en camp obert, 50 i 40. La declara l'ajuntament (sòl urbà o urbanitzable) o el departament (sòl no urbanitzable).
+- ZARE (zona acústica de règim especial): la declara l'AJUNTAMENT quan se superen en 10 dB(A) o més els valors de zona moderada dues vegades per setmana durant dues setmanes consecutives o tres d'alternes en un mes.
+
+### 5. Efectes pràctics
+- No es poden concedir LLICÈNCIES d'habitatges, hospitals, centres educatius o culturals si s'incompleixen els objectius de qualitat, llevat de zones urbanitzades existents o interès públic motivat, complint els valors interiors (art. 12 Decret 176/2009).
+- Serveix de referència per avaluar ACTIVITATS i INFRAESTRUCTURES i per als objectius acústics de les ZBE (art. 9 RD 1052/2022).
+- Diferència: el mapa de capacitat fixa OBJECTIUS; el MAPA ESTRATÈGIC DE SOROLL avalua l'EXPOSICIÓ real de la població.
+
+### Punts clau
+- **Definició**: Assigna els nivells d'immissió fixats com a objectius de qualitat (art. 4.o Llei 16/2002). L'aprova l'AJUNTAMENT.
+- **Valors**: Zona A: 60/60/50 dB(A). Zona B: 65/65/55. Zona C: 70/70/60 (Ld/Le/Ln).
+- **Revisió**: Màxim cada 10 ANYS.
+- **ZARE**: +10 dB(A) sobre la zona moderada, 2 cops per setmana, 2 setmanes seguides o 3 alternes en un mes.
