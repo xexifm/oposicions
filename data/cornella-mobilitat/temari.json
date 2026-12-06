@@ -187,6 +187,30 @@
   "RGV": {
    "name": "RD 2822/1998, Reglament general de vehicles",
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826"
+  },
+  "D466_2004": {
+   "name": "Decret 466/2004, de 28 de desembre, relatiu a determinats instruments de planificació de la mobilitat i al Consell de la Mobilitat",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2004/12/28/466"
+  },
+  "L23_1983": {
+   "name": "Llei 23/1983, de 21 de novembre, de política territorial",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/1983/11/21/23"
+  },
+  "L12_1987": {
+   "name": "Llei 12/1987, de 28 de maig, de regulació del transport de viatgers per carretera mitjançant vehicles de motor",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/1987/05/28/12"
+  },
+  "L21_2015": {
+   "name": "Llei 21/2015, de 29 de juliol, de finançament del sistema de transport públic de Catalunya",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/29/21"
+  },
+  "PDI2021": {
+   "name": "Pla director d'infraestructures del transport públic col·lectiu 2021-2030 (ATM Àrea de Barcelona)",
+   "url": "https://www.atm.cat/mobilitat/pla-director-d-infraestructures/documents-del-pdi/pdi-2021-20301"
+  },
+  "PTVC2020": {
+   "name": "Pla de transport de viatgers de Catalunya 2020 (Acord de Govern de 7-3-2017)",
+   "url": "https://territori.gencat.cat/ca/01_departament/estrategia/plans-sectorials/pla-transport-viatgers-catalunya-2020/"
   }
  },
  "blocks": {
@@ -461,7 +485,8 @@
    "block": 7,
    "blockName": "Específic · Legislació i planificació de la mobilitat",
    "sources": [
-    "L9_2003"
+    "L9_2003",
+    "D466_2004"
    ]
   },
   {
@@ -481,7 +506,9 @@
    "blockName": "Específic · Legislació i planificació de la mobilitat",
    "sources": [
     "D362_2006",
-    "L9_2003"
+    "L9_2003",
+    "D466_2004",
+    "L23_1983"
    ]
   },
   {
@@ -490,7 +517,9 @@
    "block": 7,
    "blockName": "Específic · Legislació i planificació de la mobilitat",
    "sources": [
-    "L9_2003"
+    "PDI2021",
+    "L9_2003",
+    "D466_2004"
    ]
   },
   {
@@ -499,7 +528,11 @@
    "block": 7,
    "blockName": "Específic · Legislació i planificació de la mobilitat",
    "sources": [
-    "L9_2003"
+    "PTVC2020",
+    "L12_1987",
+    "L9_2003",
+    "L21_2015",
+    "L23_1983"
    ]
   },
   {

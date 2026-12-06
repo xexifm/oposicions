@@ -293,6 +293,14 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   es confirmin a les Bases Generals o a la convocatòria de l'exercici).
 - Volum per tema específic: **resum + 10 preguntes** (sense casos de moment). Lots de 5 temes.
 - Si es corregeix el temari general a `data/cornella`, cal copiar-ho també aquí.
+- **Fonts verificades per tema** (llegir-les del text oficial, no de memòria):
+  - Llei 9/2003: text consolidat del BOE (`BOE-A-2003-14191`); el portal jurídic es carrega amb JS.
+  - Decrets 344/2006 i 362/2006: PDF del portal jurídic via
+    `portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=…&type=01` + `pdftotext`.
+  - PDI 2021-2030: documents de l'ATM (`www.atm.cat`, apartat Pla director d'infraestructures).
+  - PTVC 2020: `territori.gencat.cat` → Estratègia → Plans sectorials (PDF de 287 pàgines).
+  - Els plans (PDI, PTVC) tenen clau a `norms` (`PDI2021`, `PTVC2020`) i token a `LAW_TOKENS`.
+- Progrés: lots 101-105 i 106-110 fets (resum + 10 preguntes cadascun).
 
 ---
 

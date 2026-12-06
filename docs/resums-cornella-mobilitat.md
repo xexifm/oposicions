@@ -1382,3 +1382,313 @@ Indicadors per avaluar-ho: REPARTIMENT MODAL, percentatge d'espai viari per mode
 - **Per què**: Carril 3,5 m: cotxe 2.000, bus 9.000, bici 14.000, vianants 19.000 persones/h; Seguretat dels vulnerables, equitat, energia
 - **Normes**: Llei 9/2003 art. 3.c: prioritat del transport públic, a peu i en bici (principis art. 2.c-d); RGC art. 50 (RD 970/2020): 20 / 30 / 50 km/h; VMP (RGV): 6-25 km/h; RD 518/2026 (1-10-2026): prioritat del vianant (art. 121.1), voreres prohibides a tot vehicle (art. 152.1), VMP des de 15 anys
 - **Matisos**: No és exclusió del cotxe; El cotxe elèctric no canvia de nivell
+
+---
+
+## Tema 106. Llei 9/2003, de 13 de juny, de mobilitat de Catalunya.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D466_2004** (Decret 466/2004, de 28 de desembre, relatiu a determinats instruments de planificació de la mobilitat i al Consell de la Mobilitat).
+
+La Llei 9/2003, de 13 de juny, de la mobilitat, és la norma marc catalana: fixa els PRINCIPIS i OBJECTIUS de la mobilitat sostenible, crea un sistema JERÀRQUIC d'instruments de planificació (DNM, PDM, plans específics i PMU), regula els instruments de programació i d'avaluació (amb l'ESTUDI D'AVALUACIÓ DE LA MOBILITAT GENERADA) i crea els òrgans de gestió i participació (AUTORITATS TERRITORIALS DE LA MOBILITAT i CONSELL CATALÀ DE LA MOBILITAT). A l'examen cauen sobretot el contingut i la tramitació de cada instrument, les revisions cada SIS ANYS i l'obligatorietat del PMU.
+
+### 1. Objecte, principis i objectius (arts. 1-4)
+L'art. 1 fixa l'objecte: establir els principis i objectius de la mobilitat de les persones i del transport de mercaderies en el marc d'una MOBILITAT SOSTENIBLE I SEGURA, i determinar els instruments per assolir-los.
+
+- Art. 2 (PRINCIPIS, lletres a-j): dret a l'ACCESSIBILITAT amb el MÍNIM IMPACTE AMBIENTAL possible (a); prioritat dels mitjans de MENOR COST SOCIAL I AMBIENTAL (c-d); integrar el desenvolupament urbà i la mobilitat (i).
+- Art. 3 (OBJECTIUS, lletres a-x): integrar urbanisme i mobilitat (a), prioritzar el transport públic i els modes de baix impacte (c), relacionar l'ús del sòl amb l'oferta de transport públic (x).
+- Art. 3 bis (Llei 21/2015): el transport públic és un SERVEI D'INTERÈS GENERAL de caràcter universal.
+- Art. 4: definicions d'ACCESSIBILITAT (a) i de MOBILITAT SOSTENIBLE (f), entre d'altres.
+
+### 2. Instruments de planificació (art. 5.2)
+| Instrument | Àmbit i naturalesa | Aprovació | Revisió |
+|---|---|---|---|
+| DIRECTRIUS NACIONALS DE MOBILITAT (art. 6) | Tot Catalunya; PLA TERRITORIAL SECTORIAL | Govern (en dona compte al Parlament) | Com a mínim cada 6 anys |
+| PLANS DIRECTORS DE MOBILITAT (art. 7) | Desplegament TERRITORIALITZAT de les DNM | Govern; iniciativa de l'autoritat territorial de la mobilitat | Cada 6 anys i quan es modifiquin les DNM |
+| PLANS ESPECÍFICS (art. 8) | Desplegament SECTORIALITZAT per modes o infraestructures | Segons reglament i normativa sectorial | Segons la seva normativa |
+| PLANS DE MOBILITAT URBANA (art. 9) | Municipi o diversos municipis | Ajuntament, amb informe previ de l'ATM | Cada 6 anys |
+*Els plans específics que abasten tot Catalunya tenen consideració de PLA TERRITORIAL SECTORIAL (art. 8.4); la DA1 hi inclou el Pla de transport de viatgers i el Pla de carreteres.*
+
+### 3. El pla de mobilitat urbana (art. 9)
+- És el DOCUMENT BÀSIC per configurar les estratègies de mobilitat sostenible dels municipis (9.1).
+- Ha d'incloure un PLA D'ACCÉS ALS SECTORS INDUSTRIALS del seu àmbit (9.3).
+- Participació del CONSELL TERRITORIAL DE LA MOBILITAT i INFORME PREVI de l'autoritat territorial de la mobilitat sobre la coherència amb el PDM (9.5).
+- OBLIGATORI per als municipis que han de prestar el SERVEI DE TRANSPORT COL·LECTIU URBÀ de viatgers (9.6): segons l'art. 26 LRBRL, els de més de 50.000 habitants, com Cornellà.
+- DT2: mentre no hi hagi PMU, cap projecte urbanístic de més de 25 MILIONS D'EUROS sense un EAMG que l'avali.
+
+### 4. Programació i avaluació (arts. 10-18)
+| Instrument | Contingut clau |
+|---|---|
+| Programa d'inversions (art. 11) | Prioritats i finançament de les actuacions dels PDM en un període mínim de 4 ANYS, amb avaluació MULTICRITERI |
+| Plans de serveis (art. 12) | Programen els serveis d'un mode i la participació dels operadors; informe de l'autoritat territorial de la mobilitat |
+| Informe bianual (art. 13.2) | Cada DOS ANYS, al Parlament i al Consell Català de la Mobilitat, amb les dades de l'Observatori i els indicadors |
+| Observatori Català de la Mobilitat (art. 14) | Recull i difon les dades de mobilitat; les dades són PÚBLIQUES |
+| Indicadors (art. 15) | Repartiment modal, seguretat, contaminació, soroll, energia, cost social... |
+| Estudi de viabilitat (art. 16) i avaluació ambiental (art. 17) | Abans de noves infraestructures; avaluació ESTRATÈGICA dels plans |
+| EAMG (art. 18) | Increment de desplaçaments d'una nova planificació o implantació i capacitat d'absorció; INFORMACIÓ PÚBLICA i informe de l'ATM |
+
+### 5. Òrgans de gestió i participació (arts. 19-23)
+- AUTORITATS TERRITORIALS DE LA MOBILITAT (art. 20): CONSORCIS de la Generalitat i els ens locals per elaborar i gestionar els PDM; PRESIDIDES pel conseller competent; representació PARITÀRIA.
+- Funcions pròpies (20.5): elaborar i avaluar el PDM; INFORMAR els PMU, plans de serveis i EAMG; mesures d'ús racional del vehicle privat i de l'espai viari; cultura de la mobilitat; seguretat.
+- Funcions delegables (20.6): planificació i coordinació del transport públic del seu àmbit i POLÍTICA DE TARIFES dels serveis adherits.
+- CONSELL CATALÀ DE LA MOBILITAT (arts. 21-22): òrgan CONSULTIU i de participació; informa les DNM i els PDM.
+- CONSELLS TERRITORIALS DE LA MOBILITAT (art. 23): participació a cada àmbit de PDM.
+
+### 6. Disposicions addicionals i finals
+- DA2: l'AUTORITAT DEL TRANSPORT METROPOLITÀ (Decret 48/1997) exerceix les funcions d'autoritat territorial de la mobilitat al seu àmbit, on hi ha Cornellà.
+- DA3: plans de mobilitat als POLÍGONS INDUSTRIALS amb la figura del GESTOR DE LA MOBILITAT.
+- DF2: el Govern havia d'aprovar les DNM en 18 mesos; ho va fer el Decret 362/2006.
+
+### Punts clau
+- **Instruments**: DNM > PDM > plans específics > PMU (art. 5.2); DNM, PDM i PMU: revisió cada 6 anys; DNM i plans específics de tot Catalunya = plans territorials sectorials
+- **PMU**: Obligatori si cal prestar transport col·lectiu urbà (art. 9.6; >50.000 hab.); Inclou pla d'accés als polígons (9.3); Informe previ de l'autoritat territorial de la mobilitat (9.5); DT2: sense PMU, cap projecte >25 M€ sense EAMG
+- **Òrgans**: Autoritats territorials = consorcis presidits pel conseller (art. 20); ATM informa PMU, plans de serveis i EAMG (20.5.b); Consell Català de la Mobilitat: consultiu (arts. 21-22); Informe al Parlament cada 2 anys (art. 13)
+
+---
+
+## Tema 107. Decret 344/2006 de regulació dels estudis d'avaluació de la mobilitat generada.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)).
+
+El Decret 344/2006, de 19 de setembre, desenvolupa l'art. 18 de la Llei 9/2003 i regula l'ESTUDI D'AVALUACIÓ DE LA MOBILITAT GENERADA (EAMG): un document que calcula els VIATGES que generarà un nou planejament o una IMPLANTACIÓ SINGULAR i proposa com absorbir-los amb transport públic, a peu i en bicicleta. Fixa quan és obligatori, els seus continguts mínims, les RÀTIOS de generació de viatges i d'aparcament (annexos) i la tramitació amb informe de l'autoritat territorial de la mobilitat. A l'examen cauen els llindars i les ràtios.
+
+### 1. Quan cal un EAMG (art. 3)
+- Plans territorials sectorials d'EQUIPAMENTS o SERVEIS (3.1.a).
+- PLANEJAMENT GENERAL i les seves revisions o modificacions que comportin una nova classificació de sòl urbà o urbanitzable (3.1.b).
+- PLANEJAMENT DERIVAT que impliqui la implantació de nous usos (3.1.c).
+- Exempció (3.2): municipis de MENYS DE 5.000 HABITANTS si el creixement és petit (fins a 250 habitatges, 1 ha de sòl comercial o 5 ha d'industrial).
+- IMPLANTACIONS SINGULARS (3.3-3.4): els projectes de les implantacions de la taula següent, si no s'han avaluat abans en el planejament.
+
+### 2. Implantacions singulars (art. 3.4)
+| Ús | Llindar |
+|---|---|
+| Comercial | Més de 5.000 m² de superfície de venda |
+| Oficines | Més de 10.000 m² de sostre |
+| Esportiu, lúdic o cultural | Aforament de més de 2.000 persones |
+| Hospitals | Més de 200 llits |
+| Centres educatius | Més de 1.000 alumnes |
+| Centres de treball | Més de 500 treballadors |
+| Qualsevol altra | Generació de més de 5.000 viatges al dia |
+
+### 3. Criteris de disseny de la xarxa (arts. 4-6 i 15-18)
+- Amplada de carrers (art. 4): 10 m en ZONA 30 i 11 m a la xarxa bàsica; +2 m si hi ha itinerari de bicicleta i +5 m si hi passa transport públic.
+- Pendents de vianants: màxim 8% (12% excepcional); per bicicleta, 5% (8% excepcional).
+- Xarxa de vianants (art. 15): PRIORITAT sobre els altres modes; carrers exclusius, carrers de convivència i zona 30; adaptada al Codi d'accessibilitat.
+- Transport públic (art. 16): parades a menys de 750 m; carril bus-taxi a partir de 20 busos en hora punta o 120 al dia.
+- Bicicleta (art. 17): cap itinerari en vies desdoblades o amb IMD superior a 3.000 vehicles si no és segregat.
+- Mercaderies (art. 6): magatzem del 10% del sostre comercial i places de CÀRREGA I DESCÀRREGA a la via pública.
+
+### 4. Ràtios de generació de viatges (annex 1)
+| Ús | Viatges al dia |
+|---|---|
+| Habitatge | El més gran de 7 per habitatge o 3 per persona |
+| Residencial (sostre) | 10 per cada 100 m² |
+| Comercial | 50 per cada 100 m² |
+| Oficines | 15 per cada 100 m² |
+| Industrial | 5 per cada 100 m² |
+| Equipaments | 20 per cada 100 m² |
+| Zones verdes | 5 per cada 100 m² de sòl |
+
+### 5. Aparcament de bicicletes i vehicles (annexos 2 i 3)
+| Ús | Bicicletes (annex 2) |
+|---|---|
+| Habitatge | El més gran de 2 per habitatge o 2 per cada 100 m² |
+| Comercial, oficines i industrial | 1 per cada 100 m² |
+| Docent | 5 per cada 100 m² |
+| Esportiu | 5 per cada 100 places d'aforament |
+| Estació de ferrocarril | 1 per cada 30 places ofertes |
+*Per a vehicles (annex 3), l'habitatge té una ràtio d'1 plaça per habitatge o per cada 100 m²; per a motos, 0,5 per habitatge o 1 per cada 200 m².*
+
+### 6. Contingut, finançament i tramitació (arts. 7-14 i 19-22)
+- Contingut: dades de mobilitat, viatges generats, xarxes de vianants, bicicleta, transport públic i vehicles, aparcament, mercaderies i INDICADORS DE GÈNERE (art. 10).
+- Implantacions singulars (art. 14): la distància a una infraestructura FIXA de transport col·lectiu, mesurada sobre la xarxa viària, ha de ser, amb caràcter general, INFERIOR A 500 m; i com a mínim hi ha d'haver una parada de transport de superfície. Les dades de mobilitat es preveuen amb un horitzó de 10 anys.
+- Finançament (art. 19): es calcula actualitzant a 10 ANYS el dèficit d'explotació del nou servei de transport públic de superfície, i el PROMOTOR hi participa.
+- Tramitació: l'EAMG se sotmet a INFORMACIÓ PÚBLICA amb el pla i a INFORME de l'autoritat territorial de la mobilitat, que l'ha d'emetre en UN MES; si no s'emet, es continua el procediment.
+- Si el pla no segueix les conclusions de l'informe, ho ha de JUSTIFICAR.
+
+### Punts clau
+- **Quan**: Planejament general amb nou sòl urbà/urbanitzable; Planejament derivat amb nous usos; Plans d'equipaments i implantacions singulars; Exempció: <5.000 hab. amb creixement petit
+- **Singulars**: Comercial >5.000 m² de venda · oficines >10.000 m²; Aforament >2.000 · hospital >200 llits; Escola >1.000 alumnes · >500 treballadors · >5.000 viatges/dia
+- **Ràtios**: Habitatge: màx(7/habitatge, 3/persona) viatges; Comercial 50 · equipaments 20 · oficines 15 · industrial 5 (per 100 m²); Bici: habitatge 2/habitatge; comercial 1/100 m²; estació tren 1/30 places
+- **Disseny i tràmit**: Carrer zona 30: 10 m; xarxa bàsica: 11 m (+2 bici, +5 TP); Parades <750 m; carril bus ≥20 busos/hora punta; Informe ATM en 1 mes; si no se segueix, justificar
+
+---
+
+## Tema 108. Decret 362/2006 pel qual s'aproven les Directius Nacionals de Mobilitat.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **D362_2006** (Decret 362/2006, pel qual s'aproven les Directrius Nacionals de Mobilitat); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D466_2004** (Decret 466/2004, de 28 de desembre, relatiu a determinats instruments de planificació de la mobilitat i al Consell de la Mobilitat); **L23_1983** (Llei 23/1983, de 21 de novembre, de política territorial).
+
+El Decret 362/2006, de 3 d'octubre, aprova les DIRECTRIUS NACIONALS DE MOBILITAT (DNM), el primer i superior instrument de planificació de la Llei 9/2003. Té naturalesa de PLA TERRITORIAL SECTORIAL per a tot Catalunya, fixa sis OBJECTIUS generals i 28 DIRECTRIUS que orienten els plans directors, els plans específics i els PMU, i es revisa com a mínim cada SIS ANYS. A l'examen cauen la naturalesa jurídica, els objectius i les directrius més relacionades amb la mobilitat urbana.
+
+### 1. Naturalesa i paper de les DNM
+- Art. 6 Llei 9/2003: són el MARC ORIENTADOR per aplicar els objectius de la llei mitjançant orientacions, criteris, objectius temporals, propostes operatives i INDICADORS DE CONTROL.
+- Art. 2 del Decret: tenen caràcter de PLA TERRITORIAL SECTORIAL (Llei 23/1983, de política territorial, i Llei 9/2003).
+- S'han d'adequar al PLA TERRITORIAL GENERAL de Catalunya (art. 6.3 Llei 9/2003).
+- Les elabora el departament competent i el Govern les aprova, amb informes del Consell Català de la Mobilitat, del Consell Assessor per al Desenvolupament Sostenible i de la Comissió Catalana de Seguretat Viària, i en dona compte al PARLAMENT.
+- Actuen com a FILTRE entre la diagnosi de la mobilitat i el pla d'acció dels instruments inferiors.
+
+### 2. Els sis objectius (art. 3)
+| Objectiu | Contingut |
+|---|---|
+| COMPETITIVITAT | Un sistema de transport més eficient per al sistema productiu |
+| INTEGRACIÓ SOCIAL | Una accessibilitat més universal |
+| QUALITAT DE VIDA | Reduir els impactes negatius de la mobilitat |
+| SALUT | Millorar les condicions de salut dels ciutadans |
+| SEGURETAT | Més seguretat en els desplaçaments |
+| SOSTENIBILITAT | Pautes de mobilitat més sostenibles |
+
+### 3. Directrius de transport públic i ús del cotxe (art. 4)
+- 1. Fomentar l'ús del TRANSPORT PÚBLIC.
+- 2. Aplicar les noves tecnologies a la INFORMACIÓ EN TEMPS REAL.
+- 3. Integrar el transport públic en el sistema INTERMODAL.
+- 4. Millorar la qualitat, fiabilitat i seguretat del transport públic de SUPERFÍCIE.
+- 5. Assegurar l'accessibilitat als CENTRES DE TREBALL I ESTUDI.
+- 11. RACIONALITZAR L'ÚS DEL VEHICLE PRIVAT en els desplaçaments urbans i metropolitans.
+
+### 4. Directrius de modes actius, seguretat i cultura (art. 4)
+- 12. Plans de millora de la SEGURETAT VIÀRIA per reduir els accidents i les víctimes mortals.
+- 13. Promoure els desplaçaments en MITJANS NO MECÀNICS, augmentant la seguretat i la comoditat de vianants i ciclistes.
+- 14. Promoure un CANVI DE CULTURA cap a la mobilitat sostenible i segura.
+- 15. Reduir l'IMPACTE associat a la mobilitat i millorar la qualitat de vida.
+- 27. Aprofundir en el CONEIXEMENT de la mobilitat.
+- 28. Promoure la PARTICIPACIÓ PÚBLICA i la gestió integrada de la mobilitat.
+
+### 5. Directrius de mercaderies, logística i planificació urbana
+| Àmbit | Directrius |
+|---|---|
+| Distribució urbana de mercaderies | 8 (actuacions amb els operadors), 24 (en el planejament urbanístic) i 26 (en la planificació del transport urbà i les ordenances) |
+| Ferrocarril i logística | 10 (ferrocarril competitiu), 16 (xarxa ferroviària de mercaderies), 17 i 19 (plataformes logístiques) |
+| Aeroports i ports | 6-7 (àrea d'influència i accés en transport públic), 20 (càrrega aèria), 21-22 (ports i transport marítim de curta distància) |
+| Urbanisme | 23: accessibilitat en transport públic, a peu i en bicicleta als NOUS DESENVOLUPAMENTS i als àmbits consolidats |
+| Xarxa viària i planificació | 18 (nivell mínim de servei viari) i 25 (accés en transport públic a les àrees allunyades) |
+
+### 6. Revisió i relació amb altres plans
+- Art. 5: revisió com a MÍNIM CADA SIS ANYS pel procediment de l'art. 3 del DECRET 466/2004, que regula la tramitació dels instruments de planificació i el Consell de la Mobilitat.
+- Disposició addicional: el PLA D'INFRAESTRUCTURES DEL TRANSPORT DE CATALUNYA s'havia d'adaptar a les DNM.
+- Les DNM fixen els àmbits dels PLANS DIRECTORS DE MOBILITAT (art. 7.2 Llei 9/2003), com el de la regió metropolitana de Barcelona.
+
+### Punts clau
+- **Naturalesa**: Decret 362/2006, de 3 d'octubre; Pla territorial sectorial per a tot Catalunya; Aprova el Govern i en dona compte al Parlament; Revisió mínima cada 6 anys (Decret 466/2004)
+- **Objectius (art. 3)**: Competitivitat · integració social · qualitat de vida; Salut · seguretat · sostenibilitat
+- **Directrius (art. 4)**: 28 directrius; 1: fomentar el transport públic; 11: racionalitzar el vehicle privat; 13: modes no mecànics · 23: accessibilitat sostenible en el planejament
+
+---
+
+## Tema 109. Pla Director d'Infraestructures 2021-2030.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **PDI2021** (Pla director d'infraestructures del transport públic col·lectiu 2021-2030 (ATM Àrea de Barcelona)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D466_2004** (Decret 466/2004, de 28 de desembre, relatiu a determinats instruments de planificació de la mobilitat i al Consell de la Mobilitat).
+
+El PLA DIRECTOR D'INFRAESTRUCTURES DEL TRANSPORT PÚBLIC COL·LECTIU 2021-2030 (PDI) és el document que planifica les noves infraestructures de transport públic del SISTEMA INTEGRAT DE MOBILITAT METROPOLITANA DE BARCELONA (SIMMB). L'elabora l'ATM Àrea de Barcelona com a PLA ESPECÍFIC de la Llei 9/2003, amb avaluació ambiental estratègica, i el va aprovar definitivament el conseller competent el 2021. A l'examen cauen l'àmbit, els objectius, els programes, el mètode d'avaluació i les actuacions que afecten Cornellà.
+
+### 1. Naturalesa, àmbit i tramitació
+- PLA ESPECÍFIC (art. 8 Llei 9/2003) tramitat segons el DECRET 466/2004 i la Llei 6/2009 d'avaluació ambiental.
+- Àmbit: el SIMMB, les 12 comarques de la demarcació de Barcelona excepte el Ripollès; 314 municipis i uns 5,5 milions d'habitants (prop del 75% de la població catalana en un 25% del territori).
+- Aprovació inicial: Consell d'Administració de l'ATM, juliol de 2020; INFORMACIÓ PÚBLICA de 3 mesos.
+- Aprovació definitiva: RESOLUCIÓ DEL CONSELLER competent en mobilitat (art. 5.5 Decret 466/2004), el 2021.
+- Seguiment amb un INFORME ANUAL i revisió als 5 anys.
+
+### 2. Diagnosi de partida
+| Indicador | Valor |
+|---|---|
+| Desplaçaments en dia feiner | 15,5 milions |
+| Repartiment modal | 40% a peu i en bici, 39% vehicle privat, 21% transport públic |
+| Validacions del sistema (2019) | 1.057 milions |
+| PDI 2011-2020 | El 67,4% de la inversió prevista restava pendent de licitar |
+
+### 3. Els vuit objectius
+| Objectiu | Concreció |
+|---|---|
+| 1. Quota del transport públic | Augmentar la seva participació en el repartiment modal motoritzat |
+| 2. Eficiència econòmica | Actuacions amb una rendibilitat socioeconòmica (TIR) mínima del 3% |
+| 3. Integració de sistemes | INTERCANVIADORS i aparcaments d'intercanvi (park and ride) |
+| 4. Salut i seguretat | Reduir l'accidentalitat i millorar la salut |
+| 5. Inclusió i gènere | Mobilitat INCLUSIVA amb perspectiva de gènere |
+| 6. Emissions | Reduir NO2, PM10, gasos d'efecte hivernacle i soroll |
+| 7. Energia | Minimitzar el consum energètic |
+| 8. Territori | Minimitzar l'impacte territorial |
+
+### 4. Programes i fases
+| Programa | Contingut |
+|---|---|
+| AX | Ampliació de xarxa de metro i ferrocarril; subprograma XT de TRAMVIA |
+| IN | INTERCANVIADORS |
+| MM | Modernització i millora (inclou la T-mobilitat i la resiliència climàtica) |
+| XE | XARXA FERROVIÀRIA ESTATAL (Rodalies) |
+| TPC | Transport públic per CARRETERA: carrils bus, plataformes reservades i bicicleta |
+*Les actuacions es classifiquen en FASE A (prioritàries) i FASE B; s'ordenen amb una avaluació multicriteri que combina l'ANÀLISI COST-BENEFICI (60%) i l'ANÀLISI COST-EFICÀCIA (40%).*
+
+### 5. Magnituds i inversió
+- Uns 201 km de noves xarxes ferroviàries i 121 estacions noves.
+- 44 aparcaments d'intercanvi i 20 carrils bus amb més de 380 km.
+- Inversió total d'uns 15.716 M€ sense IVA: FASE A, 8.888 M€, i FASE B, 6.828 M€.
+- Finançament: Generalitat (uns 8.770 M€) i Administració General de l'Estat (uns 6.946 M€).
+
+### 6. Actuacions que afecten Cornellà
+- TPC04: PLATAFORMA RESERVADA de bus Cornellà - Castelldefels (uns 42 M€).
+- XE10: nova línia ferroviària Castelldefels - Cornellà - Zona Universitària (fase B, uns 2.066 M€).
+- AX09: prolongació de la L8 de FGC entre Plaça Espanya i Gràcia, que millora la connexió de la línia Llobregat-Anoia.
+- TPC10: nova XARXA DE BICICLETA metropolitana vinculada al transport públic.
+
+### Punts clau
+- **Naturalesa**: Pla específic (art. 8 Llei 9/2003) de l'ATM; Àmbit SIMMB: 314 municipis, ~5,5 M hab.; Aprovació definitiva: resolució del conseller (art. 5.5 Decret 466/2004); Informe anual; revisió als 5 anys
+- **Contingut**: 8 objectius; TIR mínima del 3%; Programes AX (XT tramvia), IN, MM, XE, TPC; Fases A i B; multicriteri 60% ACB + 40% ACE; ~15.716 M€ sense IVA (A 8.888 + B 6.828)
+- **Cornellà**: TPC04 plataforma reservada Cornellà-Castelldefels; XE10 línia Castelldefels-Cornellà-Zona Universitària (fase B)
+
+---
+
+## Tema 110. Pla de Transport de Viatgers de Catalunya.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **PTVC2020** (Pla de transport de viatgers de Catalunya 2020 (Acord de Govern de 7-3-2017)); **L12_1987** (Llei 12/1987, de 28 de maig, de regulació del transport de viatgers per carretera mitjançant vehicles de motor); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **L21_2015** (Llei 21/2015, de 29 de juliol, de finançament del sistema de transport públic de Catalunya); **L23_1983** (Llei 23/1983, de 21 de novembre, de política territorial).
+
+El PLA DE TRANSPORT DE VIATGERS DE CATALUNYA (PTVC) és el pla que defineix l'OFERTA DE SERVEIS de transport públic INTERURBÀ a tot Catalunya: Rodalies i regionals ferroviaris i autobusos interurbans, inclosos els serveis a la demanda. El vigent és el PTVC 2020, aprovat per ACORD DE GOVERN de 7 de març de 2017. Té doble naturalesa: PLA TERRITORIAL SECTORIAL (Llei 23/1983) i PLA ESPECÍFIC de la Llei 9/2003. A l'examen cauen la seva naturalesa, l'àmbit, els objectius, la xarxa Exprés.cat i el seguiment.
+
+### 1. Naturalesa i marc normatiu
+- La LLEI 12/1987, de regulació del transport de viatgers per carretera, defineix el PTVC com la figura que té per objecte la XARXA DE SERVEIS I EQUIPAMENTS de transport de viatgers completa i coordinada de tots els modes.
+- Pla territorial sectorial i PLA ESPECÍFIC de mobilitat (DA1 i art. 8 Llei 9/2003); desplega les DNM i el PLA D'INFRAESTRUCTURES DEL TRANSPORT DE CATALUNYA (PITC).
+- Actua com un «PLA DE PLANS»: fixa directrius que els altres instruments han de seguir.
+- Tramitació segons el DECRET 466/2004, amb indicadors de gènere i dades desagregades per sexe i edat.
+- Respecta la LLEI 21/2015, de finançament del sistema de transport públic de Catalunya.
+- Substitueix el PTVC 2008-2012.
+
+### 2. Àmbit
+| Inclou | No inclou |
+|---|---|
+| Serveis ferroviaris de RODALIES i REGIONALS | La mobilitat URBANA, llevat de la coordinació amb l'interurbà |
+| Autobusos interurbans regulars | Les noves infraestructures, que planifiquen el PITC i el PDI de l'ATM |
+| Serveis A LA DEMANDA i escolars a portes obertes | La planificació metropolitana, que fan el PDM i el PDI de l'ATM |
+
+### 3. Fites de servei mínim del PITC
+- Connectar les CAPITALS COMARCALS veïnes amb una freqüència mínima d'UNA HORA.
+- Municipis de més de 5.000 habitants i capitals de comarca: com a mínim un servei d'anada i tornada diari a la CAPITAL DE DEMARCACIÓ.
+- Municipis de menys de 5.000 habitants: anar i tornar de la CAPITAL DE COMARCA almenys un cop per dia feiner, en servei regular o A LA DEMANDA.
+- Ciutats de més de 5.000 habitants i capitals de comarca: anar a BARCELONA i tornar el mateix dia.
+
+### 4. Principals objectius
+- Que el transport públic sigui una ALTERNATIVA REAL al vehicle privat i contribueixi a la lluita contra el canvi climàtic, la qualitat de l'aire i la seguretat viària.
+- El FERROCARRIL és l'EIX ESTRUCTURANT de la xarxa; la Generalitat vol assumir les competències de Rodalies i de la seva infraestructura.
+- L'autobús COMPLEMENTA el ferrocarril i garanteix l'accés als serveis essencials.
+- Un SISTEMA ÚNIC D'INFORMACIÓ en temps real.
+- INTEGRACIÓ TARIFÀRIA a tot Catalunya amb la T-MOBILITAT.
+- ACCESSIBILITAT de parades, estacions i vehicles a les persones amb mobilitat reduïda.
+
+### 5. La xarxa Exprés.cat
+És la xarxa d'AUTOBUSOS INTERURBANS D'ALTES PRESTACIONS de Catalunya, inspirada en els sistemes BUS RAPID TRANSIT (BRT). Ofereix una freqüència adequada i més VELOCITAT COMERCIAL per competir amb el vehicle privat, als corredors amb més demanda.
+
+Hi ha actuacions a l'entorn de Barcelona, Lleida, Tarragona i Girona. El pla preveu prioritats semafòriques, carrils bus, parades amb imatge pròpia i informació en temps real. També preveu evitar duplicitats on ja hi ha servei ferroviari competitiu.
+
+### 6. Seguiment
+| Tipus d'indicador | Exemples |
+|---|---|
+| Del sistema de mobilitat (1-7) | Repartiment modal, passatgers·km, víctimes, CO2, contaminants, energia i cost unitari per desplaçament |
+| Vinculats a les mesures (8-13) | Viatges en àmbits integrats, implantació d'Exprés.cat, demanda ferroviària i percentatge de vehicles i estacions adaptats a PMR |
+| Òrgan i periodicitat | Grup de seguiment del CONSELL CATALÀ DE LA MOBILITAT, almenys SEMESTRAL; informe ANUAL de la DG de Transports i Mobilitat |
+*El pla s'ha de revisar a la MEITAT de la seva vigència.*
+
+### Punts clau
+- **Naturalesa**: PTVC 2020: Acord de Govern de 7-3-2017; Pla territorial sectorial + pla específic de mobilitat; Llei 12/1987 i Llei 9/2003; «pla de plans»; Finançament: Llei 21/2015
+- **Contingut**: Àmbit interurbà: Rodalies, regionals, bus, serveis a la demanda; Ferrocarril = eix estructurant; bus = complement; T-mobilitat: integració tarifària a tot Catalunya; Exprés.cat: bus interurbà d'altes prestacions (BRT)
+- **Seguiment**: 13 indicadors (7 del sistema, 6 de les mesures); Grup de seguiment del Consell Català de la Mobilitat, almenys semestral; Informe anual de la DG de Transports i Mobilitat; Revisió a la meitat de la vigència
