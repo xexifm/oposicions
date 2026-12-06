@@ -371,6 +371,30 @@
   "CONTSEM": {
    "name": "Anunci de licitació del manteniment de les instal·lacions semafòriques de Cornellà (BOE 30-5-2015)",
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2015-17406"
+  },
+  "N81IC": {
+   "name": "Ordre FOM/534/2014, Norma 8.1-IC Senyalització vertical",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-3654"
+  },
+  "N83IC": {
+   "name": "Ordre de 31-8-1987, Instrucció 8.3-IC Senyalització d'obres",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1987-21608"
+  },
+  "RD184_2022": {
+   "name": "RD 184/2022, activitat de prestació de serveis de recàrrega energètica de vehicles elèctrics",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4361"
+  },
+  "ICAENUS": {
+   "name": "ICAEN (2024), Estudi de l'ús de les estacions de recàrrega de VE d'accés públic a Catalunya",
+   "url": "https://icaen.gencat.cat/content/dam/icaen/10_icaen/17_publicacions_informes/08_guies_informes_estudis/informes_i_estudis/arxius/20240918_EstudiUsEstacionsRecarregaEscriptori.pdf"
+  },
+  "ICAENMUN": {
+   "name": "ICAEN (2022), La recàrrega del VE: serveis municipals i gestió indirecta",
+   "url": "https://icaen.gencat.cat/content/dam/icaen/10_icaen/17_publicacions_informes/08_guies_informes_estudis/informes_i_estudis/arxius/20211231_InformeRecarregaVehiclesElectricsAcc.pdf"
+  },
+  "PIVE": {
+   "name": "Pla d'impuls al vehicle elèctric (PIVE) 2025-2030, Generalitat de Catalunya",
+   "url": "https://record.bibliotecadigital.gencat.cat/handle/20.500.14345/2358"
   }
  },
  "blocks": {
@@ -1190,7 +1214,9 @@
    "block": 13,
    "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
    "sources": [
-    "L9_2003"
+    "N81IC",
+    "RGC",
+    "TRLSV"
    ]
   },
   {
@@ -1199,7 +1225,9 @@
    "block": 13,
    "blockName": "Específic · Viari, interseccions, semàfors i senyalització",
    "sources": [
-    "L9_2003"
+    "N83IC",
+    "TRLSV",
+    "RGC"
    ]
   },
   {
@@ -1208,7 +1236,10 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
-    "L9_2003"
+    "PIVE",
+    "L7_2021",
+    "ICAENMUN",
+    "ICAENUS"
    ]
   },
   {
@@ -1217,7 +1248,11 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
-    "L9_2003"
+    "RD184_2022",
+    "L7_2021",
+    "ICAENUS",
+    "ICAENMUN",
+    "PIVE"
    ]
   },
   {
@@ -1226,7 +1261,10 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
-    "L9_2003"
+    "D344_2006",
+    "EMEF",
+    "PDM2020",
+    "PMUSCORN"
    ]
   },
   {

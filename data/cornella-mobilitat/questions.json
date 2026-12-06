@@ -10882,6 +10882,806 @@
    "explain": "La guia descriu l'LPI (fase d'encreuament avançat): dona als vianants un senyal per avançar UNS SEGONS ABANS que els automobilistes tinguin verd, de manera que són més visibles quan els vehicles giren.",
    "source": "GUIAVIAN",
    "article": "8.6 Semàfors"
+  },
+  {
+   "id": "t151q1",
+   "theme": 151,
+   "block": 13,
+   "q": "Quins són els principis bàsics de la bona senyalització segons la Norma 8.1-IC?",
+   "options": [
+    "Claredat, senzillesa, uniformitat i continuïtat",
+    "Visibilitat, legibilitat, estètica i bona economia",
+    "Seguretat, fluïdesa, comoditat i bona informació",
+    "Coherència, redundància, color i retroreflexió"
+   ],
+   "correct": 0,
+   "explain": "L'apartat 1.2 de la Norma 8.1-IC estableix que els principis bàsics de la bona senyalització són CLAREDAT, SENZILLESA, UNIFORMITAT i CONTINUÏTAT, al servei de la seguretat, l'eficàcia, la comoditat i l'orientació.",
+   "source": "N81IC",
+   "article": "Apartat 1.2"
+  },
+  {
+   "id": "t151q2",
+   "theme": 151,
+   "block": 13,
+   "q": "Què significa el principi de continuïtat de la Norma 8.1-IC?",
+   "options": [
+    "Els senyals es col·loquen cada 50 m sense interrupció",
+    "Un destí senyalitzat es repeteix fins que s'hi arriba",
+    "Les marques vials no es poden interrompre a les cruïlles",
+    "Tots els senyals d'un pal tenen la mateixa retroreflexió"
+   ],
+   "correct": 1,
+   "explain": "Segons l'apartat 1.2 de la Norma 8.1-IC, la CONTINUÏTAT significa que un DESTÍ inclòs una vegada en la senyalització s'ha de repetir a tots els cartells següents fins que s'hi arribi.",
+   "source": "N81IC",
+   "article": "Apartat 1.2"
+  },
+  {
+   "id": "t151q3",
+   "theme": 151,
+   "block": 13,
+   "q": "Quin és l'àmbit d'aplicació de la Norma 8.1-IC de senyalització vertical?",
+   "options": [
+    "Totes les vies urbanes i interurbanes d'Espanya",
+    "Només les autopistes de peatge de titularitat estatal",
+    "La Xarxa de Carreteres de l'Estat, sense obres",
+    "Les carreteres autonòmiques i també les seves obres"
+   ],
+   "correct": 2,
+   "explain": "L'apartat 1.1 limita la Norma 8.1-IC a la senyalització vertical de la XARXA DE CARRETERES DE L'ESTAT, sense incloure la senyalització d'OBRES; per a la resta de vies urbanes la seva aplicació és només recomanable.",
+   "source": "N81IC",
+   "article": "Apartat 1.1"
+  },
+  {
+   "id": "t151q4",
+   "theme": 151,
+   "block": 13,
+   "q": "A quina distància màxima es pot llegir un missatge segons el criteri de visibilitat fisiològica de la Norma 8.1-IC?",
+   "options": [
+    "100 vegades l'alçada de la lletra",
+    "10 vegades l'amplada del senyal",
+    "1.500 vegades el gruix del traç",
+    "800 vegades l'alçada de la lletra"
+   ],
+   "correct": 3,
+   "explain": "L'apartat 2.3.1 de la Norma 8.1-IC considera que la màxima distància de lectura d'un missatge és igual a 800 VEGADES l'ALÇADA de la lletra o símbol; si no n'hi ha prou, cal augmentar-la.",
+   "source": "N81IC",
+   "article": "Apartat 2.3.1"
+  },
+  {
+   "id": "t151q5",
+   "theme": 151,
+   "block": 13,
+   "q": "A quina distància s'han de col·locar, en general, els senyals d'advertència de perill segons la Norma 8.1-IC?",
+   "options": [
+    "Entre 150 i 250 m abans del perill",
+    "Entre 20 i 50 m abans del perill",
+    "Just a la secció del perill",
+    "Entre 500 i 1.000 m abans del perill"
+   ],
+   "correct": 0,
+   "explain": "L'apartat 3.4.1.1 de la Norma 8.1-IC fixa que els senyals d'advertència de perill se situen entre 150 i 250 m abans de la secció del perill, segons la velocitat, la visibilitat i la maniobra necessària.",
+   "source": "N81IC",
+   "article": "Apartat 3.4.1.1"
+  },
+  {
+   "id": "t151q6",
+   "theme": 151,
+   "block": 13,
+   "q": "Quina classe de retroreflexió recomana la Norma 8.1-IC per a materials en zones urbanes?",
+   "options": [
+    "RA1",
+    "RA3-ZC",
+    "RA3-ZA",
+    "RA2-ZU"
+   ],
+   "correct": 1,
+   "explain": "L'apartat 2.6 de la Norma 8.1-IC divideix la classe RA3 en ZA (autopistes i autovies interurbanes), ZB (entorns complexos i periurbans) i ZC, recomanada per als materials a utilitzar en ZONES URBANES.",
+   "source": "N81IC",
+   "article": "Apartat 2.6"
+  },
+  {
+   "id": "t151q7",
+   "theme": 151,
+   "block": 13,
+   "q": "Segons l'art. 57.1 del TRLSV, a qui correspon la instal·lació i conservació dels senyals i marques vials?",
+   "options": [
+    "A la Direcció General de Trànsit",
+    "A l'empresa constructora de la via",
+    "Al titular de la via",
+    "A la policia local de cada municipi"
+   ],
+   "correct": 2,
+   "explain": "L'art. 57.1 del TRLSV atribueix al TITULAR DE LA VIA el manteniment en les millors condicions de seguretat i la instal·lació i conservació de les senyals i marques vials adequades, així com l'autorització d'altres senyals.",
+   "source": "TRLSV",
+   "article": "Art. 57.1"
+  },
+  {
+   "id": "t151q8",
+   "theme": 151,
+   "block": 13,
+   "q": "Què ha d'ordenar el titular de la via respecte dels senyals deteriorats segons l'art. 58.1 del TRLSV?",
+   "options": [
+    "Un informe tècnic anual abans de tocar-los",
+    "El seu manteniment fins al final de la vida útil",
+    "La seva cobertura temporal amb plàstic negre",
+    "La retirada immediata i, si cal, la substitució"
+   ],
+   "correct": 3,
+   "explain": "L'art. 58.1 del TRLSV obliga el titular de la via o l'autoritat de trànsit a ordenar la RETIRADA IMMEDIATA i, quan escaigui, la SUBSTITUCIÓ dels senyals que hagin perdut el seu objecte i dels que no el compleixin pel seu deteriorament.",
+   "source": "TRLSV",
+   "article": "Art. 58.1"
+  },
+  {
+   "id": "t151q9",
+   "theme": 151,
+   "block": 13,
+   "q": "De quin color són les marques vials noves que es pinten en un tram en obres, segons el Catàleg oficial del RGC?",
+   "options": [
+    "Grogues",
+    "Blanques",
+    "Taronges",
+    "Vermelles"
+   ],
+   "correct": 0,
+   "explain": "Les característiques generals del Catàleg de marques vials (annex I del RGC) estableixen que les marques són blanques, però les marques NOVES en trams en OBRES són de color GROC; les existents que segueixin vigents poden mantenir-se blanques.",
+   "source": "RGC",
+   "article": "Annex I, marques vials"
+  },
+  {
+   "id": "t151q10",
+   "theme": 151,
+   "block": 13,
+   "q": "En quina llengua han de figurar les indicacions escrites dels senyals a Catalunya segons l'art. 56 del TRLSV?",
+   "options": [
+    "Només en català, llengua pròpia",
+    "En castellà i també en català",
+    "Només en castellà, llengua de l'Estat",
+    "En castellà, català i anglès"
+   ],
+   "correct": 1,
+   "explain": "L'art. 56 del TRLSV, en la redacció de la Llei 18/2021, disposa que les indicacions escrites figuraran en castellà i, a més, en la llengua oficial de la comunitat autònoma quan el senyal hi estigui ubicat.",
+   "source": "TRLSV",
+   "article": "Art. 56"
+  },
+  {
+   "id": "t152q1",
+   "theme": 152,
+   "block": 13,
+   "q": "A qui correspon la responsabilitat de la senyalització de les obres segons l'art. 57.3 del TRLSV?",
+   "options": [
+    "Sempre a l'ajuntament del municipi afectat",
+    "A la Direcció General de Trànsit",
+    "A qui les executa o n'és adjudicatari",
+    "A l'autoritat portuària o ferroviària"
+   ],
+   "correct": 2,
+   "explain": "L'art. 57.3 del TRLSV atribueix la responsabilitat de la senyalització de les obres als ORGANISMES que les realitzin o a les EMPRESES ADJUDICATÀRIES, i obliga els usuaris a seguir les indicacions del personal que regula el pas.",
+   "source": "TRLSV",
+   "article": "Art. 57.3"
+  },
+  {
+   "id": "t152q2",
+   "theme": 152,
+   "block": 13,
+   "q": "Què han de fer, abans de començar, les empreses adjudicatàries d'unes obres segons l'art. 139.3 del RGC?",
+   "options": [
+    "Publicar-ho al butlletí oficial",
+    "Obtenir un informe de la DGT d'impacte ambiental",
+    "Notificar-ho a tots els veïns afectats",
+    "Comunicar-ho a l'autoritat de trànsit"
+   ],
+   "correct": 3,
+   "explain": "L'art. 139.3 del RGC disposa que quan les obres les facin adjudicatàries o entitats diferents del titular, abans de l'inici ho han de COMUNICAR a l'autoritat de trànsit (DGT o autonòmica o local), que dictarà les instruccions procedents.",
+   "source": "RGC",
+   "article": "Art. 139.3"
+  },
+  {
+   "id": "t152q3",
+   "theme": 152,
+   "block": 13,
+   "q": "Com s'han de senyalitzar les obres que alteren la circulació segons l'art. 148 del RGC?",
+   "options": [
+    "De dia i de nit, amb balisament lluminós nocturn",
+    "Només de dia, amb tanques metàl·liques",
+    "Només de nit, amb llums vermells fixos",
+    "Amb cartells informatius als accessos de la ciutat"
+   ],
+   "correct": 0,
+   "explain": "L'art. 148 del RGC exigeix que les obres que alterin la circulació estiguin senyalitzades DE DIA I DE NIT i BALISADES LLUMINOSAMENT a les hores nocturnes o quan les condicions meteorològiques ho exigeixin, a càrrec del realitzador.",
+   "source": "RGC",
+   "article": "Art. 148"
+  },
+  {
+   "id": "t152q4",
+   "theme": 152,
+   "block": 13,
+   "q": "Quin és l'àmbit de la Norma 8.3-IC de senyalització d'obres?",
+   "options": [
+    "Obres a les vies urbanes de tota mena",
+    "Obres fixes en vies fora de poblat",
+    "Obres mòbils de manteniment nocturn",
+    "Obres ferroviàries i portuàries"
+   ],
+   "correct": 1,
+   "explain": "L'Ordre de 31-8-1987 aprova la Instrucció 8.3-IC sobre senyalització, balisament i defensa d'OBRES FIXES en VIES FORA DE POBLAT de la Xarxa d'Interès General de l'Estat; les urbanes es deixen fora per ser més complexes.",
+   "source": "N83IC",
+   "article": "Ordre, preàmbul i ap. 1"
+  },
+  {
+   "id": "t152q5",
+   "theme": 152,
+   "block": 13,
+   "q": "Quina qualitat considera la Norma 8.3-IC la més imprescindible del sistema de senyalització d'obres?",
+   "options": [
+    "La rapidesa de muntatge",
+    "El baix cost dels elements",
+    "La credibilitat",
+    "La uniformitat cromàtica"
+   ],
+   "correct": 2,
+   "explain": "L'apartat 1.2 de la Norma 8.3-IC afirma que la CREDIBILITAT és la qualitat més imprescindible: els elements han d'estar justificats sense ser excessius, seguir l'obra, anul·lar la senyalització contradictòria i desaparèixer quan no calguin.",
+   "source": "N83IC",
+   "article": "Apartat 1.2"
+  },
+  {
+   "id": "t152q6",
+   "theme": 152,
+   "block": 13,
+   "q": "Quin color de fons tenen els senyals de perill TP en obres segons la Norma 8.3-IC?",
+   "options": [
+    "Blanc",
+    "Taronja",
+    "Blau",
+    "Groc"
+   ],
+   "correct": 3,
+   "explain": "L'apartat 5 de la Norma 8.3-IC estableix que el disseny dels senyals TP, TR i TS és igual al dels senyals ordinaris, excepte que el fons de tots els senyals TP i, total o parcialment, el dels TS és GROC.",
+   "source": "N83IC",
+   "article": "Apartat 5"
+  },
+  {
+   "id": "t152q7",
+   "theme": 152,
+   "block": 13,
+   "q": "Abans de quant temps s'ha de reiterar o anul·lar un senyal de prohibició en obres segons la Norma 8.3-IC?",
+   "options": [
+    "D'un minut de recorregut",
+    "De deu minuts de recorregut",
+    "D'un quilòmetre de recorregut",
+    "De 500 m de recorregut"
+   ],
+   "correct": 0,
+   "explain": "L'apartat 5 de la Norma 8.3-IC exigeix reiterar o anul·lar tot senyal de prohibició o obligació abans d'UN MINUT des que el conductor l'ha vist; no es pot limitar la velocitat diversos quilòmetres amb un sol senyal.",
+   "source": "N83IC",
+   "article": "Apartat 5"
+  },
+  {
+   "id": "t152q8",
+   "theme": 152,
+   "block": 13,
+   "q": "Per sota de quina velocitat no s'hauria de limitar, en general, una autopista on només es redueix el nombre de carrils per obres?",
+   "options": [
+    "40 km/h",
+    "80 km/h",
+    "100 km/h",
+    "60 km/h amb carrils"
+   ],
+   "correct": 1,
+   "explain": "L'apartat 3.3 de la Norma 8.3-IC fixa que a autopistes i autovies no es limitarà la velocitat per sota de 80 km/h si només es redueixen carrils, 60 km/h amb desviaments i 40 km/h en sentit únic alternatiu.",
+   "source": "N83IC",
+   "article": "Apartat 3.3"
+  },
+  {
+   "id": "t152q9",
+   "theme": 152,
+   "block": 13,
+   "q": "Quin sistema de regulació del sentit únic alternatiu queda expressament prohibit per la Norma 8.3-IC?",
+   "options": [
+    "Els semàfors portàtils",
+    "Les paletes manuals",
+    "El sistema de testimonis",
+    "Els senyals fixos de prioritat"
+   ],
+   "correct": 2,
+   "explain": "La Norma 8.3-IC admet senyals fixos de prioritat, regulació manual amb paletes TM-2 i TM-3 comunicades visualment o per ràdio, o semàfors, però deixa EXPRESSAMENT PROSCRIT el SISTEMA DE TESTIMONIS.",
+   "source": "N83IC",
+   "article": "Apartat 2"
+  },
+  {
+   "id": "t152q10",
+   "theme": 152,
+   "block": 13,
+   "q": "Quins elements formen el bisell de tancament d'un carril segons la Norma 8.3-IC?",
+   "options": [
+    "Tanques de vianants i cinta",
+    "Barreres de formigó i fites",
+    "Senyals TP-18 i marques blanques",
+    "Panells TB-1 o TB-2 i cons TB-6"
+   ],
+   "correct": 3,
+   "explain": "L'apartat 6.2.1 de la Norma 8.3-IC materialitza el tancament amb panells TB-1 (TB-2 si IMD < 2.000) a l'inici i al final del bisell i CONS TB-6 cada 5 a 10 m; de nit s'hi afegeixen llums TL-2.",
+   "source": "N83IC",
+   "article": "Apartat 6.2.1"
+  },
+  {
+   "id": "t153q1",
+   "theme": 153,
+   "block": 14,
+   "q": "Quan es va presentar el Pla d'impuls al vehicle elèctric 2025-2030?",
+   "options": [
+    "El febrer de 2025",
+    "El desembre de 2023",
+    "El juny de 2024",
+    "El setembre de 2025"
+   ],
+   "correct": 0,
+   "explain": "El Govern va presentar el PIVE 2025-2030 el 10 de FEBRER DE 2025 dins el programa «Catalunya Lidera», impulsat pel Departament d'Empresa i Treball, amb horitzó a 2030.",
+   "source": "PIVE",
+   "article": "Presentació"
+  },
+  {
+   "id": "t153q2",
+   "theme": 153,
+   "block": 14,
+   "q": "Quants eixos té el Pla d'impuls al vehicle elèctric 2025-2030?",
+   "options": [
+    "Tres",
+    "Cinc",
+    "Set",
+    "Deu"
+   ],
+   "correct": 1,
+   "explain": "El PIVE s'estructura en CINC EIXOS: infraestructura de recàrrega, incentius a la demanda, percepció social, suport a la indústria i millora de l'administració, amb 20 mesures en total.",
+   "source": "PIVE",
+   "article": "Estructura"
+  },
+  {
+   "id": "t153q3",
+   "theme": 153,
+   "block": 14,
+   "q": "Quantes mesures inclou el PIVE 2025-2030?",
+   "options": [
+    "12",
+    "35",
+    "20",
+    "50"
+   ],
+   "correct": 2,
+   "explain": "La presentació del PIVE 2025-2030 indica que el pla, organitzat en cinc eixos, desplega 20 MESURES, amb una mobilització de més de 1.400 M€ entre inversió pública i privada.",
+   "source": "PIVE",
+   "article": "Estructura"
+  },
+  {
+   "id": "t153q4",
+   "theme": 153,
+   "block": 14,
+   "q": "Quants punts de recàrrega d'accés públic preveu el PIVE per a Catalunya el 2030?",
+   "options": [
+    "9.000",
+    "4.000",
+    "150.000",
+    "35.000"
+   ],
+   "correct": 3,
+   "explain": "L'objectiu del PIVE és arribar el 2030 a 35.000 PUNTS DE RECÀRREGA d'accés públic a Catalunya, dels quals uns 9.000 serien punts públics propis gestionats per l'empresa pública L'Energètica.",
+   "source": "PIVE",
+   "article": "Objectius"
+  },
+  {
+   "id": "t153q5",
+   "theme": 153,
+   "block": 14,
+   "q": "Quina entitat ha de gestionar la xarxa de punts de recàrrega propis de la Generalitat prevista al PIVE?",
+   "options": [
+    "L'Energètica",
+    "L'ICAEN",
+    "Ferrocarrils de la Generalitat",
+    "L'Autoritat del Transport Metropolità"
+   ],
+   "correct": 0,
+   "explain": "El PIVE preveu una xarxa d'uns 9.000 punts públics propis gestionada per L'ENERGÈTICA, l'empresa pública d'energia de la Generalitat, amb una inversió d'uns 150 M€.",
+   "source": "PIVE",
+   "article": "Eix 1"
+  },
+  {
+   "id": "t153q6",
+   "theme": 153,
+   "block": 14,
+   "q": "Quin percentatge de la flota de la Generalitat s'ha d'electrificar el 2030 segons el PIVE?",
+   "options": [
+    "El 25%",
+    "El 90%",
+    "El 50%",
+    "El 100% de vehicles pesants"
+   ],
+   "correct": 1,
+   "explain": "Dins l'eix de millora de l'administració, el PIVE fixa l'objectiu d'electrificar el 90% de la FLOTA de vehicles de la Generalitat el 2030, com a exemple del sector públic.",
+   "source": "PIVE",
+   "article": "Eix 5"
+  },
+  {
+   "id": "t153q7",
+   "theme": 153,
+   "block": 14,
+   "q": "Quin volum total de recursos mobilitza el PIVE 2025-2030 entre inversió pública i privada?",
+   "options": [
+    "Uns 150 M€",
+    "Uns 135 M€",
+    "Més de 1.400 M€",
+    "Més de 10.000 M€"
+   ],
+   "correct": 2,
+   "explain": "Segons la presentació, el PIVE mobilitza MÉS DE 1.400 M€ entre inversió pública i privada; d'aquests, uns 135 M€ s'adrecen a la indústria i uns 150 M€ a la xarxa pública de L'Energètica.",
+   "source": "PIVE",
+   "article": "Pressupost"
+  },
+  {
+   "id": "t153q8",
+   "theme": 153,
+   "block": 14,
+   "q": "Quin pla estratègic va dotar molts municipis catalans de punts de recàrrega de titularitat municipal abans del PIVE?",
+   "options": [
+    "El PDI 2021-2030 de l'ATM",
+    "El PITC 2006-2026",
+    "El pdM 2020-2025",
+    "El PIRVEC 2016-2019"
+   ],
+   "correct": 3,
+   "explain": "L'ICAEN recorda que el Pla estratègic per al desplegament d'infraestructura de recàrrega per al vehicle elèctric 2016-2019 (PIRVEC) va dotar moltes localitats d'infraestructura de recàrrega municipal.",
+   "source": "ICAENMUN",
+   "article": "Context normatiu"
+  },
+  {
+   "id": "t153q9",
+   "theme": 153,
+   "block": 14,
+   "q": "Quina potència mínima de recàrrega en corrent continu exigeix la Llei 7/2021 a les benzineres amb vendes de 10 milions de litres o més el 2019?",
+   "options": [
+    "150 kW",
+    "22 kW",
+    "50 kW en corrent altern",
+    "400 kW"
+   ],
+   "correct": 0,
+   "explain": "L'art. 15 de la Llei 7/2021 obliga les instal·lacions de subministrament amb vendes de gasolina i gasoil iguals o superiors a 10 milions de litres el 2019 a tenir almenys un punt de recàrrega de potència igual o superior a 150 kW en corrent continu.",
+   "source": "L7_2021",
+   "article": "Art. 15"
+  },
+  {
+   "id": "t153q10",
+   "theme": 153,
+   "block": 14,
+   "q": "Quina potència mínima de recàrrega exigeix la Llei 7/2021 a les benzineres amb vendes entre 5 i 10 milions de litres el 2019?",
+   "options": [
+    "7 kW en corrent altern",
+    "50 kW en corrent continu",
+    "150 kW en corrent continu",
+    "22 kW en corrent altern"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15 de la Llei 7/2021 fixa per a les instal·lacions amb vendes iguals o superiors a 5 i inferiors a 10 milions de litres el 2019 un punt de recàrrega d'almenys 50 kW en CORRENT CONTINU.",
+   "source": "L7_2021",
+   "article": "Art. 15"
+  },
+  {
+   "id": "t154q1",
+   "theme": 154,
+   "block": 14,
+   "q": "Com defineix el RD 184/2022 l'operador del punt de recàrrega?",
+   "options": [
+    "L'empresa distribuïdora d'electricitat de la zona",
+    "El fabricant i instal·lador dels carregadors",
+    "El titular dels drets d'explotació",
+    "L'ajuntament on s'instal·la el punt"
+   ],
+   "correct": 2,
+   "explain": "L'art. 3.e del RD 184/2022 defineix l'OPERADOR DEL PUNT DE RECÀRREGA com la persona física o jurídica TITULAR DELS DRETS D'EXPLOTACIÓ de les estacions; en general és el consumidor d'energia elèctrica.",
+   "source": "RD184_2022",
+   "article": "Art. 3.e"
+  },
+  {
+   "id": "t154q2",
+   "theme": 154,
+   "block": 14,
+   "q": "Quina modalitat de servei ha d'oferir sempre l'operador del punt de recàrrega segons el RD 184/2022?",
+   "options": [
+    "La subscripció mensual",
+    "El contracte amb una EMSP",
+    "La reserva prèvia en línia",
+    "La recàrrega puntual"
+   ],
+   "correct": 3,
+   "explain": "L'art. 6.4.h del RD 184/2022 obliga el CPO a proporcionar EN QUALSEVOL CAS la recàrrega mitjançant la modalitat de CÀRREGA PUNTUAL, sense obstacles tècnics ni contractuals.",
+   "source": "RD184_2022",
+   "article": "Art. 6.4.h"
+  },
+  {
+   "id": "t154q3",
+   "theme": 154,
+   "block": 14,
+   "q": "Què cal perquè el servei de recàrrega es presti a través d'una empresa proveïdora de serveis de mobilitat elèctrica?",
+   "options": [
+    "Un acord d'interoperabilitat",
+    "Una concessió municipal de l'ajuntament",
+    "Una autorització prèvia de la DGT",
+    "Un contracte de subministrament propi"
+   ],
+   "correct": 0,
+   "explain": "L'art. 5.c del RD 184/2022 estableix que, quan el servei es presta a través d'una empresa proveïdora de serveis de mobilitat elèctrica, l'operador del punt ha de tenir subscrit un ACORD D'INTEROPERABILITAT amb aquesta.",
+   "source": "RD184_2022",
+   "article": "Art. 5.c"
+  },
+  {
+   "id": "t154q4",
+   "theme": 154,
+   "block": 14,
+   "q": "Com han de ser els preus dels punts de recàrrega d'accés públic segons el RD 184/2022?",
+   "options": [
+    "Fixats per l'Estat i iguals a tot el territori",
+    "Raonables, comparables i transparents",
+    "Gratuïts durant la primera hora de càrrega",
+    "Lliures, sense cap obligació d'informació"
+   ],
+   "correct": 1,
+   "explain": "L'art. 4.5 del RD 184/2022 obliga a garantir que els preus dels punts d'accés públic siguin RAONABLES, fàcilment i clarament COMPARABLES, TRANSPARENTS i NO DISCRIMINATORIS, admetent descomptes i promocions.",
+   "source": "RD184_2022",
+   "article": "Art. 4.5"
+  },
+  {
+   "id": "t154q5",
+   "theme": 154,
+   "block": 14,
+   "q": "On s'ha de publicar la informació dels punts de recàrrega d'accés públic segons l'art. 10 del RD 184/2022?",
+   "options": [
+    "Al registre de la propietat de cada municipi",
+    "Al butlletí oficial de cada província",
+    "Al Punt d'Accés Nacional de la DGT",
+    "Al web de l'empresa distribuïdora"
+   ],
+   "correct": 2,
+   "explain": "L'art. 10 del RD 184/2022, en aplicació de l'art. 15.1 de la Llei 7/2021, posa a disposició del públic la informació dels punts d'accés públic a través del PUNT D'ACCÉS NACIONAL d'informació de trànsit gestionat per la DGT.",
+   "source": "RD184_2022",
+   "article": "Art. 10"
+  },
+  {
+   "id": "t154q6",
+   "theme": 154,
+   "block": 14,
+   "q": "Quina instrucció tècnica han de complir els punts de recàrrega connectats a baixa tensió?",
+   "options": [
+    "La Norma 8.1-IC",
+    "La ITC-BT-28",
+    "El Codi tècnic DB-SI",
+    "La ITC-BT-52"
+   ],
+   "correct": 3,
+   "explain": "L'art. 6.4.b del RD 184/2022 exigeix que la infraestructura connectada a baixa tensió compleixi el RD 1053/2014, que aprova la ITC-BT-52 «Instal·lacions amb finalitats especials. Infraestructura per a la recàrrega de vehicles elèctrics».",
+   "source": "RD184_2022",
+   "article": "Art. 6.4.b"
+  },
+  {
+   "id": "t154q7",
+   "theme": 154,
+   "block": 14,
+   "q": "Quin percentatge de les recàrregues analitzades per l'ICAEN (2022-2023) es van fer en entorn urbà?",
+   "options": [
+    "El 74%",
+    "El 20%",
+    "El 5%",
+    "El 45%"
+   ],
+   "correct": 0,
+   "explain": "L'estudi de l'ICAEN de 2024 sobre 3.674 recàrregues a 2.100 estacions situa el 74% de les recàrregues en entorn URBÀ, el 20% en interurbà i el 5% en vies ràpides.",
+   "source": "ICAENUS",
+   "article": "Resultats per ubicació"
+  },
+  {
+   "id": "t154q8",
+   "theme": 154,
+   "block": 14,
+   "q": "Quina durada mitjana tenen les recàrregues urbanes segons l'estudi de l'ICAEN de 2024?",
+   "options": [
+    "Uns 25 minuts",
+    "Més de 3 hores",
+    "Menys de 45 minuts",
+    "Uns 97 minuts"
+   ],
+   "correct": 1,
+   "explain": "L'estudi de l'ICAEN calcula una durada mitjana de 194 minuts (MÉS DE 3 HORES) a les recàrregues urbanes, davant de 97 minuts a les interurbanes i 51 minuts a les vies ràpides.",
+   "source": "ICAENUS",
+   "article": "Durada per ubicació"
+  },
+  {
+   "id": "t154q9",
+   "theme": 154,
+   "block": 14,
+   "q": "Quin contracte permet, segons l'ICAEN, que un ajuntament cedeixi la condició d'operador del punt de recàrrega a una empresa?",
+   "options": [
+    "El contracte de subministrament",
+    "El contracte menor de serveis",
+    "La concessió de serveis",
+    "El conveni de col·laboració"
+   ],
+   "correct": 2,
+   "explain": "L'informe de l'ICAEN sobre gestió indirecta conclou que el contracte de serveis no permet cedir la condició de CPO, mentre que la CONCESSIÓ DE SERVEIS sí, perquè transfereix el risc operacional (LCSP art. 15.2).",
+   "source": "ICAENMUN",
+   "article": "Gestió indirecta"
+  },
+  {
+   "id": "t154q10",
+   "theme": 154,
+   "block": 14,
+   "q": "Quina naturalesa té la tarifa que paga l'usuari en el model de concessió del servei municipal de recàrrega de l'ICAEN?",
+   "options": [
+    "Taxa per utilització privativa del domini",
+    "Impost municipal sobre vehicles",
+    "Preu privat no regulat per l'ajuntament",
+    "Prestació patrimonial no tributària"
+   ],
+   "correct": 3,
+   "explain": "Les clàusules model de l'ICAEN estableixen que la retribució del concessionari s'abona en concepte de TARIFA, amb naturalesa de PRESTACIÓ PATRIMONIAL de caràcter públic NO TRIBUTARI, expressada en €/kWh.",
+   "source": "ICAENMUN",
+   "article": "Clàusula de tarifes"
+  },
+  {
+   "id": "t155q1",
+   "theme": 155,
+   "block": 14,
+   "q": "Amb quin horitzó temporal han de recollir les dades de mobilitat prevista els estudis d'avaluació de la mobilitat generada d'implantacions singulars?",
+   "options": [
+    "10 anys",
+    "2 anys",
+    "5 anys",
+    "25 anys"
+   ],
+   "correct": 0,
+   "explain": "L'art. 14 del Decret 344/2006 demana dades sobre la mobilitat actual i la PREVISTA amb un horitzó de 10 ANYS, amb dades de trànsit i nivells de servei de les xarxes existents.",
+   "source": "D344_2006",
+   "article": "Art. 14.c"
+  },
+  {
+   "id": "t155q2",
+   "theme": 155,
+   "block": 14,
+   "q": "Quines dades de la xarxa viària ha d'aportar un estudi d'avaluació de la mobilitat generada d'una implantació singular?",
+   "options": [
+    "Només el nombre de places d'aparcament",
+    "IMD amb % de pesants i hora punta",
+    "El cens de vehicles del municipi",
+    "Les multes de trànsit dels darrers anys"
+   ],
+   "correct": 1,
+   "explain": "L'art. 14.c del Decret 344/2006 exigeix per a la xarxa viària la INTENSITAT MITJANA DIÀRIA dels itineraris principals amb percentatge de PESANTS i la intensitat d'HORA PUNTA en feiner i cap de setmana, amb anàlisi de nivells de servei.",
+   "source": "D344_2006",
+   "article": "Art. 14.c"
+  },
+  {
+   "id": "t155q3",
+   "theme": 155,
+   "block": 14,
+   "q": "Quina etapa de l'estudi de mobilitat generada estima l'origen i la destinació del trànsit nou segons el Decret 344/2006?",
+   "options": [
+    "L'assignació",
+    "El repartiment modal",
+    "La distribució",
+    "La comprovació del funcionament"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14.f del Decret 344/2006 defineix la DISTRIBUCIÓ de la mobilitat generada com l'estimació de l'ORIGEN i la DESTINACIÓ del trànsit generat a partir d'estudis de mercat, enquestes o mecanismes similars.",
+   "source": "D344_2006",
+   "article": "Art. 14.f"
+  },
+  {
+   "id": "t155q4",
+   "theme": 155,
+   "block": 14,
+   "q": "Què és l'assignació en un estudi d'avaluació de la mobilitat generada, segons el Decret 344/2006?",
+   "options": [
+    "Repartir els viatges entre els diferents modes",
+    "Calcular els viatges que genera cada ús",
+    "Atribuir els costos als promotors",
+    "Carregar els viatges a les xarxes"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.h del Decret 344/2006 descriu l'ASSIGNACIÓ com la càrrega conjunta de la mobilitat existent i la generada a les diferents XARXES per a les HORES PUNTA de càlcul.",
+   "source": "D344_2006",
+   "article": "Art. 14.h"
+  },
+  {
+   "id": "t155q5",
+   "theme": 155,
+   "block": 14,
+   "q": "Què exigeix el Decret 344/2006 en l'apartat de comprovació del funcionament?",
+   "options": [
+    "Comparar capacitats sense i amb millores",
+    "Fer una prova pilot de tres mesos a l'entorn",
+    "Instal·lar comptadors permanents a la via",
+    "Obtenir l'aprovació dels veïns"
+   ],
+   "correct": 0,
+   "explain": "L'art. 14.j del Decret 344/2006 demana descriure les CAPACITATS de les xarxes SENSE les millores i un cop dissenyades, i verificar que les xarxes millorades poden absorbir raonablement la mobilitat generada.",
+   "source": "D344_2006",
+   "article": "Art. 14.j"
+  },
+  {
+   "id": "t155q6",
+   "theme": 155,
+   "block": 14,
+   "q": "Quina distància màxima, en general, hi ha d'haver entre una implantació singular i l'accés al transport col·lectiu de infraestructura fixa?",
+   "options": [
+    "750 metres",
+    "500 metres",
+    "1.000 metres",
+    "250 metres"
+   ],
+   "correct": 1,
+   "explain": "L'art. 14.a del Decret 344/2006 mesura la distància sobre la xarxa viària entre la implantació i l'accés a una infraestructura fixa de transport col·lectiu i exigeix, amb caràcter general, que sigui INFERIOR A 500 METRES.",
+   "source": "D344_2006",
+   "article": "Art. 14.a"
+  },
+  {
+   "id": "t155q7",
+   "theme": 155,
+   "block": 14,
+   "q": "A quin dia de referència pregunta l'Enquesta de mobilitat en dia feiner (EMEF)?",
+   "options": [
+    "A un dissabte o un diumenge",
+    "A un dia festiu de l'estiu",
+    "A un dia laborable no festiu",
+    "A tota una setmana completa, de dilluns a diumenge"
+   ],
+   "correct": 2,
+   "explain": "La fitxa de l'EMEF al Pla d'actuació estadística indica que l'enquesta descriu la mobilitat en DIA FEINER (de dilluns a divendres NO FESTIUS) de la població de 16 anys o més resident a l'àmbit del sistema tarifari integrat.",
+   "source": "EMEF",
+   "article": "Fitxa PAAE 2024"
+  },
+  {
+   "id": "t155q8",
+   "theme": 155,
+   "block": 14,
+   "q": "Quins municipis abastava el 2024 l'àmbit del SIMMB a què es refereix l'EMEF?",
+   "options": [
+    "36",
+    "164",
+    "947",
+    "314"
+   ],
+   "correct": 3,
+   "explain": "Les observacions de la fitxa de l'EMEF del 2024 indiquen que l'àmbit geogràfic del Sistema Integrat de Mobilitat Metropolitana de Barcelona (SIMMB) abasta 314 MUNICIPIS.",
+   "source": "EMEF",
+   "article": "Fitxa PAAE 2024"
+  },
+  {
+   "id": "t155q9",
+   "theme": 155,
+   "block": 14,
+   "q": "Quines tècniques de recollida fa servir l'EMEF segons la fitxa del Pla d'actuació estadística?",
+   "options": [
+    "Enquesta telefònica i via web",
+    "Només entrevistes a domicili",
+    "Aforaments automàtics de vehicles",
+    "Dades de validacions de targetes"
+   ],
+   "correct": 0,
+   "explain": "La fitxa de l'EMEF (PAAE 2024) especifica com a tècniques de recollida de dades l'ENQUESTA TELEFÒNICA i l'ENQUESTA VIA WEB, amb informant persona física i periodicitat anual.",
+   "source": "EMEF",
+   "article": "Fitxa PAAE 2024"
+  },
+  {
+   "id": "t155q10",
+   "theme": 155,
+   "block": 14,
+   "q": "Què han de garantir els sistemes de control i informació de trànsit previstos en un estudi de mobilitat generada?",
+   "options": [
+    "Multes automàtiques per excés de velocitat",
+    "Dades en temps real al centre de control",
+    "Pagament d'aparcament per mòbil a la zona",
+    "Informació turística als accessos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 14.l del Decret 344/2006 demana definir infraestructures i equipaments que garanteixin la informació (VÍDEO i DADES) en TEMPS REAL dels fluxos i incidències cap al CENTRE DE CONTROL de trànsit competent.",
+   "source": "D344_2006",
+   "article": "Art. 14.l"
   }
  ]
 }

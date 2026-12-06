@@ -3888,3 +3888,262 @@ La SEMAFORITZACIÓ regula per temps el dret de pas en cruïlles i passos de vian
 - **Ordre de preferència**: Agents > circumstancial > semàfors > senyals verticals > marques vials (RGC art. 133).
 - **Tipus**: Vianants, circulars, de carril i reservats (RGC art. 143).
 - **Manteniment**: Responsabilitat del titular de la via (TRLSV art. 57); preventiu i correctiu.
+
+---
+
+## Tema 151. Senyalització horitzontal, vertical. Normativa, manteniment i conservació.
+*Bloc 13 · Específic · Viari, interseccions, semàfors i senyalització*
+
+Normes: **N81IC** (Ordre FOM/534/2014, Norma 8.1-IC Senyalització vertical); **RGC** (RD 1428/2003, Reglament general de circulació); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària).
+
+La SENYALITZACIÓ és el conjunt de senyals i ordres dels agents, senyals circumstancials, balisament, semàfors, senyals verticals i MARQUES VIALS que adverteixen, informen o ordenen el comportament dels usuaris (RGC). El tema demana conèixer la normativa (TRLSV, RGC i el seu Catàleg oficial, Norma 8.1-IC per a la senyalització vertical), els criteris tècnics bàsics i, sobretot, qui ha de MANTENIR i CONSERVAR els senyals i com.
+
+### 1. Marc normatiu
+- TRLSV (RDL 6/2015): art. 56 (LLENGUA: castellà i, a més, la llengua oficial de la comunitat autònoma), art. 57 (MANTENIMENT) i art. 58 (retirada, substitució i alteració).
+- RGC (RD 1428/2003, reformat pel RD 465/2025): títol IV de senyalització; art. 133 (ordre de preferència), art. 134 (CATÀLEG OFICIAL de senyals i marques vials, a l'annex I), art. 136 (visibilitat: materials RETRORREFLECTANTS), art. 139-140 (responsabilitat i retirada), art. 147 (marques vials).
+- NORMA 8.1-IC Senyalització vertical (Ordre FOM/534/2014, BOE 5-4-2014; modificada per FOM/185/2017): àmbit de la Xarxa de Carreteres de l'Estat, EXCLOSA la senyalització d'obres; aplicable a vies urbanes de l'Estat i travessies; per a la resta de vies urbanes només és RECOMANABLE.
+- Norma 8.2-IC Marques vials (Ordre 16-7-1987) i Norma 8.3-IC Senyalització d'obres (Ordre 31-8-1987): normes estatals de carreteres que serveixen de referència tècnica.
+- A l'àmbit municipal, l'ordenança de circulació concreta la senyalització de la ciutat; l'ajuntament és el TITULAR de les vies urbanes.
+
+### 2. Objectius i principis (Norma 8.1-IC)
+- Quatre objectius: augmentar la SEGURETAT, l'EFICÀCIA i la COMODITAT de la circulació i facilitar l'ORIENTACIÓ dels conductors.
+- Quatre principis de la bona senyalització: CLAREDAT, SENZILLESA, UNIFORMITAT i CONTINUÏTAT.
+- Claredat: missatges fàcils d'entendre, no reiterar missatges evidents i retirar els senyals quan deixin d'existir les circumstàncies que els justificaven.
+- Senzillesa: el MENOR NOMBRE possible d'elements. Uniformitat: només els elements i criteris descrits a la norma. Continuïtat: un DESTÍ que apareix una vegada s'ha de repetir a tots els cartells següents fins que s'hi arriba.
+- La senyalització és una AJUDA a la circulació, no una garantia de seguretat, i no substitueix la conducció experta i responsable.
+
+### 3. Senyalització vertical: criteris tècnics
+| Aspecte | Criteri (Norma 8.1-IC) |
+|---|---|
+| Tipus | Advertència de perill (P), reglamentació (R: prioritat, prohibició d'entrada, restricció de pas, altres prohibicions, obligació) i indicació (S) |
+| Visibilitat fisiològica | Distància màxima de lectura = 800 VEGADES l'alçada de la lletra o símbol |
+| Visibilitat geomètrica | Visual lliure d'obstacles mentre l'angle amb el rumb no superi 10° |
+| Posició longitudinal | Perill: entre 150 i 250 m abans; reglamentació: on comença i es reitera cada minut de recorregut; separació mínima entre senyals 50 m |
+| Posició transversal | Cartells laterals: com a mínim 3 m de la calçada i 0,7 m de la vora del voral |
+| Retroreflexió | Classes RA1, RA2 i RA3 (RA3-ZA autopistes, RA3-ZB entorns complexos i periurbans, RA3-ZC zones urbanes); tots els senyals d'un mateix pal, la mateixa classe |
+*Si la visibilitat és insuficient: avançar el senyal amb panell de distància, duplicar-lo a l'altre marge, suprimir obstacles, modificar el traçat o limitar provisionalment la velocitat.*
+
+### 4. Senyalització horitzontal (marques vials)
+- RGC art. 147: les marques vials regulen la circulació i adverteixen o guien els usuaris; poden anar soles o reforçar altres senyals.
+- Classes: LONGITUDINALS (discontínues, contínues, adossades, vora de calçada), TRANSVERSALS (detenció M-4.1, cediu el pas M-4.2, pas de vianants M-4.3), FLETXES, CEBREAT (línies obliqües paral·leles), senyals horitzontals i INSCRIPCIONS.
+- Color: BLANC amb caràcter general; les marques noves en trams d'OBRES són de color GROC.
+- Pas de vianants: prohibit aparcar en els 6 m anteriors (o 3 m segons l'alineació de la vorera) per garantir la visibilitat; la línia de detenció prèvia se situa fins a 4 m del pas i mai a menys de 0,5 m.
+- En vies urbanes de foment de la mobilitat activa i calmat del trànsit es poden pintar FORMES i FIGURES de colors, que NO són marques vials (urbanisme tàctic).
+- Materials: pintures, termoplàstics i plàstics en fred, amb microesferes de vidre per a la RETROREFLEXIÓ nocturna i requisits d'antilliscament; el seu desgast exigeix repintats periòdics.
+
+### 5. Manteniment i conservació
+- TRLSV art. 57.1 i RGC art. 139.1: correspon al TITULAR DE LA VIA el manteniment en les millors condicions de seguretat i la INSTAL·LACIÓ I CONSERVACIÓ dels senyals i marques vials; també autoritza la instal·lació d'altres senyals.
+- En cas d'EMERGÈNCIA, els agents poden instal·lar senyals circumstancials sense autorització prèvia.
+- TRLSV art. 58.1 i RGC art. 140.1: el titular ha d'ordenar la RETIRADA IMMEDIATA i, si escau, la substitució dels senyals que hagin PERDUT EL SEU OBJECTE i dels que no el compleixin pel seu DETERIORAMENT.
+- Ningú no pot instal·lar, retirar, traslladar, ocultar o modificar la senyalització sense permís; es prohibeix posar-hi plaques o objectes que confonguin, en redueixin la visibilitat o enlluernin (art. 58.2-3).
+- Pràctica municipal: INVENTARI georeferenciat (SIG) de senyals, inspeccions periòdiques, mesura de la retroreflexió i de l'estat de la pintura, contracte de manteniment PREVENTIU (repintat programat) i CORRECTIU (reposició de senyals malmesos).
+
+### Punts clau
+- **Principis**: Claredat, senzillesa, uniformitat i continuïtat (Norma 8.1-IC).
+- **Responsabilitat**: Titular de la via: instal·lació i conservació (TRLSV art. 57.1). Autoritat de trànsit: circumstancial i variable (art. 57.2).
+- **Colors**: Marques blanques; grogues en obres. Retroreflexió RA1-RA3.
+
+---
+
+## Tema 152. Senyalització d'obres. Normativa. Manteniment i conservació.
+*Bloc 13 · Específic · Viari, interseccions, semàfors i senyalització*
+
+Normes: **N83IC** (Ordre de 31-8-1987, Instrucció 8.3-IC Senyalització d'obres); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **RGC** (RD 1428/2003, Reglament general de circulació).
+
+Les OBRES en una via alteren la circulació i són un punt de risc per als usuaris i per als treballadors. La seva senyalització té tres funcions: INFORMAR de la presència de l'obra, ORDENAR la circulació a la zona afectada i MODIFICAR el comportament de l'usuari. La responsabilitat recau en qui executa l'obra i la referència tècnica és la Norma 8.3-IC (1987), pensada per a carreteres fora de poblat.
+
+### 1. Normativa
+- TRLSV art. 57.3: la responsabilitat de la senyalització de les obres correspon als ORGANISMES que les realitzin o a les EMPRESES ADJUDICATÀRIES; els usuaris han de seguir les indicacions del personal que regula el pas.
+- RGC art. 139.3: les obres d'adjudicatàries o d'entitats diferents del titular s'han de COMUNICAR abans de començar a l'autoritat de trànsit (DGT o autoritat autonòmica o local), que dicta instruccions; l'inici i el final efectius s'han de comunicar al PUNT D'ACCÉS NACIONAL de trànsit i mobilitat (paràgraf afegit pel RD 450/2026).
+- RGC art. 148: les obres que alterin la circulació s'han de senyalitzar DE DIA I DE NIT i BALISAR LLUMINOSAMENT a les hores nocturnes o quan les condicions ho exigeixin, a càrrec del realitzador. Art. 149: s'usa la senyalització de l'annex I i només justificadament altres senyals.
+- Incomplir les instruccions en la realització i senyalització de les obres és infracció GREU; fer obres sense autorització o retirar o deteriorar la senyalització és MOLT GREU (RGC art. 139.4 i 140.4).
+- NORMA 8.3-IC (Ordre de 31-8-1987, BOE 18-9-1987): obres FIXES en vies FORA DE POBLAT de la Xarxa d'Interès General de l'Estat. Les obres URBANES queden fora perquè són «peculiars i més complexes»; a la ciutat s'apliquen els seus principis i l'ordenança municipal.
+
+### 2. Disposicions de l'Ordre de 1987
+- No es poden iniciar activitats que afectin la circulació sense haver col·locat la SENYALITZACIÓ, el BALISAMENT i, si escau, la DEFENSA.
+- S'han de MODIFICAR o RETIRAR per qui les va col·locar tan aviat com variï o desaparegui l'obstacle, especialment a la NIT i en dies FESTIUS.
+- Adquisició, col·locació, conservació i retirada són a compte del CONTRACTISTA (o de la unitat de conservació si l'obra es fa amb mitjans propis).
+- Si no es retiren, la unitat de conservació ho pot fer i passar el CÀRREC DE DESPESES al causant, que no pot reprendre les obres sense pagar-les.
+- TERCERS (no contractistes de l'Estat): han de PROPOSAR la senyalització a la unitat de conservació, que pot exigir que la signi un TÈCNIC COMPETENT.
+- Projectes de més de 100 milions de pessetes: annex justificatiu a la memòria, plànols, plec i PRESSUPOST específics de senyalització d'obra.
+
+### 3. Principis bàsics (Norma 8.3-IC)
+- La senyalització d'obra l'ha d'estudiar l'autor del projecte o el director d'obra com un ELEMENT PRIMORDIAL: dissenyat, pressupostat i exigit, i no es pot confiar a personal no especialitzat sense instruccions concretes.
+- No hi ha receptes universals: depèn del tipus de via, intensitat i velocitat, visibilitat, grau d'ocupació de la plataforma, durada (nit, cap de setmana) i perillositat.
+- Mesures d'ordenació: itinerari alternatiu, limitació de velocitat, prohibició d'avançar, tancament de carrils, carrils o desviaments provisionals i SENTIT ÚNIC ALTERNATIU.
+- La CREDIBILITAT és la qualitat més imprescindible: els elements han d'estar justificats sense ser excessius, seguir l'evolució de l'obra, ANUL·LAR la senyalització permanent contradictòria i desaparèixer quan ja no calguin.
+
+### 4. Velocitat i elements
+| Element | Contingut |
+|---|---|
+| Velocitat d'aproximació VA | La que només supera el 15% dels vehicles |
+| Mínims en autopistes i autovies | 80 km/h si només es redueixen carrils; 60 km/h amb desviaments o carrils provisionals; 40 km/h en sentit únic alternatiu sense aturar-se |
+| Resta de vies | No menys de 50 km/h llevat de justificació (40 km/h en sentit únic alternatiu) |
+| Grups d'elements | TP perill (fons GROC), TR reglamentació, TS indicació, TM manuals, TB balisament reflectant, TL lluminosos, TD defensa |
+| Reiteració | Tota prohibició o obligació s'ha de reiterar o anul·lar abans d'UN MINUT de recorregut |
+| Senyal inicial | TP-18 (obres), seguit de TR-301 (limitació de velocitat) |
+*Es prohibeixen missatges escrits com «Disculpin les molèsties»; les tanques de vianants tubulars mai no fan de defensa. El temps de percepció i reacció s'estima en uns 2 s.*
+
+### 5. Balisament, regulació i manteniment
+- Tancament d'un carril: panell TB-1 (TB-2 si IMD < 2.000) a l'inici i al final del bisell i CONS TB-6 cada 5-10 m; de nit, llums intermitents TL-2.
+- Sentit únic alternatiu: per senyals fixos TR-5/TR-6 (només si IMD < 1.000, obra < 50 m, bona visibilitat i durada inferior a una setmana), manualment amb paletes TM-2/TM-3 (prohibit el sistema de testimonis) o amb SEMÀFORS TL-1.
+- Espera màxima del primer vehicle amb regulació manual: uns 7 minuts si IMD > 2.000 i uns 15 si IMD < 1.000.
+- Les superfícies reflectants han de ser PERPENDICULARS a l'eix de la via; vora inferior dels senyals a 1 m del terra.
+- MANTENIMENT: vigilància permanent de la presència i l'estat dels elements (cons desplaçats, llums fosos, panells bruts), adaptació a les fases de l'obra i retirada final; és part del pla de seguretat i salut de l'obra.
+- A Cornellà, les obres a la via pública requereixen llicència municipal i la Guàrdia Urbana i els serveis de mobilitat en fixen les condicions de senyalització i horaris.
+
+### Punts clau
+- **Responsable**: Qui executa l'obra (TRLSV art. 57.3); comunicació prèvia a l'autoritat de trànsit (RGC art. 139.3).
+- **Principi clau**: Credibilitat: justificada, no excessiva, adaptada a l'obra i retirada quan no calgui.
+- **Colors**: Senyals TP amb fons groc; marques vials provisionals grogues.
+
+---
+
+## Tema 153. Pla d'Impuls al Vehicle Elèctric 2025-2030.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **PIVE** (Pla d'impuls al vehicle elèctric (PIVE) 2025-2030, Generalitat de Catalunya); **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)); **ICAENMUN** (ICAEN (2022), La recàrrega del VE: serveis municipals i gestió indirecta); **ICAENUS** (ICAEN (2024), Estudi de l'ús de les estacions de recàrrega de VE d'accés públic a Catalunya).
+
+El PLA D'IMPULS AL VEHICLE ELÈCTRIC (PIVE) 2025-2030 és el full de ruta del Govern de la Generalitat per accelerar l'electrificació del parc. Es va presentar el 10 de febrer de 2025 dins el programa «Catalunya Lidera», impulsat pel Departament d'Empresa i Treball. Atès que el document íntegre no s'ha pogut descarregar (repositori amb protecció antibot), el resum es basa en la informació pública difosa en la presentació i en la normativa que l'emmarca.
+
+### 1. Context i diagnosi
+- El TRANSPORT és el consumidor final d'energia més important de Catalunya (prop del 38% del consum, segons l'ICAEN) i la principal font de contaminants a les ciutats.
+- Catalunya té una penetració del vehicle elèctric INFERIOR a la mitjana europea: el pla vol TRIPLICAR la taxa de penetració per equiparar-s'hi (quota de vendes del 14,3% a un 40% el 2030, segons la presentació).
+- La falta de PUNTS DE RECÀRREGA i la percepció social (preu, autonomia, temps de càrrega) són les barreres principals.
+- Marc estatal: Llei 7/2021 de canvi climàtic (art. 15, punts de recàrrega a benzineres) i RD 184/2022 (servei de recàrrega). Marc català: Llei 16/2017 del canvi climàtic i antecedent del PIRVEC 2016-2019.
+
+### 2. Estructura del pla
+| Eix | Contingut principal |
+|---|---|
+| 1. Infraestructura de recàrrega | Desplegament de xarxa pública i d'accés públic, hubs d'alta potència |
+| 2. Incentius a la demanda | Ajuts i avantatges per a la compra i l'ús |
+| 3. Percepció social | Comunicació i informació a la ciutadania |
+| 4. Suport a la indústria | Cadena de valor de l'automoció i les bateries |
+| 5. Millora de l'administració | Simplificació de tràmits i electrificació de la flota pública |
+*Cinc eixos i 20 mesures; més de 1.400 M€ entre inversió pública i privada, dels quals uns 135 M€ adreçats a la indústria.*
+
+### 3. Objectius quantitatius a 2030
+- 9.000 PUNTS DE RECÀRREGA públics propis de la Generalitat, gestionats per L'ENERGÈTICA (empresa pública d'energia), amb uns 150 M€.
+- 35.000 punts de recàrrega d'ACCÉS PÚBLIC en total a Catalunya.
+- Electrificar el 90% de la FLOTA de la Generalitat.
+- Suport a HUBS de recàrrega d'alta potència (> 1 MW) als corredors, amb acompanyament de l'ICAEN.
+- Seguiment anual: el primer any (2025) es van executar uns 151 M€ davant dels 103 M€ previstos (balanç publicat a l'abril de 2026).
+
+### 4. Rol dels municipis
+- Planificar la XARXA DE RECÀRREGA URBANA en coherència amb el PMUS i les ZBE (recàrrega «vinculada» per a qui no té plaça pròpia).
+- Agilitar LLICÈNCIES i comunicacions per a punts privats i d'accés públic; reservar espai a la via pública.
+- Fiscalitat: bonificacions de l'IVTM (fins al 75% per a vehicles elèctrics; a Cornellà, 75% per als distintius Zero i Eco) i de l'aparcament regulat.
+- Electrificar flotes municipals i serveis (bus, neteja, policia) i coordinar-se amb l'AMB i l'ICAEN.
+
+### 5. Valoració
+- Fortaleses: visió integral (oferta, demanda i indústria), fita clara a 2030 i paper actiu del sector públic com a operador de recàrrega.
+- Riscos: capacitat de la XARXA ELÈCTRICA de distribució, terminis de connexió, rendibilitat dels punts urbans de baixa potència i dependència d'ajuts estatals.
+- Per a l'enginyer municipal: identificar ubicacions (aparcaments, estacions, polígons), coordinar amb la companyia distribuïdora i definir el model de gestió (directa o concessió).
+- Indicadors de seguiment útils: punts de recàrrega per 1.000 vehicles elèctrics, potència instal·lada per habitant, percentatge de matriculacions elèctriques, ocupació i disponibilitat dels punts, i grau d'electrificació de les flotes públiques.
+- Relació amb altres plans: PMUS (estratègia de recàrrega urbana), ZBE (incentiu a canviar de vehicle), plans d'acció per l'energia sostenible i el clima (PAESC) i planificació de la xarxa elèctrica de distribució.
+
+### Punts clau
+- **Xifres**: 5 eixos, 20 mesures, > 1.400 M€; 35.000 punts d'accés públic i 9.000 propis el 2030.
+- **Data**: Presentat el 10-2-2025 (Catalunya Lidera).
+- **Flota pública**: 90% de la flota de la Generalitat electrificada el 2030.
+
+---
+
+## Tema 154. Xarxa pública de punts de recàrrega per a vehicles elèctrics. Estratègia i desenvolupament.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **RD184_2022** (RD 184/2022, activitat de prestació de serveis de recàrrega energètica de vehicles elèctrics); **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)); **ICAENUS** (ICAEN (2024), Estudi de l'ús de les estacions de recàrrega de VE d'accés públic a Catalunya); **ICAENMUN** (ICAEN (2022), La recàrrega del VE: serveis municipals i gestió indirecta); **PIVE** (Pla d'impuls al vehicle elèctric (PIVE) 2025-2030, Generalitat de Catalunya).
+
+Una XARXA PÚBLICA DE PUNTS DE RECÀRREGA és imprescindible perquè el vehicle elèctric sigui viable per a qui no té aparcament propi i per als desplaçaments llargs. La regulació bàsica és el RD 184/2022 (servei de recàrrega), complementat per la Llei 7/2021 i la ITC-BT-52. Els ajuntaments catalans, pioners amb el PIRVEC 2016-2019, han de decidir com GESTIONAR i fer SOSTENIBLE el servei.
+
+### 1. Conceptes del RD 184/2022
+- SERVEI DE RECÀRREGA: entrega d'energia a títol GRATUÏT o ONERÓS de manera eficient i a mínim cost per a l'usuari i per al sistema elèctric (art. 3.b).
+- INFRAESTRUCTURA D'ACCÉS PÚBLIC: a la via pública o, fora d'ella, accessible a tots els usuaris de VE (aparcaments públics i privats, estacions de servei, centres comercials) (art. 3.d).
+- OPERADOR DEL PUNT DE RECÀRREGA (CPO): titular dels drets d'explotació; amb caràcter general és el CONSUMIDOR d'energia elèctrica, però pot cedir els drets d'explotació a un tercer (art. 3.e).
+- EMPRESA PROVEÏDORA DE SERVEIS DE MOBILITAT ELÈCTRICA (EMSP): tercer amb qui l'usuari contracta la recàrrega sense ser titular de la infraestructura (art. 3.f).
+
+### 2. Principis i modalitats
+- Preus RAONABLES, fàcilment i clarament COMPARABLES, TRANSPARENTS i NO DISCRIMINATORIS als punts d'accés públic; s'admeten descomptes i promocions (art. 4.5).
+- ACCESSIBILITAT UNIVERSAL dels punts d'accés públic (art. 4.7).
+- Modalitats (art. 5): a) recàrrega PUNTUAL sense contracte previ; b) contracte previ amb el CPO; c) a través d'una EMSP, que exigeix un ACORD D'INTEROPERABILITAT.
+- Obligacions del CPO (art. 6): complir la ITC-BT-52 (RD 1053/2014), atenció al client en TEMPS REAL, informar del preu i de l'energia lliurada, facturar per l'energia EFECTIVAMENT subministrada i oferir SEMPRE la recàrrega puntual.
+- Informació (art. 10 i Llei 7/2021 art. 15.1): ubicació, característiques, disponibilitat i preu dels punts d'accés públic es publiquen al PUNT D'ACCÉS NACIONAL gestionat per la DGT.
+
+### 3. Ús real de la recàrrega a Catalunya (ICAEN, 2024)
+| Indicador | Valor |
+|---|---|
+| Mostra | 3.674 recàrregues a 2.100 estacions (2022-2023) |
+| Ubicació | 74% urbanes, 20% interurbanes, 5% vies ràpides |
+| Durada mitjana | Urbanes 194 min; interurbanes 97 min; vies ràpides 51 min |
+| Energia per recàrrega | Urbanes 9,4 kWh; interurbanes 13,5; vies ràpides 15,8 |
+| Energia | 45% < 10 kWh; només el 12% > 20 kWh (≈ 100 km) |
+| Durada | ≈ 61,5% superen les 2 h; menys del 15% duren menys de 45 min |
+*Els punts urbans convencionals (< 22 kW, sovint < 7 kW) fan de «recàrrega vinculada» per a qui no té plaça; la càrrega ràpida dura uns 25 min, amb tendència a 15 min.*
+
+### 4. Models de gestió municipal (ICAEN, 2022)
+- Fins al 2018, barreres legals impedien als ajuntaments COBRAR l'energia: el servei era gratuït i esdevenia insostenible.
+- Escenaris: gestió DIRECTA (competència pròpia), encàrrec a MITJÀ PROPI, competència IMPRÒPIA (amb informes previs), ACTIVITAT ECONÒMICA d'iniciativa pública, encàrrec a una entitat de dret públic i EXTERNALITZACIÓ.
+- Externalitzar: el CONTRACTE DE SERVEIS no serveix per cedir la condició de CPO; sí la CONCESSIÓ DE SERVEIS, que transfereix el RISC OPERACIONAL (risc de demanda) al concessionari (LCSP art. 14 i 15).
+- Si el servei el presta directament l'ajuntament, el cobrament es fa amb PREUS PÚBLICS aprovats per ordenança; en concessió, la tarifa és una PRESTACIÓ PATRIMONIAL de caràcter públic no tributari i el concessionari paga un CÀNON.
+
+### 5. Estratègia i desplegament
+- Llei 7/2021 art. 15: benzineres amb vendes ≥ 10 M de litres (2019) han de tenir un punt ≥ 150 kW en corrent continu; entre 5 i 10 M, ≥ 50 kW.
+- Planificació: mapa de demanda (zones sense aparcament privat, flotes de taxi i distribució, nodes intermodals), potència disponible a la xarxa i coordinació amb la DISTRIBUÏDORA, que ha de cooperar sense discriminació (RD 184/2022 art. 9).
+- Infraestructures de més de 3.000 kW requereixen autorització administrativa d'instal·lacions elèctriques (art. 11).
+- AMB: xarxa metropolitana de recàrrega des del 2015; Cornellà disposa de punts públics (electrolineres i una fotolinera) i bonifica l'IVTM dels vehicles Zero i Eco.
+- Objectiu del PIVE: 35.000 punts d'accés públic a Catalunya el 2030.
+
+### Punts clau
+- **Actors**: CPO (operador), EMSP (proveïdor) i usuari; acord d'interoperabilitat per a la modalitat c.
+- **Obligació clau**: El CPO ha d'oferir sempre la recàrrega puntual (RD 184/2022 art. 6.4.h).
+- **Gestió indirecta**: Concessió de serveis amb transferència del risc operacional.
+
+---
+
+## Tema 155. Estudis de trànsit. Models de trànsit. Sistemes d'Informació geogràfica.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **EMEF** (Enquesta de Mobilitat en Dia Feiner (EMEF) de l'ATM); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **PMUSCORN** (PMUS de Cornellà de Llobregat 2024-2030, aprovació inicial (edicte BOPB 3-10-2025)).
+
+Els ESTUDIS DE TRÀNSIT quantifiquen l'oferta i la demanda d'una xarxa per diagnosticar problemes i avaluar actuacions. Es basen en dades (aforaments, enquestes, telefonia mòbil), en MODELS que reprodueixen el comportament dels usuaris i en SISTEMES D'INFORMACIÓ GEOGRÀFICA (SIG) que organitzen i representen la informació espacial. A Catalunya, el Decret 344/2006 (estudis d'avaluació de la mobilitat generada) en fixa un contingut de referència.
+
+### 1. Dades de trànsit
+- INTENSITAT MITJANA DIÀRIA (IMD): vehicles/dia en una secció, amb el percentatge de PESANTS; INTENSITAT D'HORA PUNTA per dimensionar.
+- Aforaments: estacions PERMANENTS (espires) i de COBERTURA o temporals (tubs pneumàtics, radars, vídeo); comptatges manuals de girs a interseccions.
+- Velocitats (mitjana i percentil 85), temps de recorregut, ocupació i cues; relació intensitat/capacitat i NIVELLS DE SERVEI (A a F).
+- ENQUESTES de mobilitat: l'EMEF de l'ATM és anual (des del 2003), sobre la població de 16 anys o més resident a l'àmbit del sistema tarifari integrat (314 municipis el 2024), per telèfon i web, referida a un DIA FEINER.
+- Noves fonts: dades de TELEFONIA MÒBIL i GPS per construir matrius origen-destinació, validacions de títols de transport i comptadors de bicicletes.
+
+### 2. Contingut d'un estudi (Decret 344/2006, art. 14)
+- Distància a la infraestructura de transport col·lectiu (en general < 500 m) i descripció de les xarxes (viària, vianants, transport col·lectiu i bicicleta).
+- Dades de mobilitat ACTUAL i PREVISTA a 10 ANYS: IMD amb % de pesants i hora punta en feiner i cap de setmana, amb anàlisi de NIVELLS DE SERVEI.
+- Càlcul de la mobilitat GENERADA (art. 9), DISTRIBUCIÓ (origen i destinació a partir d'estudis de mercat o enquestes), REPARTIMENT MODAL i ASSIGNACIÓ a les xarxes per a les hores punta.
+- Propostes de millora i COMPROVACIÓ DEL FUNCIONAMENT: capacitat de les xarxes sense i amb millores.
+- Sistemes de control i informació de trànsit: infraestructures que enviïn vídeo i dades en temps real al CENTRE DE CONTROL competent; resum i conclusions i proposta de finançament.
+
+### 3. El model de quatre etapes
+| Etapa | Pregunta | Tècniques habituals |
+|---|---|---|
+| 1. Generació/atracció | Quants viatges produeix i atrau cada zona? | Taxes per usos del sòl, regressió, anàlisi per categories |
+| 2. Distribució | D'on a on van? | Model GRAVITACIONAL, factors de creixement; resultat: MATRIU O-D |
+| 3. Repartiment modal | En quin mode? | Models d'elecció discreta (LOGIT) segons temps, cost i disponibilitat |
+| 4. Assignació | Per quina ruta? | Equilibri d'usuari (principi de WARDROP), funcions volum-retard (tipus BPR) |
+*Les tres primeres etapes modelitzen la DEMANDA i l'assignació la confronta amb l'OFERTA. El territori es divideix en ZONES DE TRANSPORT amb centroides connectats a la xarxa; el model es CALIBRA i VALIDA amb aforaments i enquestes.*
+
+### 4. Tipus de models de trànsit
+- MACROSCÒPICS: fluxos agregats en grans xarxes (planificació, PMUS, plans directors); assignació estàtica o dinàmica.
+- MESOSCÒPICS: grups o paquets de vehicles; útils per a xarxes mitjanes i gestió dinàmica.
+- MICROSCÒPICS: cada vehicle amb models de seguiment, canvi de carril i acceptació d'interval; per avaluar interseccions, semàfors, rotondes o carrils bus amb animacions.
+- Altres: models d'intersecció aïllada (capacitat i cues), models de transport públic (oferta i freqüències) i models integrats transport-usos del sòl.
+- Limitacions: el caràcter SEQÜENCIAL no reflecteix decisions interdependents; cal realimentar la congestió cap a la distribució i el repartiment modal.
+
+### 5. Sistemes d'informació geogràfica (SIG)
+- Un SIG integra dades ALFANUMÈRIQUES i GEOGRÀFIQUES georeferenciades per capturar, emmagatzemar, analitzar i representar informació en capes (vectorials: punts, línies, polígons; ràster).
+- Aplicacions a la mobilitat: graf de la XARXA VIÀRIA i de transport públic, ZONIFICACIÓ i àrees d'influència (isòcrones, buffers de 300-500 m a parades), mapes d'intensitats i d'ACCIDENTALITAT, inventari de senyals, semàfors i aparcaments.
+- Fonts de referència: cartografia de l'ICGC, bases topogràfiques municipals, dades obertes (Idescat, AMB, ATM, Diputació de Barcelona) i el Punt d'Accés Nacional de trànsit.
+- El SIG és la base dels models (xarxa i zones), de l'anàlisi espacial dels PMUS i dels estudis d'avaluació de la mobilitat generada, i facilita la difusió amb visors web.
+
+### Punts clau
+- **Quatre etapes**: Generació, distribució, repartiment modal i assignació.
+- **EAMG**: Dades actuals i a 10 anys, nivells de servei i comprovació del funcionament (Decret 344/2006).
+- **Escales**: Macro (planificació), meso, micro (interseccions i semàfors).
