@@ -349,6 +349,7 @@ const LAW_TOKENS = [
   ['Decret 209/2023','D209_2023'], ['Llei 13/2014','L13_2014'], ['RD 1513/2005','RD1513_2005'], ['Directiva 2002/49','DIR2002_49'],
   ['Guia pràctica de facilitats per als vianants','GUIAVIAN'], ['Acord GOV/160/2019','ECB2025'], ['Acord GOV/74/2026','ECB2025'], ['PAMEC','PAMEC'],
   ['estàndards de la Bicivia','ESTBICIVIA'], ['auditoria de la Bicivia','AUDBICIVIA'], ['reglament Bicibox','BICIBOX'], ['reglament del servei Bicibox','BICIBOX'],
+  ['carta de serveis del transport públic urbà','CARTAAMB'], ['El Meu Bus','ELMEUBUS'], ['Clic.cat','CLICCAT'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

@@ -3399,3 +3399,248 @@ El ROBATORI és una de les grans barreres per usar la bici, i per això calen AP
 - **Bicibox a Cornellà**: Des del 2011; 19 mòduls i 265 places; oficina d'atenció a l'usuari al passeig dels Ferrocarrils Catalans, 144.
 - **Temps**: Màxim 48 h seguides i 72 h en cap de setmana (reglament); el plànol del 2025 mostra un abonament gratuït de 24 h i un flexible de 72 h.
 - **Marc**: Llei 9/2025, art. 29.4.e i f; RGC 156.2; ordenança de Cornellà, art. 12; reglament Bicibox de l'AMB.
+
+---
+
+## Tema 141. Transport públic. Disseny de xarxes urbanes en ciutats mitjanes. Competències metropolitanes.
+*Bloc 12 · Específic · Transport públic i intermodalitat*
+
+Normes: **L31_2010** (Llei 31/2010, de 3 d'agost, de l'Àrea Metropolitana de Barcelona); **LRBRL** (Llei 7/1985 reguladora de les bases del règim local); **ATM** (Autoritat del Transport Metropolità: el consorci i les seves funcions); **CARTAAMB** (Carta de serveis del transport públic urbà de l'AMB (BOPB 18-10-2024)); **TMBBUS** (Notícies de TMB sobre la xarxa de bus de Barcelona (carrils bus, semàfors i Nova Xarxa)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+Una xarxa de transport públic urbà es dissenya equilibrant COBERTURA (que tothom tingui una parada a prop), FREQÜÈNCIA, VELOCITAT COMERCIAL i REGULARITAT, amb una estructura JERARQUITZADA i connectada als modes ferroviaris. A l'àrea metropolitana, la competència sobre el transport urbà de superfície i el metro és de l'AMB (Llei 31/2010), i la coordinació tarifària i de planificació la fa l'ATM.
+
+### 1. Paràmetres de disseny d'una xarxa
+- COBERTURA: distància a peu fins a la parada. Referència: la Nova Xarxa de Bus de Barcelona va fixar com a objectiu que el 95% de la població tingués una línia d'altes prestacions a MENYS DE 300 METRES de casa.
+- FREQÜÈNCIA: interval entre busos. Les 28 línies de la Nova Xarxa de Bus funcionen amb freqüències de 5-8 MINUTS els dies feiners.
+- VELOCITAT COMERCIAL: es calcula comptant els temps de desplaçament I DE PARADA. A Barcelona la mitjana diària era de 12,08 km/h (2017).
+- REGULARITAT: manteniment dels INTERVALS entre cotxes d'una mateixa línia; és el que percep l'usuari en línies d'alta freqüència.
+- CONNECTIVITAT: transbords senzills i coordinats en nodes (intercanviadors) amb integració tarifària. La Llei 9/2025 (art. 39.1) demana un sistema coordinat, INTERMODAL i integrat, amb coordinació física i horària.
+
+### 2. Models de xarxa
+- XARXA RADIAL: totes les línies van al centre. Simple, però obliga a passar pel centre per anar entre barris perifèrics.
+- XARXA ORTOGONAL (en malla): línies horitzontals, verticals i diagonals que es creuen; la majoria de trajectes es fan amb POCS TRANSBORDS (sovint un de sol). És el model de la Nova Xarxa de Bus de Barcelona (línies H, V i D).
+- Jerarquia de línies: alta prestació (troncals), convencionals o complementàries, de barri o proximitat i, a les zones de baixa demanda, BUS A DEMANDA. Barcelona: 97 línies en total, de les quals 28 de la Nova Xarxa i 43 convencionals.
+- Dilema COBERTURA-FREQÜÈNCIA: amb uns recursos fixos, més recorregut vol dir menys freqüència. Les xarxes modernes concentren recursos en eixos forts i cobreixen la resta amb serveis de proximitat.
+
+### 3. Ciutats mitjanes (com Cornellà)
+- La xarxa troncal la formen els modes ferroviaris (metro, Rodalies, FGC, TRAM) i les línies metropolitanes; la xarxa urbana ALIMENTA els intercanviadors i cobreix els barris.
+- Línies CIRCULARS urbanes que passen per les estacions (a Cornellà, la 94 i la 95, Circular Cornellà 2 i 1), línies interurbanes que connecten municipis veïns i línies nocturnes.
+- Dimensió compacta: la bicicleta i els desplaçaments a peu competeixen amb el bus en trajectes curts; el bus urbà ha de prioritzar la connexió amb la xarxa ferroviària i els equipaments (hospitals, mercats, polígons).
+- Eines: carrils bus i PRIORITAT SEMAFÒRICA a les cruïlles conflictives, parades accessibles i informació en temps real.
+
+### 4. Competències
+| Administració | Competència principal |
+|---|---|
+| Municipi (LBRL) | Art. 25.2.g: trànsit, mobilitat i transport col·lectiu urbà. Art. 26.1.d: servei OBLIGATORI de transport col·lectiu urbà de viatgers als municipis de MÉS DE 50.000 habitants |
+| AMB (Llei 31/2010, art. 14.B) | a) transport públic urbà de SUPERFÍCIE (excepte el tramvia); b) transport SUBTERRANI (metro); c) taxi i VTC amb origen i destinació a l'àrea; d) aprovació del PMMU i xarxa viària bàsica; e) serveis complementaris per delegació municipal i transport turístic; f) promoció del transport sostenible |
+| ATM (consorci, 1997) | Planificació d'infraestructures, contractes programa, finançament i SISTEMA TARIFARI INTEGRAT |
+| Generalitat | Transport interurbà, FGC, Rodalies i TRAM (aquest, a través de l'ATM); plans directors de mobilitat |
+*A l'AMB, el seu àmbit és una ÚNICA àrea de gestió: el transport que circula íntegrament dins seu té la consideració d'URBÀ.*
+
+### 5. L'ATM i la gestió metropolitana
+- ATM: consorci interadministratiu VOLUNTARI creat el 1997. Generalitat 51%; administracions locals 49% (Ajuntament de Barcelona, AMB i AMTU); l'Administració General de l'Estat hi és com a OBSERVADORA.
+- Àmbit: 14 comarques (Alt Penedès, Anoia, Bages, Baix Llobregat, Barcelonès, Berguedà, Garraf, Maresme, Moianès, Ripollès, Solsonès, Osona, Vallès Occidental i Vallès Oriental).
+- Funcions: planificar infraestructures amb horitzó de 10 anys, contractes programa amb les administracions, finançament, sistema tarifari integrat, informes sobre plans de mobilitat i propostes de carrils reservats.
+- L'AMB planifica i gestiona el transport públic de l'àrea, EXCEPTE FGC, TRAM i Rodalies: TMB en gestió DIRECTA i la resta d'operadors en gestió INDIRECTA (carta de serveis, BOPB 18-10-2024).
+
+### Punts clau
+- **Xifres**: Nova Xarxa de Bus: 28 línies H/V/D, 5-8 min, 95% de la població a menys de 300 m.
+- **Competència AMB**: Llei 31/2010, art. 14.B: superfície (sense el tramvia), metro, taxi, PMMU i xarxa viària bàsica.
+- **ATM**: 1997; Generalitat 51%, locals 49%; tarifa integrada.
+
+---
+
+## Tema 142. Transport públic a Cornellà. Actuacions per a fomentar el seu ús.
+*Bloc 12 · Específic · Transport públic i intermodalitat*
+
+Normes: **CORNTP** (Transport públic a Cornellà (web de l'Ajuntament de Cornellà)); **CORNTSOST** (Transport sostenible (Cornellà Natura, Ajuntament de Cornellà)); **CARTAAMB** (Carta de serveis del transport públic urbà de l'AMB (BOPB 18-10-2024)); **C245** (Transformació de la C-245 i carril bus Cornellà–Castelldefels (Generalitat de Catalunya)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)).
+
+Cornellà té una oferta de transport públic molt completa per a la seva mida: METRO (L5), RODALIES (R1 i R4), FGC (línia Llobregat-Anoia), TRAM (T1 i T2) i una vintena de línies d'autobús. El repte no és tant crear oferta com fer-la ATRACTIVA: velocitat, regularitat, intermodalitat, informació, tarifes i un espai públic que hi porti a peu i en bicicleta.
+
+### 1. Oferta ferroviària
+| Mode | Línies | Parades a Cornellà |
+|---|---|---|
+| Metro (TMB) | L5 (línia blava) | 3: Cornellà Centre, Gavarra, Sant Ildefons |
+| Rodalies Renfe | R1 i R4 | 1: Cornellà |
+| FGC (Llobregat-Anoia) | L8, S3, S4, S8, S9, R5, R6 i altres | 2: Cornellà-Riera, Almeda |
+| TRAM | T1 i T2 | 5: El Pedró, Ignasi Iglesias, Cornellà Centre, Les Aigües, Fontsanta-Fatjó |
+*Font: web municipal, «Transport públic a Cornellà». CORNELLÀ CENTRE és el gran intercanviador (metro, Rodalies, TRAM i bus).*
+
+### 2. Autobusos
+- La web municipal parla de «20 LÍNIES de diversos operadors» i en llista 19: 67, 68, 94, 95, X79, L20, L21, L46, L52, L74, L77, L82, L85, M12, M75, M5 i les nocturnes N13, N14 i N15.
+- Urbanes: 94 (Circular Cornellà 2) i 95 (Circular Cornellà 1), que enllacen Almeda, Cornellà Centre, Sant Ildefons i Fontsanta.
+- Connexió amb Barcelona: 67 (pl. Catalunya), 68 (Hospital Clínic), M12 (pl. Reina Maria Cristina) i l'exprés X79 (Diagonal-L'Illa – Sant Boi).
+- Metropolitanes: L77 (Hospital Moisès Broggi – Aeroport T1), M5 (Cornellà – Castelldefels), M75 (Cornellà – Sant Boi), L20, L21, L46, L52, L74, L82 i L85.
+- NIT: N13 (Sant Boi), N14 (Castelldefels) i N15 (Sant Joan Despí), totes des de Barcelona.
+
+### 3. Intermodalitat i aparcaments
+- PARK & RIDE c/ Sevilla, darrere l'estació de Renfe: 40 places (juliol 2020).
+- PARK & RIDE dins el centre comercial Llobregat, al costat de l'intercanviador de Cornellà Centre: 100 places (setembre 2021). S'usen amb l'app AMB P+R, gratuïta.
+- Bicibox i aparcaments segurs de bicicletes a les estacions; Bicivia i carrils bici que hi porten.
+- La Llei 9/2003 de mobilitat (art. 2.q) ja demanava aparcaments dissuasius a les estacions de tren i bus amb capacitat suficient.
+
+### 4. Qualitat del servei (carta AMB 2024)
+- PUNTUALITAT: com a mínim el 75% dels busos passen entre -3 i +5 minuts de l'hora prevista (mesurat pel SAEI).
+- SATISFACCIÓ: almenys 7,5 sobre 10.
+- RECLAMACIONS: el 75% es responen en 20 DIES com a màxim.
+- TARIFACIÓ SOCIAL: targeta rosa metropolitana (gratuïta o reduïda), passi d'acompanyant i T-verda (per a qui dona de baixa un vehicle).
+
+### 5. Actuacions per fomentar-ne l'ús
+- VELOCITAT i REGULARITAT: carrils bus, prioritat semafòrica i parades en plataforma. Eix C-245: carril bus de 13 km Cornellà–Castelldefels amb el bus M8.
+- ACCESSIBILITAT i espai públic: itineraris de vianants accessibles fins a les parades; parades amb marquesina i informació en temps real.
+- INFORMACIÓ: apps, panells i dades obertes; plans de mobilitat d'empresa i de polígons.
+- PREU i GESTIÓ DE LA DEMANDA: integració tarifària, regulació de l'aparcament (zona blava) i ZBE metropolitana per fer menys atractiu el cotxe.
+- Llei 9/2025, art. 39.2: facilitar la combinació amb bici, VMP i transport A DEMANDA.
+
+### 6. Incentius al vehicle net i al canvi modal a Cornellà
+- IVTM: bonificació del 75% per als vehicles amb etiqueta ZERO o ECO.
+- ZONA BLAVA: els vehicles ZERO hi estan exempts i els ECO tenen un 50% de descompte (primers 90 minuts).
+- Recàrrega: 4 punts públics de recàrrega (3 electrolineres i 1 fotolinera), dins la xarxa de l'AMB des del 2015.
+- Aquestes mesures es complementen amb la regulació de l'aparcament i la ZBE: l'objectiu és que el transport públic sigui l'opció més còmoda per als desplaçaments amb Barcelona i el Baix Llobregat.
+
+### Punts clau
+- **Ferroviari**: Metro L5 (3), Rodalies R1/R4 (1), FGC (2), TRAM T1/T2 (5).
+- **P+R**: c/ Sevilla 40 places (2020) i Llobregat 100 places (2021), app AMB P+R.
+- **Carta AMB**: Puntualitat ≥75% (-3/+5 min), satisfacció ≥7,5, reclamacions en 20 dies.
+
+---
+
+## Tema 143. Prioritat semafòrica per a autobusos.
+*Bloc 12 · Específic · Transport públic i intermodalitat*
+
+Normes: **TMBBUS** (Notícies de TMB sobre la xarxa de bus de Barcelona (carrils bus, semàfors i Nova Xarxa)); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **C245** (Transformació de la C-245 i carril bus Cornellà–Castelldefels (Generalitat de Catalunya)); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+La PRIORITAT SEMAFÒRICA (en anglès TSP, transit signal priority) adapta els semàfors perquè l'autobús o el tramvia esperin menys a les cruïlles. Pot ser PASSIVA (programació fixa pensada per al bus) o ACTIVA (el semàfor reacciona quan detecta el vehicle). Millora la VELOCITAT COMERCIAL i sobretot la REGULARITAT, i és una mesura barata comparada amb la infraestructura.
+
+### 1. Tipus de prioritat
+- PASSIVA: ones verdes ajustades a la velocitat del bus (amb el temps de parada), cicles curts i fases pensades per als girs del bus. No necessita detecció.
+- ACTIVA: el bus es detecta en aproximar-se i el regulador modifica el pla.
+- INCONDICIONAL: es dona prioritat a tot bus detectat.
+- CONDICIONAL: només si el bus va amb RETARD o si ajuda a mantenir l'interval (regularitat); evita penalitzar innecessàriament la resta de fluxos.
+- ABSOLUTA (preferència total, típica del tramvia en plataforma) i PARCIAL.
+
+### 2. Estratègies a la cruïlla
+- EXTENSIÓ DE VERD: s'allarga el verd uns segons perquè passi el bus que arriba.
+- AVANÇAMENT DE VERD (truncament de vermell): s'escurça la fase en conflicte.
+- FASE EXCLUSIVA o INSERCIÓ DE FASE: una fase només per al bus (per exemple, per girar o sortir d'un carril bus central).
+- AVANÇAMENT DE CUA (queue jump): carril curt i senyal propi que deixa sortir el bus uns segons abans que el trànsit general.
+- Restriccions: respectar el VERD MÍNIM dels vianants i els temps de seguretat (ambre i tot vermell); no trencar la coordinació de l'eix.
+
+### 3. Detecció i comunicació
+- Detectors a la calçada (espires) o balises, o detecció pel SAE (sistema d'ajuda a l'explotació) amb GPS que envia la posició al centre de control o al regulador.
+- Connexió del regulador semafòric amb la central de trànsit; amb el SAE es pot saber si el bus va endarrerit i aplicar prioritat CONDICIONAL.
+- Semàfors per al transport públic (RGC, annex): FRANJA BLANCA il·luminada sobre fons circular NEGRE, només per a tramvies i autobusos de línia regular (o per als vehicles del carril reservat).
+- Franja HORITZONTAL: prohibeix el pas com el vermell. VERTICAL: pas de front. OBLÍQUA: gir. Intermitent: ha de parar com amb l'ambre fix.
+
+### 4. Experiències
+| Actuació | Dades |
+|---|---|
+| Barcelona, 10 línies de la Nova Xarxa (D20, H6…) | 140 actuacions, 261.000 €, 11 SEMÀFORS EXCLUSIUS per al bus, 4,07 km de carril bus; regularitat del 78% al 85% |
+| Barcelona, línies D50, V9 i V33 (2018) | 9,5 km de carril en 10 trams, 7 semàfors amb FASE EXCLUSIVA, 5 cruïlles adaptades i regulació en 10 cruïlles més; 733.329 € |
+| C-245 (Cornellà–Castelldefels) | Projecte amb carril bus i prioritat semafòrica per al bus M8: els semàfors detecten el bus i li donen verd; els busos ràpids creuen les grans rotondes per l'illeta central |
+*Fonts: TMB Notícies i premsa i documents de la Generalitat sobre la C-245 (2019-2022). La posada en servei de la C-245 no està confirmada a les fonts consultades.*
+
+### 5. Avaluació i criteris
+- Indicadors: VELOCITAT COMERCIAL, REGULARITAT (desviació de l'interval), temps perdut a cruïlles, demora de la resta de fluxos i de vianants.
+- Prioritzar cruïlles amb més temps perdut i més passatgers per hora; la prioritat és més efectiva si el bus té CARRIL RESERVAT fins a la línia de detenció.
+- Llei 9/2025, art. 33.2: entre les opcions per facilitar el transport públic s'ha d'escollir la que optimitzi els recursos públics i l'espai, tenint en compte les SOLUCIONS DIGITALS.
+- Coordinació amb el TRAM: a Cornellà el tramvia circula en plataforma pròpia i creua eixos amb bus; cal coordinar-ne les fases.
+
+### Punts clau
+- **Estratègies**: Extensió de verd, avançament de verd, fase exclusiva i avançament de cua; activa o passiva, condicional o incondicional.
+- **Senyal**: Franja blanca sobre fons negre: tramvies i busos de línia regular.
+- **Dades BCN**: 11 semàfors exclusius i regularitat 78→85%; 7 semàfors amb fase exclusiva a D50/V9/V33.
+
+---
+
+## Tema 144. Carrils bus i plataformes reservades.
+*Bloc 12 · Específic · Transport públic i intermodalitat*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **C245** (Transformació de la C-245 i carril bus Cornellà–Castelldefels (Generalitat de Catalunya)); **TMBBUS** (Notícies de TMB sobre la xarxa de bus de Barcelona (carrils bus, semàfors i Nova Xarxa)).
+
+El CARRIL BUS reserva un carril de la calçada per al transport públic (de vegades també per a taxis, bicis o vehicles d'alta ocupació). La PLATAFORMA RESERVADA va més enllà: infraestructura segregada, com la del TRAM o un BRT. La Llei 9/2025 obliga les administracions a ANALITZAR-NE la necessitat i viabilitat, i el RGC en regula l'ús i la senyalització.
+
+### 1. Marc legal
+- Llei 9/2025, art. 2.f: CARRIL, VIA O PLATAFORMA RESERVADA és la infraestructura reservada a l'ÚS EXCLUSIU de determinats vehicles (bicis, autobusos, tramvies, taxis, vehicles amb un nombre mínim d'ocupants o de baixes emissions).
+- Art. 33.1: les administracions analitzaran i, si escau, promouran carrils reservats o preferents (transport públic, taxi, bici, VAO, zero emissions) a les vies de TRES O MÉS CARRILS PER SENTIT i altres que ho permetin, als ACCESSOS als municipis de MÉS DE 300.000 HABITANTS. Poden ser FIXOS o de GESTIÓ DINÀMICA.
+- Als municipis de menys de 300.000 habitants també es promouran quan se'n justifiqui la necessitat i viabilitat. S'inclouran als plans de mobilitat.
+- Art. 33.4: continuïtat dels carrils entre vies de diferents administracions i fins als INTERCANVIADORS. Art. 33.5: l'autoritat de trànsit en fixa les condicions i publica els trams.
+
+### 2. Regulació al RGC
+- Art. 35: l'ús dels carrils reservats s'ajusta al que indiquin els SENYALS corresponents. Art. 34: els carrils reservats NO es compten com a carrils a efectes de les normes de circulació.
+- Carril VAO: per a turismes, motocicletes i mixtos adaptables amb el nombre mínim d'ocupants fixat per a cada tram; també el poden usar autobusos de més de 3.500 kg i vehicles amb el senyal V-15 o la targeta d'aparcament de persones amb discapacitat. Pot ser PERMANENT o TEMPORAL.
+- Marques viàries: M-7.6, COMENÇAMENT de carril reservat; M-1.6 i M-1.7, separació de carrils, que permet als altres vehicles usar el carril reservat per a determinades maniobres permeses.
+- Senyals de carril (S-50 a S-73) per indicar els carrils disponibles i els reservats; semàfors de franja blanca per als vehicles del carril reservat.
+
+### 3. Tipologies
+- LATERAL (al costat de la vorera): el més habitual; conflicte amb càrrega i descàrrega i girs a la dreta.
+- CENTRAL: evita aquests conflictes, però exigeix parades a la mitjana i accessos segurs de vianants.
+- En CONTRASENTIT: permet itineraris directes en carrers d'un sol sentit.
+- SEGREGAT amb separadors físics o només PINTAT; FIX o amb HORARI; BUS-TAXI o BUS-VAO.
+- PLATAFORMA RESERVADA: el TRAM (T1 i T2 a Cornellà) o sistemes BRT amb parades en andana i prioritat absoluta.
+
+### 4. Experiències
+| Actuació | Dades |
+|---|---|
+| C-245 Cornellà–Castelldefels | 13 km de carril bus amb el bus M8; uns 35.000 viatgers/dia en bus; +25% de velocitat comercial als trams urbans i 15 minuts d'estalvi (previsió) |
+| Barcelona (2017) | 163 dels 873 km de recorreguts de bus amb carril bus; objectiu de passar a 180 km |
+| Barcelona (2018) | 9,5 km nous en 10 trams per a les línies D50, V9 i V33 |
+| B-23 | Carril bus-VAO d'uns 12 km per a vehicles amb 3 o més ocupants |
+*Fonts: Generalitat (C-245), TMB Notícies (Barcelona) i PEMB (B-23).*
+
+### 5. Gestió i control
+- El carril només funciona si es RESPECTA: vigilància de la policia local i càmeres de sanció automàtica (Barcelona va incorporar un vehicle de TMB amb equips de sanció).
+- Manteniment del PAVIMENT: els busos el deterioren més; Barcelona va aprovar 1.145.382 € per renovar uns 3.000 m² de carrils bus.
+- Combinar-lo amb PRIORITAT SEMAFÒRICA i parades sense sortir del carril (parades en plataforma).
+- Llei 9/2025, art. 33.3: en vies de dos o més carrils per sentit, analitzar també una via ciclista; en vies d'un carril, mesures de convivència.
+
+### Punts clau
+- **Llei 9/2025 art. 33**: 3 o més carrils per sentit, accessos a municipis >300.000 hab; fixos o dinàmics; continuïtat fins als intercanviadors.
+- **RGC**: Art. 34 i 35; marca M-7.6 inici de carril reservat; VAO amb ocupació mínima per tram.
+- **C-245**: 13 km, bus M8, 35.000 viatgers/dia, +25% de velocitat.
+
+---
+
+## Tema 145. Els serveis de bus a la demanda.
+*Bloc 12 · Específic · Transport públic i intermodalitat*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **ELMEUBUS** (El Meu Bus: bus a demanda de TMB); **CLICCAT** (Clic.cat, serveis de transport a demanda digitalitzats (Generalitat)); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)).
+
+El TRANSPORT A LA DEMANDA es presta quan l'usuari el SOL·LICITA, amb itinerari, calendari i horari fixos o no. Amb la Llei 9/2025 es converteix en una TERCERA categoria de transport públic de viatgers per carretera, al costat del regular i el discrecional, i s'ha de prestar en el marc d'un CONTRACTE PÚBLIC. És la solució per a zones i horaris de BAIXA DEMANDA.
+
+### 1. Marc legal
+- Llei 9/2025, art. 2.u: serveis de transport públic de persones a la demanda: es presten per compte d'altri, PRÈVIA SOL·LICITUD de l'usuari, subjectes o no a itinerari, calendari i horari prefixats, i en el marc d'un CONTRACTE PÚBLIC amb qualsevol classe de vehicle.
+- La disposició final 4a de la Llei 9/2025 modifica l'art. 64 de la LOTT (Llei 16/1987): el transport públic de viatgers per carretera pot ser REGULAR, DISCRECIONAL i A DEMANDA.
+- Art. 41.1: les administracions promouran serveis a la demanda i solucions flexibles a les ZONES RURALS, amb finançament públic. Art. 39.2: combinació amb el transport públic sota demanda als trajectes urbans i interurbans.
+- Art. 41.2: es pot prestar amb contracte de SERVEIS o de CONCESSIÓ DE SERVEIS, de caràcter LINEAL o ZONAL, i el contracte pot incloure serveis de mobilitat i infraestructures vinculades (intercanviadors, aparcaments, serveis tecnològics).
+- Llei 9/2003 de mobilitat de Catalunya, art. 2.h i 2.i: ajustar el transport a la demanda a les zones de BAIXA DENSITAT i afavorir-lo als POLÍGONS INDUSTRIALS.
+
+### 2. Modalitats
+- PARADES FIXES sense ruta fixa: el bus només passa per les parades on hi ha reserva (model El Meu Bus).
+- RUTA FIXA AMB DESVIACIONS a demanda, o servei que només es fa si hi ha reserva (a moltes línies rurals).
+- ZONAL o PORTA A PORTA: dins d'una àrea, entre qualsevol punt (habitual per a persones amb mobilitat reduïda).
+- PARADA A DEMANDA a les línies nocturnes: baixar entre parades per seguretat (NitBus, per a dones i menors).
+
+### 3. El Meu Bus (TMB, Barcelona)
+- Parades FIXES sense recorregut fix; reserva amb l'app elMeuBus o per telèfon (900 927 575), fins a 45 MINUTS abans o «viatjar ara».
+- Mateixos títols de transport que la resta de la xarxa, SENSE COST ADDICIONAL; només per a trajectes que no cobreix una línia convencional.
+- TORRE BARÓ (des del 21-1-2019, Pla de Barris): 22.792 passatgers en 16.000 serveis en 6 mesos; uns 150 al dia feiner; després, més de 860 usuaris registrats.
+- MONTBAU–VALL D'HEBRON (des del 17-1-2022): substitueix el bus de barri 135, que passava cada 45 minuts; 26 parades; feiners de 7 a 21 h, dissabtes de 8 a 21 h i festius de 9 a 21 h.
+- Pla d'estendre'l a àrees de servei que agrupen línies de Bus de Barri (24), dissenyades amb ALGORISMES amb el Centre de Recerca Matemàtica.
+
+### 4. Clic.cat (Generalitat)
+- Transport públic a demanda DIGITALITZAT en àrees amb dispersió territorial on no arriba el servei regular.
+- 235 LÍNIES que donen cobertura a 736 NUCLIS de població.
+- Reserves per APP o per TELÈFON; en alguns casos el temps de reserva s'ha reduït a un mínim de 15 MINUTS.
+- Objectiu: cohesió territorial i mobilitat sostenible, eliminant itineraris innecessaris.
+
+### 5. Avantatges, límits i aplicació
+- AVANTATGES: no es fan quilòmetres en buit, s'arriba a zones disperses i horaris de poca demanda, i es coneix la demanda real per planificar.
+- LÍMITS: cost per viatger ALT; necessita reserva (barrera digital per a gent gran: cal mantenir el telèfon); no és adequat per a corredors de demanda alta.
+- Indicadors: viatgers per servei i per hora, temps d'espera, percentatge de reserves ateses i cost per viatger.
+- Ciutat mitjana: polígons industrials, horaris nocturns, connexió amb les estacions i equipaments perifèrics.
+
+### Punts clau
+- **Definició**: Prèvia sol·licitud; itinerari fix o no; contracte públic (Llei 9/2025 art. 2.u; LOTT art. 64).
+- **El Meu Bus**: Parades fixes, ruta no fixa, reserva fins a 45 min abans, sense cost extra; Torre Baró (2019) i Montbau (2022).
+- **Clic.cat**: 235 línies, 736 nuclis, app o telèfon.

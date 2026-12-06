@@ -327,6 +327,38 @@
   "CORNMOBACT": {
    "name": "Mobilitat activa (Cornellà Natura, Ajuntament de Cornellà)",
    "url": "https://www.cornella.cat/ca/viure-a-cornella/cornella-natura/cornella-natura/mobilitat-sostenible-i-qualitat-de-l-aire/mobilitat-activa"
+  },
+  "CORNTP": {
+   "name": "Transport públic a Cornellà (web de l'Ajuntament de Cornellà)",
+   "url": "https://www.cornella.cat/ca/viure-a-cornella/la-ciutat/transport/transport-public-a-cornella"
+  },
+  "CORNTSOST": {
+   "name": "Transport sostenible (Cornellà Natura, Ajuntament de Cornellà)",
+   "url": "https://www.cornella.cat/ca/viure-a-cornella/cornella-natura/cornella-natura/mobilitat-sostenible-i-qualitat-de-l-aire/transport-sostenible"
+  },
+  "ATM": {
+   "name": "Autoritat del Transport Metropolità: el consorci i les seves funcions",
+   "url": "https://www.atm.cat/atm/el-consorci"
+  },
+  "CARTAAMB": {
+   "name": "Carta de serveis del transport públic urbà de l'AMB (BOPB 18-10-2024)",
+   "url": "https://bop.diba.cat/anuncio/descargar-pdf/3686069"
+  },
+  "TMBBUS": {
+   "name": "Notícies de TMB sobre la xarxa de bus de Barcelona (carrils bus, semàfors i Nova Xarxa)",
+   "url": "https://noticies.tmb.cat/transport/mesures-afavorir-velocitat-regularitat-autobusos"
+  },
+  "C245": {
+   "name": "Transformació de la C-245 i carril bus Cornellà–Castelldefels (Generalitat de Catalunya)",
+   "url": "https://govern.cat/govern/docs/2020/10/15/15/01/7bb7f2d6-bbbb-452d-808c-8af954405446.pdf"
+  },
+  "ELMEUBUS": {
+   "name": "El Meu Bus: bus a demanda de TMB",
+   "url": "https://www.tmb.cat/ca/barcelona/bus-a-demanda"
+  },
+  "CLICCAT": {
+   "name": "Clic.cat, serveis de transport a demanda digitalitzats (Generalitat)",
+   "url": "https://territori.gencat.cat/ca/03_infraestructures_i_mobilitat/transport_public/cliccat/"
   }
  },
  "blocks": {
@@ -1015,7 +1047,12 @@
    "block": 12,
    "blockName": "Específic · Transport públic i intermodalitat",
    "sources": [
-    "L9_2003"
+    "L31_2010",
+    "LRBRL",
+    "ATM",
+    "CARTAAMB",
+    "TMBBUS",
+    "L9_2025"
    ]
   },
   {
@@ -1024,6 +1061,11 @@
    "block": 12,
    "blockName": "Específic · Transport públic i intermodalitat",
    "sources": [
+    "CORNTP",
+    "CORNTSOST",
+    "CARTAAMB",
+    "C245",
+    "L9_2025",
     "L9_2003"
    ]
   },
@@ -1033,7 +1075,11 @@
    "block": 12,
    "blockName": "Específic · Transport públic i intermodalitat",
    "sources": [
-    "L9_2003"
+    "TMBBUS",
+    "RD518_2026",
+    "C245",
+    "GUIAPMUS",
+    "L9_2025"
    ]
   },
   {
@@ -1042,7 +1088,10 @@
    "block": 12,
    "blockName": "Específic · Transport públic i intermodalitat",
    "sources": [
-    "L9_2003"
+    "L9_2025",
+    "RD518_2026",
+    "C245",
+    "TMBBUS"
    ]
   },
   {
@@ -1051,7 +1100,11 @@
    "block": 12,
    "blockName": "Específic · Transport públic i intermodalitat",
    "sources": [
-    "L9_2003"
+    "L9_2025",
+    "L9_2003",
+    "ELMEUBUS",
+    "CLICCAT",
+    "GUIAPMUS"
    ]
   },
   {

@@ -9282,6 +9282,806 @@
    "explain": "El 21 de juliol de 2021 Bicibox va arribar per primera vegada al metro, a PARC LOGÍSTIC (L9 Sud, 32 places) i BADALONA POMPEU FABRA (L2, 37 places), en aparcaments de doble nivell.",
    "source": "BBXMETRO",
    "article": "TMB, Bicibox al metro"
+  },
+  {
+   "id": "t141q1",
+   "theme": 141,
+   "block": 12,
+   "q": "Quina competència en transport atribueix l'art. 14.B.a de la Llei 31/2010 a l'AMB?",
+   "options": [
+    "El transport urbà de superfície, excepte el tramvia",
+    "El transport ferroviari de Rodalies dins l'àrea metropolitana",
+    "Tot el transport interurbà de les comarques veïnes",
+    "Només el servei de taxi amb origen a Barcelona"
+   ],
+   "correct": 0,
+   "explain": "L'art. 14.B.a de la Llei 31/2010 atribueix a l'AMB el transport públic urbà de viatgers de SUPERFÍCIE, EXCEPTE el sistema de tramvia. L'àmbit metropolità és una única àrea de gestió, i el transport que hi circula íntegrament es considera urbà.",
+   "source": "L31_2010",
+   "article": "Art. 14.B.a"
+  },
+  {
+   "id": "t141q2",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la Llei 31/2010, quin transport té la consideració d'urbà a l'àmbit de l'AMB?",
+   "options": [
+    "El que no surt del terme d'un sol municipi",
+    "El que circula íntegrament dins l'àmbit metropolità",
+    "El que fa menys de 15 km de recorregut total",
+    "El que gestiona directament l'empresa TMB"
+   ],
+   "correct": 1,
+   "explain": "La Llei 31/2010 configura l'àmbit metropolità com una ÚNICA àrea de gestió: el transport que circula ÍNTEGRAMENT dins seu és URBÀ, encara que passi per diversos municipis. Per això l'AMB gestiona línies que travessen terme municipal.",
+   "source": "L31_2010",
+   "article": "Art. 14.B.a"
+  },
+  {
+   "id": "t141q3",
+   "theme": 141,
+   "block": 12,
+   "q": "Quina d'aquestes competències de transport NO és de l'AMB segons l'art. 14.B de la Llei 31/2010?",
+   "options": [
+    "El transport públic subterrani (metro)",
+    "El taxi amb origen i destinació a l'àrea",
+    "El sistema de tramvia",
+    "L'aprovació del PMMU"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14.B de la Llei 31/2010 dona a l'AMB el transport urbà de superfície (excepte el TRAMVIA), el metro, el taxi i VTC amb origen i destinació a l'àrea i l'aprovació del PMMU i de la xarxa viària bàsica. El tramvia queda fora de la seva competència.",
+   "source": "L31_2010",
+   "article": "Art. 14.B"
+  },
+  {
+   "id": "t141q4",
+   "theme": 141,
+   "block": 12,
+   "q": "A partir de quina població és obligatori per als municipis el servei de transport col·lectiu urbà de viatgers (LBRL)?",
+   "options": [
+    "Més de 20.000 habitants",
+    "Més de 5.000 habitants",
+    "Més de 100.000 habitants",
+    "Més de 50.000 habitants"
+   ],
+   "correct": 3,
+   "explain": "L'art. 26.1.d de la Llei 7/1985 (LBRL) obliga els municipis de MÉS DE 50.000 HABITANTS a prestar el transport col·lectiu urbà de viatgers. L'art. 25.2.g inclou entre les competències municipals el trànsit, la mobilitat i el transport col·lectiu urbà.",
+   "source": "LRBRL",
+   "article": "Art. 26.1.d LBRL"
+  },
+  {
+   "id": "t141q5",
+   "theme": 141,
+   "block": 12,
+   "q": "Com es reparteix la participació a l'ATM entre les administracions consorciades?",
+   "options": [
+    "Generalitat 51% i administracions locals 49%",
+    "Generalitat 49% i administracions locals 51%",
+    "Estat 33%, Generalitat 33% i ens locals 34%",
+    "AMB 51% i Generalitat 49%"
+   ],
+   "correct": 0,
+   "explain": "L'ATM és un consorci interadministratiu VOLUNTARI creat el 1997. La Generalitat hi té el 51% i les administracions locals el 49% (Ajuntament de Barcelona, AMB i AMTU). L'Administració General de l'Estat hi participa com a observadora.",
+   "source": "ATM",
+   "article": "El consorci"
+  },
+  {
+   "id": "t141q6",
+   "theme": 141,
+   "block": 12,
+   "q": "Quin paper té l'Administració General de l'Estat a l'ATM de l'àrea de Barcelona?",
+   "options": [
+    "N'és la presidenta per torn",
+    "Hi participa com a observadora",
+    "Hi té el 25% dels vots",
+    "Aprova el sistema tarifari"
+   ],
+   "correct": 1,
+   "explain": "L'ATM està formada per la Generalitat (51%) i les administracions locals (49%). L'Administració General de l'Estat hi és present com a OBSERVADORA, sense ser part consorciada amb vot.",
+   "source": "ATM",
+   "article": "El consorci"
+  },
+  {
+   "id": "t141q7",
+   "theme": 141,
+   "block": 12,
+   "q": "Quin horitzó temporal té la planificació d'infraestructures que fa l'ATM?",
+   "options": [
+    "4 anys",
+    "6 anys",
+    "10 anys",
+    "25 anys"
+   ],
+   "correct": 2,
+   "explain": "Entre les funcions de l'ATM hi ha la planificació d'infraestructures amb un horitzó de 10 ANYS, a més dels contractes programa, el finançament, el sistema tarifari integrat i els informes sobre plans de mobilitat.",
+   "source": "ATM",
+   "article": "Funcions"
+  },
+  {
+   "id": "t141q8",
+   "theme": 141,
+   "block": 12,
+   "q": "Quins tipus de línies formen la Nova Xarxa de Bus de Barcelona?",
+   "options": [
+    "Radials, circulars i de barri",
+    "Exprés, ordinàries i nocturnes",
+    "Urbanes, interurbanes i turístiques",
+    "Horitzontals, verticals i diagonals"
+   ],
+   "correct": 3,
+   "explain": "La Nova Xarxa de Bus de Barcelona té 28 línies HORITZONTALS, VERTICALS i DIAGONALS (H, V i D) que es creuen formant una malla ortogonal, amb freqüències de 5-8 minuts els feiners.",
+   "source": "TMBBUS",
+   "article": "Nova Xarxa de Bus"
+  },
+  {
+   "id": "t141q9",
+   "theme": 141,
+   "block": 12,
+   "q": "Quina freqüència tenien les 28 línies de la Nova Xarxa de Bus de Barcelona els dies feiners?",
+   "options": [
+    "Entre 5 i 8 minuts",
+    "Entre 10 i 12 minuts",
+    "Entre 12 i 15 minuts",
+    "Cada 20 minuts"
+   ],
+   "correct": 0,
+   "explain": "Segons TMB, les 28 línies de la Nova Xarxa de Bus es distingeixen per freqüències de 5-8 MINUTS els dies feiners, mesures de prioritat i sistemes d'informació a l'usuari. L'objectiu era que el 95% de la població tingués una línia a menys de 300 m.",
+   "source": "TMBBUS",
+   "article": "Nova Xarxa de Bus"
+  },
+  {
+   "id": "t141q10",
+   "theme": 141,
+   "block": 12,
+   "q": "Què mesura la regularitat d'una línia d'autobús?",
+   "options": [
+    "El temps de recorregut sumant-hi el de les parades",
+    "El manteniment dels intervals entre cotxes",
+    "El nombre d'expedicions diàries programades",
+    "La proporció del recorregut amb carril bus"
+   ],
+   "correct": 1,
+   "explain": "TMB defineix la REGULARITAT com el manteniment dels INTERVALS entre cotxes d'una mateixa línia. La velocitat comercial, en canvi, es calcula comptant els temps de desplaçament i de parada.",
+   "source": "TMBBUS",
+   "article": "Mesures de velocitat i regularitat"
+  },
+  {
+   "id": "t142q1",
+   "theme": 142,
+   "block": 12,
+   "q": "Quantes parades de metro (L5) té Cornellà de Llobregat?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 2,
+   "explain": "La L5 de TMB té 3 parades a Cornellà: Cornellà Centre, Gavarra i Sant Ildefons. El TRAM en té 5 i FGC 2 (Cornellà-Riera i Almeda).",
+   "source": "CORNTP",
+   "article": "Transport públic a Cornellà"
+  },
+  {
+   "id": "t142q2",
+   "theme": 142,
+   "block": 12,
+   "q": "Quines són les dues parades de FGC a Cornellà?",
+   "options": [
+    "Cornellà Centre i Gavarra",
+    "Almeda i Sant Ildefons",
+    "Cornellà-Riera i Fontsanta",
+    "Cornellà-Riera i Almeda"
+   ],
+   "correct": 3,
+   "explain": "La línia Llobregat-Anoia de FGC (L8, S3, S4, S8, S9, R5, R6 i altres) té dues parades a Cornellà: CORNELLÀ-RIERA i ALMEDA. Gavarra i Sant Ildefons són de la L5 del metro.",
+   "source": "CORNTP",
+   "article": "Transport públic a Cornellà"
+  },
+  {
+   "id": "t142q3",
+   "theme": 142,
+   "block": 12,
+   "q": "Quines línies de Rodalies Renfe tenen parada a l'estació de Cornellà?",
+   "options": [
+    "R1 i R4",
+    "R2 i R4",
+    "R1 i R3",
+    "R4 i R14"
+   ],
+   "correct": 0,
+   "explain": "Segons el web municipal, a l'estació de Cornellà hi paren la R1 (Molins de Rei/L'Hospitalet – Mataró/Maçanet) i la R4 (Sant Vicenç de Calders/Martorell – Terrassa/Manresa).",
+   "source": "CORNTP",
+   "article": "Transport públic a Cornellà"
+  },
+  {
+   "id": "t142q4",
+   "theme": 142,
+   "block": 12,
+   "q": "Quines dues línies d'autobús són les circulars urbanes de Cornellà?",
+   "options": [
+    "La 67 i la 68",
+    "La 94 i la 95",
+    "La L74 i la M75",
+    "La L20 i la L21"
+   ],
+   "correct": 1,
+   "explain": "La 94 (Circular Cornellà 2) i la 95 (Circular Cornellà 1) fan recorreguts circulars per Almeda, Cornellà Centre, Sant Ildefons i Fontsanta. La 67 i la 68 connecten amb Barcelona.",
+   "source": "CORNTP",
+   "article": "Autobusos"
+  },
+  {
+   "id": "t142q5",
+   "theme": 142,
+   "block": 12,
+   "q": "Quantes places té el Park & Ride del centre comercial Llobregat, al costat de l'intercanviador de Cornellà Centre?",
+   "options": [
+    "40 places",
+    "250 places",
+    "100 places",
+    "60 places"
+   ],
+   "correct": 2,
+   "explain": "El P+R del centre comercial Llobregat, en funcionament des del setembre del 2021, té 100 PLACES. El del carrer Sevilla, darrere l'estació de Renfe, en té 40 i és del juliol del 2020. S'usen amb l'app AMB P+R.",
+   "source": "CORNTSOST",
+   "article": "Park & Ride"
+  },
+  {
+   "id": "t142q6",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la carta de serveis de l'AMB, quin percentatge mínim de busos ha de passar entre 3 minuts abans i 5 minuts després de l'hora prevista?",
+   "options": [
+    "60%",
+    "90%",
+    "95%",
+    "75%"
+   ],
+   "correct": 3,
+   "explain": "La carta de serveis del transport públic urbà de l'AMB (BOPB 18-10-2024) fixa que almenys el 75% dels busos passin dins la franja de -3 a +5 minuts, mesurat amb el SAEI.",
+   "source": "CARTAAMB",
+   "article": "Compromisos de qualitat"
+  },
+  {
+   "id": "t142q7",
+   "theme": 142,
+   "block": 12,
+   "q": "Quin termini fixa la carta de serveis de l'AMB per respondre el 75% de les reclamacions?",
+   "options": [
+    "20 dies",
+    "10 dies",
+    "30 dies",
+    "3 mesos"
+   ],
+   "correct": 0,
+   "explain": "La carta de serveis de l'AMB es compromet a respondre el 75% de les reclamacions en un màxim de 20 DIES, i fixa una satisfacció mínima de 7,5 sobre 10.",
+   "source": "CARTAAMB",
+   "article": "Compromisos de qualitat"
+  },
+  {
+   "id": "t142q8",
+   "theme": 142,
+   "block": 12,
+   "q": "Quins serveis de transport públic de l'àrea metropolitana queden fora de la planificació i gestió de l'AMB segons la seva carta de serveis?",
+   "options": [
+    "Metro, TRAM i bus de nit",
+    "FGC, TRAM i Rodalies",
+    "Bus de barri i bus interurbà",
+    "Metro i autobusos de TMB"
+   ],
+   "correct": 1,
+   "explain": "La carta de serveis diu que l'AMB planifica i gestiona el transport públic de l'àrea EXCEPTE els FGC, el TRAM i Rodalies de Catalunya. TMB presta el servei en gestió directa i la resta d'operadors en gestió indirecta.",
+   "source": "CARTAAMB",
+   "article": "Presentació"
+  },
+  {
+   "id": "t142q9",
+   "theme": 142,
+   "block": 12,
+   "q": "Quina bonificació de l'IVTM aplica Cornellà als vehicles amb etiqueta Zero o Eco?",
+   "options": [
+    "50%",
+    "25%",
+    "75%",
+    "100%"
+   ],
+   "correct": 2,
+   "explain": "Segons el web municipal de transport sostenible, Cornellà aplica una bonificació del 75% de l'IVTM als vehicles amb etiqueta ZERO o ECO. A la zona blava, els Zero hi estan exempts i els Eco tenen un 50% de descompte.",
+   "source": "CORNTSOST",
+   "article": "Incentius"
+  },
+  {
+   "id": "t142q10",
+   "theme": 142,
+   "block": 12,
+   "q": "Quina línia d'autobús connecta Cornellà amb Castelldefels i té el terminal a l'intercanviador de Cornellà Centre?",
+   "options": [
+    "M12",
+    "L77",
+    "X79",
+    "M5"
+   ],
+   "correct": 3,
+   "explain": "La M5 va de Cornellà (TRAM - Rodalies Cornellà Centre) a Castelldefels (av. Constitució). La M12 va a Barcelona, la L77 a l'aeroport i l'X79 és l'exprés Diagonal–Sant Boi.",
+   "source": "CORNTP",
+   "article": "Autobusos"
+  },
+  {
+   "id": "t143q1",
+   "theme": 143,
+   "block": 12,
+   "q": "Quina mesura per al bus proposa la guia de l'ATM per integrar la perspectiva de gènere als PMUS per millorar-ne la freqüència?",
+   "options": [
+    "Cicles semafòrics especials per als busos",
+    "Supressió de parades poc utilitzades",
+    "Augment de la velocitat màxima urbana",
+    "Busos articulats a totes les línies"
+   ],
+   "correct": 0,
+   "explain": "La guia de l'ATM per integrar la perspectiva de gènere als PMUS (2023) proposa, per a una mobilitat quotidiana i cuidadora, CICLES SEMAFÒRICS ESPECIALS per als busos per millorar-ne la freqüència, i carril bus o espai per al bus als llocs amb més trànsit.",
+   "source": "GUIAPMUS",
+   "article": "Fase 3. Propostes"
+  },
+  {
+   "id": "t143q2",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons TMB, quins objectius tenen els ajustos semafòrics i els carrils bus de Barcelona?",
+   "options": [
+    "Reduir el nombre de línies i de parades de bus",
+    "Millorar la regularitat i la velocitat comercial",
+    "Augmentar les places d'aparcament a la calçada",
+    "Rebaixar les tarifes dels busos de barri"
+   ],
+   "correct": 1,
+   "explain": "TMB explica que les mesures de Barcelona (carrils bus taxi, detecció automàtica d'infraccions i ajustos semafòrics) volen millorar la REGULARITAT dels autobusos i la VELOCITAT COMERCIAL del bus i el taxi.",
+   "source": "TMBBUS",
+   "article": "Mesures de velocitat i regularitat"
+  },
+  {
+   "id": "t143q3",
+   "theme": 143,
+   "block": 12,
+   "q": "Què indica una franja blanca vertical o obliqua il·luminada de manera intermitent en un semàfor per al transport públic?",
+   "options": [
+    "Que el pas és lliure amb precaució",
+    "Que el semàfor està avariat",
+    "Que cal aturar-se com amb l'ambre fix",
+    "Que només hi poden passar taxis"
+   ],
+   "correct": 2,
+   "explain": "Segons el RGC, als semàfors de franja blanca per a tramvies i busos de línia regular, una franja vertical o obliqua il·luminada INTERMITENTMENT obliga a aturar-se en les mateixes condicions que l'AMBRE FIX.",
+   "source": "RD518_2026",
+   "article": "Annex, semàfors reservats"
+  },
+  {
+   "id": "t143q4",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons el RGC, a quins vehicles es refereix un semàfor amb una franja blanca il·luminada sobre fons circular negre?",
+   "options": [
+    "Bicicletes i vehicles de mobilitat personal",
+    "Vehicles d'emergència en servei",
+    "Taxis i vehicles d'alta ocupació",
+    "Tramvies i autobusos de línia regular"
+   ],
+   "correct": 3,
+   "explain": "El RGC estableix que el semàfor de FRANJA BLANCA sobre fons circular NEGRE es refereix exclusivament als TRAMVIES i als AUTOBUSOS DE LÍNIA REGULAR, llevat que hi hagi un carril reservat: llavors s'aplica als vehicles que hi circulen.",
+   "source": "RD518_2026",
+   "article": "Annex, semàfors reservats"
+  },
+  {
+   "id": "t143q5",
+   "theme": 143,
+   "block": 12,
+   "q": "Què indica una franja blanca HORITZONTAL il·luminada en un semàfor per al transport públic?",
+   "options": [
+    "Prohibeix el pas com el vermell",
+    "Permet el pas de front al bus",
+    "Permet només el gir a la dreta",
+    "Obliga a reduir la velocitat"
+   ],
+   "correct": 0,
+   "explain": "Al semàfor reservat de franja blanca, la franja HORITZONTAL prohibeix el pas en les mateixes condicions que la llum vermella; la VERTICAL permet el pas de front; l'OBLÍQUA, el gir, i la intermitent equival a l'ambre fix.",
+   "source": "RD518_2026",
+   "article": "Annex, semàfors reservats"
+  },
+  {
+   "id": "t143q6",
+   "theme": 143,
+   "block": 12,
+   "q": "Quants semàfors exclusius per al bus preveia el pla de 140 actuacions de Barcelona per a deu línies de la Nova Xarxa?",
+   "options": [
+    "4",
+    "11",
+    "38",
+    "7"
+   ],
+   "correct": 1,
+   "explain": "El pla per a deu línies (D20, H6, H8…) incloïa 140 actuacions, 261.000 €, 4,07 km de carril bus i 11 SEMÀFORS EXCLUSIUS per al bus, amb l'objectiu de passar d'una regularitat del 78% al 85%.",
+   "source": "TMBBUS",
+   "article": "140 actuacions"
+  },
+  {
+   "id": "t143q7",
+   "theme": 143,
+   "block": 12,
+   "q": "Quina millora de regularitat preveia el pla de 140 actuacions de Barcelona per a deu línies de bus?",
+   "options": [
+    "Del 60% al 75%",
+    "Del 85% al 95%",
+    "Del 78% al 85%",
+    "Del 70% al 78%"
+   ],
+   "correct": 2,
+   "explain": "La mesura de govern de Barcelona preveia que la regularitat mitjana de les deu línies analitzades passés del 78% al 85% amb carrils bus, semàfors exclusius, canvis de parades i vigilància.",
+   "source": "TMBBUS",
+   "article": "140 actuacions"
+  },
+  {
+   "id": "t143q8",
+   "theme": 143,
+   "block": 12,
+   "q": "Quants semàfors amb fase exclusiva per a autobusos es van instal·lar per a les línies D50, V9 i V33 de Barcelona el 2018?",
+   "options": [
+    "11",
+    "5",
+    "10",
+    "7"
+   ],
+   "correct": 3,
+   "explain": "Per a les línies D50, V9 i V33 es van delimitar 9,5 km de carril en 10 trams, es van instal·lar 7 SEMÀFORS amb fase exclusiva, es van adaptar 5 cruïlles i es va regular 10 cruïlles que no en tenien.",
+   "source": "TMBBUS",
+   "article": "D50, V9 i V33"
+  },
+  {
+   "id": "t143q9",
+   "theme": 143,
+   "block": 12,
+   "q": "Com funcionarà la prioritat semafòrica prevista per al bus M8 a l'eix de la C-245?",
+   "options": [
+    "Els semàfors detecten el bus i li donen verd",
+    "El conductor la demana amb un polsador",
+    "Funciona amb una ona verda fixa per a tothom",
+    "Només actua en hores punta del matí"
+   ],
+   "correct": 0,
+   "explain": "Segons el projecte de la C-245 (Cornellà–Castelldefels), els semàfors detecten l'aproximació del bus M8 i es posen en VERD; és una prioritat ACTIVA. Els busos ràpids també creuen les grans rotondes per l'illeta central.",
+   "source": "C245",
+   "article": "Carril bus i prioritat"
+  },
+  {
+   "id": "t143q10",
+   "theme": 143,
+   "block": 12,
+   "q": "En el projecte de la C-245, com creuaran les grans rotondes els busos ràpids?",
+   "options": [
+    "Per un pas inferior sota la rotonda",
+    "Per l'illeta central, amb prioritat semafòrica",
+    "Fent tot el gir com la resta de trànsit",
+    "Per un carril lateral exterior sense semàfors"
+   ],
+   "correct": 1,
+   "explain": "La presentació de la Generalitat sobre la transformació de la C-245 descriu que els busos ràpids creuaran les grans rotondes per la seva ILLETA CENTRAL, regulats amb un sistema de PRIORITAT SEMAFÒRICA.",
+   "source": "C245",
+   "article": "Carril bus i prioritat"
+  },
+  {
+   "id": "t144q1",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'art. 33.1 de la Llei 9/2025, en quines vies s'ha d'analitzar la implantació de carrils reservats als accessos als grans municipis?",
+   "options": [
+    "Vies amb dos carrils per sentit",
+    "Totes les carreteres de titularitat estatal",
+    "Vies amb tres o més carrils per sentit",
+    "Només autopistes de peatge"
+   ],
+   "correct": 2,
+   "explain": "L'art. 33.1 de la Llei 9/2025 demana analitzar i, si escau, promoure carrils reservats o preferents a les vies de TRES O MÉS CARRILS PER SENTIT i altres que ho permetin, als accessos als municipis de més de 300.000 habitants.",
+   "source": "L9_2025",
+   "article": "Art. 33.1"
+  },
+  {
+   "id": "t144q2",
+   "theme": 144,
+   "block": 12,
+   "q": "A partir de quina població l'art. 33 de la Llei 9/2025 preveu carrils reservats als accessos dels municipis?",
+   "options": [
+    "Més de 50.000 habitants",
+    "Més de 100.000 habitants",
+    "Més de 500.000 habitants",
+    "Més de 300.000 habitants"
+   ],
+   "correct": 3,
+   "explain": "L'art. 33.1 de la Llei 9/2025 es refereix als accessos als municipis de MÉS DE 300.000 HABITANTS. Als municipis de menys població també es promouran quan se'n justifiqui la necessitat i la viabilitat.",
+   "source": "L9_2025",
+   "article": "Art. 33.1"
+  },
+  {
+   "id": "t144q3",
+   "theme": 144,
+   "block": 12,
+   "q": "Com poden ser els carrils reservats segons l'art. 33.1 de la Llei 9/2025?",
+   "options": [
+    "Fixos o de gestió dinàmica",
+    "Només fixos i senyalitzats",
+    "Només temporals en hora punta",
+    "Fixos o de pagament per ús"
+   ],
+   "correct": 0,
+   "explain": "L'art. 33.1 de la Llei 9/2025 diu que els carrils reservats poden ser FIXOS o de GESTIÓ DINÀMICA, i l'art. 33.5 encarrega a l'autoritat de trànsit fixar-ne les condicions d'ús i fer-ne, si escau, la gestió dinàmica.",
+   "source": "L9_2025",
+   "article": "Art. 33"
+  },
+  {
+   "id": "t144q4",
+   "theme": 144,
+   "block": 12,
+   "q": "Fins on ha de garantir-se la continuïtat dels carrils reservats segons l'art. 33.4 de la Llei 9/2025?",
+   "options": [
+    "Fins al límit del terme municipal",
+    "Fins als intercanviadors de transport",
+    "Fins a la primera rotonda urbana",
+    "Fins a l'entrada de les autopistes"
+   ],
+   "correct": 1,
+   "explain": "L'art. 33.4 de la Llei 9/2025 demana a les administracions col·laborar per garantir la continuïtat dels carrils entre vies de diferents titulars, la seva gestió dinàmica i, si escau, la continuïtat fins als INTERCANVIADORS.",
+   "source": "L9_2025",
+   "article": "Art. 33.4"
+  },
+  {
+   "id": "t144q5",
+   "theme": 144,
+   "block": 12,
+   "q": "Quina marca vial indica el començament d'un carril reservat segons el RGC?",
+   "options": [
+    "M-1.6",
+    "M-5.2",
+    "M-7.6",
+    "M-4.3"
+   ],
+   "correct": 2,
+   "explain": "Segons el RGC, la marca M-7.6 indica el COMENÇAMENT d'un carril reservat a determinats vehicles (autobusos, taxis, cicles…). Les M-1.6 i M-1.7 separen carrils especialitzats i permeten als altres vehicles algunes maniobres.",
+   "source": "RD518_2026",
+   "article": "Annex, marques viàries"
+  },
+  {
+   "id": "t144q6",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'art. 34 del RGC, es tenen en compte els carrils reservats per al còmput de carrils?",
+   "options": [
+    "Sí, sempre que siguin permanents",
+    "Només si són de bus-taxi",
+    "Només fora de poblat",
+    "No, no es computen"
+   ],
+   "correct": 3,
+   "explain": "L'art. 34 del RGC estableix que, per al còmput de carrils a efectes dels articles anteriors, NO es tenen en compte els reservats a determinats vehicles o a certes maniobres.",
+   "source": "RD518_2026",
+   "article": "Art. 34 RGC"
+  },
+  {
+   "id": "t144q7",
+   "theme": 144,
+   "block": 12,
+   "q": "Quins d'aquests vehicles poden usar un carril VAO encara que només hi vagi el conductor?",
+   "options": [
+    "Els que porten el senyal V-15",
+    "Els turismes elèctrics de lloguer",
+    "Les furgonetes de repartiment",
+    "Els turismes amb remolc lleuger"
+   ],
+   "correct": 0,
+   "explain": "El RGC permet usar el carril VAO als vehicles autoritzats amb el senyal V-15 o la targeta d'aparcament per a persones amb discapacitat i als autobusos de més de 3.500 kg, encara que no tinguin l'ocupació mínima. Els turismes amb remolc hi tenen prohibit l'accés.",
+   "source": "RD518_2026",
+   "article": "Art. 35 RGC"
+  },
+  {
+   "id": "t144q8",
+   "theme": 144,
+   "block": 12,
+   "q": "Quina longitud té el carril bus previst a la C-245 entre Cornellà i Castelldefels?",
+   "options": [
+    "8 km",
+    "13 km",
+    "21 km",
+    "5 km"
+   ],
+   "correct": 1,
+   "explain": "El projecte de transformació de la C-245 preveu un carril bus de 13 km entre Cornellà de Llobregat i Castelldefels, per on circularà el bus M8, amb una previsió de +25% de velocitat comercial als trams urbans.",
+   "source": "C245",
+   "article": "Carril bus"
+  },
+  {
+   "id": "t144q9",
+   "theme": 144,
+   "block": 12,
+   "q": "Quants quilòmetres dels recorreguts de bus de Barcelona tenien carril bus el 2017, segons TMB?",
+   "options": [
+    "300 de 873 km",
+    "80 de 500 km",
+    "163 de 873 km",
+    "163 de 1.200 km"
+   ],
+   "correct": 2,
+   "explain": "TMB informava el 2017 que, dels 873 km de recorreguts de les línies, 163 tenien carril bus, i que la xifra havia de créixer fins als 180 km amb el desplegament de la Nova Xarxa de Bus.",
+   "source": "TMBBUS",
+   "article": "Mesures de velocitat i regularitat"
+  },
+  {
+   "id": "t144q10",
+   "theme": 144,
+   "block": 12,
+   "q": "Quina mesura va anunciar Barcelona el 2017 per dissuadir l'ocupació indeguda dels carrils bus?",
+   "options": [
+    "La retirada de les parades de taxi a la calçada",
+    "Un peatge d'accés al centre de la ciutat",
+    "La prohibició de girar a la dreta als carrers amb bus",
+    "Un vehicle de TMB amb equips de sanció automàtica"
+   ],
+   "correct": 3,
+   "explain": "TMB informava que la Guàrdia Urbana feia campanya perquè es respectessin els carrils bus taxi i que s'incorporaria un vehicle de TMB 100% elèctric amb EQUIPS DE SANCIÓ AUTOMÀTICA per detectar-ne les infraccions.",
+   "source": "TMBBUS",
+   "article": "Mesures de velocitat i regularitat"
+  },
+  {
+   "id": "t145q1",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons la LOTT modificada per la Llei 9/2025, en quines categories es classifica el transport públic de viatgers per carretera?",
+   "options": [
+    "Regular, discrecional i a demanda",
+    "Regular, especial i turístic",
+    "Urbà, interurbà i internacional",
+    "Lineal, zonal i discrecional"
+   ],
+   "correct": 0,
+   "explain": "La disposició final 4a de la Llei 9/2025 dona nova redacció a l'art. 64 de la LOTT: el transport públic de viatgers per carretera pot ser REGULAR, DISCRECIONAL i A DEMANDA. Aquest últim és una categoria nova.",
+   "source": "L9_2025",
+   "article": "DF 4a (art. 64 LOTT)"
+  },
+  {
+   "id": "t145q2",
+   "theme": 145,
+   "block": 12,
+   "q": "Quin requisit estableix la Llei 9/2025 per prestar els serveis de transport públic a la demanda?",
+   "options": [
+    "Que tinguin sempre itinerari i horari fixos",
+    "Que es facin en el marc d'un contracte públic",
+    "Que els presti directament l'administració",
+    "Que es facin amb vehicles de fins a 9 places"
+   ],
+   "correct": 1,
+   "explain": "L'art. 2.u de la Llei 9/2025 defineix els serveis a la demanda com els que es presten per compte d'altri, prèvia sol·licitud de l'usuari, amb itinerari, calendari i horari prefixats o no, i en el marc d'un CONTRACTE PÚBLIC amb qualsevol classe de vehicle.",
+   "source": "L9_2025",
+   "article": "Art. 2.u"
+  },
+  {
+   "id": "t145q3",
+   "theme": 145,
+   "block": 12,
+   "q": "On han de promoure especialment les administracions el transport a la demanda segons l'art. 41.1 de la Llei 9/2025?",
+   "options": [
+    "Als centres històrics",
+    "Als corredors de més demanda",
+    "A les zones rurals",
+    "A les zones d'activitat portuària"
+   ],
+   "correct": 2,
+   "explain": "L'art. 41.1 de la Llei 9/2025 diu que les administracions promouran serveis de transport a la demanda i solucions flexibles de mobilitat a les ZONES RURALS, adaptant l'oferta a cada territori i amb mecanismes de finançament públic.",
+   "source": "L9_2025",
+   "article": "Art. 41.1"
+  },
+  {
+   "id": "t145q4",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 2 de la Llei 9/2003 de mobilitat de Catalunya, on s'ha d'afavorir el transport a la demanda, a més de les zones de baixa densitat?",
+   "options": [
+    "Als campus universitaris",
+    "A les zones comercials",
+    "Als barris de nova construcció",
+    "Als polígons industrials"
+   ],
+   "correct": 3,
+   "explain": "L'art. 2 de la Llei 9/2003 inclou entre els principis ajustar el transport a la demanda a les zones de baixa densitat (lletra h) i afavorir-lo als POLÍGONS INDUSTRIALS (lletra i).",
+   "source": "L9_2003",
+   "article": "Art. 2.h i 2.i"
+  },
+  {
+   "id": "t145q5",
+   "theme": 145,
+   "block": 12,
+   "q": "Com funciona el servei El Meu Bus de TMB?",
+   "options": [
+    "Té parades fixes però no un recorregut fix",
+    "Té recorregut fix però no parades fixes",
+    "És un servei de porta a porta sense parades",
+    "Funciona només amb reserva telefònica"
+   ],
+   "correct": 0,
+   "explain": "El Meu Bus de TMB té PARADES FIXES però no un recorregut fix: el bus només passa per les parades on hi ha reserves. Es reserva amb l'app elMeuBus o per telèfon, fins a 45 minuts abans o per «viatjar ara».",
+   "source": "ELMEUBUS",
+   "article": "Com funciona"
+  },
+  {
+   "id": "t145q6",
+   "theme": 145,
+   "block": 12,
+   "q": "Amb quina antelació màxima es pot reservar un viatge a El Meu Bus de TMB?",
+   "options": [
+    "Fins a 24 hores abans",
+    "Fins a 45 minuts abans",
+    "Fins a 15 minuts abans",
+    "Fins a 2 hores abans"
+   ],
+   "correct": 1,
+   "explain": "El Meu Bus permet reservar fins a 45 MINUTS abans o triar l'opció «viatjar ara», amb l'app elMeuBus o per telèfon. S'hi viatja amb els mateixos títols de transport, sense cost addicional.",
+   "source": "ELMEUBUS",
+   "article": "Com funciona"
+  },
+  {
+   "id": "t145q7",
+   "theme": 145,
+   "block": 12,
+   "q": "A quin barri de Barcelona es va estrenar el bus a demanda de TMB el gener del 2019?",
+   "options": [
+    "Montbau",
+    "Vallcarca",
+    "Torre Baró",
+    "La Clota"
+   ],
+   "correct": 2,
+   "explain": "El primer servei de bus a demanda de TMB va començar el 21 de gener de 2019 a TORRE BARÓ, dins el Pla de Barris. El 17 de gener de 2022 es va estendre a Montbau–Vall d'Hebron, en substitució de la línia 135.",
+   "source": "ELMEUBUS",
+   "article": "Torre Baró"
+  },
+  {
+   "id": "t145q8",
+   "theme": 145,
+   "block": 12,
+   "q": "Quina línia de bus de barri va substituir el bus a demanda de Montbau–Vall d'Hebron el 2022?",
+   "options": [
+    "La 111",
+    "La 119",
+    "La 128",
+    "La 135"
+   ],
+   "correct": 3,
+   "explain": "Des del 17 de gener de 2022, el bus a demanda de Montbau–Vall d'Hebron substitueix la línia 135, que passava cada 45 minuts. El nou servei té 26 parades.",
+   "source": "ELMEUBUS",
+   "article": "Montbau"
+  },
+  {
+   "id": "t145q9",
+   "theme": 145,
+   "block": 12,
+   "q": "Quantes línies té el servei de transport a demanda Clic.cat de la Generalitat?",
+   "options": [
+    "235",
+    "120",
+    "736",
+    "58"
+   ],
+   "correct": 0,
+   "explain": "Clic.cat té 235 LÍNIES que donen cobertura a 736 NUCLIS de població d'àrees amb dispersió territorial on no arriba el servei regular. Es reserva per app o per telèfon.",
+   "source": "CLICCAT",
+   "article": "Clic.cat"
+  },
+  {
+   "id": "t145q10",
+   "theme": 145,
+   "block": 12,
+   "q": "Quina mesura per al bus nocturn proposa la guia de l'ATM per integrar la perspectiva de gènere als PMUS?",
+   "options": [
+    "Supressió del servei nocturn en dies festius",
+    "Parada a demanda a les línies nocturnes",
+    "Recorreguts nocturns sense parades intermèdies",
+    "Tarifa doble a partir de la mitjanit"
+   ],
+   "correct": 1,
+   "explain": "La guia de l'ATM per integrar la perspectiva de gènere als PMUS (2023) proposa, per a una mobilitat segura, nocturna i festiva, el servei de PARADA A DEMANDA a totes les línies nocturnes de bus i serveis a demanda vinculats a activitats nocturnes i festives.",
+   "source": "GUIAPMUS",
+   "article": "Fase 3. Propostes"
   }
  ]
 }
