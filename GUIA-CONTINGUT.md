@@ -300,7 +300,13 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   - PDI 2021-2030: documents de l'ATM (`www.atm.cat`, apartat Pla director d'infraestructures).
   - PTVC 2020: `territori.gencat.cat` → Estratègia → Plans sectorials (PDF de 287 pàgines).
   - Els plans (PDI, PTVC) tenen clau a `norms` (`PDI2021`, `PTVC2020`) i token a `LAW_TOKENS`.
-- Progrés: lots 101-105 i 106-110 fets (resum + 10 preguntes cadascun).
+  - pdM 2020-2025: memòria i presentació a `www.atm.cat` (documents del pdM).
+  - PMMU (AMB): `www.amb.cat` té un repte anti-bots i no es pot baixar; els fets surten dels
+    anuncis de l'AMB al BOPB (`bop.diba.cat/anuncio/descargar-pdf/<id>`), que sí són accessibles.
+  - Cornellà Natura i PMUS de Cornellà: `www.cornella.cat` i edicte BOPB del 3-10-2025.
+  - Llei 9/2025, de mobilitat sostenible: text consolidat del BOE (`BOE-A-2025-24545`); l'art. 26
+    té dues versions al XML: la vigent és la del RDL 7/2026 (`fecha_vigencia` més recent).
+- Progrés: lots 101-105, 106-110 i 111-115 fets (resum + 10 preguntes cadascun).
 
 ---
 

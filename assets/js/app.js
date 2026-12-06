@@ -342,6 +342,8 @@ const LAW_TOKENS = [
   ['RD 518/2026','RD518_2026'], ['RGV','RGV'], ['RD 1052/2022','RD1052_2022'],
   ['Decret 466/2004','D466_2004'], ['Llei 23/1983','L23_1983'], ['Llei 12/1987','L12_1987'],
   ['Llei 21/2015','L21_2015'], ['PDI 2021-2030','PDI2021'], ['PTVC','PTVC2020'],
+  ['Llei 31/2010','L31_2010'], ['Llei 9/2025','L9_2025'], ['Llei 6/2009','L6_2009'],
+  ['PMMU','PMMU2019'], ['pdM 2020-2025','PDM2020'], ['Cornellà Natura','CORNNAT'], ['EMEF','EMEF'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

@@ -1692,3 +1692,300 @@ Hi ha actuacions a l'entorn de Barcelona, Lleida, Tarragona i Girona. El pla pre
 - **Naturalesa**: PTVC 2020: Acord de Govern de 7-3-2017; Pla territorial sectorial + pla específic de mobilitat; Llei 12/1987 i Llei 9/2003; «pla de plans»; Finançament: Llei 21/2015
 - **Contingut**: Àmbit interurbà: Rodalies, regionals, bus, serveis a la demanda; Ferrocarril = eix estructurant; bus = complement; T-mobilitat: integració tarifària a tot Catalunya; Exprés.cat: bus interurbà d'altes prestacions (BRT)
 - **Seguiment**: 13 indicadors (7 del sistema, 6 de les mesures); Grup de seguiment del Consell Català de la Mobilitat, almenys semestral; Informe anual de la DG de Transports i Mobilitat; Revisió a la meitat de la vigència
+
+---
+
+## Tema 111. Pla Metropolità de Mobilitat Urbana.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **PMMU2019** (Pla metropolità de mobilitat urbana (PMMU) 2019-2024 de l'AMB (aprovació definitiva 27-10-2020)); **L31_2010** (Llei 31/2010, de 3 d'agost, de l'Àrea Metropolitana de Barcelona); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)).
+
+El PLA METROPOLITÀ DE MOBILITAT URBANA (PMMU) és l'instrument de planificació de la mobilitat de l'ÀREA METROPOLITANA DE BARCELONA (AMB) per als seus 36 MUNICIPIS, entre els quals hi ha Cornellà. El vigent, el PMMU 2019-2024, el va aprovar definitivament el CONSELL METROPOLITÀ el 27 d'octubre de 2020. L'AMB en redacta un de nou per al període 2025-2030. A l'examen cauen la base competencial, l'àmbit, la relació amb el pdM i els PMUS municipals, i els eixos del model.
+
+### 1. Base legal i competència
+- La LLEI 31/2010, de l'Àrea Metropolitana de Barcelona, atribueix a l'AMB la competència d'APROVAR el Pla metropolità de mobilitat urbana (art. 14.B.d) i la de PROMOURE EL TRANSPORT SOSTENIBLE (art. 14.B.f).
+- L'AMB és una administració local SUPRAMUNICIPAL de 36 municipis que pot prestar serveis i promoure activitats per als municipis, sens perjudici de les competències d'altres administracions (art. 13.2).
+- El PMMU és un pla de mobilitat urbana d'àmbit SUPRAMUNICIPAL: l'art. 9.2 de la Llei 9/2003 permet que el PMU abasti diversos municipis amb un esquema de mobilitat interdependent.
+
+### 2. Posició en el sistema de planificació
+| Instrument | Àmbit | Qui l'aprova |
+|---|---|---|
+| Pla director de mobilitat (pdM) | Sistema integrat de mobilitat metropolitana (12 comarques) | Govern de la Generalitat |
+| PMMU | 36 municipis de l'AMB | CONSELL METROPOLITÀ de l'AMB |
+| PMUS municipal | Un municipi (p. ex., Cornellà) | Ple de l'ajuntament, amb informe de l'ATM |
+*El PMMU AMPLIA O CONCRETA el que estableix el pdM en el territori metropolità i fixa CRITERIS I ORIENTACIONS per als PMUS municipals.*
+
+### 3. Aprovació i participació del PMMU 2019-2024
+- Redactat sota la direcció de l'Àrea de Mobilitat, Transport i Sostenibilitat de l'AMB.
+- Aprovació DEFINITIVA pel CONSELL METROPOLITÀ el 27 D'OCTUBRE DE 2020.
+- Participació dels ajuntaments en la COMISSIÓ DE SEGUIMENT amb els ajuntaments metropolitans i en el CONSELL DE MOBILITAT DE L'AMB (annex 4, «Procés participatiu»).
+- És el MARC DE REFERÈNCIA de la mobilitat supramunicipal: els PMUS municipals l'han d'incorporar com a instrument de referència.
+
+### 4. Model i objectius
+El PMMU fonamenta el model de mobilitat metropolità en QUATRE EIXOS: (1) la SALUT, (2) la SOSTENIBILITAT, (3) l'EFICIÈNCIA I les TIC i (4) l'EQUITAT, la CIUTADANIA i la GOVERNANÇA.
+
+- Reduir la SINISTRALITAT.
+- Reduir la CONTAMINACIÓ ATMOSFÈRICA I ACÚSTICA de la mobilitat.
+- Fomentar la MOBILITAT ACTIVA (a peu i en bicicleta).
+- Afavorir el TRASPÀS MODAL cap a modes més sostenibles.
+- Apostar per un MODEL URBÀ que promogui la mobilitat sostenible.
+
+### 5. Mesures citades sovint
+| Mesura | Contingut |
+|---|---|
+| Mesura 11 | Implantar projectes d'INTEGRACIÓ URBANA, PERMEABILITAT i CONNECTIVITAT per al VIANANT |
+| Mesura 71 | COORDINAR ELS PMUS d'abast municipal amb el PMMU; l'AMB pot donar suport a la seva redacció |
+*L'AMB concreta aquestes mesures amb SUBVENCIONS als ajuntaments: per a actuacions de millora de l'espai públic per al vianant (bases aprovades inicialment el maig de 2024) i per a la redacció de PMUS (2026).*
+
+### 6. El nou PMMU 2025-2030
+- L'Acord de Govern de l'AMB per al mandat 2023-2027 (25 de juliol de 2023) en preveu la redacció.
+- Principis: SOSTENIBILITAT, SALUT, EFICIÈNCIA, EQUITAT i GOVERNANÇA.
+- Serà el document de referència per REVISAR ELS PMUS municipals i l'instrument principal d'ordenació de la mobilitat metropolitana.
+- El Pla d'actuació metropolità (PAM) 2024-2027 (actuació 9.1.3) preveu donar suport als ajuntaments per executar les mesures del PMMU.
+
+### Punts clau
+- **Naturalesa**: Pla de mobilitat urbana supramunicipal de l'AMB (36 municipis); Competència: art. 14.B.d Llei 31/2010; Aprovació definitiva: Consell Metropolità, 27-10-2020
+- **Relacions**: Amplia o concreta el pdM a l'àmbit metropolità; Fixa criteris per als PMUS municipals (mesura 71); Els PMUS l'han de tenir com a referència
+- **Contingut**: 4 eixos: salut · sostenibilitat · eficiència i TIC · equitat, ciutadania i governança; Mesura 11: permeabilitat i connectivitat per al vianant; PMMU 2025-2030 en redacció
+
+---
+
+## Tema 112. Pla Director de Mobilitat de la Regió Metropolitana de Barcelona.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D362_2006** (Decret 362/2006, pel qual s'aproven les Directrius Nacionals de Mobilitat).
+
+El PLA DIRECTOR DE MOBILITAT (pdM) és l'instrument de l'art. 7 de la Llei 9/2003 que desenvolupa TERRITORIALMENT les Directrius nacionals de mobilitat. Per a l'entorn de Barcelona l'elabora l'ATM. El pdM 2020-2025 és el primer que abasta tot el SISTEMA INTEGRAT DE MOBILITAT METROPOLITANA DE BARCELONA (SIMMB), més enllà de l'antiga regió metropolitana. El Govern el va aprovar definitivament el JULIOL DE 2020. Té 86 MESURES organitzades en eixos d'actuació. L'ATM va començar el 2025 la redacció del pdM 2026-2031.
+
+### 1. Naturalesa i contingut mínim (art. 7 Llei 9/2003)
+- Objecte: DESENVOLUPAMENT TERRITORIALITZAT de les DNM.
+- Contingut mínim (art. 7.3): seguiment i gestió de la mobilitat; ordenació del trànsit interurbà; promoció del transport públic; foment de la bicicleta i dels desplaçaments a peu; xarxa viària principal; aparcament intrazonal; transport i distribució de mercaderies.
+- Iniciativa de l'AUTORITAT TERRITORIAL DE LA MOBILITAT (l'ATM); aprovació definitiva del GOVERN, amb informes del Consell Català de la Mobilitat, del CADS i de la Comissió Catalana de Seguretat Viària (art. 7.5).
+- Revisió cada 6 anys i sempre que es modifiquin les DNM (art. 7.6); les seves determinacions s'han d'incorporar al planejament urbanístic i sectorial (art. 7.7).
+
+### 2. Àmbit i tramitació del pdM 2020-2025
+| Fita | Data |
+|---|---|
+| Inici de la redacció | Octubre de 2018 |
+| Avanç | Gener de 2019 |
+| Aprovació inicial | Juliol de 2019 |
+| Informes dels consells i declaració ambiental | Fins a març de 2020 |
+| Dictamen del CTESC | Juny de 2020 |
+| Aprovació definitiva pel Govern | Juliol de 2020 |
+*Àmbit: el SIMMB, 12 comarques amb uns 5,5 milions d'habitants (el 75% de la població de Catalunya). Hi va haver 21 al·legacions, la majoria d'ajuntaments.*
+
+### 3. Diagnosi i temes transversals
+- Increment del trànsit en vehicle privat de gairebé el 20% entre 2010 i 2017.
+- Forta dependència del cotxe en els desplaçaments a la FEINA.
+- Augment de la DUM lligat al COMERÇ ELECTRÒNIC.
+- Creixement de la bicicleta i irrupció dels VMP.
+- Temes TRANSVERSALS: salut i emergència climàtica, PERSPECTIVA DE GÈNERE, vessant social i accessibilitat, i DIGITALITZACIÓ (mobilitat 4.0).
+
+### 4. Objectius i fites per al 2025
+| Indicador | 2017 | 2025 |
+|---|---|---|
+| Quota a peu i en bicicleta | 46,4% | 46,9% |
+| Quota del vehicle privat | 36,1% | 33,1% |
+| Quota del transport públic | 17,6% | 20,0% |
+| Ocupació del vehicle privat | 1,14 | 1,20 |
+*També preveu reduir un 51% les víctimes mortals, un 31,5% les emissions de NOx, un 24,8% les de NO2, un 19,1% les de PM10 i un 6,6% les de CO2. Els cinc objectius generals són una mobilitat SALUDABLE i sostenible, EFICIENT i productiva, SEGURA i fiable, INCLUSIVA i equitativa, i INTEL·LIGENT i digital.*
+
+### 5. Eixos d'actuació (EA0-EA9)
+| Eix | Contingut i fites |
+|---|---|
+| EA0 Governança i digitalització | T-mobilitat, MaaS; PMU aprovats als 40 municipis de la zona de protecció especial |
+| EA1 Mobilitat saludable | ZBE Rondes i ZBE urbanes als 40 municipis de la ZPE i als de més de 50.000 habitants |
+| EA2 Xarxes accessibles i segures | Visió zero; 70 km de xarxa ciclable; aparcaments d'enllaç de 107 a 165; carril bus interurbà de 18 a 54 km |
+| EA3 Transport públic inclusiu | Exprés.cat, transport a la demanda, bus nocturn |
+| EA4 Altres formes de mobilitat | Taxi, VTC, VMP, motocicleta |
+| EA5 DUM i logística | Plans de logística urbana a capitals de comarca i ciutats de més de 50.000 habitants |
+| EA6 Accés a zones d'activitat | 160 PDE i 30 plans de mobilitat específics |
+| EA7 Transició energètica | De 5 a 500 autobusos elèctrics; 300 estacions de recàrrega ràpida |
+| EA8-EA9 Millora contínua i innovació | Educació, dades obertes, vehicle autònom |
+
+### 6. El pdM 2026-2031
+- L'ATM en va iniciar la redacció a finals de 2025, amb un procés participatiu i una enquesta ciutadana.
+- Parteix dels objectius del pdM anterior, que es consideren VIGENTS.
+- Reptes nous: acceleració de la reducció d'emissions, electrificació, nou sistema tarifari, IA i vehicle autònom, teletreball i liberalització del servei ferroviari el 2033.
+
+### Punts clau
+- **Naturalesa**: Art. 7 Llei 9/2003: desenvolupament territorial de les DNM; Iniciativa de l'ATM; aprovació del Govern; Revisió cada 6 anys; vincula el planejament (art. 7.7)
+- **pdM 2020-2025**: Àmbit SIMMB: 12 comarques, 5,5 M hab.; Aprovació definitiva: juliol de 2020; 86 mesures en eixos EA0-EA9
+- **Fites 2025**: Transport públic: 17,6% → 20%; Vehicle privat: 36,1% → 33,1%; -51% víctimes mortals; NOx -31,5%; P&R 107 → 165; carril bus 18 → 54 km; 160 PDE
+
+---
+
+## Tema 113. Projecte estratègic Cornellà Natura i la seva relació amb la mobilitat.
+*Bloc 7 · Específic · Legislació i planificació de la mobilitat*
+
+Normes: **CORNNAT** (Projecte estratègic Cornellà Natura (Ajuntament de Cornellà)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)).
+
+CORNELLÀ NATURA és el PROJECTE ESTRATÈGIC de ciutat de Cornellà de Llobregat, iniciat el 2016. Vol NATURALITZAR LA CIUTAT PER HUMANITZAR-LA i fer-la més verda, sostenible, saludable i resilient el 2030. La MOBILITAT SOSTENIBLE n'és un dels tres objectius generals. El projecte es vertebra amb CINC EIXOS VERDS que connecten els barris i es concreta en obres de pacificació, plataformes úniques i carrils bici. Va valer a la ciutat el premi europeu GREEN LEAF 2019.
+
+### 1. Què és
+- Estratègia municipal de NATURALITZACIÓ de l'entorn urbà, transversal a tot l'Ajuntament i liderada per les polítiques de medi ambient.
+- Vigent des del 2016, amb un horitzó d'una DÈCADA i l'objectiu d'arribar al 2030 com una ciutat verda, sostenible, saludable i resilient.
+- Es complementa amb CORNELLÀ HUMANA: cohesió, coneixement, convivència i corresponsabilitat.
+- S'emmarca en l'Agenda Urbana de la UE, la Nova Agenda Urbana i l'Agenda 2030.
+
+### 2. Objectius i àmbits d'intervenció
+| Objectius generals | Àmbits d'intervenció |
+|---|---|
+| Incrementar i millorar el VERD URBÀ | Renaturalització |
+| Promoure la MOBILITAT ACTIVA I SOSTENIBLE | Mobilitat sostenible, qualitat de l'aire i confort acústic |
+| Impulsar el CONSUM EFICIENT de recursos | Transició energètica i cicle de l'aigua; prevenció i gestió de residus |
+
+### 3. Els cinc eixos verds
+Els EIXOS VERDS articulen la ciutat i es defineixen a partir dels recorreguts cívics existents i dels previstos pel planejament. Connecten els barris amb els espais lliures i els municipis veïns i prioritzen el vianant i la bicicleta.
+
+| Eix | Recorregut |
+|---|---|
+| 1 | Del Pedró al Parc Agrari del Baix Llobregat (nord-sud) |
+| 2 | De la carretera d'Esplugues als espais lliures de Salines (nord-est - sud-oest) |
+| 3 | De Sant Ildefons a l'Hospitalet sud, per l'entorn de la Ronda de Dalt |
+| 4 | De Can Fatjó al parc de Can Mercader, al costat del ferrocarril |
+| 5 | Del Parc Agrari a l'Hospitalet, per les cotes baixes properes al riu |
+
+### 4. Mobilitat activa: «la ciutat dels 15 minuts»
+- Objectiu: accedir a peu o en bicicleta a tots els serveis municipals en un màxim de 15 MINUTS.
+- Més de 42 km de XARXA PEDALABLE; pas de la ruta EUROVELO 8 (Mediterrània).
+- BICIBOX des del 2011 (19 mòduls i 265 places) i AMBICI, la bicicleta compartida metropolitana.
+- CAMINS ESCOLARS, xarxa de CAMINS RURALS cap al riu i un ITINERARI INCLUSIU entre Can Corts i el Canal de la Infanta.
+- Programa «ELS CAPS DE SETMANA: RESPIRA!» (des del gener de 2018, inicialment amb 16 carrers): carrers exclusius per a vianants els caps de setmana.
+
+### 5. Obres vinculades amb la mobilitat
+| Actuació | Contingut |
+|---|---|
+| Plataformes úniques | Carrers Torras i Bages, Marquès de Cornellà i Joan Maragall, amb prioritat per al vianant i més verd |
+| Carretera d'Esplugues | Pacificació, mitjana enjardinada i ampliació del carril bici |
+| Carretera de l'Hospitalet | Més vorera i carril bici traslladat a la calçada (es perd un carril de circulació) |
+| Avinguda del Maresme | Nou carril bici segregat fins a Porta Diagonal |
+| Avinguda Salvador Allende | Dos ascensors per salvar un talús de 23,5 m entre Sant Ildefons i Almeda |
+*Bona part d'aquestes obres s'han finançat amb FONS NEXT GENERATION UE.*
+
+### 6. Transport sostenible, reconeixement i avaluació
+- Aparcaments d'intercanvi P+R gratuïts (carrer de Sevilla, 40 places; centre comercial Llobregat, 100 places).
+- Punts de recàrrega públics de l'AMB (electrolineres i una FOTOLINERA) i bonificacions a vehicles ZERO i ECO (75% de l'IVTM i zona blava).
+- PREMI EUROPEU GREEN LEAF 2019 (Comissió Europea; ciutats de 20.000 a 100.000 habitants): el jurat va destacar la PACIFICACIÓ DEL TRÀNSIT i la mobilitat sostenible.
+- Un ESTUDI D'IMPACTE avalua els efectes del projecte entre 2017 i 2025 amb indicadors d'entorn, salut i benestar.
+
+### Punts clau
+- **Projecte**: Projecte estratègic des del 2016; horitzó 2030; Naturalitzar la ciutat per humanitzar-la; Complement: Cornellà Humana
+- **Estructura**: 3 objectius: verd urbà · mobilitat activa i sostenible · consum eficient; 5 eixos verds que connecten els barris
+- **Mobilitat**: Ciutat dels 15 minuts; +42 km de xarxa pedalable; «Caps de setmana: respira!» des del 2018; Plataformes úniques i carrils bici (Next Generation); Green Leaf 2019: pacificació del trànsit
+
+---
+
+## Tema 114. Plans de mobilitat urbana sostenible. Objectius i contingut.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L6_2009** (Llei 6/2009, de 28 d'abril, d'avaluació ambiental de plans i programes).
+
+El PLA DE MOBILITAT URBANA SOSTENIBLE (PMUS) és el document bàsic per configurar l'estratègia de mobilitat d'un municipi (art. 9 Llei 9/2003). A Catalunya és obligatori per als municipis que han de prestar transport col·lectiu urbà. La LLEI 7/2021, de canvi climàtic, l'exigeix als municipis de més de 50.000 habitants amb un contingut mínim. La LLEI 9/2025, de mobilitat sostenible, estén un pla simplificat als municipis de 20.000 a 50.000 habitants. Cornellà va aprovar inicialment el seu PMUS 2024-2030 el setembre de 2025.
+
+### 1. Marc legal
+| Norma | Què exigeix |
+|---|---|
+| Llei 9/2003, art. 9 | PMU obligatori si el municipi ha de prestar TRANSPORT COL·LECTIU URBÀ; revisió cada 6 ANYS |
+| Llei 7/2021, art. 14.3 | Municipis de MÉS DE 50.000 habitants: PMUS amb mesures de mitigació d'emissions i ZBE abans de 2023 |
+| Llei 9/2025, art. 24 | Municipis de 20.000 a 50.000 habitants: PLA SIMPLIFICAT en un any, revisat almenys cada 6 anys |
+| Llei 9/2025, art. 28 | JERARQUIA: mobilitat activa, transport públic, alta ocupació i, en el cotxe, tecnologies menys contaminants |
+
+### 2. Objectius d'un PMUS
+- Reduir l'ús del VEHICLE PRIVAT i afavorir el TRASPÀS MODAL cap a modes actius i col·lectius.
+- Millorar la QUALITAT DE L'AIRE i reduir el SOROLL i les emissions de GEH.
+- Millorar la SEGURETAT VIÀRIA (visió zero).
+- Garantir l'ACCESSIBILITAT UNIVERSAL i la perspectiva de GÈNERE.
+- Recuperar ESPAI PÚBLIC per a l'estada i la convivència.
+- Integrar URBANISME I MOBILITAT i ordenar la DISTRIBUCIÓ URBANA DE MERCADERIES.
+
+### 3. Contingut mínim (Llei 7/2021, art. 14.3)
+- a) ZONES DE BAIXES EMISSIONS.
+- b) Desplaçaments a peu, en bicicleta i altres modes actius, i CORREDORS VERDS intraurbans.
+- c) Millora del TRANSPORT PÚBLIC i integració multimodal.
+- d-e) ELECTRIFICACIÓ del transport públic i del vehicle privat, amb punts de recàrrega.
+- f-g) Mobilitat elèctrica COMPARTIDA, repartiment de MERCADERIES i MOBILITAT AL TREBALL sostenibles.
+- h) Criteris de qualitat de l'aire als entorns de CENTRES ESCOLARS, sanitaris i altres de especial sensibilitat.
+- Coherència amb els PLANS DE QUALITAT DE L'AIRE; també obliga els municipis de més de 20.000 habitants que superin els valors límit.
+
+### 4. Contingut segons la Llei 9/2003 i la Llei 9/2025
+- Adequació al PLA DIRECTOR DE MOBILITAT i, si escau, als plans específics (art. 9.3 Llei 9/2003).
+- PLA D'ACCÉS ALS SECTORS INDUSTRIALS (art. 9.3).
+- Mesures d'ordenació de la DISTRIBUCIÓ URBANA DE MERCADERIES, coordinades amb els municipis veïns (art. 24.3 Llei 9/2025).
+- INFORME DE SEGUIMENT cada TRES ANYS sobre la implantació i l'avaluació de les mesures (art. 24.4 Llei 9/2025).
+- Comunicació en tres mesos per incorporar-lo a l'ESPAI DE DADES INTEGRAT DE MOBILITAT (EDIM) (arts. 24.5 i 27).
+
+### 5. Estructura documental típica
+| Document | Contingut |
+|---|---|
+| DIAGNOSI | Dades de mobilitat, oferta i demanda per modes, seguretat, emissions, aparcament i DUM |
+| PLA D'ACCIÓ | Objectius, escenaris, programes i mesures, calendari i pressupost |
+| ANNEXOS | Participació, fitxes de mesures i indicadors de seguiment |
+| ESTUDI AMBIENTAL ESTRATÈGIC | Avaluació ambiental del pla (Llei 6/2009) |
+
+### 6. El PMUS de Cornellà 2024-2030
+- Aprovació INICIAL pel PLE MUNICIPAL el 24 de setembre de 2025, amb l'Avaluació Ambiental Estratègica.
+- INFORMACIÓ PÚBLICA de 45 DIES (BOPB, DOGC, tauler i seu electrònica).
+- Tramesa a l'ATM per a l'INFORME PRECEPTIU previ a l'aprovació definitiva (art. 9.5 Llei 9/2003).
+- Tramesa a la Direcció General de Polítiques Ambientals per a la MEMÒRIA AMBIENTAL (art. 25 Llei 6/2009); el Document d'Abast és del 14-4-2025.
+- Documents: Diagnosi, Pla d'Acció, Annexos I i II i Estudi Ambiental Estratègic.
+
+### Punts clau
+- **Obligació**: Llei 9/2003: municipis amb transport col·lectiu urbà (>50.000 hab.); Llei 7/2021: >50.000 hab. (i >20.000 si superen valors límit); Llei 9/2025: pla simplificat 20.000-50.000 hab.
+- **Contingut**: ZBE, modes actius, transport públic, electrificació, DUM, mobilitat al treball; Pla d'accés als polígons (art. 9.3 Llei 9/2003); Seguiment cada 3 anys; revisió cada 6
+- **Cornellà**: PMUS 2024-2030: aprovació inicial pel Ple, 24-9-2025; Informació pública 45 dies; Informe ATM + avaluació ambiental estratègica
+
+---
+
+## Tema 115. Fonts d'informació per a l'anàlisi general dels desplaçaments.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **EMEF** (Enquesta de Mobilitat en Dia Feiner (EMEF) de l'ATM); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+Per planificar la mobilitat cal saber QUANTS desplaçaments es fan, ON van, PER QUÈ, AMB QUIN MODE i A QUINA HORA. Les fonts d'informació es classifiquen en ENQUESTES (preguntar a les persones), COMPTATGES i AFORAMENTS (mesurar els fluxos), REGISTRES ADMINISTRATIUS (padró, parc de vehicles, accidents, validacions) i DADES MASSIVES (telefonia mòbil, GPS, sensors). A l'àrea de Barcelona les enquestes de referència són l'EMEF (anual) i l'EMQ (cada cinc anys).
+
+### 1. Tipus de fonts
+| Tipus | Exemples | Què aporta |
+|---|---|---|
+| Enquestes domiciliàries | EMEF, EMQ | Matriu origen-destinació, motiu, mode, horari, perfil de la persona |
+| Comptatges i aforaments | Espires, càmeres, comptatges manuals de vianants i bicicletes | Intensitats (IMD), hora punta, composició del trànsit |
+| Registres administratius | Padró, parc de vehicles, sinistralitat, validacions del transport públic | Població, motorització, accidents, demanda del transport públic |
+| Dades massives | Telefonia mòbil, GPS, apps, sensors | Fluxos continus i de gran mostra, però amb menys detall del motiu |
+| Enquestes específiques | Enquestes a vianants, de preferències declarades, als centres de treball | Opinions i elecció modal davant de nous escenaris |
+
+### 2. Enquesta de Mobilitat en Dia Feiner (EMEF)
+- Enquesta ANUAL sobre els patrons de mobilitat en DIA FEINER de les persones residents.
+- L'impulsa l'ATM; els resultats es publiquen als webs de l'ATM i de l'INSTITUT METRÒPOLI.
+- Les dades són de COMUNICACIÓ OBLIGATÒRIA i estan protegides pel SECRET ESTADÍSTIC: només es poden fer servir per a estadístiques oficials.
+- L'edició de 2026 es fa en dos períodes (abril-maig i octubre-novembre), amb uns 2.600 qüestionaris en línia i 8.300 entrevistes telefòniques.
+- Aporta també l'OPINIÓ I PERCEPCIÓ de la ciutadania sobre el transport.
+
+### 3. Enquesta de Mobilitat Quotidiana (EMQ)
+- Enquesta OFICIAL que es fa cada CINC ANYS a tot Catalunya.
+- Aporta dades per planificar el transport públic adaptat a la demanda real.
+- L'edició de 2006 va publicar monografies de les grans ciutats, Cornellà inclosa: mobilitat en dia feiner i en cap de setmana, mobilitat ocupacional i personal, i dimensió subjectiva.
+
+### 4. Fonts institucionals i legals
+- OBSERVATORI CATALÀ DE LA MOBILITAT (art. 14 Llei 9/2003): recull i difon les dades de mobilitat; les dades són PÚBLIQUES i s'han de territorialitzar.
+- INDICADORS de l'art. 15 de la Llei 9/2003 i informe bianual al Parlament (art. 13.2).
+- ESPAI DE DADES INTEGRAT DE MOBILITAT (EDIM) de la Llei 9/2025 (art. 13): integra dades i registres de plans de mobilitat.
+- Dades del transport públic: VALIDACIONS del sistema tarifari integrat (T-mobilitat).
+- Dades de població i motorització: padró, Idescat i registre de vehicles de la DGT.
+
+### 5. Dades en els estudis de mobilitat generada
+- Decret 344/2006, art. 8: el nombre de desplaçaments s'estima segons superfícies, USOS i EDIFICABILITAT, sense valors inferiors als de l'ANNEX 1.
+- Els viatges generats es GRAFIEN en un plànol que identifica els focus de més generació.
+- Implantacions singulars (art. 9): distribució temporal dels desplaçaments al llarg del DIA i dies punta de l'any, d'entrada i de sortida.
+- Art. 10: cal fer servir INDICADORS DE GÈNERE quantitatius i qualitatius.
+
+### 6. Bones pràctiques d'anàlisi
+- Combinar fonts: les enquestes expliquen el PER QUÈ i les dades massives el QUANT.
+- Desagregar les dades per SEXE I EDAT (Decret 466/2004 i perspectiva de gènere).
+- Distingir mobilitat OCUPACIONAL (treball i estudis) i PERSONAL (compres, cura, lleure).
+- Vigilar la representativitat de la MOSTRA i el període (dia feiner o cap de setmana).
+- Garantir la PROTECCIÓ DE DADES en les dades de telefonia i GPS (anonimització i agregació).
+
+### Punts clau
+- **Fonts**: Enquestes · comptatges · registres · dades massives; Matriu origen-destinació: motiu, mode, hora
+- **Enquestes**: EMEF: anual, dia feiner, ATM i Institut Metròpoli; EMEF: dades obligatòries i secret estadístic; EMQ: oficial, cada 5 anys, tot Catalunya
+- **Marc**: Observatori Català de la Mobilitat (art. 14 Llei 9/2003); EDIM (art. 13 Llei 9/2025); EAMG: annex 1 i indicadors de gènere (Decret 344/2006)
