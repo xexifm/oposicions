@@ -395,6 +395,38 @@
   "PIVE": {
    "name": "Pla d'impuls al vehicle elèctric (PIVE) 2025-2030, Generalitat de Catalunya",
    "url": "https://record.bibliotecadigital.gencat.cat/handle/20.500.14345/2358"
+  },
+  "CIVICAT": {
+   "name": "Servei Català de Trànsit, Centre d'Informació Viària de Catalunya (CIVICAT)",
+   "url": "https://transit.gencat.cat/ca/informacio-viaria/centre-dinformacio-viaria-de-catalunya-civicat/que-es-el-centre-dinformacio-viaria-de-catalunya-civicat/"
+  },
+  "PMVMAN": {
+   "name": "SCT, Manual d'ús dels panells de missatge variable a Catalunya (Quadern de trànsit 5)",
+   "url": "https://transit.gencat.cat/web/.content/documents/seguretat-viaria/panells/d-quadern-transit-panells.pdf"
+  },
+  "PLSVMAN": {
+   "name": "SCT, Pla local de seguretat viària. Manual guia",
+   "url": "https://hdl.handle.net/20.500.14007/2748"
+  },
+  "PLSVSCT": {
+   "name": "SCT, Plans locals de seguretat viària, treballs tècnics i subvencions",
+   "url": "https://transit.gencat.cat/ca/seguretat_viaria/planificacio-seguretat-viaria/pla-local-seguretat-viaria/"
+  },
+  "PSV2426": {
+   "name": "Pla de seguretat viària de Catalunya 2024-2026 (Acord de Govern de 30-4-2024)",
+   "url": "https://hdl.handle.net/20.500.14007/2690"
+  },
+  "PNMSS": {
+   "name": "Pacte nacional per a la mobilitat segura i sostenible 2021-2030, objectius i eixos",
+   "url": "https://transit.gencat.cat/ca/seguretat_viaria/planificacio-seguretat-viaria/pacte-mobilitat-segura-sostenible/objectius-eixos/"
+  },
+  "PARCSEV": {
+   "name": "SCT, Parcs d'educació viària",
+   "url": "https://transit.gencat.cat/ca/formacio_i_educacio/parc-infantil-transit-unitat-mobil/"
+  },
+  "EDUMS": {
+   "name": "SCT, Educació per a la mobilitat segura (EDUMS)",
+   "url": "https://transit.gencat.cat/ca/formacio_i_educacio/educacio-per-a-la-mobilitat-segura-edums/inici/"
   }
  },
  "blocks": {
@@ -1273,7 +1305,12 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
-    "L9_2003"
+    "CIVICAT",
+    "PMVMAN",
+    "TRLSV",
+    "RGC",
+    "PSV2426",
+    "D344_2006"
    ]
   },
   {
@@ -1292,7 +1329,9 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
-    "TRLSV"
+    "PLSVMAN",
+    "PLSVSCT",
+    "PSV2426"
    ]
   },
   {
@@ -1301,6 +1340,9 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
+    "PSV2426",
+    "PNMSS",
+    "PLSVSCT",
     "TRLSV"
    ]
   },
@@ -1310,7 +1352,11 @@
    "block": 14,
    "blockName": "Específic · Vehicle elèctric, trànsit i seguretat viària",
    "sources": [
-    "L9_2003"
+    "PNMSS",
+    "PSV2426",
+    "EDUMS",
+    "PARCSEV",
+    "TRLSV"
    ]
   },
   {

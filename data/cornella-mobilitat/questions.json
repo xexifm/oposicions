@@ -10983,33 +10983,33 @@
    "id": "t151q7",
    "theme": 151,
    "block": 13,
-   "q": "Segons l'art. 57.1 del TRLSV, a qui correspon la instal·lació i conservació dels senyals i marques vials?",
+   "q": "Quants metres abans d'un pas de vianants no es permet aparcar, si la vorera està alineada amb el límit exterior de la banda d'estacionament, segons el Catàleg de marques vials?",
    "options": [
-    "A la Direcció General de Trànsit",
-    "A l'empresa constructora de la via",
-    "Al titular de la via",
-    "A la policia local de cada municipi"
+    "1 metre",
+    "10 metres",
+    "6 metres",
+    "15 metres"
    ],
    "correct": 2,
-   "explain": "L'art. 57.1 del TRLSV atribueix al TITULAR DE LA VIA el manteniment en les millors condicions de seguretat i la instal·lació i conservació de les senyals i marques vials adequades, així com l'autorització d'altres senyals.",
-   "source": "TRLSV",
-   "article": "Art. 57.1"
+   "explain": "El Catàleg de marques vials (annex I del RGC) no permet aparcar en almenys els 6 METRES anteriors al pas de vianants si la vorera està alineada amb el límit exterior de la banda d'estacionament, o en els 3 m anteriors en l'altre cas, per garantir la visibilitat.",
+   "source": "RGC",
+   "article": "Annex I, M-4.3"
   },
   {
    "id": "t151q8",
    "theme": 151,
    "block": 13,
-   "q": "Què ha d'ordenar el titular de la via respecte dels senyals deteriorats segons l'art. 58.1 del TRLSV?",
+   "q": "Què significa una zona de línies obliqües paral·leles (cebreat) segons l'art. 147 del RGC?",
    "options": [
-    "Un informe tècnic anual abans de tocar-los",
-    "El seu manteniment fins al final de la vida útil",
-    "La seva cobertura temporal amb plàstic negre",
-    "La retirada immediata i, si cal, la substitució"
+    "Que és una zona d'aparcament de motos",
+    "Que s'hi pot circular a 20 km/h",
+    "Que és un pas per a ciclistes",
+    "Que cap conductor no hi ha d'entrar"
    ],
    "correct": 3,
-   "explain": "L'art. 58.1 del TRLSV obliga el titular de la via o l'autoritat de trànsit a ordenar la RETIRADA IMMEDIATA i, quan escaigui, la SUBSTITUCIÓ dels senyals que hagin perdut el seu objecte i dels que no el compleixin pel seu deteriorament.",
-   "source": "TRLSV",
-   "article": "Art. 58.1"
+   "explain": "L'art. 147.2.d del RGC defineix el CEBREAT com una zona de franges obliqües paral·leles emmarcada per una línia contínua, que significa que cap conductor no hi ha d'ENTRAR amb el vehicle, excepte els obligats a circular pel voral.",
+   "source": "RGC",
+   "article": "Art. 147.2.d"
   },
   {
    "id": "t151q9",
@@ -11682,6 +11682,806 @@
    "explain": "L'art. 14.l del Decret 344/2006 demana definir infraestructures i equipaments que garanteixin la informació (VÍDEO i DADES) en TEMPS REAL dels fluxos i incidències cap al CENTRE DE CONTROL de trànsit competent.",
    "source": "D344_2006",
    "article": "Art. 14.l"
+  },
+  {
+   "id": "t156q1",
+   "theme": 156,
+   "block": 14,
+   "q": "Quan es va inaugurar el Centre d'Informació Viària de Catalunya (CIVICAT)?",
+   "options": [
+    "L'any 2000",
+    "L'any 1992",
+    "L'any 2010",
+    "L'any 2017"
+   ],
+   "correct": 0,
+   "explain": "Segons el Servei Català de Trànsit, el CIVICAT es va INAUGURAR L'ANY 2000 i es va remodelar totalment el 2017 per incorporar les darreres novetats tecnològiques.",
+   "source": "CIVICAT",
+   "article": "Què és el CIVICAT"
+  },
+  {
+   "id": "t156q2",
+   "theme": 156,
+   "block": 14,
+   "q": "Quina és la funció principal del CIVICAT segons el Servei Català de Trànsit?",
+   "options": [
+    "Tramitar les multes de trànsit de tot Catalunya",
+    "Informar i gestionar el trànsit de la xarxa",
+    "Gestionar la xarxa de transport públic",
+    "Atorgar els permisos de conduir als aspirants"
+   ],
+   "correct": 1,
+   "explain": "El SCT descriu com a funció principal del CIVICAT INFORMAR els usuaris de l'estat del trànsit, GESTIONAR adequadament els trams conflictius de la xarxa viària catalana i MILLORAR la seguretat viària.",
+   "source": "CIVICAT",
+   "article": "Què és el CIVICAT"
+  },
+  {
+   "id": "t156q3",
+   "theme": 156,
+   "block": 14,
+   "q": "Qui és responsable de la senyalització variable necessària per al control del trànsit segons l'art. 57.2 del TRLSV?",
+   "options": [
+    "El titular de la via en tots els casos",
+    "L'empresa concessionària de l'autopista",
+    "L'autoritat de gestió del trànsit",
+    "El Ministeri d'Indústria i Turisme"
+   ],
+   "correct": 2,
+   "explain": "L'art. 57.2 del TRLSV fa responsable l'AUTORITAT encarregada de la regulació, ordenació i gestió del TRÀNSIT de la senyalització circumstancial i de la senyalització VARIABLE necessària per al seu control.",
+   "source": "TRLSV",
+   "article": "Art. 57.2"
+  },
+  {
+   "id": "t156q4",
+   "theme": 156,
+   "block": 14,
+   "q": "Segons l'art. 139.2 del RGC, qui determina els trams que han de tenir senyalització variable o vigilància telemàtica?",
+   "options": [
+    "El fabricant dels equips de control i vigilància",
+    "La comissió de seguretat de cada carretera",
+    "El Ministeri d'Hisenda i Funció Pública",
+    "L'autoritat de trànsit estatal, autonòmica o local"
+   ],
+   "correct": 3,
+   "explain": "L'art. 139.2 del RGC atribueix a la DGT o, si escau, a l'autoritat AUTONÒMICA o LOCAL de trànsit determinar els trams amb senyalització circumstancial o variable i amb mitjans de vigilància telemàtica, i instal·lar-los i mantenir-los.",
+   "source": "RGC",
+   "article": "Art. 139.2"
+  },
+  {
+   "id": "t156q5",
+   "theme": 156,
+   "block": 14,
+   "q": "Quin programa europeu sobre panells de missatge variable va motivar el manual d'ús dels PMV del Servei Català de Trànsit?",
+   "options": [
+    "Mare Nostrum VMS",
+    "CIVITAS Forum",
+    "Horizon Smart Roads",
+    "Interreg Medi Ambient"
+   ],
+   "correct": 0,
+   "explain": "El pròleg del manual explica que el SCT participa des del 2004 en el programa europeu MARE NOSTRUM VMS per harmonitzar l'ús dels panells de missatge variable amb criteris supralingüístics basats en pictogrames.",
+   "source": "PMVMAN",
+   "article": "Pròleg"
+  },
+  {
+   "id": "t156q6",
+   "theme": 156,
+   "block": 14,
+   "q": "Quin element ha de transmetre la informació principal en un PMV amb pictogrames segons el manual del SCT?",
+   "options": [
+    "El text alfanumèric",
+    "El pictograma",
+    "El color del fons",
+    "Els llums intermitents"
+   ],
+   "correct": 1,
+   "explain": "El manual d'ús dels PMV del SCT indica que, en els panells amb pictogrames, la informació principal l'ha de transmetre el PICTOGRAMA i no el text, i recomana pictogrames orientats a les conseqüències i específics.",
+   "source": "PMVMAN",
+   "article": "Criteris de missatge"
+  },
+  {
+   "id": "t156q7",
+   "theme": 156,
+   "block": 14,
+   "q": "Quin nombre màxim de paraules o símbols per missatge recomana el manual d'ús dels PMV del SCT?",
+   "options": [
+    "3",
+    "12",
+    "7",
+    "15"
+   ],
+   "correct": 2,
+   "explain": "Entre els consells per elaborar un missatge, el manual d'ús dels PMV del SCT recomana minimitzar el nombre de paraules o símbols, amb un màxim de 7 per missatge.",
+   "source": "PMVMAN",
+   "article": "Criteris de missatge"
+  },
+  {
+   "id": "t156q8",
+   "theme": 156,
+   "block": 14,
+   "q": "Quines tres qüestions havia de resoldre el grup de treball de PMV de la Comissió Catalana de Trànsit i Seguretat Viària?",
+   "options": [
+    "Quant costa, qui paga i qui instal·la",
+    "Quin color, quina mida i quina font",
+    "Quan s'apaga, qui el repara i qui el neteja",
+    "Com, on i quan, i qui posa el missatge"
+   ],
+   "correct": 3,
+   "explain": "El pròleg del manual fixa tres objectius: treballar el contingut (COM posem el missatge), establir els criteris d'ubicació i moment (ON i QUAN) i determinar QUI posa els missatges.",
+   "source": "PMVMAN",
+   "article": "Pròleg"
+  },
+  {
+   "id": "t156q9",
+   "theme": 156,
+   "block": 14,
+   "q": "Quin instrument preveu el Pla de seguretat viària 2024-2026 per simular la distribució del trànsit metropolità?",
+   "options": [
+    "Un bessó digital de l'anell metropolità",
+    "Una enquesta de mobilitat anual als residents",
+    "Un pla d'aforaments manuals",
+    "Un observatori de preus del carburant"
+   ],
+   "correct": 0,
+   "explain": "L'acció 1.2.05 del Pla de seguretat viària 2024-2026 preveu crear un BESSÓ DIGITAL de l'anell metropolità per fer simulacions i modelitzacions de la distribució del trànsit i predir congestions.",
+   "source": "PSV2426",
+   "article": "Acció 1.2.05"
+  },
+  {
+   "id": "t156q10",
+   "theme": 156,
+   "block": 14,
+   "q": "Què han d'enviar al centre de control els sistemes previstos a l'art. 14.l del Decret 344/2006?",
+   "options": [
+    "Informes mensuals en paper",
+    "Vídeo i dades en temps real",
+    "Fotografies de les obres acabades",
+    "Estadístiques anuals d'accidents"
+   ],
+   "correct": 1,
+   "explain": "L'art. 14.l del Decret 344/2006 demana recollir les infraestructures i equipaments que garanteixin la informació (VÍDEO i DADES) en TEMPS REAL dels fluxos i incidències cap al centre de control de trànsit competent.",
+   "source": "D344_2006",
+   "article": "Art. 14.l"
+  },
+  {
+   "id": "t157q1",
+   "theme": 157,
+   "block": 14,
+   "q": "Quina norma aprova el text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària vigent?",
+   "options": [
+    "La Llei 18/2009, de reforma del règim sancionador",
+    "El Reial decret 1428/2003",
+    "El Reial decret legislatiu 6/2015",
+    "El Reial decret legislatiu 339/1990"
+   ],
+   "correct": 2,
+   "explain": "El text refós vigent el va aprovar el REIAL DECRET LEGISLATIU 6/2015, de 30 d'octubre; el RD 1428/2003 és el Reglament general de circulació i el RDL 339/1990 era el text articulat anterior.",
+   "source": "TRLSV",
+   "article": "Preàmbul"
+  },
+  {
+   "id": "t157q2",
+   "theme": 157,
+   "block": 14,
+   "q": "Què regula el TRLSV segons el seu art. 1, després de la reforma de la Llei 18/2021?",
+   "options": [
+    "Només els vehicles a motor i les autopistes",
+    "El transport de viatgers i mercaderies per carretera",
+    "Les carreteres de titularitat estatal",
+    "El trànsit, tots els vehicles i la seguretat viària"
+   ],
+   "correct": 3,
+   "explain": "L'art. 1.1 del TRLSV, modificat per la Llei 18/2021, diu que la llei té per objecte regular el trànsit, la circulació de TOTS els vehicles i la seguretat viària; abans parlava de «vehicles a motor».",
+   "source": "TRLSV",
+   "article": "Art. 1.1"
+  },
+  {
+   "id": "t157q3",
+   "theme": 157,
+   "block": 14,
+   "q": "Quina competència municipal recull l'art. 7.b del TRLSV?",
+   "options": [
+    "Regular per ordenança els usos de les vies",
+    "Atorgar els permisos de conduir als veïns",
+    "Homologar els vehicles nous que es venen",
+    "Fixar els límits de velocitat a les autopistes"
+   ],
+   "correct": 0,
+   "explain": "L'art. 7.b del TRLSV atribueix als municipis la regulació, mitjançant ORDENANÇA MUNICIPAL de circulació, dels usos de les vies urbanes i de l'estacionament limitat per garantir la rotació.",
+   "source": "TRLSV",
+   "article": "Art. 7.b"
+  },
+  {
+   "id": "t157q4",
+   "theme": 157,
+   "block": 14,
+   "q": "Per quins motius poden els municipis restringir la circulació de determinats vehicles en vies urbanes segons l'art. 7.g del TRLSV?",
+   "options": [
+    "Fiscals i tributaris",
+    "Mediambientals",
+    "Turístics",
+    "Comercials i econòmics"
+   ],
+   "correct": 1,
+   "explain": "L'art. 7.g del TRLSV atribueix als municipis la restricció de la circulació a determinats vehicles en vies urbanes per motius MEDIAMBIENTALS, base legal de les zones de baixes emissions.",
+   "source": "TRLSV",
+   "article": "Art. 7.g"
+  },
+  {
+   "id": "t157q5",
+   "theme": 157,
+   "block": 14,
+   "q": "Quan es pot retirar una bicicleta de la via urbana i dur-la al dipòsit segons l'art. 7.c del TRLSV?",
+   "options": [
+    "Sempre que estigui lligada a un arbre",
+    "Si no té placa de matrícula",
+    "Si està abandonada o dificulta el pas",
+    "Si fa més de 24 hores que hi és"
+   ],
+   "correct": 2,
+   "explain": "L'art. 7.c del TRLSV només permet retirar les bicicletes si estan ABANDONADES o si, estant amarrades, DIFICULTEN la circulació de vehicles o persones o danyen el mobiliari urbà.",
+   "source": "TRLSV",
+   "article": "Art. 7.c"
+  },
+  {
+   "id": "t157q6",
+   "theme": 157,
+   "block": 14,
+   "q": "A qui correspon sancionar les infraccions de circulació comeses en vies urbanes segons l'art. 84.4 del TRLSV?",
+   "options": [
+    "Al cap provincial de trànsit",
+    "Al ple municipal",
+    "Al Servei Català de Trànsit",
+    "A l'alcalde"
+   ],
+   "correct": 3,
+   "explain": "L'art. 84.4 del TRLSV estableix que la sanció per infraccions a normes de circulació en vies urbanes correspon als respectius ALCALDES, que la poden delegar d'acord amb la normativa aplicable.",
+   "source": "TRLSV",
+   "article": "Art. 84.4"
+  },
+  {
+   "id": "t157q7",
+   "theme": 157,
+   "block": 14,
+   "q": "Quin és el termini de prescripció de les infraccions lleus segons l'art. 112 del TRLSV?",
+   "options": [
+    "Tres mesos",
+    "Un mes",
+    "Sis mesos",
+    "Un any natural"
+   ],
+   "correct": 0,
+   "explain": "L'art. 112.1 del TRLSV fixa un termini de prescripció de TRES MESOS per a les infraccions lleus i de sis mesos per a les greus i molt greus, comptat des del dia dels fets.",
+   "source": "TRLSV",
+   "article": "Art. 112.1"
+  },
+  {
+   "id": "t157q8",
+   "theme": 157,
+   "block": 14,
+   "q": "En quin percentatge es pot incrementar la quantia de les multes segons l'art. 81 del TRLSV?",
+   "options": [
+    "Fins a un 10%",
+    "Fins a un 30%",
+    "Fins a un 50%",
+    "Fins al doble"
+   ],
+   "correct": 1,
+   "explain": "L'art. 81 del TRLSV permet incrementar fins a un 30% la quantia de les multes en atenció a la gravetat i transcendència del fet, els antecedents, la reincidència, el perill creat i la proporcionalitat.",
+   "source": "TRLSV",
+   "article": "Art. 81"
+  },
+  {
+   "id": "t157q9",
+   "theme": 157,
+   "block": 14,
+   "q": "Quin crèdit inicial de punts s'assigna, amb caràcter general, al titular d'un permís de conducció?",
+   "options": [
+    "8 punts",
+    "10 punts",
+    "12 punts",
+    "15 punts"
+   ],
+   "correct": 2,
+   "explain": "L'art. 63.1 del TRLSV assigna un crèdit inicial de 12 PUNTS; excepcionalment són 8 per als titulars amb menys de tres anys d'antiguitat o que han recuperat el permís després de perdre tots els punts.",
+   "source": "TRLSV",
+   "article": "Art. 63"
+  },
+  {
+   "id": "t157q10",
+   "theme": 157,
+   "block": 14,
+   "q": "Qui pot rebaixar el límit genèric de velocitat en les vies urbanes segons l'art. 21.3 del TRLSV?",
+   "options": [
+    "Només el Govern de l'Estat per reial decret",
+    "La Direcció General de Carreteres",
+    "El titular de l'autopista més propera",
+    "L'òrgan competent municipal"
+   ],
+   "correct": 3,
+   "explain": "L'art. 21.3 del TRLSV preveu un límit màxim reglamentari per a vies urbanes i travessies que es pot rebaixar a les vies urbanes per decisió de l'òrgan competent de la CORPORACIÓ MUNICIPAL.",
+   "source": "TRLSV",
+   "article": "Art. 21.3"
+  },
+  {
+   "id": "t158q1",
+   "theme": 158,
+   "block": 14,
+   "q": "Des de quin any dona suport el Servei Català de Trànsit als municipis per elaborar plans locals de seguretat viària?",
+   "options": [
+    "Des del 2006",
+    "Des del 1998",
+    "Des del 2015",
+    "Des del 2022"
+   ],
+   "correct": 0,
+   "explain": "El SCT explica que va iniciar el 2006 una línia de suport als municipis per elaborar PLANS LOCALS DE SEGURETAT VIÀRIA, com a estratègia contra l'accidentalitat urbana.",
+   "source": "PLSVSCT",
+   "article": "Pla local de seguretat viària"
+  },
+  {
+   "id": "t158q2",
+   "theme": 158,
+   "block": 14,
+   "q": "Quin percentatge de la població de Catalunya cobreixen els municipis amb pla local de seguretat viària redactat fins al 2024?",
+   "options": [
+    "El 33,9%",
+    "El 91,8%",
+    "El 50%",
+    "El 75,2%"
+   ],
+   "correct": 1,
+   "explain": "Segons el SCT, els 296 municipis amb plans redactats fins al 2024 agrupen una població equivalent al 91,8% del total de Catalunya, inclosos tots els municipis de més de 10.000 habitants.",
+   "source": "PLSVSCT",
+   "article": "Pla local de seguretat viària"
+  },
+  {
+   "id": "t158q3",
+   "theme": 158,
+   "block": 14,
+   "q": "En quin any va redactar Cornellà de Llobregat el seu primer pla local de seguretat viària?",
+   "options": [
+    "2004",
+    "2016",
+    "2010",
+    "2022"
+   ],
+   "correct": 2,
+   "explain": "El llistat de municipis de la demarcació de Barcelona amb pla local de seguretat viària del SCT situa Cornellà de Llobregat amb un primer PLSV el 2010 i un segon pla el 2022.",
+   "source": "PLSVSCT",
+   "article": "Municipis de Barcelona amb PLSV"
+  },
+  {
+   "id": "t158q4",
+   "theme": 158,
+   "block": 14,
+   "q": "De quin pla deriva el projecte de plans locals de seguretat viària, segons el manual guia del SCT?",
+   "options": [
+    "Del Pacte nacional de 2021",
+    "Del Pla director de mobilitat 2020-2025",
+    "De la Llei 9/2003 de mobilitat",
+    "Del Pla de seguretat viària 2005-2007"
+   ],
+   "correct": 3,
+   "explain": "La presentació del manual guia explica que el Pla local de seguretat viària és la concreció d'una de les dues línies mestres del PLA DE SEGURETAT VIÀRIA 2005-2007, aprovat pel Govern el 28 de desembre de 2004.",
+   "source": "PLSVMAN",
+   "article": "Presentació"
+  },
+  {
+   "id": "t158q5",
+   "theme": 158,
+   "block": 14,
+   "q": "Quants anys de dades d'accidentalitat recomana analitzar el manual guia del pla local de seguretat viària?",
+   "options": [
+    "Els últims 3 anys",
+    "L'últim any",
+    "Els últims 10 anys",
+    "Els últims 20 anys"
+   ],
+   "correct": 0,
+   "explain": "La llista de comprovació de la fase d'identificació del problema del manual guia demana analitzar les dades d'accidentalitat dels ÚLTIMS 3 ANYS i utilitzar totes les dades disponibles.",
+   "source": "PLSVMAN",
+   "article": "Identificació del problema"
+  },
+  {
+   "id": "t158q6",
+   "theme": 158,
+   "block": 14,
+   "q": "Qui recomana el manual guia que formi part del grup de seguiment del pla local de seguretat viària?",
+   "options": [
+    "Només els tècnics de mobilitat de l'ajuntament",
+    "Polítics, tècnics, policia i ciutadans",
+    "Només la policia local i els bombers",
+    "Experts externs al municipi"
+   ],
+   "correct": 1,
+   "explain": "El manual guia proposa un grup de seguiment poc nombrós amb un representant POLÍTIC, un representant TÈCNIC, la POLICIA LOCAL i 3-4 representants dels CIUTADANS (associacions de veïns, comerciants, AMPA).",
+   "source": "PLSVMAN",
+   "article": "Preparació"
+  },
+  {
+   "id": "t158q7",
+   "theme": 158,
+   "block": 14,
+   "q": "Què són els TAC i els PCA en un pla local de seguretat viària?",
+   "options": [
+    "Taxes i preus de l'aparcament regulat",
+    "Tipus d'agents de la policia local",
+    "Trams i punts amb molts accidents",
+    "Plans de control d'alcoholèmia"
+   ],
+   "correct": 2,
+   "explain": "El manual guia del SCT defineix els TAC com a TRAMS D'ACUMULACIÓ D'ACCIDENTS i els PCA com a PUNTS DE CONCENTRACIÓ D'ACCIDENTS (punts o trams negres), que cal localitzar en un mapa i visitar.",
+   "source": "PLSVMAN",
+   "article": "Identificació del problema"
+  },
+  {
+   "id": "t158q8",
+   "theme": 158,
+   "block": 14,
+   "q": "Quins mètodes proposa el manual guia per analitzar la inseguretat percebuda en el trànsit?",
+   "options": [
+    "Radars, espires i càmeres de vídeo",
+    "Multes, denúncies i recursos administratius",
+    "Aforaments, matrius i models",
+    "Camins escolars, enquestes i entrevistes"
+   ],
+   "correct": 3,
+   "explain": "El manual guia proposa tres mètodes: l'anàlisi dels CAMINS ESCOLARS, les ENQUESTES domiciliàries i les ENTREVISTES amb persones clau del municipi.",
+   "source": "PLSVMAN",
+   "article": "Identificació del problema"
+  },
+  {
+   "id": "t158q9",
+   "theme": 158,
+   "block": 14,
+   "q": "Amb quins criteris es prioritzen les actuacions del pla d'actuació d'un pla local de seguretat viària?",
+   "options": [
+    "La seva eficàcia i el seu cost",
+    "L'ordre d'arribada de les peticions",
+    "La proximitat a l'ajuntament",
+    "El nombre de veïns de cada carrer"
+   ],
+   "correct": 0,
+   "explain": "El manual guia del SCT indica que la priorització de les actuacions es fa tenint en compte la seva EFICÀCIA (millora de l'accidentalitat i reducció de la inseguretat) i el COST de les possibles actuacions.",
+   "source": "PLSVMAN",
+   "article": "Pla d'actuació"
+  },
+  {
+   "id": "t158q10",
+   "theme": 158,
+   "block": 14,
+   "q": "Quin import màxim per projecte tenen les subvencions del SCT per a una mobilitat segura i sostenible dels ens locals?",
+   "options": [
+    "50.000 €",
+    "150.000 €",
+    "500.000 €",
+    "1.000.000 €"
+   ],
+   "correct": 1,
+   "explain": "El programa de subvencions del SCT, amb 10 M€ per a ens locals de fins a 50.000 habitants, finança fins al 100% del cost amb un màxim de 150.000 € per sol·licitud i projecte i 18 mesos d'execució.",
+   "source": "PLSVSCT",
+   "article": "Subvencions"
+  },
+  {
+   "id": "t159q1",
+   "theme": 159,
+   "block": 14,
+   "q": "Com defineix el Pla de seguretat viària 2024-2026 l'escenari de Visió Zero?",
+   "options": [
+    "Zero accidents de qualsevol mena i gravetat",
+    "Zero infraccions de velocitat",
+    "Cap mort ni ferit greu amb seqüeles",
+    "Zero vehicles de combustió circulant"
+   ],
+   "correct": 2,
+   "explain": "El Pla de seguretat viària 2024-2026 descriu la VISIÓ ZERO com un escenari sense VÍCTIMES MORTALS ni persones ferides greus amb seqüeles de per vida, compromís europeu per al 2050.",
+   "source": "PSV2426",
+   "article": "Preàmbul"
+  },
+  {
+   "id": "t159q2",
+   "theme": 159,
+   "block": 14,
+   "q": "Quina resolució de l'ONU va declarar el segon Decenni d'Acció per a la Seguretat Viària 2021-2030?",
+   "options": [
+    "La resolució 58/289",
+    "La resolució 64/255",
+    "La resolució 2030/1",
+    "La resolució 74/299"
+   ],
+   "correct": 3,
+   "explain": "El Pla de seguretat viària 2024-2026 recorda que l'Assemblea General de l'ONU, amb la resolució 74/299, va declarar el segon Decenni d'Acció per a la Seguretat Viària 2021-2030 per reduir a la meitat les víctimes mortals.",
+   "source": "PSV2426",
+   "article": "Context"
+  },
+  {
+   "id": "t159q3",
+   "theme": 159,
+   "block": 14,
+   "q": "Quin enfocament adopta el segon Decenni d'Acció de l'ONU per reduir les víctimes de trànsit?",
+   "options": [
+    "El Sistema Segur",
+    "La tolerància zero policial",
+    "La responsabilitat exclusiva del conductor",
+    "La reducció del parc de vehicles"
+   ],
+   "correct": 0,
+   "explain": "Segons el PSV 2024-2026, el Decenni 2021-2030 es basa en l'enfocament del SISTEMA SEGUR: vehicles segurs, infraestructura segura, transport multimodal, utilització segura de les vies i resposta efectiva després dels sinistres.",
+   "source": "PSV2426",
+   "article": "Context"
+  },
+  {
+   "id": "t159q4",
+   "theme": 159,
+   "block": 14,
+   "q": "Quin objectiu de reducció de víctimes mortals fixa el Pacte nacional per a la mobilitat segura i sostenible per al 2030?",
+   "options": [
+    "Un 20% respecte del 2010",
+    "Un 50% respecte del 2020",
+    "Un 75% respecte del 2000",
+    "Un 100% respecte del 2019"
+   ],
+   "correct": 1,
+   "explain": "El primer objectiu estratègic del Pacte nacional per a la mobilitat segura i sostenible és REDUIR EL 50% les víctimes mortals l'any 2030 respecte del 2020, i assolir la Visió Zero el 2050.",
+   "source": "PNMSS",
+   "article": "Objectius"
+  },
+  {
+   "id": "t159q5",
+   "theme": 159,
+   "block": 14,
+   "q": "Quants eixos i accions té el Pla de seguretat viària de Catalunya 2024-2026?",
+   "options": [
+    "6 eixos i 63 línies",
+    "3 eixos i 50 accions",
+    "5 eixos i 210 accions",
+    "9 àrees i 100 mesures"
+   ],
+   "correct": 2,
+   "explain": "El Pla de seguretat viària 2024-2026, aprovat per acord de Govern de 30 d'abril de 2024, s'estructura en CINC EIXOS sobre els quals es despleguen 210 ACCIONS.",
+   "source": "PSV2426",
+   "article": "Preàmbul"
+  },
+  {
+   "id": "t159q6",
+   "theme": 159,
+   "block": 14,
+   "q": "Quina reducció de víctimes mortals en àmbit urbà fixa per al 2026 l'objectiu general 1 del PSV 2024-2026?",
+   "options": [
+    "Un 20%",
+    "Un 50%",
+    "Un 10%",
+    "Un 5%"
+   ],
+   "correct": 3,
+   "explain": "L'objectiu general 1 del Pla de seguretat viària 2024-2026 és reduir el 2026 les víctimes mortals un 5% en àmbit URBÀ i un 20% en àmbit interurbà, respecte del 2019.",
+   "source": "PSV2426",
+   "article": "Objectiu general 1"
+  },
+  {
+   "id": "t159q7",
+   "theme": 159,
+   "block": 14,
+   "q": "Quantes víctimes mortals a 30 dies per milió d'habitants registrava Catalunya el 2022 segons el PSV 2024-2026?",
+   "options": [
+    "32",
+    "44",
+    "37",
+    "61"
+   ],
+   "correct": 0,
+   "explain": "El PSV 2024-2026 indica que el 2022 Catalunya tenia 32 víctimes mortals a 30 dies per milió d'habitants, 5 punts per sota de la mitjana espanyola (37) i 12 per sota de la de la UE (44).",
+   "source": "PSV2426",
+   "article": "Context europeu"
+  },
+  {
+   "id": "t159q8",
+   "theme": 159,
+   "block": 14,
+   "q": "Quin percentatge de les víctimes mortals de trànsit de Catalunya es va produir en àmbit urbà el 2023?",
+   "options": [
+    "El 12,5%",
+    "El 33,9%",
+    "El 82,7%",
+    "El 50,0%"
+   ],
+   "correct": 1,
+   "explain": "El Servei Català de Trànsit indica que a Catalunya, el 2023, el 33,9% de les víctimes mortals de trànsit va tenir lloc en l'àmbit URBÀ, motiu del suport als plans locals de seguretat viària.",
+   "source": "PLSVSCT",
+   "article": "Pla local de seguretat viària"
+  },
+  {
+   "id": "t159q9",
+   "theme": 159,
+   "block": 14,
+   "q": "Quin objectiu fixa el PSV 2024-2026 per a les víctimes mortals per atropellament el 2026 respecte del 2019?",
+   "options": [
+    "Reduir-les un 45%",
+    "Reduir-les un 5%",
+    "Reduir-les un 10%",
+    "Mantenir-les estables"
+   ],
+   "correct": 2,
+   "explain": "L'objectiu general 2 del PSV 2024-2026 protegeix els col·lectius vulnerables reduint un 10% les víctimes mortals per ATROPELLAMENT el 2026 respecte del 2019 i un 5% les de motocicleta i ciclistes.",
+   "source": "PSV2426",
+   "article": "Objectiu general 2"
+  },
+  {
+   "id": "t159q10",
+   "theme": 159,
+   "block": 14,
+   "q": "Envers quins usuaris ha d'extremar el conductor la diligència segons l'art. 10.2 del TRLSV?",
+   "options": [
+    "Els vehicles pesants",
+    "Els vehicles d'emergència",
+    "Els conductors professionals",
+    "Els més vulnerables"
+   ],
+   "correct": 3,
+   "explain": "L'art. 10.2 del TRLSV obliga el conductor a usar el vehicle amb diligència per no posar en perill els ocupants ni la resta d'usuaris, especialment aquells les característiques dels quals els fan més VULNERABLES.",
+   "source": "TRLSV",
+   "article": "Art. 10.2"
+  },
+  {
+   "id": "t160q1",
+   "theme": 160,
+   "block": 14,
+   "q": "Quin eix del Pacte nacional per a la mobilitat segura i sostenible es dedica a l'estratègia sensibilitzadora i educativa?",
+   "options": [
+    "L'eix 3",
+    "L'eix 1",
+    "L'eix 5",
+    "L'eix 6"
+   ],
+   "correct": 0,
+   "explain": "L'EIX 3 del Pacte nacional per a la mobilitat segura i sostenible aposta per crear una estratègia sensibilitzadora i educativa per INVOLUCRAR TOTA LA SOCIETAT en un canvi cultural cap a un futur sense víctimes.",
+   "source": "PNMSS",
+   "article": "Eix 3"
+  },
+  {
+   "id": "t160q2",
+   "theme": 160,
+   "block": 14,
+   "q": "Com està incorporada l'educació per a la mobilitat segura al currículum segons el PSV 2024-2026?",
+   "options": [
+    "Com una assignatura optativa de batxillerat",
+    "De forma regulada, transversal i flexible",
+    "Només com a activitat extraescolar",
+    "Com un curs obligatori de l'autoescola"
+   ],
+   "correct": 1,
+   "explain": "El PSV 2024-2026 afirma que l'educació per a la mobilitat segura, sostenible i saludable està incorporada al CURRÍCULUM de forma REGULADA, TRANSVERSAL i FLEXIBLE a primària, secundària, batxillerat i FP.",
+   "source": "PSV2426",
+   "article": "Subeix 3.1"
+  },
+  {
+   "id": "t160q3",
+   "theme": 160,
+   "block": 14,
+   "q": "Qui són els grans promotors de l'educació per a la mobilitat segura segons el PSV 2024-2026?",
+   "options": [
+    "Les autoescoles i les asseguradores",
+    "Els fabricants de vehicles i components",
+    "El professorat i els monitors viaris",
+    "Les associacions de víctimes de trànsit"
+   ],
+   "correct": 2,
+   "explain": "El subeix 3.1 del PSV 2024-2026 considera el PROFESSORAT de primària i secundària i els MONITORS D'EDUCACIÓ VIÀRIA de les policies de Catalunya els grans promotors de l'educació per a la mobilitat segura.",
+   "source": "PSV2426",
+   "article": "Subeix 3.1"
+  },
+  {
+   "id": "t160q4",
+   "theme": 160,
+   "block": 14,
+   "q": "Què són els parcs d'educació viària que facilita el Servei Català de Trànsit?",
+   "options": [
+    "Aparcaments gratuïts per a escolars",
+    "Circuits de velocitat per a joves",
+    "Museus sobre la història del trànsit",
+    "Espais que simulen l'entorn urbà"
+   ],
+   "correct": 3,
+   "explain": "Segons el SCT, els parcs d'educació viària són escenaris que SIMULEN ESPAIS URBANS on infants i joves actuen com a vianants i com a conductors de bicicleta i ciclomotor, com a complement de la formació.",
+   "source": "PARCSEV",
+   "article": "Què són?"
+  },
+  {
+   "id": "t160q5",
+   "theme": 160,
+   "block": 14,
+   "q": "Què aporta l'ajuntament quan organitza un parc d'educació viària amb el Servei Català de Trànsit?",
+   "options": [
+    "La preparació prèvia i monitors",
+    "Les bicicletes, els ciclomotors i els cascos",
+    "El finançament íntegre del SCT",
+    "Els formadors del SCT"
+   ],
+   "correct": 0,
+   "explain": "En el marc de col·laboració, el SCT aporta els elements físics i formadors, mentre que l'AJUNTAMENT o consell comarcal fa la PREPARACIÓ prèvia (calendari, ubicació, autoritzacions) i aporta MONITORS d'educació viària.",
+   "source": "PARCSEV",
+   "article": "Què són?"
+  },
+  {
+   "id": "t160q6",
+   "theme": 160,
+   "block": 14,
+   "q": "Com s'ha de demanar un parc d'educació viària al Servei Català de Trànsit?",
+   "options": [
+    "Per telèfon al CIVICAT",
+    "Per escrit al servei territorial",
+    "Amb una instància a la DGT de Madrid",
+    "Mitjançant el portal de contractació"
+   ],
+   "correct": 1,
+   "explain": "L'ajuntament o consell comarcal demana el parc al SERVEI TERRITORIAL DE TRÀNSIT corresponent mitjançant un ESCRIT de sol·licitud; si hi ha disponibilitat, se signa un conveni entre les parts.",
+   "source": "PARCSEV",
+   "article": "Com s'han de demanar?"
+  },
+  {
+   "id": "t160q7",
+   "theme": 160,
+   "block": 14,
+   "q": "Quines franges d'edat organitzen els recursos didàctics del web EDUMS?",
+   "options": [
+    "Només primària i secundària obligatòria",
+    "Només conductors novells",
+    "De la primera infància als adults",
+    "Només gent gran i pensionistes"
+   ],
+   "correct": 2,
+   "explain": "El web EDUMS del SCT organitza els recursos didàctics per a la primera infància (0-3 anys), la segona i tercera infància (4-12 anys), adolescents i joves, i ADULTS.",
+   "source": "EDUMS",
+   "article": "Recursos didàctics"
+  },
+  {
+   "id": "t160q8",
+   "theme": 160,
+   "block": 14,
+   "q": "Per obtenir quin document es poden establir cursos de conscienciació i sensibilització segons la DA 3a ter del TRLSV?",
+   "options": [
+    "La targeta d'aparcament per a residents",
+    "La ITV del vehicle",
+    "L'assegurança obligatòria",
+    "El permís de conducció"
+   ],
+   "correct": 3,
+   "explain": "La disposició addicional tercera ter del TRLSV preveu que per a l'obtenció d'un PERMÍS O LLICÈNCIA DE CONDUCCIÓ es puguin establir cursos de conscienciació i sensibilització, també en línia amb aula virtual.",
+   "source": "TRLSV",
+   "article": "DA 3a ter"
+  },
+  {
+   "id": "t160q9",
+   "theme": 160,
+   "block": 14,
+   "q": "Quina acció del PSV 2024-2026 vincula l'educació viària amb la seguretat dels accessos a les escoles?",
+   "options": [
+    "Protegir els entorns escolars",
+    "Ampliar els horaris escolars",
+    "Prohibir les bicicletes als centres",
+    "Eliminar el transport escolar"
+   ],
+   "correct": 0,
+   "explain": "L'acció 3.1.08 del PSV 2024-2026 vol ampliar la protecció dels ENTORNS ESCOLARS i dotar-los d'infraestructures adequades perquè els alumnes hi arribin amb modes sostenibles i de forma segura.",
+   "source": "PSV2426",
+   "article": "Acció 3.1.08"
+  },
+  {
+   "id": "t160q10",
+   "theme": 160,
+   "block": 14,
+   "q": "Quin tipus d'activitats de sensibilització amb testimonis preveu el PSV 2024-2026?",
+   "options": [
+    "Sobre la mecànica dels vehicles",
+    "Sobre les conseqüències dels sinistres",
+    "Sobre la història del Servei Català de Trànsit",
+    "Sobre les ofertes de les autoescoles"
+   ],
+   "correct": 1,
+   "explain": "L'acció 3.1.07 del PSV 2024-2026 preveu activitats de sensibilització sobre les CONSEQÜÈNCIES DELS SINISTRES viaris amb la participació de TESTIMONIS.",
+   "source": "PSV2426",
+   "article": "Acció 3.1.07"
   }
  ]
 }

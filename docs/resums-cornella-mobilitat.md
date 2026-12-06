@@ -4147,3 +4147,246 @@ Els ESTUDIS DE TRÀNSIT quantifiquen l'oferta i la demanda d'una xarxa per diagn
 - **Quatre etapes**: Generació, distribució, repartiment modal i assignació.
 - **EAMG**: Dades actuals i a 10 anys, nivells de servei i comprovació del funcionament (Decret 344/2006).
 - **Escales**: Macro (planificació), meso, micro (interseccions i semàfors).
+
+---
+
+## Tema 156. Centres de control de trànsit.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **CIVICAT** (Servei Català de Trànsit, Centre d'Informació Viària de Catalunya (CIVICAT)); **PMVMAN** (SCT, Manual d'ús dels panells de missatge variable a Catalunya (Quadern de trànsit 5)); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **RGC** (RD 1428/2003, Reglament general de circulació); **PSV2426** (Pla de seguretat viària de Catalunya 2024-2026 (Acord de Govern de 30-4-2024)); **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada).
+
+Un CENTRE DE CONTROL DE TRÀNSIT és la instal·lació des d'on es VIGILA, GESTIONA i INFORMA en temps real sobre el trànsit d'una xarxa: rep dades de detectors i càmeres, actua sobre semàfors, panells i barreres i coordina la resposta a incidències. A Catalunya el referent interurbà és el CIVICAT del Servei Català de Trànsit; les ciutats mitjanes i grans tenen centres de regulació semafòrica i de mobilitat propis.
+
+### 1. Marc competencial
+- TRLSV art. 57.2 i RGC art. 139.2: l'autoritat de trànsit és responsable de la senyalització CIRCUMSTANCIAL i de la senyalització VARIABLE necessària per al control del trànsit.
+- RGC art. 139.2: correspon a la DGT o a l'autoritat autonòmica o LOCAL determinar quines vies han de tenir senyalització variable i mitjans de VIGILÀNCIA TELEMÀTICA, definir els elements tecnològics i instal·lar-los i mantenir-los.
+- TRLSV art. 7: els municipis regulen, ordenen, gestionen i vigilen el trànsit a les vies urbanes de la seva titularitat.
+- Decret 344/2006, art. 14.l: els estudis de mobilitat generada han de preveure infraestructures que enviïn VÍDEO i DADES en temps real al centre de control competent.
+- RGC art. 139.3: l'inici i el final de les obres s'han de comunicar al PUNT D'ACCÉS NACIONAL de trànsit i mobilitat, que alimenta els sistemes d'informació.
+
+### 2. El CIVICAT
+- Centre d'Informació Viària de Catalunya del Servei Català de Trànsit, INAUGURAT L'ANY 2000 i REMODELAT TOTALMENT EL 2017 amb noves tecnologies.
+- Funcions: INFORMAR els usuaris de l'estat del trànsit, GESTIONAR els trams conflictius de la xarxa catalana i MILLORAR la seguretat viària; facilitar la mobilitat i fer arribar la informació amb la màxima rapidesa.
+- Coordina operacions especials (sortides i tornades de vacances, proves esportives), carrils addicionals, restriccions a camions i informació per telèfon i xarxes socials.
+- El Pla de seguretat viària 2024-2026 preveu un BESSÓ DIGITAL de l'anell metropolità per simular i predir congestions, i la velocitat variable en vies d'alta capacitat.
+
+### 3. Arquitectura d'un centre de control
+| Subsistema | Funció |
+|---|---|
+| Captació de dades | Espires, radars, càmeres, aforadors, estacions meteorològiques, dades de vehicles connectats |
+| Comunicacions | Xarxa de fibra òptica i ràdio entre equips de camp i centre |
+| Regulació semafòrica | Control centralitzat de cruïlles: plans fixos per franges, coordinació en ona verda, plans adaptatius i prioritat al bus |
+| Informació | Panells de missatge variable (PMV), web, apps i dades obertes |
+| Gestió d'incidents | Detecció automàtica, verificació per CCTV, protocols amb policia i emergències |
+| Control d'accessos | Pilones i càmeres de lectura de matrícules (ZBE, zones de vianants) |
+*El videowall, el programari SCADA/ITS i els operadors formen el nucli; la disponibilitat 24/7 i el manteniment dels equips de camp són crítics.*
+
+### 4. Panells de missatge variable (manual del SCT)
+- El SCT va publicar el MANUAL D'ÚS DELS PMV A CATALUNYA (Quadern de trànsit núm. 5) per harmonitzar l'ús dels panells de tots els titulars i concessionàries.
+- Origen: el SCT participa des del 2004 en el programa europeu MARE NOSTRUM VMS per harmonitzar els PMV amb criteris SUPRALINGÜÍSTICS basats en PICTOGRAMES.
+- Objectius del grup de treball: COM posar el missatge (contingut i homogeneïtat), ON i QUAN posar-lo, i QUI el posa.
+- Criteris: el PICTOGRAMA transmet la informació principal, millor orientat a les conseqüències i específic; després, la DISTÀNCIA o extensió; màxim recomanat de 7 paraules o símbols per missatge.
+- Cal distingir missatges de TRÀNSIT, missatges genèrics de SEGURETAT i missatges neutrals (hora, temperatura).
+
+### 5. Àmbit municipal
+- Els municipis com Cornellà gestionen la REGULACIÓ SEMAFÒRICA (contractes de manteniment preventiu i correctiu), càmeres i control d'accessos i coordinen la Guàrdia Urbana.
+- Integració amb l'àmbit metropolità: carrils bus, prioritat semafòrica al transport públic i informació a l'usuari.
+- Indicadors de servei: temps de detecció i resolució d'incidències, disponibilitat dels equips, temps de recorregut i velocitat comercial del bus.
+- Tendència: centres integrats de mobilitat amb dades obertes, cooperació amb el Punt d'Accés Nacional i sistemes cooperatius (C-ITS).
+
+### Punts clau
+- **CIVICAT**: Inaugurat el 2000, remodelat el 2017; informar, gestionar trams conflictius i millorar la seguretat.
+- **Senyalització variable**: Competència de l'autoritat de trànsit (TRLSV art. 57.2).
+- **PMV**: Pictograma primer, distància després, màxim 7 paraules o símbols.
+
+---
+
+## Tema 157. Reial Decret Legislatiu 6/2015, pel qual s'aprova el text refós de la llei sobre trànsit, circulació de vehicles de motor i seguretat viària.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **RGC** (RD 1428/2003, Reglament general de circulació).
+
+El REIAL DECRET LEGISLATIU 6/2015, de 30 d'octubre, aprova el TEXT REFÓS DE LA LLEI SOBRE TRÀNSIT, CIRCULACIÓ DE VEHICLES A MOTOR I SEGURETAT VIÀRIA (TRLSV). És la norma bàsica del trànsit a Espanya: reparteix competències, fixa les normes de comportament, la senyalització, les autoritzacions (permís per punts) i el règim sancionador. L'ha modificat de manera rellevant la Llei 18/2021.
+
+### 1. Objecte i estructura
+- Art. 1: regula el trànsit, la circulació de TOTS els vehicles i la seguretat viària (abans, «vehicles a motor»; canvi de la Llei 18/2021).
+- Títol preliminar (objecte, àmbit, conceptes de l'annex I); títol I (competències i Consell Superior de Trànsit); títol II (normes de comportament); títol III (senyalització); títol IV (autoritzacions); títol V (règim sancionador); títol VI (Registre de víctimes i accidents).
+- Es desplega pel RGC (RD 1428/2003), el Reglament general de conductors i el Reglament general de vehicles.
+
+### 2. Competències dels municipis (art. 7)
+- a) Regulació, ordenació, gestió, vigilància i disciplina del trànsit a les VIES URBANES de la seva titularitat, per mitjà d'agents propis, i denúncia i sanció de les infraccions.
+- b) ORDENANÇA MUNICIPAL DE CIRCULACIÓ: usos de les vies urbanes, distribució equitativa de l'aparcament i ESTACIONAMENT LIMITAT per garantir la rotació, amb atenció a les persones amb mobilitat reduïda.
+- c) IMMOBILITZACIÓ i RETIRADA de vehicles (les bicicletes només si estan abandonades o dificulten el pas o danyen el mobiliari).
+- d) Autorització de proves esportives íntegrament dins el casc urbà; e) proves d'alcohol i drogues; f) TANCAMENT de vies urbanes; g) RESTRICCIÓ de la circulació per motius MEDIAMBIENTALS (base de les ZBE).
+- Art. 21.3: el límit genèric urbà el fixa el reglament, però l'òrgan municipal el pot REBAIXAR a les vies urbanes.
+
+### 3. Normes de comportament i senyalització
+- Art. 10: l'usuari no ha d'entorpir ni causar perill; el conductor ha d'actuar amb diligència, especialment envers els usuaris VULNERABLES.
+- Art. 21.1: obligació d'ADEQUAR la velocitat a les circumstàncies per poder aturar-se dins el camp de visió.
+- Senyalització: art. 54 (preferència), art. 56 (LLENGUA: castellà i la cooficial), art. 57 (MANTENIMENT pel titular; obres a càrrec de qui les fa) i art. 58 (retirada i substitució).
+- Permís per punts: crèdit inicial de 12 PUNTS (8 per a novells de menys de 3 anys o recuperacions); es recupera la totalitat als 2 ANYS sense sancions (3 si n'hi ha de molt greus).
+
+### 4. Règim sancionador
+| Element | Regla |
+|---|---|
+| Classes (art. 74) | Lleus, greus i molt greus |
+| Multes (art. 80) | Lleus fins a 100 €; greus 200 €; molt greus 500 € (velocitat segons annex IV; alcohol reincident o doble de taxa 1.000 €) |
+| Graduació (art. 81) | Fins a un 30% més segons gravetat, antecedents, reincidència, perill i proporcionalitat |
+| Competència (art. 84) | Vies urbanes: l'ALCALDE (delegable); interurbanes: cap provincial de trànsit o òrgan autonòmic |
+| Abreujat (art. 94) | Pagament en 20 dies naturals: REDUCCIÓ DEL 50%, renúncia a al·legacions i fi del procediment |
+| Prescripció (art. 112) | Infraccions: 3 mesos lleus, 6 mesos greus i molt greus; caducitat del procediment: 1 any; multes: 4 anys |
+*Fer obres sense autorització o retirar o deteriorar la senyalització és infracció MOLT GREU (art. 77.n), amb multes de 3.000 a 20.000 €.*
+
+### 5. Mesures provisionals i rellevància municipal
+- Art. 104: IMMOBILITZACIÓ del vehicle (sense autorització per circular, deficiències greus, sense casc o retenció infantil, positiu o negativa a les proves d'alcohol i drogues, sense assegurança, ocupació excessiva, etc.).
+- Art. 105: RETIRADA I DIPÒSIT quan hi ha perill o pertorbació greu, accidents, places de persones amb discapacitat sense distintiu, carrils reservats o zones de càrrega i descàrrega.
+- DA 4a: a l'Administració de l'Estat, l'import de les sancions es destina íntegrament a seguretat viària, prevenció d'accidents i ajuda a les víctimes.
+- Per a l'enginyer de mobilitat: la llei dona cobertura a l'ORDENANÇA de circulació, a l'estacionament regulat, a les ZBE, a les zones 30 i a la gestió de la senyalització.
+
+### Punts clau
+- **Competència municipal**: Art. 7: trànsit urbà, ordenança, immobilització i retirada, tancament de vies i restriccions ambientals.
+- **Multes**: 100 / 200 / 500 €; reducció del 50% si es paga en 20 dies.
+- **Sanció urbana**: Correspon a l'alcalde (art. 84.4).
+
+---
+
+## Tema 158. Plans locals de seguretat viària.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **PLSVMAN** (SCT, Pla local de seguretat viària. Manual guia); **PLSVSCT** (SCT, Plans locals de seguretat viària, treballs tècnics i subvencions); **PSV2426** (Pla de seguretat viària de Catalunya 2024-2026 (Acord de Govern de 30-4-2024)).
+
+Un PLA LOCAL DE SEGURETAT VIÀRIA (PLSV) és el document tècnic municipal que, a partir d'una DIAGNOSI de l'accidentalitat i dels entorns de risc, defineix objectius i MESURES per reduir els accidents amb víctimes i ordenar l'espai urbà amb criteris de seguretat. El Servei Català de Trànsit hi dona suport des del 2006 amb un manual guia i assistència tècnica gratuïta. Cornellà va aprovar el seu primer PLSV el 2010 i el segon el 2022.
+
+### 1. Per què plans locals
+- L'accidentalitat urbana té causes i efectes DIFERENTS de la interurbana i necessita un tractament propi.
+- El 2004, el 82,7% dels accidents amb víctimes de Catalunya eren en zona urbana; el 2023, el 33,9% de les VÍCTIMES MORTALS de trànsit van ser en àmbit urbà.
+- El projecte va néixer com una de les dues línies mestres del Pla de seguretat viària 2005-2007, aprovat pel Govern el 28 de desembre de 2004.
+- Fins al 2024, 296 municipis tenen PLSV: el 91,8% de la població de Catalunya, inclosos TOTS els de més de 10.000 habitants. A més s'han redactat 137 TREBALLS TÈCNICS sobre problemàtiques concretes (pacificació, polígons, travesseres).
+
+### 2. Fases del pla (manual guia del SCT)
+- PREPARACIÓ: implicar els POLÍTICS municipals des del principi, crear un GRUP DE SEGUIMENT (representant polític i tècnic, policia local i 3-4 representants ciutadans; 3 o 4 reunions) i fer un pla temporal.
+- IDENTIFICACIÓ DEL PROBLEMA: analitzar els accidents dels ÚLTIMS 3 ANYS, localitzar-los en un MAPA, detectar TAC i PCA i identificar la sensació d'inseguretat.
+- OBJECTIUS I ÀMBITS D'ACTUACIÓ: partir del pla català i afegir objectius locals, quantitatius (avaluables) i qualitatius.
+- MESURES D'ACTUACIÓ, PLA D'ACTUACIÓ (prioritzat segons EFICÀCIA i COST, amb calendari) i SEGUIMENT I AVALUACIÓ (responsable designat, seguiment anual i avaluació final).
+
+### 3. Diagnosi
+| Element | Contingut |
+|---|---|
+| Dades generals i mobilitat | Població, cens de conductors, parc, xarxa viària, volums, velocitats, distribució modal |
+| Accidentalitat | Evolució d'accidents i víctimes, alcohol, velocitat, atropellaments, interseccions |
+| TAC / PCA | Trams d'acumulació i punts de concentració d'accidents (punts o trams negres), amb visita de camp |
+| Inseguretat percebuda | Anàlisi de CAMINS ESCOLARS, enquestes domiciliàries i entrevistes amb persones clau |
+| Controls de velocitat | Radars de la policia local, espires i radars fixos (el SCT pot cedir radars per conveni) |
+*Atenció: la policia sol registrar només un 50% dels accidents amb víctimes, i vianants i ciclistes hi estan especialment subrepresentats.*
+
+### 4. Mesures
+- Dos grans grups: adreçades a la INFRAESTRUCTURA (mesures físiques) i adreçades a la PERSONA (campanyes de prevenció, educació i formació viària i accions de control).
+- El catàleg d'idees del manual les agrupa en sis apartats: reductores de VELOCITAT, altres mesures físiques, ITINERARIS DE VIANANTS, campanyes, educació viària i controls.
+- Exemples d'objectius: reduir accidents amb víctimes i morts, augmentar controls d'alcohol i velocitat, millorar TAC/PCA amb regulació i senyalització o amb ordenació de l'espai, fer educació viària i campanyes.
+- Els polítics municipals han d'APROVAR objectius i àmbits, encara que el redacti una assistència tècnica externa.
+
+### 5. Suport i finançament
+- El SCT ofereix GRATUÏTAMENT l'assistència tècnica per elaborar el pla (possible conveni amb el municipi).
+- Subvencions per a una mobilitat segura i sostenible (des del 2022): 10 M€ per a ens locals de fins a 50.000 habitants, fins al 100% del cost i un màxim de 150.000 € per projecte, amb 18 mesos per executar.
+- Actuacions subvencionables: pacificació, zones 30, superilles, plataformes úniques, itineraris de vianants accessibles, senyalització, mobilitat elèctrica i intermodalitat.
+- El Pla de seguretat viària 2024-2026 preveu continuar redactant PLSV prioritzant la PACIFICACIÓ del trànsit i treballs tècnics per crear itineraris segurs.
+
+### Punts clau
+- **Fases**: Preparació, identificació, objectius, mesures, pla d'actuació, seguiment i avaluació.
+- **Cobertura**: 296 municipis, 91,8% de la població (2024).
+- **Cornellà**: PLSV el 2010 i segon pla el 2022.
+
+---
+
+## Tema 159. Seguretat viària: concepte, objectius i polítiques públiques; exposició, risc i gravetat.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **PSV2426** (Pla de seguretat viària de Catalunya 2024-2026 (Acord de Govern de 30-4-2024)); **PNMSS** (Pacte nacional per a la mobilitat segura i sostenible 2021-2030, objectius i eixos); **PLSVSCT** (SCT, Plans locals de seguretat viària, treballs tècnics i subvencions); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària).
+
+La SEGURETAT VIÀRIA és el conjunt de polítiques i accions per prevenir els sinistres de trànsit i reduir-ne les conseqüències. L'enfocament actual és el SISTEMA SEGUR i la VISIÓ ZERO: les persones s'equivoquen, però el sistema (vies, vehicles, velocitats, normes i atenció post-sinistre) ha d'evitar que un error sigui mortal. Per mesurar-la es distingeixen tres components: EXPOSICIÓ, RISC i GRAVETAT.
+
+### 1. Conceptes de mesura
+- EXPOSICIÓ: quantitat d'activitat que pot generar sinistres (vehicles·km, viatges, hores de desplaçament, població). Sense exposició no hi ha risc; reduir el trànsit motoritzat redueix l'exposició.
+- RISC: probabilitat de patir un sinistre per unitat d'exposició (accidents per milió de vehicles·km o per habitant). El RISC INDIVIDUAL relaciona sinistres i exposició; el risc col·lectiu, el total en una població.
+- GRAVETAT (o LESIVITAT): conseqüències del sinistre; es mesura amb la proporció de morts i ferits greus sobre el total de víctimes. Depèn sobretot de l'ENERGIA de l'impacte, és a dir, de la VELOCITAT i de la massa.
+- Esquema bàsic: VÍCTIMES ≈ EXPOSICIÓ × RISC × GRAVETAT. Les polítiques actuen sobre els tres termes: menys trànsit, menys probabilitat de sinistre i impactes menys greus.
+- Indicadors habituals: morts a 24 h i a 30 dies, morts per milió d'habitants, ferits greus, víctimes per tipus d'usuari i índexs de perillositat de trams.
+
+### 2. Objectius internacionals i estatals
+- ONU, resolució 74/299: segon DECENNI D'ACCIÓ per a la seguretat viària 2021-2030, objectiu de reduir a la MEITAT les víctimes mortals amb l'enfocament del SISTEMA SEGUR.
+- Pilars del Sistema Segur: vehicles segurs, infraestructura segura, transport multimodal i planificació del seu ús, utilització segura de les vies i RESPOSTA efectiva després dels sinistres.
+- Unió Europea 2021-2030: reduir a la meitat els morts el 2030 i avançar cap a la VISIÓ ZERO el 2050 (cap víctima mortal i cap ferit greu amb seqüeles de per vida).
+- Estat: Estratègia de Seguretat Viària 2030 de la DGT, amb l'objectiu de reduir un 50% els morts el 2030 respecte del 2019.
+
+### 3. Polítiques a Catalunya
+| Instrument | Contingut |
+|---|---|
+| Pacte nacional per a la mobilitat segura i sostenible 2021-2030 | «Pla de plans»; -50% de víctimes mortals el 2030 respecte del 2020 i Visió Zero el 2050; 6 eixos |
+| Pla de seguretat viària 2024-2026 | Aprovat pel Govern el 30-4-2024; 5 eixos i 210 accions; objectius respecte del 2019 |
+| Objectiu general 1 del PSV | Reduir el 2026 les víctimes mortals un 5% en àmbit urbà i un 20% en interurbà |
+| Objectiu general 2 del PSV | -10% morts per atropellament i -5% morts en moto i bicicleta (2026 vs 2019) |
+| Plans locals de seguretat viària | Diagnosi i mesures municipals amb suport del SCT |
+*El 2022 Catalunya registrava 32 morts a 30 dies per milió d'habitants, per sota de la mitjana espanyola (37) i de la UE (44): setena posició de la UE.*
+
+### 4. Línies d'actuació
+- Sobre l'EXPOSICIÓ: canvi modal al transport públic i als modes actius, ZBE, planificació urbana de proximitat.
+- Sobre el RISC: disseny segur de vies i cruïlles, separació d'usuaris, control de l'alcohol, les drogues i les DISTRACCIONS, vehicles amb assistència a la conducció, educació i formació.
+- Sobre la GRAVETAT: GESTIÓ DE LA VELOCITAT (zones 30, carrers de 20), sistemes de contenció, casc i cinturó, resposta ràpida d'emergències i atenció a les víctimes.
+- Col·lectius VULNERABLES (vianants, ciclistes, motoristes, gent gran i infants) com a prioritat; responsabilitat COMPARTIDA entre administracions, fabricants, usuaris i societat.
+
+### 5. Aplicació municipal
+- El municipi és titular de la xarxa urbana i de la policia local: controla velocitats, dissenya l'espai i fa educació viària.
+- Eines: PLSV, PMUS, ordenança de circulació, auditories i inspeccions de seguretat viària i mapa d'accidentalitat amb SIG.
+- Avaluació: comparar indicadors abans i després (accidents amb víctimes, gravetat, velocitats mesurades) i reorientar les mesures.
+
+### Punts clau
+- **Tres components**: Exposició (quanta activitat), risc (probabilitat per unitat d'exposició) i gravetat (conseqüències).
+- **Visió Zero**: Cap mort ni ferit greu amb seqüeles el 2050.
+- **PSV 2024-2026**: 5 eixos, 210 accions; -5% morts urbans i -20% interurbans el 2026.
+
+---
+
+## Tema 160. Educació i sensibilització viària.
+*Bloc 14 · Específic · Vehicle elèctric, trànsit i seguretat viària*
+
+Normes: **PNMSS** (Pacte nacional per a la mobilitat segura i sostenible 2021-2030, objectius i eixos); **PSV2426** (Pla de seguretat viària de Catalunya 2024-2026 (Acord de Govern de 30-4-2024)); **EDUMS** (SCT, Educació per a la mobilitat segura (EDUMS)); **PARCSEV** (SCT, Parcs d'educació viària); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària).
+
+L'EDUCACIÓ I LA SENSIBILITZACIÓ VIÀRIA busquen que la població tingui els CONEIXEMENTS, HABILITATS i ACTITUDS per a una mobilitat segura, sostenible i saludable al llarg de tota la vida. A Catalunya s'articula amb l'educació per a la mobilitat segura (EDUMS) del Servei Català de Trànsit i el Departament d'Educació, els monitors d'educació viària de les policies i les campanyes de comunicació.
+
+### 1. Marc estratègic
+- Pacte nacional per a la mobilitat segura i sostenible, EIX 3: crear una estratègia sensibilitzadora i educativa per INVOLUCRAR TOTA LA SOCIETAT, cap a un canvi cultural sense víctimes.
+- Línies de l'eix 3: sinergies comunicatives; formació per a infants i joves; aprenentatge al llarg del CICLE VITAL; formació de conductors; mesures davant conductes infractores i reincidents; seguretat laboral viària.
+- Pla de seguretat viària 2024-2026: un sistema segur amb RESPONSABILITAT COMPARTIDA requereix coneixements, habilitats i actituds favorables; l'educació viària és el «motor de canvi».
+- L'educació per a la mobilitat segura està incorporada al CURRÍCULUM de forma regulada, TRANSVERSAL i flexible (primària, secundària, batxillerat i FP).
+
+### 2. Educació d'infants i joves
+- Agents principals: el PROFESSORAT de primària i secundària i els MONITORS D'EDUCACIÓ VIÀRIA de les policies de Catalunya.
+- Accions del PSV: desplegar el currículum, activitats als centres i foment del transport actiu, recursos educatius, web EDUMS, circuits i tallers pràctics, activitats amb TESTIMONIS de sinistres, protecció dels ENTORNS ESCOLARS, perspectiva de gènere i formació d'agents.
+- Recursos per edats al web EDUMS: primera infància (0-3), segona i tercera infància (4-12), adolescents i joves, i adults.
+- PARCS D'EDUCACIÓ VIÀRIA: espais que simulen l'entorn urbà on infants i joves actuen com a vianants i conductors de bicicleta o ciclomotor; complementen les activitats d'aula.
+
+### 3. Parcs i col·laboració amb els ajuntaments
+| Agent | Aportació |
+|---|---|
+| Servei Català de Trànsit | Elements físics (bicicletes, ciclomotors, senyalització, cascos) i formadors |
+| Ajuntament o consell comarcal | Preparació (calendari, ubicació, desplaçament, autoritzacions) i monitors d'educació viària |
+| Tramitació | Sol·licitud al Servei Territorial de Trànsit i signatura d'un conveni |
+*Els parcs no funcionen aïllats: aporten experiència real dins d'un procés formatiu.*
+
+### 4. Sensibilització i reeducació
+- CAMPANYES de comunicació del SCT i la DGT (alcohol, velocitat, distraccions, motos), sovint coordinades amb campanyes de CONTROL policial.
+- TRLSV DA 3a ter: es poden establir CURSOS DE CONSCIENCIACIÓ i sensibilització per obtenir el permís, també en línia amb aula virtual.
+- Cursos de SENSIBILITZACIÓ I REEDUCACIÓ VIÀRIA per recuperar punts del permís, impartits en centres autoritzats.
+- Educació d'adults i gent gran, seguretat laboral viària (desplaçaments in itinere) i atenció a les víctimes.
+
+### 5. Paper municipal
+- Programes d'educació viària de la policia local a les escoles i CAMINS ESCOLARS segurs, en coordinació amb els PLSV.
+- Campanyes locals vinculades a canvis d'ordenació (zones 30, carrils bici, VMP) i a la convivència a l'espai públic.
+- Avaluació: nombre d'alumnes formats, activitats i recursos, enquestes d'actituds i evolució de la sinistralitat dels col·lectius objectiu.
+- Bones pràctiques: continuïtat al llarg de l'escolaritat (no actuacions puntuals), metodologia PRÀCTICA i competencial, implicació de les famílies, coherència entre el que s'ensenya i l'entorn real (un camí escolar insegur desacredita el missatge) i combinació d'educació, enginyeria i control.
+- Errors a evitar: campanyes basades només en la por sense alternatives de conducta, missatges genèrics no adaptats al públic i absència d'indicadors per avaluar-ne l'impacte.
+
+### Punts clau
+- **Objectiu**: Coneixements, habilitats i actituds per a una mobilitat segura al llarg de la vida.
+- **Agents**: Professorat i monitors d'educació viària de les policies, amb el SCT i Educació.
+- **Eix 3 del Pacte**: Estratègia sensibilitzadora i educativa per involucrar tota la societat.
