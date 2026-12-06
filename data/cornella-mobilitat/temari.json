@@ -239,6 +239,14 @@
   "EMEF": {
    "name": "Enquesta de Mobilitat en Dia Feiner (EMEF) de l'ATM",
    "url": "https://www.atm.cat/comunicacio/publicacions/emef"
+  },
+  "GUIAPMUS": {
+   "name": "Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)",
+   "url": "https://www.atm.cat/documents/20121/1082413/guia-PMUS_17-03-2023.pdf/b9c86b50-9bb7-cb76-efdb-bab94bb1ccb1"
+  },
+  "PMUSCORN": {
+   "name": "PMUS de Cornellà de Llobregat 2024-2030, aprovació inicial (edicte BOPB 3-10-2025)",
+   "url": "https://bop.diba.cat/anuncio/descargar-pdf/3820183"
   }
  },
  "blocks": {
@@ -625,7 +633,11 @@
    "block": 8,
    "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
    "sources": [
-    "L9_2003"
+    "L9_2003",
+    "L6_2009",
+    "GUIAPMUS",
+    "PMUSCORN",
+    "L9_2025"
    ]
   },
   {
@@ -634,7 +646,10 @@
    "block": 8,
    "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
    "sources": [
-    "L9_2003"
+    "L9_2003",
+    "L6_2009",
+    "PMUSCORN",
+    "L9_2025"
    ]
   },
   {
@@ -643,7 +658,10 @@
    "block": 8,
    "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
    "sources": [
-    "L9_2003"
+    "L6_2009",
+    "L9_2003",
+    "PTVC2020",
+    "L9_2025"
    ]
   },
   {
@@ -652,7 +670,10 @@
    "block": 8,
    "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
    "sources": [
-    "L9_2003"
+    "L9_2003",
+    "L6_2009",
+    "L9_2025",
+    "GUIAPMUS"
    ]
   },
   {
@@ -661,7 +682,9 @@
    "block": 8,
    "blockName": "Específic · Plans de mobilitat urbana i de desplaçament d'empresa",
    "sources": [
-    "L9_2003"
+    "L9_2025",
+    "L9_2003",
+    "PDM2020"
    ]
   },
   {

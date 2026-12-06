@@ -1989,3 +1989,289 @@ Per planificar la mobilitat cal saber QUANTS desplaçaments es fan, ON van, PER 
 - **Fonts**: Enquestes · comptatges · registres · dades massives; Matriu origen-destinació: motiu, mode, hora
 - **Enquestes**: EMEF: anual, dia feiner, ATM i Institut Metròpoli; EMEF: dades obligatòries i secret estadístic; EMQ: oficial, cada 5 anys, tot Catalunya
 - **Marc**: Observatori Català de la Mobilitat (art. 14 Llei 9/2003); EDIM (art. 13 Llei 9/2025); EAMG: annex 1 i indicadors de gènere (Decret 344/2006)
+
+---
+
+## Tema 116. Participació ciutadana en el marc d'un pla de mobilitat urbana sostenible.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **L6_2009** (Llei 6/2009, de 28 d'abril, d'avaluació ambiental de plans i programes); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)); **PMUSCORN** (PMUS de Cornellà de Llobregat 2024-2030, aprovació inicial (edicte BOPB 3-10-2025)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+La participació ciutadana és un requisit LEGAL en l'elaboració d'un pla de mobilitat urbana sostenible (PMUS). Ve de dues fonts: la LLEI 9/2003, de la mobilitat (art. 9.5), i la LLEI 6/2009, d'avaluació ambiental de plans i programes, perquè els PMUS se sotmeten a avaluació ambiental estratègica (consultes i informació pública de 45 DIES com a mínim). La Guia de l'ATM per integrar la PERSPECTIVA DE GÈNERE als PMUS en concreta les eines. A l'examen cauen els òrgans que hi han de participar, els terminis, els conceptes de públic i públic interessat, i les tècniques participatives.
+
+### 1. Base legal
+- Art. 9.5 LLEI 9/2003: en l'elaboració del PMU s'ha de garantir la participació del CONSELL TERRITORIAL DE LA MOBILITAT. Si no està constituït, s'ha de consultar el CONSELL COMARCAL i els organismes, entitats i sectors socials vinculats a la mobilitat.
+- Art. 9.5 Llei 9/2003: abans d'aprovar el pla cal l'INFORME de l'AUTORITAT TERRITORIAL DE LA MOBILITAT (a l'àrea de Barcelona, l'ATM, per la DA 2a). Si no està constituïda, el del departament competent.
+- Art. 4.2 LLEI 6/2009: l'avaluació ambiental es regeix per la CORESPONSABILITAT de les administracions i per la PARTICIPACIÓ EFECTIVA de la ciutadania i dels grups interessats.
+- Art. 16.2.c LLEI 9/2025, de mobilitat sostenible (estatal): el DOMOS ha d'incloure orientacions sobre les MODALITATS DE PROCESSOS DE PARTICIPACIÓ PÚBLICA.
+
+### 2. Qui participa: conceptes de la Llei 6/2009
+| Concepte | Definició (art. 2 Llei 6/2009) |
+|---|---|
+| PÚBLIC (lletra k) | Persones físiques o jurídiques, incloses associacions, organitzacions o grups |
+| PÚBLIC INTERESSAT (lletra l) | Interessats segons la llei de procediment i entitats SENSE ÀNIM DE LUCRE de protecció ambiental constituïdes fa DOS ANYS i actives |
+| ADMINISTRACIONS AFECTADES (lletra m) | Les que tenen competències en biodiversitat, salut, aigua, aire, clima, patrimoni, paisatge, territori, urbanisme... |
+*L'òrgan ambiental IDENTIFICA les administracions afectades i el públic interessat que s'han de consultar (art. 12.2.c i 18.1).*
+
+### 3. Moments formals de participació
+- CONSULTES SOBRE L'ABAST de l'informe de sostenibilitat ambiental: les administracions i entitats consultades tenen UN MES per respondre (art. 18.4 Llei 6/2009).
+- CONSULTES I INFORMACIÓ PÚBLICA de la versió preliminar del pla i de l'informe de sostenibilitat ambiental: TERMINI MÍNIM DE 45 DIES (art. 23.1).
+- Notificació INDIVIDUAL a les administracions afectades i al públic interessat; anunci al DOGC, en un diari de gran tiratge i en un d'àmbit local; documents disponibles en mitjans telemàtics (art. 23.2).
+- La MEMÒRIA AMBIENTAL ha d'explicar com s'ha tingut en compte el resultat de les consultes i de la informació pública (art. 24.2).
+
+### 4. El cas de Cornellà: PMUS 2024-2030
+El PLE de Cornellà va aprovar inicialment el PMUS 2024-2030 i el document d'Avaluació Ambiental Estratègica el 24 DE SETEMBRE DE 2025. Es va sotmetre a INFORMACIÓ PÚBLICA i audiència durant 45 DIES, amb edicte al BOPB, al DOGC, al tauler d'anuncis i a la seu electrònica. Es van notificar les consultes a les administracions afectades i al públic interessat identificat en el DOCUMENT D'ABAST de la Direcció General de Polítiques Ambientals (14 d'abril de 2025).
+
+### 5. Eines participatives amb perspectiva de gènere (Guia ATM)
+- La participació s'integra a la DIAGNOSI, a les PROPOSTES i al SEGUIMENT del pla.
+- Sessions per GRUPS DIFERENCIATS: infants, joves, dones, gent gran, persones amb diversitat funcional, associacions veïnals, comerciants, persones de diversitat d'origen. Després, sessions conjuntes propositives.
+- GRUP DE SEGUIMENT o TAULA DE MOBILITAT des de l'inici, amb PARITAT o majoria de dones.
+- RECORREGUTS DE RECONEIXEMENT (a peu, en bici o en transport públic): grups de 5 a 15 persones, unes 2 hores, sense barrejar usuàries i equips tècnics.
+- MARXES EXPLORATÒRIES: grups de 5 a 15 DONES, millor al CAPVESPRE, per analitzar la PERCEPCIÓ DE SEGURETAT. Van néixer a MONTREAL i TORONTO a principis dels anys 90.
+- També: XARXA DE MOBILITAT QUOTIDIANA i MAPES DE MOBILITAT QUOTIDIANA.
+
+### 6. Condicions d'una bona participació
+- Horaris i espais COMPATIBLES AMB LES TASQUES DE CURA i, si es pot, servei de CANGURATGE.
+- Llenguatge no tècnic i dinàmiques accessibles per a tothom.
+- Si hi ha participació virtual, mitjans per reduir la BRETXA DIGITAL (ordinadors en equipaments públics amb suport).
+- Recomanació que la dinamitzin persones expertes EXTERNES a les institucions, per a més transparència.
+- Dades desagregades per SEXE I EDAT: és una exigència del Decret 466/2004 (art. 2.1) per als instruments que regula.
+
+### Punts clau
+- **Llei 9/2003**: Art. 9.5: participació del CONSELL TERRITORIAL DE LA MOBILITAT (o consell comarcal i entitats) i INFORME de l'autoritat territorial (ATM) abans d'aprovar.
+- **Llei 6/2009**: Consultes sobre l'abast: 1 MES. Informació pública i consultes de l'ISA: MÍNIM 45 DIES.; Públic interessat: entitats ambientals sense ànim de lucre amb DOS ANYS de constitució.
+- **Cornellà**: Aprovació inicial del PMUS 2024-2030: PLE del 24-9-2025, 45 dies d'informació pública.
+- **Guia de gènere (ATM)**: Marxes exploratòries: 5-15 dones, capvespre, percepció de seguretat.; Taula de mobilitat amb paritat o majoria de dones.
+
+---
+
+## Tema 117. Fases d'aprovació d'un Pla de mobilitat sostenible i procés de tramitació ambiental.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **L6_2009** (Llei 6/2009, de 28 d'abril, d'avaluació ambiental de plans i programes); **PMUSCORN** (PMUS de Cornellà de Llobregat 2024-2030, aprovació inicial (edicte BOPB 3-10-2025)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+Un PMUS segueix DUES TRAMITACIONS ENCAVALCADES: la SECTORIAL de la LLEI 9/2003 (iniciativa municipal, participació, informe de l'autoritat territorial i aprovació) i l'AMBIENTAL de la LLEI 6/2009, perquè els PLANS DE MOBILITAT URBANA figuren a l'ANNEX 1 de la llei (apartat 3.4.g) i tenen avaluació ambiental OBLIGATÒRIA. A l'examen cauen l'ordre de les fases, qui fa cada document (promotor o òrgan ambiental), els terminis i el caràcter preceptiu de la memòria ambiental.
+
+### 1. Tramitació sectorial (Llei 9/2003, art. 9)
+- INICIATIVA: correspon als AJUNTAMENTS (art. 9.4).
+- OBLIGATORI per als municipis que han de prestar el servei de TRANSPORT COL·LECTIU URBÀ segons la normativa de règim local o el pla director (art. 9.6).
+- PARTICIPACIÓ del consell territorial de la mobilitat o, si no n'hi ha, consulta al consell comarcal i entitats (art. 9.5).
+- INFORME PRECEPTIU de l'autoritat territorial de la mobilitat abans d'aprovar: es pronuncia sobre la COHERÈNCIA amb el pla director de mobilitat (art. 9.5).
+- REVISIÓ cada SIS ANYS (art. 9.7).
+- Art. 17 Llei 9/2003: els instruments de planificació de la llei se sotmeten a AVALUACIÓ ESTRATÈGICA AMBIENTAL.
+
+### 2. Fases de l'avaluació ambiental (Llei 6/2009)
+| Fase | Qui | Termini o nota |
+|---|---|---|
+| Informe de sostenibilitat ambiental PRELIMINAR (art. 17) | Promotor | Objectius, situació ambiental, alternatives |
+| Consultes sobre l'ABAST (art. 18) | Òrgan ambiental (o promotor, art. 19) | Respostes en 1 MES |
+| DOCUMENT DE REFERÈNCIA (art. 20) | Òrgan ambiental | Notificació en 1 MES |
+| INFORME DE SOSTENIBILITAT AMBIENTAL (art. 21) | Promotor | Amb alternativa zero i resum no tècnic |
+| Consultes i INFORMACIÓ PÚBLICA (art. 23) | Promotor | MÍNIM 45 DIES |
+| MEMÒRIA AMBIENTAL (art. 24) | PROMOTOR, amb assistència de l'òrgan ambiental | Determinacions finals i seguiment |
+| ACORD sobre la memòria (art. 25) | Òrgan ambiental | Resolució en 3 MESOS si hi ha esmenes |
+| Aprovació, publicitat i seguiment (arts. 27-29) | Òrgan competent i promotor | Edicte al DOGC o butlletí |
+*Òrgan ambiental: el departament de la Generalitat competent en medi ambient (art. 12.1).*
+
+### 3. La memòria ambiental
+- La fa el PROMOTOR (l'ajuntament) un cop acabades les consultes i la informació pública (art. 24.1).
+- Ha de contenir les DETERMINACIONS FINALS: mesures protectores, correctores i compensatòries, i directrius per a l'avaluació dels instruments i projectes que en derivin (art. 24.3.a).
+- Ha de fixar la manera de fer el SEGUIMENT i la PERIODICITAT dels informes (art. 24.3.b).
+- És REQUISIT PREVI I INDISPENSABLE per a l'aprovació vàlida del pla, juntament amb l'acord de l'òrgan ambiental (art. 27.1).
+- Si es presenta TRES ANYS o més després del document de referència, l'òrgan ambiental n'ha de valorar la vigència (art. 25.8).
+
+### 4. Qui dicta l'acord sobre la memòria (art. 26)
+- El CONSELLER de medi ambient, si el pla l'aprova el Parlament, el Govern o un altre conseller.
+- El DIRECTOR GENERAL competent en avaluació ambiental en la resta de casos: per tant, en un PMUS MUNICIPAL.
+- L'òrgan que aprova el pla ha de fer constar en l'acord una DECLARACIÓ ESPECÍFICA i justificar-ne les discrepàncies (art. 25.7).
+
+### 5. Seqüència al PMUS de Cornellà 2024-2030
+- DOCUMENT D'ABAST de la Direcció General de Polítiques Ambientals: 14-4-2025.
+- APROVACIÓ INICIAL pel PLE (24-9-2025) del PMUS i de l'Avaluació Ambiental Estratègica, amb l'ESTUDI AMBIENTAL ESTRATÈGIC.
+- INFORMACIÓ PÚBLICA de 45 DIES (BOPB, DOGC, tauler i seu) i consultes a administracions i públic interessat.
+- Tramesa a l'ATM per a l'INFORME PRECEPTIU (art. 9.5 Llei 9/2003).
+- Tramesa a la DG de Polítiques Ambientals perquè emeti l'ACORD SOBRE LA MEMÒRIA AMBIENTAL (art. 25 Llei 6/2009).
+- Després, APROVACIÓ DEFINITIVA pel Ple i publicació.
+
+Els noms «document d'abast» i «estudi ambiental estratègic» són els de la Llei estatal 21/2013, d'avaluació ambiental; la Llei 6/2009 parla de «document de referència» i «informe de sostenibilitat ambiental».
+
+### 6. Marc estatal i revisió
+- LLEI 9/2025 (art. 24): municipis de 20.000 a 50.000 habitants, pla SIMPLIFICAT en UN ANY i revisió com a mínim cada SIS ANYS si la llei autonòmica no en fixa una altra.
+- Art. 24.4: les entitats obligades han de fer un INFORME DE SEGUIMENT cada TRES ANYS.
+- Art. 24.5: els plans es registren a l'EDIM (Espai de Dades Integrat de Mobilitat).
+
+### Punts clau
+- **Doble tramitació**: Sectorial (art. 9 Llei 9/2003) + ambiental OBLIGATÒRIA (annex 1, 3.4.g Llei 6/2009).
+- **Terminis**: Consultes d'abast: 1 MES. Document de referència: 1 MES. Informació pública: MÍNIM 45 DIES. Acord sobre la memòria: 3 MESOS.
+- **Memòria ambiental**: La fa el PROMOTOR; és requisit PREVI I INDISPENSABLE per aprovar (art. 27).; Acord: DIRECTOR GENERAL per a plans municipals (art. 26.b).
+- **Revisió**: PMU: cada SIS ANYS (art. 9.7 Llei 9/2003).
+
+---
+
+## Tema 118. Avaluació d'escenaris de mobilitat en un Pla de mobilitat urbana sostenible.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **L6_2009** (Llei 6/2009, de 28 d'abril, d'avaluació ambiental de plans i programes); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **PTVC2020** (Pla de transport de viatgers de Catalunya 2020 (Acord de Govern de 7-3-2017)); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)).
+
+Un PMUS no proposa mesures a cegues: projecta com evolucionaria la mobilitat SENSE el pla (ESCENARI TENDENCIAL) i com evolucionaria AMB les propostes (ESCENARI OBJECTIU o propositiu), i compara ALTERNATIVES. La Llei 6/2009 obliga a avaluar l'ALTERNATIVA ZERO i a justificar l'alternativa triada, i la Llei 9/2003 exigeix un ESTUDI DE VIABILITAT per a cada nova infraestructura. A l'examen cauen les definicions, el contingut obligatori i un exemple real com el del Pla de transport de viatgers de Catalunya (PTVC).
+
+### 1. Tipus d'escenaris
+| Escenari | Què representa |
+|---|---|
+| TENDENCIAL | Projecció del futur assumint les TENDÈNCIES ACTUALS, SENSE CANVIS en el sistema de mobilitat |
+| OBJECTIU (propositiu) | Projecció AMB les millores del pla: marca els objectius que es volen assolir després d'implantar les propostes |
+| ALTERNATIVA ZERO | NO REALITZAR el pla o programa (art. 2.j Llei 6/2009) |
+*Les definicions de tendencial i objectiu són les del PTVC 2020, que combina cada escenari amb dues hipòtesis socioeconòmiques.*
+
+### 2. Exigències de la Llei 6/2009
+- L'informe preliminar ha de descriure la situació ambiental i la seva PROBABLE EVOLUCIÓ si NO s'aplica el pla (art. 17.1.b).
+- Ha de descriure i avaluar les ALTERNATIVES seleccionades, entre altres l'ALTERNATIVA ZERO, amb els motius de la tria i els possibles EFECTES ACUMULATIUS amb altres plans (art. 17.1.g).
+- L'informe de sostenibilitat ambiental ha d'avaluar les alternatives RAONABLES, TÈCNICAMENT I AMBIENTALMENT VIABLES, inclosa l'alternativa zero (art. 21.2.b).
+- En aprovar el pla, una declaració ha d'explicar les RAONS DE L'ELECCIÓ respecte de les alternatives considerades (art. 28.2.b).
+
+### 3. L'estudi de viabilitat (art. 16 Llei 9/2003)
+Avalua l'impacte de crear, modificar o adaptar una infraestructura o un servei de transport des del punt de vista de l'OFERTA I LA DEMANDA, ECONOMICOFINANCER, AMBIENTAL, de SEGURETAT i FUNCIONAL. Els plans directors i els PLANS DE MOBILITAT URBANA n'han de tenir un, amb, per a cada nova infraestructura:
+
+- L'AVALUACIÓ DE LA DEMANDA.
+- Els COSTOS d'implantació i amortització, i els costos i ingressos d'OPERACIÓ I MANTENIMENT.
+- La valoració de les AFECTACIONS MEDIAMBIENTALS i dels COSTOS SOCIALS.
+- Una ANÀLISI DE FUNCIONALITAT que garanteixi l'eficàcia, l'ergonomia i la seguretat del sistema.
+
+### 4. Exemple: escenaris del PTVC 2020
+| Mode (2012-2020) | Objectiu continuista | Tendencial continuista |
+|---|---|---|
+| Bus/taxi | -2,4 % | -4,0 % |
+| FERROVIARI | +15,8 % | -2,6 % |
+| VEHICLE PRIVAT | -9,9 % | -5,9 % |
+| Total | -5,1 % | -5,1 % |
+*Amb la mateixa mobilitat total, l'escenari objectiu desplaça viatgers del cotxe al tren. El PTVC preveu una AVALUACIÓ INTERMÈDIA de l'escenari socioeconòmic.*
+
+### 5. Com es comparen els escenaris
+- Amb els INDICADORS de l'art. 15 Llei 9/2003: accessibilitat, impacte ambiental i territorial, emissions de GEH, soroll, seguretat, costos socials, capacitat i demanda, qualitat del servei, consum energètic i intermodalitat.
+- Amb un MODEL DE TRANSPORT calibrat amb les enquestes de mobilitat (generació, distribució, repartiment modal i assignació).
+- Amb una FORQUILLA d'hipòtesis (continuista o de millora) quan el context és incert.
+- A l'Estat, la DA 3a de la LLEI 9/2025 pren com a referència l'ESCENARI OBJECTIU del Pla nacional integrat d'energia i clima per fixar les sendes indicatives del transport.
+
+### Punts clau
+- **Definicions**: TENDENCIAL: sense canvis en el sistema. OBJECTIU: amb les propostes del pla. ALTERNATIVA ZERO: no fer el pla.
+- **Llei 6/2009**: Alternatives raonables, tècnicament i ambientalment viables, INCLOSA L'ALTERNATIVA ZERO (art. 21.2.b).
+- **Llei 9/2003**: Estudi de viabilitat (art. 16): demanda, costos, afectacions ambientals i costos socials, funcionalitat.
+- **PTVC**: Escenari objectiu: ferrocarril +15,8 %, vehicle privat -9,9 %.
+
+---
+
+## Tema 119. Indicadors de seguiment d'un Pla de mobilitat urbana sostenible.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **L6_2009** (Llei 6/2009, de 28 d'abril, d'avaluació ambiental de plans i programes); **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)).
+
+Els indicadors permeten saber si un PMUS s'està executant i si aconsegueix els objectius. La LLEI 9/2003 fixa DEU CATEGORIES obligatòries d'indicadors (art. 15) i els inclou entre els instruments d'avaluació i seguiment (art. 13). La LLEI 6/2009 imposa un SEGUIMENT AMBIENTAL a càrrec del promotor, i la LLEI 9/2025 un INFORME DE SEGUIMENT cada TRES ANYS. A l'examen cauen les categories, els responsables, la periodicitat i la diferència entre indicadors quantitatius i qualitatius.
+
+### 1. Les 10 categories (art. 15 Llei 9/2003)
+| Lletra | Categoria |
+|---|---|
+| a | ACCESSIBILITAT |
+| b | Impacte ambiental i territorial |
+| c | Emissions de GASOS D'EFECTE HIVERNACLE |
+| d | IMPACTE SONOR |
+| e | SEGURETAT |
+| f | Costos socials i eficiència dels sistemes |
+| g | Capacitat, oferta i demanda |
+| h | QUALITAT DEL SERVEI |
+| i | CONSUM ENERGÈTIC |
+| j | INTERMODALITAT |
+*Els indicadors s'han d'adaptar als ESTÀNDARDS INTERNACIONALS acordats per la UNIÓ EUROPEA (art. 15.2).*
+
+### 2. Instruments d'avaluació i seguiment (art. 13 Llei 9/2003)
+- L'OBSERVATORI CATALÀ DE LA MOBILITAT: recull i difon dades públiques, agregades per a Catalunya i territorialitzades (art. 14).
+- Els INDICADORS establerts pels mateixos instruments de planificació.
+- L'ESTUDI DE VIABILITAT.
+- L'estudi d'AVALUACIÓ ESTRATÈGICA AMBIENTAL.
+- L'estudi d'AVALUACIÓ DE LA MOBILITAT GENERADA (EAMG).
+- El departament fa un INFORME cada DOS ANYS per al PARLAMENT i el CONSELL CATALÀ DE LA MOBILITAT (art. 13.2).
+
+### 3. Seguiment ambiental (Llei 6/2009)
+- La memòria ambiental fixa la manera de fer el seguiment i la PERIODICITAT dels informes (art. 24.3.b).
+- El RESPONSABLE del seguiment és el PROMOTOR del pla (art. 29.1): en un PMUS, l'ajuntament.
+- L'òrgan ambiental hi participa i pot exigir un DIRECTOR AMBIENTAL o una COMISSIÓ MIXTA de seguiment (art. 29.2).
+- La SUPERVISIÓ és de l'ÒRGAN AMBIENTAL: rep els informes i detecta efectes adversos no previstos; es poden convocar COMISSIONS PARITÀRIES (art. 30).
+
+### 4. Marc estatal (Llei 9/2025)
+- Art. 24.4: INFORME DE SEGUIMENT cada TRES ANYS sobre la implantació i l'avaluació de les mesures.
+- Art. 24.5: l'EDIM registra els plans i els seus PARÀMETRES I INDICADORS més rellevants.
+- Art. 17: el sistema d'indicadors del DOMOS dona dades QUANTITATIVES I QUALITATIVES i se selecciona amb criteris d'INTEGRITAT, comparabilitat, eficiència, transparència i PERSPECTIVA DE GÈNERE i inclusió.
+
+### 5. Indicadors amb perspectiva de gènere (Guia ATM)
+- Un indicador és una dada o conjunt de dades que reflecteix l'estat d'una situació en un moment i un espai; es recull per PERÍODES per poder comparar.
+- QUANTITATIUS (p. ex., reducció del temps de desplaçament) i QUALITATIUS (p. ex., percepció de seguretat en un centre de transbord).
+- D'INFRAESTRUCTURA: metres de voreres ampliades i accessibles, passos de vianants millorats, % de xarxa ciclista protegida, aparcaments de bicicleta segurs.
+- De PERSONES USUÀRIES: transvasament modal per gènere, desplaçaments de cures per gènere, sinistres per gènere, edat i tipus de mobilitat.
+- De SERVEI I GESTIÓ: operadors amb protocol contra violències masclistes.
+
+### 6. Bones pràctiques en un PMUS
+- Cada indicador ha de tenir valor de PARTIDA, VALOR OBJECTIU, font, periodicitat i responsable.
+- Barrejar indicadors d'EXECUCIÓ (actuacions fetes) i de RESULTAT (canvi en el repartiment modal, accidents, emissions).
+- Dades desagregades per SEXE I EDAT, com exigeix el Decret 466/2004 (art. 2.1) per als instruments que regula.
+
+### Punts clau
+- **Art. 15 Llei 9/2003**: DEU categories: accessibilitat, impacte ambiental i territorial, GEH, soroll, seguretat, costos socials, capacitat-oferta-demanda, qualitat, energia, intermodalitat.
+- **Periodicitats**: Informe del departament: cada 2 ANYS (art. 13.2 Llei 9/2003). Informe de seguiment del pla: cada 3 ANYS (art. 24.4 Llei 9/2025).
+- **Llei 6/2009**: Seguiment: PROMOTOR (art. 29). Supervisió: ÒRGAN AMBIENTAL (art. 30).
+
+---
+
+## Tema 120. Plans de desplaçament empresa. Objectius i contingut.
+*Bloc 8 · Específic · Plans de mobilitat urbana i de desplaçament d'empresa*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)).
+
+Un PLA DE DESPLAÇAMENT D'EMPRESA (PDE) és el conjunt de mesures que una empresa o entitat adopta per fer més SOSTENIBLES, SEGURS i EFICIENTS els desplaçaments de les persones treballadores i visitants al seu centre de treball. Fins ara a Catalunya eren sobretot voluntaris i subvencionats; la LLEI 9/2025, de mobilitat sostenible, els fa OBLIGATORIS (art. 26, «planes de movilidad sostenible al trabajo») per als centres de més de 200 PERSONES TREBALLADORES o 100 PER TORN. A l'examen cauen els llindars, els terminis, la negociació i el contingut mínim.
+
+### 1. Obligació (art. 26.1 Llei 9/2025)
+- Empreses i entitats del SECTOR PÚBLIC han de tenir un pla per als centres de treball amb MÉS DE 200 PERSONES TREBALLADORES o 100 PER TORN.
+- Termini: DOTZE MESOS des de l'entrada en vigor de la llei (redacció vigent, modificada pel Reial decret llei 7/2026).
+- Definició de centre de treball: la de l'art. 1.5 de l'Estatut dels treballadors.
+- L'article és SUPLETORI de la regulació de l'administració competent en mobilitat o de l'ordenació urbanística (art. 26.9).
+
+### 2. Negociació i aprovació
+- El pla s'ha de NEGOCIAR amb la REPRESENTACIÓ LEGAL de les persones treballadores (art. 26.2).
+- Si no hi ha representació, es crea una COMISSIÓ NEGOCIADORA amb l'empresa i els SINDICATS més representatius i representatius del sector.
+- A les COOPERATIVES l'aprova el CONSELL RECTOR.
+- Reglamentàriament es pot crear la figura del GESTOR DE MOBILITAT del centre (art. 26.4).
+
+### 3. Contingut mínim (art. 26.3)
+- MOBILITAT ACTIVA, TRANSPORT COL·LECTIU, mobilitat de baixes emissions i mobilitat COMPARTIDA o col·laborativa.
+- Facilitar l'ús i la RECÀRREGA de vehicles zero emissions.
+- TELETREBALL quan sigui possible.
+- Mesures de SEGURETAT VIÀRIA i prevenció d'accidents in itinere, amb formació.
+- Ha de tenir en compte els VISITANTS, PROVEÏDORS i qualsevol persona que accedeixi al centre.
+- Ha de considerar el PLA DE MOBILITAT de l'entitat local on hi ha el centre.
+- Pot preveure la COMPENSACIÓ DE L'EMPREMTA DE CARBONI de la mobilitat on no s'hagi pogut actuar.
+- Segueix el PRINCIPI DE JERARQUIA de l'art. 28: primer mobilitat activa, després transport públic, després alta ocupació i, finalment, vehicle privat menys contaminant.
+
+### 4. Seguiment i altres regles
+| Aspecte | Regla |
+|---|---|
+| INFORME DE SEGUIMENT | Als DOS ANYS de l'aprovació i després cada DOS ANYS (art. 26.2) |
+| Centres d'ALTA OCUPACIÓ | Més de 1.000 treballadors en municipis o àrees de més de 500.000 habitants: mesures per reduir desplaçaments en HORA PUNTA (art. 26.5) |
+| Diversos centres al mateix lloc | Mecanismes de COORDINACIÓ (art. 26.6) |
+| TARGETES DE TRANSPORT | Es poden oferir com a retribució en espècie (art. 42.3.e Llei de l'IRPF) (art. 26.7) |
+| REGISTRE | A l'EDIM, amb paràmetres i indicadors (art. 26.8) |
+*La DF 3a de la llei modifica l'Estatut dels treballadors perquè la negociació col·lectiva inclogui la mobilitat sostenible.*
+
+### 5. Fases tècniques d'un PDE
+- DIAGNOSI: ENQUESTA DE MOBILITAT a la plantilla (origen, mode, horaris), accessibilitat del centre i oferta de transport.
+- OBJECTIUS quantificats (p. ex., reduir l'ús del cotxe en solitari).
+- PLA D'ACCIÓ amb mesures, calendari, cost i responsables.
+- COMUNICACIÓ i implantació; SEGUIMENT amb indicadors.
+
+### 6. Marc català
+- DA 3a LLEI 9/2003: pla de mobilitat específic per a POLÍGONS INDUSTRIALS i zones d'activitat econòmica, amb un GESTOR DE MOBILITAT finançat per les empreses.
+- pdM 2020-2025 de l'ATM, eix EA6: arribar a 160 PDE i 30 PLANS DE MOBILITAT ESPECÍFICS en grans centres generadors, 10 PME en hospitals i universitats, una LÍNIA D'AJUTS per redactar PDE i un nou decret de mobilitat a zones d'activitat econòmica.
+
+### Punts clau
+- **Llindar**: MÉS DE 200 treballadors o 100 PER TORN (art. 26.1 Llei 9/2025). Termini: 12 MESOS.
+- **Negociació**: Amb la representació legal; si no n'hi ha, comissió negociadora amb sindicats.
+- **Seguiment**: Informe als 2 ANYS i cada 2 ANYS.
+- **Alta ocupació**: Més de 1.000 treballadors en municipis o àrees de més de 500.000 habitants.
+- **pdM 2020-2025**: Objectiu: 160 PDE i 30 PME aprovats.

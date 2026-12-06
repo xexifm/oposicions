@@ -306,7 +306,11 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   - Cornellà Natura i PMUS de Cornellà: `www.cornella.cat` i edicte BOPB del 3-10-2025.
   - Llei 9/2025, de mobilitat sostenible: text consolidat del BOE (`BOE-A-2025-24545`); l'art. 26
     té dues versions al XML: la vigent és la del RDL 7/2026 (`fecha_vigencia` més recent).
-- Progrés: lots 101-105, 106-110 i 111-115 fets (resum + 10 preguntes cadascun).
+  - Llei 6/2009 i Decret 466/2004: PDF consolidat del portal jurídic (`portaljuridic.gencat.cat/eli/es-ct/<l|d>/<data>/<num>/con/cat/pdf`).
+    Els PLANS DE MOBILITAT URBANA són a l'annex 1 (3.4.g): avaluació ambiental obligatòria.
+  - Guia de gènere als PMUS (ATM, 2023): PDF a `www.atm.cat/documents/...` (clau `GUIAPMUS`);
+    `ce.atm.cat` està bloquejat, però la mateixa ruta funciona a `www.atm.cat`.
+- Progrés: lots 101-105, 106-110, 111-115 i 116-120 fets (resum + 10 preguntes cadascun).
 
 ---
 
