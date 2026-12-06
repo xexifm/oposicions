@@ -1111,10 +1111,10 @@ Cervero i Kockelman (1997) van definir les 3D que expliquen la mobilitat d'un ba
 | Gestió de la DEMANDA | Oferta i preu de l'aparcament | L'aparcament abundant i gratuït indueix l'ús del cotxe |
 
 ### 4. Marc normatiu: integrar urbanisme i mobilitat
-- Llei 9/2003, de la mobilitat: entre els seus PRINCIPIS I OBJECTIUS (arts. 2-3) hi ha integrar les polítiques de desenvolupament urbà i econòmic amb les de mobilitat per MINIMITZAR ELS DESPLAÇAMENTS habituals i garantir l'ACCESSIBILITAT amb el mínim impacte ambiental.
+- Llei 9/2003, de la mobilitat: l'art. 3.a fixa com a OBJECTIU integrar les polítiques de desenvolupament urbà i econòmic amb les de mobilitat per MINIMITZAR ELS DESPLAÇAMENTS habituals i garantir l'ACCESSIBILITAT amb el mínim impacte ambiental; l'art. 2.i en fa un PRINCIPI (desenvolupament urbà sostenible i ús racional del territori) i l'art. 3.x demana RELACIONAR la planificació de l'ús del sòl amb l'oferta de transport públic.
 - TRLUC (DL 1/2010), art. 3: el DESENVOLUPAMENT URBANÍSTIC SOSTENIBLE implica models d'ocupació del sòl que evitin la DISPERSIÓ en el territori, afavoreixin la cohesió social i prioritzin la rehabilitació i renovació del sòl urbà.
-- Decret 344/2006: el planejament urbanístic que genera nous creixements o canvis d'ús (POUM, revisions i modificacions, planejament derivat) i les IMPLANTACIONS SINGULARS han d'incorporar un EAMG, que avalua els viatges generats i proposa com absorbir-los amb modes sostenibles; l'informa l'autoritat territorial de la mobilitat.
-- Els instruments de la Llei 9/2003 són jeràrquics: DIRECTRIUS NACIONALS DE MOBILITAT (Decret 362/2006), PLANS DIRECTORS DE MOBILITAT, PLANS ESPECÍFICS i PLANS DE MOBILITAT URBANA (PMU), aquests darrers obligatoris per als municipis que han de prestar el servei de transport col·lectiu urbà (més de 50.000 habitants, art. 26 LRBRL).
+- Art. 18 Llei 9/2003 i Decret 344/2006: els plans directors, els POUM o instruments equivalents i els projectes de noves implantacions que fixi el reglament han d'incloure un ESTUDI D'AVALUACIÓ DE LA MOBILITAT GENERADA (EAMG), que avalua els nous desplaçaments i la capacitat d'absorbir-los, se sotmet a INFORMACIÓ PÚBLICA amb el pla i a INFORME de l'autoritat territorial de la mobilitat.
+- Els instruments de planificació de l'art. 5.2 Llei 9/2003 són jeràrquics: DIRECTRIUS NACIONALS DE MOBILITAT (Decret 362/2006), PLANS DIRECTORS DE MOBILITAT, PLANS ESPECÍFICS i PLANS DE MOBILITAT URBANA (PMU). El PMU és obligatori per als municipis que han de prestar el servei de transport col·lectiu urbà (art. 9.6; més de 50.000 habitants segons l'art. 26 LRBRL) i es revisa cada 6 anys (art. 9.7).
 
 ### 5. Estratègies urbanes per a una mobilitat sostenible
 | Estratègia | Contingut |
@@ -1130,7 +1130,7 @@ El sistema viari és un SISTEMA URBANÍSTIC de comunicacions: el POUM en fixa la
 ### Punts clau
 - **Conceptes**: Usos del sòl i transport s'influeixen mútuament (cicle); Demanda induïda: més capacitat viària = més trànsit; Constant de Marchetti: ~1 hora de viatge diari; Objectiu = ACCESSIBILITAT, no mobilitat
 - **Model urbà**: Compacte: densitat + mixticitat + distàncies curtes; Dispers: segregació d'usos, dependència del cotxe; 3D (Cervero i Kockelman, 1997): densitat, diversitat, disseny; + destinació, distància, gestió de la demanda
-- **Normes**: Llei 9/2003 arts. 2-3: integrar urbanisme i mobilitat; TRLUC art. 3: evitar la dispersió; Decret 344/2006: EAMG al planejament i implantacions singulars; DNM > plans directors > plans específics > PMU (>50.000 hab)
+- **Normes**: Llei 9/2003 art. 3.a: integrar urbanisme i mobilitat (art. 2.i i 3.x); TRLUC art. 3: evitar la dispersió; Art. 18 Llei 9/2003 i Decret 344/2006: EAMG; Art. 5.2: DNM > plans directors > plans específics > PMU; PMU obligatori si cal transport urbà (art. 9.6, >50.000 hab.)
 - **Estratègies**: TOD: 400-800 m al voltant de les estacions; Aparcament: de mínims a màxims; Superilla ~400 x 400 m; Ciutat dels 15 minuts
 
 ---
@@ -1160,7 +1160,7 @@ La mobilitat motoritzada és la principal font de CONTAMINACIÓ ATMOSFÈRICA i d
 - Altres: CO, benzè i CARBONI NEGRE (black carbon), molt lligat a la combustió dièsel.
 
 ### 3. Valors límit i valors guia (µg/m³)
-| Contaminant | Directiva 2008/50/CE (vigent) | Directiva 2024/2881 (2030) | Guia OMS 2021 |
+| Contaminant | Fins al 2029 (Directiva 2008/50/CE) | Directiva 2024/2881 (2030) | Guia OMS 2021 |
 |---|---|---|---|
 | NO2 anual | 40 | 20 | 10 |
 | NO2 horari | 200 (màx. 18 cops/any) | 200 (màx. 3 cops/any) | - |
@@ -1191,7 +1191,7 @@ El trànsit rodat és la principal font de soroll urbà. A Catalunya els índexs
 | Electrificació de flotes (bus, taxi, DUM) | Elimina emissions d'escapament i redueix soroll a baixa velocitat |
 | Verd urbà i paviments permeables | Mitiga l'illa de calor i millora l'espai d'estada |
 
-La Llei 9/2003 recull com a principi i objectiu la CONTRIBUCIÓ A LA MILLORA DEL MEDI AMBIENT i la prioritat dels modes de baix impacte: totes les mesures han d'anar en aquesta direcció.
+La Llei 9/2003 fixa com a principi el dret a l'accessibilitat amb el MÍNIM IMPACTE AMBIENTAL possible (art. 2.a) i com a objectius disciplinar el trànsit per complir la normativa de CONTAMINACIÓ ATMOSFÈRICA I ACÚSTICA (art. 3.l) i reduir les emissions que provoquen el CANVI CLIMÀTIC (art. 3.t).
 
 ### Punts clau
 - **Contaminants**: NO2: dièsel, indicador del trànsit; PM: escapament + no escapament (frens, pneumàtics); O3: secundari, estiu
@@ -1232,7 +1232,7 @@ La manera com ens movem és un DETERMINANT DE SALUT de primer ordre: la mobilita
 | Llei 33/2011, general de salut pública | Principi de SALUT EN TOTES LES POLÍTIQUES i AVALUACIÓ DE L'IMPACTE EN SALUT (AIS) de normes, plans i projectes |
 | Llei 18/2009, de salut pública de Catalunya | Protecció de la salut davant riscos ambientals i competències municipals de salut pública |
 | Art. 25.2.j LRBRL | Competència municipal pròpia en PROTECCIÓ DE LA SALUBRITAT PÚBLICA |
-| Llei 34/2007 i Directiva 2024/2881 | Valors límit d'aire fixats per protegir la salut; la nova directiva reconeix el DRET A COMPENSACIÓ per danys a la salut derivats d'incompliments |
+| Llei 34/2007 i Directiva 2024/2881 | Valors límit d'aire fixats per protegir la salut; la nova directiva reconeix el DRET A RECLAMAR I OBTENIR UNA INDEMNITZACIÓ per danys a la salut derivats d'incompliments |
 | Llei 16/2002 i Llei 37/2003 | Objectius de qualitat acústica i mapes de soroll |
 
 ### 4. Mobilitat activa: beneficis i riscos
@@ -1322,12 +1322,12 @@ La identitat ASIF (Schipper) descompon les emissions del transport: ACTIVITAT (k
 ## Tema 105. La jerarquia de la mobilitat sostenible.
 *Bloc 6 · Específic · Mobilitat sostenible, medi ambient i salut*
 
-Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D362_2006** (Decret 362/2006, pel qual s'aproven les Directrius Nacionals de Mobilitat); **RGC** (RD 1428/2003, Reglament general de circulació).
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D362_2006** (Decret 362/2006, pel qual s'aproven les Directrius Nacionals de Mobilitat); **RGC** (RD 1428/2003, Reglament general de circulació); **RD518_2026** (RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)); **RGV** (RD 2822/1998, Reglament general de vehicles).
 
-La JERARQUIA DE LA MOBILITAT SOSTENIBLE (o PIRÀMIDE INVERTIDA de la mobilitat) ordena els modes de transport segons l'eficiència en l'ús de l'espai i l'energia, les emissions, la seguretat i l'equitat, i estableix a qui s'ha de donar PRIORITAT en el disseny i la gestió del carrer: primer el VIANANT, després la BICICLETA, el TRANSPORT PÚBLIC, la DISTRIBUCIÓ DE MERCADERIES i, a la base, el VEHICLE PRIVAT. Es tradueix en normes com la Llei 9/2003 (arts. 2-3) i els límits de velocitat urbans del RGC (20/30/50 km/h des del RD 970/2020).
+La JERARQUIA DE LA MOBILITAT SOSTENIBLE (o PIRÀMIDE INVERTIDA de la mobilitat) ordena els modes de transport segons l'eficiència en l'ús de l'espai i l'energia, les emissions, la seguretat i l'equitat, i estableix a qui s'ha de donar PRIORITAT en el disseny i la gestió del carrer: primer el VIANANT, després la BICICLETA, el TRANSPORT PÚBLIC, la DISTRIBUCIÓ DE MERCADERIES i, a la base, el VEHICLE PRIVAT. Es tradueix en normes com la Llei 9/2003 (art. 3.c) i els límits de velocitat urbans del RGC (20/30/50 km/h des del RD 970/2020).
 
 ### 1. Concepte: de la mobilitat a l'accessibilitat
-- La MOBILITAT SOSTENIBLE satisfà les necessitats d'ACCESSIBILITAT de les persones amb el mínim impacte ambiental, social i econòmic.
+- La Llei 9/2003 defineix la MOBILITAT SOSTENIBLE com la que es satisfà en un temps i amb un cost raonables i que MINIMITZA ELS EFECTES NEGATIUS sobre l'entorn i la qualitat de vida de les persones (art. 4.f), i l'ACCESSIBILITAT com la capacitat d'arribar en condicions adequades als llocs de residència, treball, formació, salut, serveis o lleure (art. 4.a).
 - L'objectiu no és moure's més, sinó ARRIBAR on cal: la proximitat redueix la necessitat de desplaçar-se.
 - La jerarquia inverteix la lògica tradicional del disseny viari, que començava per la calçada i deixava per als vianants l'espai sobrant: el carrer es dissenya DE FORA CAP A DINS (primer voreres, després bici i transport públic, i finalment calçada).
 
@@ -1354,10 +1354,11 @@ La JERARQUIA DE LA MOBILITAT SOSTENIBLE (o PIRÀMIDE INVERTIDA de la mobilitat) 
 També hi pesen la SEGURETAT (la gravetat dels sinistres la pateixen sobretot els modes vulnerables), l'EQUITAT (caminar és l'únic mode a l'abast de tothom) i l'eficiència ENERGÈTICA.
 
 ### 4. Traducció normativa
-- Llei 9/2003, arts. 2-3 (principis i objectius): la planificació de la mobilitat s'ha de basar en la PRIORITAT dels sistemes de transport públic i col·lectiu i d'altres de baix impacte com els desplaçaments A PEU, EN BICICLETA o amb mitjans que no consumeixin combustibles fòssils.
+- Llei 9/2003: l'art. 3.c fixa com a objectiu PLANIFICAR LA MOBILITAT sobre la base de la PRIORITAT del transport públic i col·lectiu i dels altres modes de baix impacte (a peu, en bicicleta, sense combustibles fòssils); els principis de l'art. 2.c i 2.d prioritzen els mitjans de MENOR COST SOCIAL I AMBIENTAL i el foment del transport públic, la bicicleta i els desplaçaments a peu, i l'art. 3.o demana RACIONALITZAR L'ESPAI VIARI perquè cada mode tingui un àmbit adequat.
 - Decret 362/2006 (DNM): orienta tota la planificació catalana cap al TRANSVASAMENT MODAL a favor dels modes més sostenibles.
 - RGC, art. 50 (modificat pel RD 970/2020, en vigor l'11-5-2021): velocitat genèrica en via urbana de 20 km/h en PLATAFORMA ÚNICA, 30 km/h en vies d'UN CARRIL PER SENTIT i 50 km/h en vies de DOS O MÉS CARRILS per sentit.
-- RD 970/2020: defineix el VEHICLE DE MOBILITAT PERSONAL (VMP), d'una o més rodes i una plaça, motor elèctric i velocitat per disseny de 6 a 25 km/h, i PROHIBEIX que circuli per VORERES i zones de vianants.
+- VEHICLE DE MOBILITAT PERSONAL (VMP), definit al RGV (annex II, redacció del RD 970/2020): una o més rodes, una sola plaça, motor exclusivament elèctric i velocitat màxima per disseny d'entre 6 i 25 km/h.
+- RD 518/2026 (en vigor l'1-10-2026), nou títol de mobilitat urbana del RGC: els VIANANTS, especialment les persones amb mobilitat reduïda, els infants i la gent gran, tenen PRIORITAT DE PAS I D'ESTADA (art. 121.1); les VORERES queden reservades als vianants i s'hi PROHIBEIX la circulació de QUALSEVOL VEHICLE, mentre que a la resta de zones de vianants l'ordenança pot autoritzar la coexistència amb bicicletes i VMP respectant la prioritat del vianant (art. 152.1); els menors de 15 anys no poden conduir VMP (art. 155.3), i els ajuntaments poden establir CAMINS ESCOLARS SEGURS (art. 158).
 - Les ordenances municipals de circulació concreten la prioritat (zones de vianants, plataformes úniques, carrils reservats).
 
 ### 5. Aplicació a la gestió municipal
@@ -1379,5 +1380,5 @@ Indicadors per avaluar-ho: REPARTIMENT MODAL, percentatge d'espai viari per mode
 ### Punts clau
 - **Ordre**: 1 vianant, 2 bicicleta, 3 transport públic, 4 mercaderies i serveis, 5 vehicle compartit, 6 vehicle privat; Disseny del carrer de fora cap a dins; Objectiu: accessibilitat
 - **Per què**: Carril 3,5 m: cotxe 2.000, bus 9.000, bici 14.000, vianants 19.000 persones/h; Seguretat dels vulnerables, equitat, energia
-- **Normes**: Llei 9/2003 arts. 2-3: prioritat del transport públic, a peu i en bici; RGC art. 50 (RD 970/2020): 20 / 30 / 50 km/h; VMP: 6-25 km/h, prohibits a les voreres
+- **Normes**: Llei 9/2003 art. 3.c: prioritat del transport públic, a peu i en bici (principis art. 2.c-d); RGC art. 50 (RD 970/2020): 20 / 30 / 50 km/h; VMP (RGV): 6-25 km/h; RD 518/2026 (1-10-2026): prioritat del vianant (art. 121.1), voreres prohibides a tot vehicle (art. 152.1), VMP des de 15 anys
 - **Matisos**: No és exclusió del cotxe; El cotxe elèctric no canvia de nivell

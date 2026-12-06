@@ -179,6 +179,14 @@
   "OMS": {
    "name": "Organització Mundial de la Salut (guies de qualitat de l'aire 2021 i de soroll 2018)",
    "url": "https://www.who.int"
+  },
+  "RD518_2026": {
+   "name": "RD 518/2026, de modificació del Reglament general de circulació (normes de mobilitat urbana, en vigor l'1-10-2026)",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889"
+  },
+  "RGV": {
+   "name": "RD 2822/1998, Reglament general de vehicles",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826"
   }
  },
  "blocks": {
@@ -442,7 +450,9 @@
    "sources": [
     "L9_2003",
     "D362_2006",
-    "RGC"
+    "RGC",
+    "RD518_2026",
+    "RGV"
    ]
   },
   {
