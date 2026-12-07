@@ -3477,7 +3477,7 @@ Cornellà té una oferta de transport públic molt completa per a la seva mida: 
 - PARK & RIDE c/ Sevilla, darrere l'estació de Renfe: 40 places (juliol 2020).
 - PARK & RIDE dins el centre comercial Llobregat, al costat de l'intercanviador de Cornellà Centre: 100 places (setembre 2021). S'usen amb l'app AMB P+R, gratuïta.
 - Bicibox i aparcaments segurs de bicicletes a les estacions; Bicivia i carrils bici que hi porten.
-- La Llei 9/2003 de mobilitat (art. 2.q) ja demanava aparcaments dissuasius a les estacions de tren i bus amb capacitat suficient.
+- La Llei 9/2003 de mobilitat (art. 3.q) ja demanava aparcaments dissuasius a les estacions de tren i bus amb capacitat suficient.
 
 ### 4. Qualitat del servei (carta AMB 2024)
 - PUNTUALITAT: com a mínim el 75% dels busos passen entre -3 i +5 minuts de l'hora prevista (mesurat pel SAEI).
@@ -3657,7 +3657,7 @@ La INTERMODALITAT és la possibilitat de combinar diversos modes en un mateix vi
 ### 1. Marc legal
 - Llei 9/2025, art. 39.1: les administracions vetllaran perquè el transport per carretera i ferrocarril i els serveis de mobilitat formin un sistema COORDINAT, INTERMODAL i INTEGRAT; SERVEIS EN XARXA amb NODES DE CANVI on l'usuari completa la ruta, amb coordinació FÍSICA i HORÀRIA, interoperabilitat, integració tarifària i pagament digital.
 - Art. 39.2: els operadors han de facilitar la combinació amb la bicicleta, els VMP i el transport sota demanda. Art. 39.3: solucions tecnològiques d'informació, accés i pagament.
-- Llei 9/2003, art. 2.q: promoure APARCAMENTS DISSUASIUS per a cotxes, motos i bicicletes a les estacions de tren i bus i als accessos a les ciutats, amb capacitat suficient.
+- Llei 9/2003, art. 3.q: promoure APARCAMENTS DISSUASIUS per a cotxes, motos i bicicletes a les estacions de tren i bus i als accessos a les ciutats, amb capacitat suficient.
 - Plans: pdM 2020-2025 i PDI 2021-2030 (ATM); als PMUS s'hi ha de preveure la connexió entre modes.
 
 ### 2. Tipus de nodes
@@ -4390,3 +4390,304 @@ L'EDUCACIÓ I LA SENSIBILITZACIÓ VIÀRIA busquen que la població tingui els CO
 - **Objectiu**: Coneixements, habilitats i actituds per a una mobilitat segura al llarg de la vida.
 - **Agents**: Professorat i monitors d'educació viària de les policies, amb el SCT i Educació.
 - **Eix 3 del Pacte**: Estratègia sensibilitzadora i educativa per involucrar tota la societat.
+
+---
+
+## Tema 161. L'estacionament en superfície: tipus, regulació i gestió.
+*Bloc 15 · Específic · Aparcament i distribució urbana de mercaderies*
+
+Normes: **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **RGC** (RD 1428/2003, Reglament general de circulació); **TRLHL** (RDL 2/2004 (TR Llei reguladora de les hisendes locals)); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada).
+
+L'ESTACIONAMENT EN SUPERFÍCIE és l'ús de la calçada (i, excepcionalment, de la vorera) per deixar-hi vehicles immobilitzats. És una de les eines més potents de la política de mobilitat: un cotxe privat passa la major part del temps aparcat, i l'oferta, el PREU i la REGULACIÓ de les places condicionen l'elecció modal. El municipi el regula per ORDENANÇA (TRLSV art. 7.b) i el gestiona amb zones de rotació, de residents, de càrrega i descàrrega i reserves específiques.
+
+### 1. Marc normatiu
+- TRLSV art. 7.b: els municipis regulen per ORDENANÇA els usos de les vies urbanes, fent compatible la DISTRIBUCIÓ EQUITATIVA DELS APARCAMENTS entre tots els usuaris amb la fluïdesa del trànsit i l'ús per als vianants, i poden establir ESTACIONAMENT LIMITAT per GARANTIR LA ROTACIÓ, amb especial atenció a les persones amb mobilitat reduïda.
+- TRLSV art. 7.c: el municipi pot IMMOBILITZAR els vehicles sense títol que habiliti l'estacionament en zones limitades en temps, o que excedeixin l'autorització, fins que s'identifiqui el conductor, i RETIRAR-los quan estiguin incorrectament aparcats en zones d'estacionament restringit.
+- RGC art. 92: la parada i l'estacionament es fan PARAL·LELAMENT a la vora de la calçada, llevat que les característiques de la via aconsellin una altra col·locació, i de manera que es permeti la MILLOR UTILITZACIÓ de l'espai restant.
+- RGC art. 94.2: prohibit estacionar en zones de LIMITACIÓ HORÀRIA sense distintiu o excedint el temps, en zones de CÀRREGA I DESCÀRREGA, en places de persones amb discapacitat, sobre VORERES, davant de GUALS i en DOBLE FILA.
+- RGC art. 91.2.g: estacionar en una zona de càrrega i descàrrega durant les hores d'utilització es considera obstaculitzar greument la circulació (infracció GREU).
+- L'antic art. 93 del RGC (ordenances municipals) ha quedat SUPRIMIT pel RD 518/2026 amb efectes de l'1 d'octubre de 2026; la base de la potestat municipal continua essent el TRLSV art. 7.
+- TRLHL art. 20.3.u: els ajuntaments poden establir una TAXA per l'estacionament de vehicles a les vies municipals dins de les zones que es determinin (base fiscal de la zona blava).
+
+### 2. Tipus segons la disposició
+| Disposició | Característiques |
+|---|---|
+| En LÍNIA o cordó | Paral·lel a la vorada; la regla general (RGC art. 92 i ordenança de Cornellà art. 20.2); ocupa poca amplada (uns 2 m) però dona menys places per metre lineal |
+| En BATERIA | Perpendicular a la vorera; més places per metre però necessita molta amplada (uns 4,5-5 m) i maniobres de sortida en marxa enrere |
+| En SEMIBATERIA | Oblic a la vorera; solució intermèdia d'amplada i capacitat, maniobra més fàcil i sentit de circulació condicionat |
+| Motos i ciclomotors | Places específiques a la calçada; a Cornellà, excepcionalment a voreres de més de 3 m (en paral·lel entre 3 i 6 m; en bateria si en fan més de 6, deixant 3 m lliures) |
+*A les places fora de la via pública, l'annex 3 del Decret 344/2006 fixa dimensions mínimes de 4,75 x 2,4 m per a turismes i 2,20 x 1,00 m per a motocicletes.*
+
+### 3. Tipus segons la regulació (ordenança de Cornellà)
+- LLIURE: sense limitació de temps ni pagament; afavoreix l'estacionament de llarga durada i el cotxe com a magatzem.
+- ZONA BLAVA (art. 23): rotació amb control horari i pagament; comprovant en paper o TELEMÀTIC; durada màxima DUES HORES; només turismes i vehicles mixtos; control per l'empresa contractada i per la Guàrdia Urbana.
+- ZONA VERDA (art. 27): places EXCLUSIVES per a residents i comerciants autoritzats de la zona les 24 hores i els 365 dies; actualment als barris del PADRÓ i RIERA; distintiu de resident.
+- ZONA VERMELLA (art. 29): estacionament permès DISSABTES I FESTIUS al carril dret de vies de doble sentit amb dos carrils per sentit.
+- CÀRREGA I DESCÀRREGA (art. 30), PERSONES AMB MOBILITAT REDUÏDA (art. 32-34), PARK & RIDE (art. 35-38) i RESERVES TEMPORALS (art. 31).
+- Reserva temporal: sol·licitud a la Guàrdia Urbana amb un mínim de 72 HORES d'antelació i senyalització almenys 48 HORES abans.
+
+### 4. La zona blava en detall
+- Senyalització vertical i horitzontal (marques de color BLAU) segons el Manual de senyalització urbana del municipi.
+- PMR: els titulars de targeta d'aparcament poden estacionar SENSE LIMITACIÓ de temps i sense comprovant, amb la targeta original visible.
+- Vehicles ZERO EMISSIONS amb distintiu de la DGT: poden estacionar fins a dues hores amb el tiquet corresponent; vehicles ECO: 50% de descompte sobre la tarifa de dues hores (text de l'esborrany d'ordenança).
+- Infraccions (art. 24): estacionar sense comprovant, no col·locar-lo visible, sobrepassar el límit, sortir de les marques, superar el màxim de 2 h, usar un tiquet ZERO o ECO sense ser-ho o una targeta PMR sense el titular.
+- RETIRADA (art. 25): sense distintiu o quan se SOBREPASSA EL DOBLE del temps abonat, i en cas de reincidència.
+- ANUL·LACIÓ (art. 26): el conductor denunciat que tenia tiquet pot anul·lar la denúncia amb un comprovant especial si no han passat més de DUES HORES.
+
+### 5. Gestió de l'estacionament
+- ROTACIÓ: la limitació de temps i el preu fan que una plaça serveixi més usuaris al dia (comerç, gestions), en lloc d'un sol vehicle de llarga durada.
+- OCUPACIÓ objectiu: una ocupació propera al 85-90% garanteix que sempre hi hagi alguna plaça lliure i redueix el TRÀNSIT DE RECERCA d'aparcament; ocupacions properes al 100% indiquen preu massa baix.
+- TARIFACIÓ: preus per zones i franges, tarifes progressives segons el temps, descomptes per a vehicles nets i per a residents; el preu és un senyal per al canvi modal.
+- DIGITALITZACIÓ: pagament per aplicació mòbil, sensors d'ocupació, lectura de matrícules (LPR) i informació de places lliures.
+- CONTROL: vigilants de la zona blava (personal de l'empresa contractada), Guàrdia Urbana, grua i dipòsit municipal; la DISCIPLINA és condició perquè la regulació funcioni.
+- Decret 132/2024, art. 9.k: PLACES REGULADES són les que tenen mesures de gestió amb criteris de sostenibilitat i eficiència: limitació temporal, tarificació, intermodalitat o priorització de vehicles d'alta ocupació o de baix impacte.
+- Decret 132/2024, art. 13: els plans de mobilitat dels municipis de més de 20.000 habitants en zones amb superacions han de REDUIR LES PLACES NO REGULADES, regular les dels POLÍGONS industrials, regular places a menys de 500 m de les estacions ferroviàries, preveure TARIFACIÓ en episodis de contaminació i regular les zones de DUM amb gestió digitalitzada.
+
+### 6. Indicadors i criteris de disseny
+- Indicadors: OFERTA per tipus, ÍNDEX D'OCUPACIÓ (vehicles/places), ROTACIÓ (vehicles per plaça i dia), DURADA mitjana, percentatge d'INDISCIPLINA (doble fila, sobre vorera, guals) i ingressos per plaça.
+- Prioritat en l'assignació de la vorada: seguretat i vianants (guals de vianants, visibilitat als passos), transport públic (parades), bicicletes i VMP, CÀRREGA I DESCÀRREGA, PMR, residents i, finalment, rotació general.
+- Visibilitat: el Catàleg de marques vials (annex I del RGC) impedeix aparcar en almenys els 6 m anteriors al pas de vianants si la vorera està alineada amb la banda d'estacionament, o en els 3 m anteriors en l'altre cas.
+- Perspectiva de gènere (Guia ATM): il·luminació dels aparcaments, eliminació de racons i murs i ubicació de les places prioritàries a prop d'equipaments.
+- Coherència amb el PMUS 2024-2030 de Cornellà i amb la ZBE: l'estacionament regulat és mesura complementària de la ZBE (Decret 132/2024, art. 20.4.a).
+
+### Punts clau
+- **Base legal**: TRLSV art. 7.b (ordenança i rotació) i 7.c (immobilització i retirada).
+- **Zona blava a Cornellà**: Màxim 2 hores; retirada si se supera el doble del temps abonat.
+- **Gestió**: Ocupació al voltant del 85%, preu com a senyal, control efectiu i places regulades a prop de les estacions.
+
+---
+
+## Tema 162. Contingut i elaboració d'un pla d'aparcaments.
+*Bloc 15 · Específic · Aparcament i distribució urbana de mercaderies*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **TRLSV** (RDL 6/2015, text refós de la Llei sobre trànsit, circulació de vehicles a motor i seguretat viària); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)); **TRLHL** (RDL 2/2004 (TR Llei reguladora de les hisendes locals)).
+
+Un PLA D'APARCAMENTS és l'instrument tècnic que ordena l'OFERTA d'estacionament d'un municipi (a la via pública i fora d'ella) en relació amb la DEMANDA de residents, treballadors, visitants i mercaderies. No té una regulació específica pròpia: es fa com a pla sectorial del PMUS o com a document de gestió, i se n'executen les mesures per ORDENANÇA de circulació, ORDENANÇA FISCAL, planejament urbanístic i contractes de gestió. El seu objectiu actual no és només 'fer places', sinó gestionar un espai escàs al servei de la mobilitat sostenible.
+
+### 1. Marc i encaix
+- Llei 9/2003, art. 7: els plans directors de mobilitat han d'incloure l'ORGANITZACIÓ DE L'APARCAMENT INTRAZONAL, i els PMU concreten aquestes directrius a escala municipal.
+- Llei 9/2003, art. 3.q: promoure APARCAMENTS DISSUASIUS a les estacions i als accessos de les ciutats amb un preu adequat a la seva finalitat.
+- TRLSV art. 7.b: ordenança municipal amb DISTRIBUCIÓ EQUITATIVA dels aparcaments i ESTACIONAMENT LIMITAT per garantir la rotació.
+- Decret 132/2024, art. 13: mesures obligatòries d'estacionament per als plans de mobilitat urbana de municipis de més de 20.000 habitants en zones amb superacions (com Cornellà).
+- Decret 344/2006, annex 3: reserves mínimes d'aparcament de vehicles FORA DE LA VIA PÚBLICA en el planejament i les implantacions singulars.
+- pdM 2020-2025 de l'ATM, mesura 1.4: 'Cap a un MODEL METROPOLITÀ D'APARCAMENT', amb gestió coordinada entre municipis.
+- TRLHL art. 20.3.u: taxa per l'estacionament a les vies municipals dins de zones determinades.
+
+### 2. Fases d'elaboració
+| Fase | Contingut |
+|---|---|
+| 1. Inventari de l'OFERTA | Places a la via pública per tipus (lliures, blava, verda, C/D, PMR, motos, reserves), aparcaments públics soterranis i privats d'ús públic, guals i places privades; plànols per sectors |
+| 2. Anàlisi de la DEMANDA | Ocupació diürna i NOCTURNA (la nocturna aproxima la demanda residencial), ROTACIÓ per lectura de matrícules a intervals, durada, INDISCIPLINA, enquestes a usuaris i comerços, generadors (equipaments, estacions, polígons) |
+| 3. DIAGNOSI | Balanç oferta-demanda per sectors i franges horàries, dèficits i excedents, conflictes (doble fila, voreres, recerca de plaça), infrautilització dels aparcaments soterranis |
+| 4. OBJECTIUS i escenaris | Coherents amb el PMUS: reduir l'ús del cotxe, alliberar espai públic, prioritzar residents i rotació, garantir C/D i PMR |
+| 5. PROPOSTES | Zonificació de l'estacionament regulat, tarifes, places de residents, P+R, trasllat de places de superfície a soterranis, motos fora de la vorera, bicis, places de recàrrega |
+| 6. Programa i MODEL DE GESTIÓ | Calendari, pressupost, ingressos, gestió directa, empresa municipal o concessió, ordenances que cal aprovar |
+| 7. Seguiment | Indicadors, campanyes periòdiques d'ocupació i rotació, revisió |
+*La participació de veïns, comerciants i operadors es fa al llarg del procés, sobretot en la diagnosi i les propostes.*
+
+### 3. Treball de camp i càlcul
+- ÍNDEX D'OCUPACIÓ = vehicles estacionats / places existents (legals); si supera el 100%, hi ha estacionament il·legal.
+- ROTACIÓ = nombre de vehicles diferents que usen una plaça en un període; s'obté anotant les matrícules a intervals regulars (per exemple, cada 30 o 60 minuts).
+- DURADA mitjana = temps que roman cada vehicle; permet distingir residents (llarga durada nocturna), treballadors (jornada) i visitants (curta).
+- Demanda RESIDENCIAL: comparar el parc de vehicles domiciliats (padró de l'IVTM) amb les places privades i la ocupació nocturna.
+- La SECTORITZACIÓ (zones homogènies) i les FRANGES horàries són la base de l'anàlisi: el dèficit global d'un municipi amaga barris saturats i zones buides.
+
+### 4. Línies de proposta habituals
+- Ampliar l'ESTACIONAMENT REGULAT on hi ha pressió (blava per a rotació, verda per a residents) i reduir les places NO regulades (Decret 132/2024, art. 13.a).
+- Places regulades a MENYS DE 500 m de les ESTACIONS ferroviàries per promoure la intermodalitat (art. 13.c) i aparcaments d'enllaç P+R.
+- Ús dels APARCAMENTS SOTERRANIS existents (abonaments per a residents, tarifes nocturnes) per alliberar places de superfície i guanyar espai per a voreres, carrils bici i verd.
+- Reserves de CÀRREGA I DESCÀRREGA ben dimensionades i amb gestió digital (art. 13.e) i places per a PMR i per a VEHICLES ELÈCTRICS amb recàrrega.
+- Aparcament de BICICLETES i VMP i trasllat de les motos de la vorera a la calçada.
+- TARIFES diferenciades per zona, horari i tipus de vehicle i tarificació específica en EPISODIS DE CONTAMINACIÓ (art. 13.d).
+- Planejament urbanístic: passar de MÍNIMS a MÀXIMS de places en zones ben servides pel transport públic.
+
+### 5. Model de gestió i finançament
+- Gestió DIRECTA per l'ajuntament o per una EMPRESA MUNICIPAL, o gestió INDIRECTA mitjançant CONCESSIÓ DE SERVEIS (LCSP) per a la zona blava o un aparcament soterrani.
+- La zona blava es finança amb una TAXA (TRLHL art. 20.3.u) o, si es presta en gestió indirecta, amb tarifes que són prestació patrimonial de caràcter públic no tributari.
+- Els ingressos poden finançar mesures de mobilitat sostenible (transport públic, infraestructura per a bicicletes, pacificació).
+- Contractes: control de la zona blava, manteniment de parquímetres i senyalització, grua i dipòsit.
+
+### 6. Perspectiva de gènere i accessibilitat
+- La Guia de l'ATM per integrar la perspectiva de gènere als PMUS recomana analitzar la URBANITZACIÓ i la IL·LUMINACIÓ dels aparcaments, les places PMR i eliminar RACONS i MURS que generen inseguretat.
+- Prioritzar zones d'aparcament a prop d'equipaments i serveis de cura i ubicar els aparcaments en relació amb les activitats en planta baixa (més vigilància natural).
+- Places reservades per a persones amb mobilitat reduïda segons el Codi d'accessibilitat (Decret 209/2023).
+
+### Punts clau
+- **Seqüència**: Inventari d'oferta, anàlisi de demanda (ocupació, rotació, durada), diagnosi per sectors, propostes, gestió i seguiment.
+- **Encaix**: Pla sectorial del PMUS; s'executa per ordenança de circulació, ordenança fiscal, planejament i contractes.
+- **Decret 132/2024**: Reduir places no regulades, regular polígons, places regulades a menys de 500 m de les estacions i tarifes en episodis.
+
+---
+
+## Tema 163. Aparcaments d'intercanvi.
+*Bloc 15 · Específic · Aparcament i distribució urbana de mercaderies*
+
+Normes: **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)).
+
+Un APARCAMENT D'INTERCANVI (P+R, park and ride, aparcament d'enllaç o dissuasiu) és un aparcament situat en una ESTACIÓ o parada de transport públic, normalment a la perifèria de l'àrea congestionada, on l'usuari deixa el vehicle privat i continua el viatge en transport col·lectiu. Combina la flexibilitat del cotxe en el primer tram, on el transport públic és poc competitiu, amb l'eficiència del ferrocarril o el bus en el tram central. El tema 146 en tracta l'encaix en la planificació; aquí es veuen la UBICACIÓ, el DISSENY i la GESTIÓ.
+
+### 1. Marc normatiu
+- Llei 9/2003, art. 3.q: promoure APARCAMENTS DISSUASIUS per a automòbils, motocicletes i bicicletes a les estacions de tren i autobús i als accessos de les ciutats, amb CAPACITAT SUFICIENT i un PREU adequat a la seva finalitat.
+- Decret 132/2024, art. 13.c: places d'estacionament REGULADES en un radi inferior a 500 m de les ESTACIONS FERROVIÀRIES com a actuació prioritària per a la intermodalitat.
+- Decret 132/2024, art. 20.4.b: l'augment d'APARCAMENTS D'ENLLAÇ en punts estratègics és mesura complementària de les ZBE.
+- Decret 344/2006, annex 3: reserves mínimes de 5 places de turisme i 5 de moto per cada 30 places ofertes de circulació a les ESTACIONS de ferrocarril i d'autobusos interurbans.
+- Ordenança de circulació de Cornellà, art. 35-38: zona d'aparcament PARK & RIDE a la via pública.
+
+### 2. Tipologies
+| Tipus | Descripció |
+|---|---|
+| PARK & RIDE (P+R) | El conductor aparca i continua en transport públic |
+| KISS & RIDE (K+R) | Zona de parada breu per deixar o recollir passatgers a l'estació |
+| BIKE & RIDE (B+R) | Aparcament segur de bicicletes a l'estació (Bicibox, bicitancats) |
+| Remot o perifèric | A l'entrada de la ciutat, amb llançadora de bus |
+| Aparcament d'estació | Integrat a l'estació de rodalies, metro o tramvia |
+*Un intercanviador modern combina P+R, K+R, B+R, parades de bus i accés a peu.*
+
+### 3. Criteris d'ubicació i dimensionament
+- Situar-lo ABANS de l'inici de la congestió, en el corredor d'accés, per interceptar el cotxe al principi del recorregut i no a prop del destí.
+- Estació amb SERVEI FREQÜENT i ràpid cap als grans destins (rodalies, metro, tramvia, bus d'altes prestacions): el temps total amb transbordament ha de ser competitiu amb el cotxe.
+- ACCÉS directe des de la xarxa viària principal sense travessar barris residencials.
+- Dimensionament segons la demanda captable (enquestes, EMEF, ocupació actual) i la capacitat del servei; evitar capacitats que saturin els trens o indueixin nous viatges en cotxe.
+- Recorregut a peu curt, accessible i protegit entre la plaça i l'andana; informació en temps real i senyalització d'orientació.
+
+### 4. El Park & Ride de Cornellà
+- Art. 35: porcions de la via pública senyalitzades on els USUARIS DEL TRANSPORT PÚBLIC poden estacionar, prèvia ALTA a l'APLICACIÓ de l'AMB i VALIDANT un títol de transport declarat vàlid.
+- Art. 36: turismes de fins a 5 m de llarg i 2,20 m d'alçada; NO hi poden estacionar motocicletes ni ciclomotors, llevat dels QUADRICICLES LLEUGERS.
+- Art. 37: horari des de 30 minuts abans del PRIMER TREN fins a 30 minuts després del DARRER, cada dia; estada màxima de 24 HORES.
+- Art. 38: infraccions específiques per FALTA DE TÍTOL o comprovant i per EXCÉS DE TEMPS.
+- Ubicacions: carrer de Sevilla (40 places) i centre comercial Llobregat (100 places), al costat de l'intercanviador de Cornellà Centre.
+
+### 5. Gestió i tarifació
+- Model GRATUÏT vinculat al títol de transport (com el P+R de Cornellà): incentiva el transbordament i evita que l'aparcament l'ocupin usuaris que no agafen el tren.
+- Model de PAGAMENT reduït o integrat a la tarifa del transport públic; tarifes més altes per a qui no valida un títol.
+- Control d'accés amb lectura de matrícules o validació a l'app, i límits d'estada (24 h) per evitar l'ús com a garatge.
+- Seguretat: il·luminació, videovigilància, visibilitat i manteniment; perspectiva de gènere en el disseny.
+- Serveis complementaris: punts de RECÀRREGA de vehicles elèctrics, aparcament segur de bicicletes, places PMR i de cotxe compartit.
+
+### 6. Riscos i avaluació
+- Pot INDUIR viatges en cotxe fins a l'estació que abans es feien a peu, en bici o en bus d'aproximació: cal prioritzar l'accés sostenible a l'estació.
+- Pot ALLARGAR recorreguts si es col·loca massa a prop del destí, i ocupar sòl valuós prop de les estacions (alternativa: desenvolupament orientat al transport, TOD).
+- Indicadors: ocupació i hora de saturació, percentatge d'usuaris que validen títol, origen dels usuaris, distància recorreguda en cotxe i viatges captats al transport públic.
+
+### Punts clau
+- **Concepte**: Aparcament a l'estació per deixar el cotxe i continuar en transport públic (P+R, K+R, B+R).
+- **Cornellà**: Alta a l'app de l'AMB i validació del títol; de 30 min abans del primer tren a 30 min després del darrer; màxim 24 h.
+- **Ubicació**: Abans de la congestió, en estacions amb servei freqüent i amb accés directe des de la xarxa principal.
+
+---
+
+## Tema 164. Distribució urbana de mercaderies.
+*Bloc 15 · Específic · Aparcament i distribució urbana de mercaderies*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **L9_2003** (Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)); **D362_2006** (Decret 362/2006, pel qual s'aproven les Directrius Nacionals de Mobilitat); **D344_2006** (Decret 344/2006, de regulació dels estudis d'avaluació de la mobilitat generada); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **ORDCIRCCORN** (Ordenança de circulació de vehicles i vianants de Cornellà de Llobregat (text sotmès a informació pública, 2020)); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)).
+
+La DISTRIBUCIÓ URBANA DE MERCADERIES (DUM) és el conjunt d'operacions de transport, CÀRREGA I DESCÀRREGA i lliurament de béns dins la ciutat, l'anomenada ÚLTIMA MILLA. És imprescindible per al comerç, la restauració i els serveis, però genera congestió, ocupació de l'espai públic, emissions, soroll i conflictes amb vianants i ciclistes. El creixement del COMERÇ ELECTRÒNIC n'ha multiplicat els lliuraments, i la Llei 9/2025 obliga els plans de mobilitat a incloure-hi mesures.
+
+### 1. Marc normatiu
+- Llei 9/2003, art. 2.b: un dels principis inspiradors és l'organització d'un SISTEMA DE DISTRIBUCIÓ DE MERCADERIES SOSTENIBLE.
+- Directrius Nacionals de Mobilitat (Decret 362/2006): integrar la DUM en la planificació dels nous desenvolupaments urbanístics i dels àmbits urbans consolidats, i en la planificació general del transport urbà i les NORMATIVES LOCALS.
+- Llei 9/2025, art. 24.3: els plans de mobilitat sostenible han de contenir NECESSÀRIAMENT mesures d'ordenació de la DUM, cooperant amb els MUNICIPIS COLINDANTS per fixar CRITERIS HOMOGENIS.
+- Llei 9/2025, art. 28.2: incentivar els vehicles ZERO EMISSIONS, la CICLOLOGÍSTICA i els nous models de distribució que optimitzin els repartiments.
+- Llei 9/2025, art. 94: el transport de mercaderies és un SERVEI PÚBLIC ESSENCIAL i les administracions n'han de garantir l'eficàcia i la continuïtat minimitzant-ne els impactes.
+- Decret 132/2024, art. 13.e: ordenances que regulin les zones de DUM a la via pública, incentivin els vehicles menys contaminants i tinguin una regulació DIGITALITZADA i senyalitzada verticalment.
+- Decret 132/2024, art. 21.5.b: furgonetes i vehicles sense etiqueta de la DUM tenen una exempció màxima a la ZBE de DOS ANYS (N1, fins a 3,5 t) o TRES ANYS (N2 i N3).
+
+### 2. Decret 344/2006: mercaderies en el planejament
+- Art. 6.1: els locals comercials han de destinar a MAGATZEM un mínim del 10% DEL SOSTRE, per reduir el nombre d'operacions.
+- Art. 6.2: els establiments comercials amb més de 1.300 m² de superfície de venda han de tenir un MOLL o espai de càrrega de 3 x 8 METRES dins la instal·lació; un altre per als següents 5.000 m² i un més per cada 10.000 m² addicionals.
+- Art. 6.3: els plans urbanístics han de reservar a la xarxa viària places de 3 x 8 m per a C/D: 1 PLAÇA PER CADA 1.000 m² de venda o per cada 8 ESTABLIMENTS (ús comercial) i 1 per cada 2.000 m² de sostre d'oficines.
+- Art. 14.k: els estudis de mobilitat generada de les implantacions singulars han de descriure el funcionament de les operacions de càrrega i descàrrega.
+
+### 3. La DUM al pdM 2020-2025 (eix 5)
+| Dada o objectiu | Valor |
+|---|---|
+| Compres en línia a Catalunya | 59 milions l'any, que generen 39 milions de desplaçaments o etapes |
+| Segones visites i devolucions | 9 milions de desplaçaments l'any (el 23% dels lliuraments) |
+| Mercaderies per carretera | +23,7% entre 2013 i 2017 |
+| Quota ferroviària (t·km) | Del 5,9% al 6,7% (2007-2017) |
+| Plans de logística urbana | A totes les capitals de comarca del SIMMB i als municipis de més de 50.000 habitants |
+| Operacions en buit intramunicipals | Reduir-les del 41% al 28% |
+| Centres de consolidació urbana | Multiplicar per 3 la superfície coberta, fins a 30 km² |
+*Mesures de l'eix 5: governança de la logística, sistema logístic net, sostenible i segur, infraestructures, mesures DUM, noves tendències i digitalització.*
+
+### 4. Càrrega i descàrrega a Cornellà (ordenança, art. 30)
+- Regla general: la C/D es fa a l'INTERIOR dels locals si reuneixen condicions; si no, en ZONES RESERVADES, que poden ser lliures o amb horari limitat.
+- Fora de les zones reservades, només en els dies, hores i llocs AUTORITZATS.
+- Prohibit ocupar voreres, passos de vianants, guals o llocs on està prohibida la parada; la mercaderia va directament de la finca al vehicle, SENSE EMMAGATZEMAR-LA a la via pública.
+- Operació pel costat del vehicle més proper a la VORERA, amb precaució, sense sorolls innecessaris i deixant l'espai net.
+- HORARI general: de 8 a 13 h i de 16 a 20 h de dilluns a divendres i de 8 a 13 h els dissabtes; sense llicència, no es permet en FESTIUS ni de 22 a 8 h.
+- Els vehicles amb targeta PMR poden usar-les situant-se als EXTREMS de la zona per no pertorbar-ne el funcionament.
+
+### 5. Mesures de gestió de la DUM
+- REGULACIÓ: finestres horàries, límits de pes i dimensions, accés a zones de vianants en horari restringit, places de C/D amb temps màxim (habitualment 30 minuts) i control digital amb aplicació.
+- DISTRIBUCIÓ NOCTURNA o en hores vall amb vehicles i equips SILENCIOSOS.
+- CONSOLIDACIÓ: centres de consolidació urbana i microplataformes que agrupen enviaments de diversos operadors (tema 165).
+- Punts de RECOLLIDA i taquilles (lockers) per reduir els lliuraments fallits i les segones visites.
+- VEHICLES NETS: furgonetes elèctriques, bicicletes i tricicles de càrrega; ajuts a la renovació de flotes.
+- DADES i coordinació: observatori de la DUM, cooperació amb els municipis veïns (criteris homogenis, art. 24.3 Llei 9/2025) i participació dels operadors i del comerç.
+
+### 6. Actors i perspectiva de gènere
+- Actors: CARREGADORS (qui envia), OPERADORS logístics i transportistes, RECEPTORS (comerços, ciutadania), ADMINISTRACIÓ i ciutadans afectats.
+- La Guia de l'ATM proposa analitzar la ubicació de les TAQUILLES de paqueteria i el percentatge d'empreses que reparteixen amb vehicles elèctrics o bicicletes de càrrega.
+- Recomana places de C/D que NO INTERFEREIXIN amb vianants, bicicletes i VMP i zones de C/D per a bicicletes de càrrega i plataformes de ciclologística.
+
+### Punts clau
+- **Llei 9/2025**: Art. 24.3: els PMUS inclouen necessàriament mesures de DUM coordinades amb els municipis veïns.
+- **Decret 344/2006**: Magatzem del 10% del sostre, moll de 3 x 8 m a partir de 1.300 m² de venda, 1 plaça cada 1.000 m² o 8 establiments.
+- **Cornellà**: C/D de 8 a 13 i de 16 a 20 h (dl-dv) i de 8 a 13 h (ds); res els festius ni de 22 a 8 h sense llicència.
+
+---
+
+## Tema 165. Microplataformes logístiques.
+*Bloc 15 · Específic · Aparcament i distribució urbana de mercaderies*
+
+Normes: **L9_2025** (Llei 9/2025, de 3 de desembre, de mobilitat sostenible (estatal)); **PDM2020** (Pla director de mobilitat (pdM) 2020-2025 del SIMMB (ATM)); **D132_2024** (Decret 132/2024, de 30 de juliol, Pla de qualitat de l'aire horitzó 2027 i determinacions normatives); **GUIAPMUS** (Guia per la integració de la perspectiva de gènere als PMUS (ATM, 2023)); **AMBCICLO** (AMB, Subvenció als ajuntaments per a l'impuls de la ciclologística d'últim quilòmetre (convocatòria tancada)); **D336_1988** (Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)).
+
+Una MICROPLATAFORMA LOGÍSTICA (micro-hub o microcentre de consolidació) és un petit espai logístic situat DINS O MOLT A PROP DE L'ÀREA URBANA DE REPARTIMENT, on els camions o furgonetes deixen la mercaderia (sovint en hores vall o de nit) i des d'on es fa l'ÚLTIMA MILLA amb modes lleugers i nets: bicicletes i tricicles de càrrega, vehicles elèctrics petits o repartiment a peu. És la peça física que fa possible la ciclologística i la reducció de furgonetes al centre urbà.
+
+### 1. Marc i referències
+- Llei 9/2025, art. 28.2: les administracions han d'incentivar la reducció d'externalitats de la DUM potenciant els vehicles ZERO EMISSIONS, la CICLOLOGÍSTICA i les solucions d'OPTIMITZACIÓ dels repartiments amb nous models de distribució.
+- Llei 9/2025, art. 2.o: el NODE LOGÍSTIC és una àrea d'intercanvi modal de mercaderies on es fan activitats que aporten valor afegit, com la manipulació, el processament i, si escau, l'emmagatzematge; els art. 97-99 regulen els nodes estatals i autonòmics.
+- pdM 2020-2025, eix 5: multiplicar per 3 la superfície coberta per CENTRES DE CONSOLIDACIÓ URBANA de la DUM, fins a 30 km², i redactar plans de logística urbana.
+- Decret 132/2024, art. 15.1: els nous plans urbanístics i implantacions singulars han d'incrementar l'eficiència de la DUM i millorar l'operativa de la DARRERA ETAPA de la cadena de distribució.
+- Guia de l'ATM de gènere als PMUS: zones de C/D per a bicicletes de càrrega i PLATAFORMES DE CICLOLOGÍSTICA.
+
+### 2. Tipologies
+| Tipus | Característiques |
+|---|---|
+| FIXA | Local, planta baixa o espai en un aparcament soterrani infrautilitzat o en un mercat municipal |
+| MÒBIL | Remolc, contenidor o furgoneta que fa de magatzem temporal en un punt del barri |
+| Contenidor a la VIA PÚBLICA | Mòdul en una plaça d'aparcament o d'espai públic amb autorització d'ocupació |
+| PRIVADA d'un operador | Usada per una sola empresa de paqueteria |
+| COMPARTIDA o pública | Diversos operadors comparteixen espai (model de 'marca blanca'), sovint en sòl o locals municipals |
+*La microplataforma es diferencia del gran centre de consolidació urbana per la mida, la proximitat al destí i l'ús de modes lleugers.*
+
+### 3. Funcionament
+- 1) Un camió o furgoneta (millor elèctrica) porta la mercaderia consolidada a la microplataforma, preferentment en HORARI NOCTURN o en hores vall.
+- 2) Es classifica per rutes al micro-hub (TRANSBORDAMENT).
+- 3) L'última milla es fa amb BICICLETES i TRICICLES de càrrega, vehicles elèctrics lleugers o a peu, en un radi curt (uns pocs quilòmetres).
+- 4) Pot oferir serveis complementaris: punt de RECOLLIDA, taquilles, devolucions i recollida de residus d'embalatge.
+- Requisits d'espai: zona d'accés per a camions, àrea de classificació, aparcament i RECÀRREGA dels vehicles lleugers, taller i magatzem.
+
+### 4. Avantatges i limitacions
+- Avantatges: menys FURGONETES i quilòmetres al centre, menys emissions, soroll i ocupació de l'espai de C/D, menys DOBLE FILA i més seguretat per a vianants i ciclistes.
+- Les bicicletes de càrrega no necessiten places de C/D convencionals i poden accedir a zones de vianants i carrers pacificats.
+- Limitacions: COST DEL SÒL o del lloguer en zones centrals, cost del DOBLE MANIPULATGE (transbordament), capacitat de càrrega limitada dels cicles i reticència dels operadors a compartir espai i dades.
+- Viabilitat: necessita volum suficient, proximitat a la zona de repartiment i, sovint, suport públic en forma de sòl, locals o ajuts.
+
+### 5. Paper de l'ajuntament
+- Identificar UBICACIONS: aparcaments municipals soterranis infrautilitzats, mercats, locals de titularitat municipal o espais a la via pública.
+- Instruments jurídics: AUTORITZACIÓ o CONCESSIÓ d'ús del domini públic, LLICÈNCIA o comunicació d'activitat, o contracte (LCSP) si el servei el presta un tercer per a l'ajuntament.
+- Regulació de la DUM que afavoreixi els modes nets: finestres horàries més àmplies, accés a zones restringides i places de C/D per a cicles.
+- Ajuts: l'AMB ha convocat subvencions als ajuntaments per a la CICLOLOGÍSTICA D'ÚLTIM QUILÒMETRE (estudis d'ubicació, projectes, magatzems i taquilles, bicicletes i tricicles de càrrega i formació), fins al 90% del pressupost i un màxim de 100.000 € per ajuntament.
+- Criteris de les bases de l'AMB: tenir ZBE, que el gestor sigui una entitat d'economia social o d'inserció i que el projecte potenciï el COMERÇ LOCAL; segons la nota de premsa de l'AMB, Cornellà va ser un dels ajuntaments que hi va optar.
+
+### 6. Avaluació
+- Indicadors: paquets lliurats per dia, quilòmetres de furgoneta estalviats, emissions evitades, taxa de lliuraments fallits i ocupació de les places de C/D.
+- Proves PILOT amb seguiment abans d'estendre el model, i coordinació amb el pla de logística urbana i el PMUS.
+- Integració amb la ZBE i amb les exempcions temporals per a vehicles de distribució (Decret 132/2024).
+
+### Punts clau
+- **Concepte**: Micro-hub urbà on es transborda la mercaderia per fer l'última milla en bici de càrrega, vehicle elèctric lleuger o a peu.
+- **Marc**: Llei 9/2025, art. 28.2 (ciclologística) i pdM eix 5 (centres de consolidació urbana).
+- **Ajuntament**: Sòl o locals municipals, regulació favorable de la DUM i ajuts de l'AMB a la ciclologística.

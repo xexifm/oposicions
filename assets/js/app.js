@@ -353,6 +353,7 @@ const LAW_TOKENS = [
   ['Norma 3.1-IC','N31IC'], ['Ordre FOM/273/2016','N31IC'],
   ['Norma 8.1-IC','N81IC'], ['Ordre FOM/534/2014','N81IC'], ['Norma 8.3-IC','N83IC'], ['RD 184/2022','RD184_2022'], ['PIRVEC','ICAENMUN'], ['PIVE','PIVE'],
   ['CIVICAT','CIVICAT'], ['Pla de seguretat viària 2024-2026','PSV2426'], ['Pacte nacional per a la mobilitat segura i sostenible','PNMSS'], ['EDUMS','EDUMS'],
+  ['ciclologística d\'últim quilòmetre','AMBCICLO'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');

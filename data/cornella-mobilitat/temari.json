@@ -427,6 +427,10 @@
   "EDUMS": {
    "name": "SCT, Educació per a la mobilitat segura (EDUMS)",
    "url": "https://transit.gencat.cat/ca/formacio_i_educacio/educacio-per-a-la-mobilitat-segura-edums/inici/"
+  },
+  "AMBCICLO": {
+   "name": "AMB, Subvenció als ajuntaments per a l'impuls de la ciclologística d'últim quilòmetre (convocatòria tancada)",
+   "url": "https://www.amb.cat/web/amb/seu-electronica/tramits/detall/-/tramit/subvencio-als-ajuntaments-per-a-l-impuls-de-la-ciclologistica-d-ultim-quilometre/9934862/11696"
   }
  },
  "blocks": {
@@ -1365,7 +1369,12 @@
    "block": 15,
    "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
    "sources": [
-    "L9_2003"
+    "TRLSV",
+    "RGC",
+    "TRLHL",
+    "ORDCIRCCORN",
+    "D132_2024",
+    "D344_2006"
    ]
   },
   {
@@ -1374,7 +1383,13 @@
    "block": 15,
    "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
    "sources": [
-    "L9_2003"
+    "L9_2003",
+    "TRLSV",
+    "D132_2024",
+    "D344_2006",
+    "PDM2020",
+    "GUIAPMUS",
+    "TRLHL"
    ]
   },
   {
@@ -1383,7 +1398,11 @@
    "block": 15,
    "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
    "sources": [
-    "L9_2003"
+    "L9_2003",
+    "D132_2024",
+    "D344_2006",
+    "ORDCIRCCORN",
+    "PDM2020"
    ]
   },
   {
@@ -1392,7 +1411,14 @@
    "block": 15,
    "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
    "sources": [
-    "L9_2003"
+    "L9_2025",
+    "L9_2003",
+    "D362_2006",
+    "D344_2006",
+    "D132_2024",
+    "PDM2020",
+    "ORDCIRCCORN",
+    "GUIAPMUS"
    ]
   },
   {
@@ -1401,7 +1427,12 @@
    "block": 15,
    "blockName": "Específic · Aparcament i distribució urbana de mercaderies",
    "sources": [
-    "L9_2003"
+    "L9_2025",
+    "PDM2020",
+    "D132_2024",
+    "GUIAPMUS",
+    "AMBCICLO",
+    "D336_1988"
    ]
   },
   {

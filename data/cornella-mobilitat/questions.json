@@ -10119,7 +10119,7 @@
    "id": "t146q3",
    "theme": 146,
    "block": 12,
-   "q": "Què promou l'art. 2.q de la Llei 9/2003 de mobilitat de Catalunya per afavorir l'intercanvi modal?",
+   "q": "Què promou l'art. 3.q de la Llei 9/2003 de mobilitat de Catalunya per afavorir l'intercanvi modal?",
    "options": [
     "Peatges urbans als accessos a les ciutats",
     "Noves autopistes de circumval·lació",
@@ -10127,9 +10127,9 @@
     "Aparcaments gratuïts als centres urbans"
    ],
    "correct": 2,
-   "explain": "L'art. 2.q de la Llei 9/2003 promou la construcció d'APARCAMENTS DISSUASIUS per a cotxes, motos i bicicletes a les estacions de tren i bus, a les principals parades i als accessos a les ciutats, amb capacitat suficient.",
+   "explain": "L'art. 3.q de la Llei 9/2003 promou la construcció d'APARCAMENTS DISSUASIUS per a cotxes, motos i bicicletes a les estacions de tren i bus, a les principals parades i als accessos a les ciutats, amb capacitat suficient.",
    "source": "L9_2003",
-   "article": "Art. 2.q"
+   "article": "Art. 3.q"
   },
   {
    "id": "t146q4",
@@ -12482,6 +12482,806 @@
    "explain": "L'acció 3.1.07 del PSV 2024-2026 preveu activitats de sensibilització sobre les CONSEQÜÈNCIES DELS SINISTRES viaris amb la participació de TESTIMONIS.",
    "source": "PSV2426",
    "article": "Acció 3.1.07"
+  },
+  {
+   "id": "t161q1",
+   "theme": 161,
+   "block": 15,
+   "q": "Amb quina finalitat permet l'art. 7.b del TRLSV que els municipis estableixin mesures d'estacionament limitat?",
+   "options": [
+    "Garantir la rotació dels aparcaments",
+    "Finançar el transport públic urbà",
+    "Reduir la sinistralitat a les travesses",
+    "Reservar places per a vehicles oficials"
+   ],
+   "correct": 0,
+   "explain": "L'art. 7.b del TRLSV atribueix als municipis la regulació per ordenança dels usos de les vies urbanes i l'establiment de mesures d'ESTACIONAMENT LIMITAT amb la finalitat de GARANTIR LA ROTACIÓ dels aparcaments, amb atenció especial a les persones amb mobilitat reduïda.",
+   "source": "TRLSV",
+   "article": "Art. 7.b"
+  },
+  {
+   "id": "t161q2",
+   "theme": 161,
+   "block": 15,
+   "q": "Què pot fer el municipi, segons l'art. 7.c del TRLSV, amb un vehicle estacionat en zona limitada sense títol habilitant?",
+   "options": [
+    "Precintar-lo durant un termini de trenta dies",
+    "Immobilitzar-lo fins que s'identifiqui el conductor",
+    "Subhastar-lo si no es paga la denúncia en un mes",
+    "Retirar el permís de circulació al seu titular"
+   ],
+   "correct": 1,
+   "explain": "L'art. 7.c del TRLSV permet als municipis la IMMOBILITZACIÓ dels vehicles en vies urbanes quan no disposin de títol que habiliti l'estacionament en zones limitades en temps o excedeixin l'autorització, fins que s'aconsegueixi la IDENTIFICACIÓ DEL CONDUCTOR.",
+   "source": "TRLSV",
+   "article": "Art. 7.c"
+  },
+  {
+   "id": "t161q3",
+   "theme": 161,
+   "block": 15,
+   "q": "Com s'han de col·locar, com a regla general, els vehicles parats o estacionats segons l'art. 92 del RGC?",
+   "options": [
+    "En bateria, perpendiculars a la vorera",
+    "En semibateria, oblics a la vorera",
+    "Paral·lelament a la vora de la calçada",
+    "Sobre la vorera si en fa més de 3 m"
+   ],
+   "correct": 2,
+   "explain": "L'art. 92.1 del RGC estableix que la parada i l'estacionament es fan situant el vehicle PARAL·LELAMENT a la vora de la calçada; excepcionalment s'admet una altra col·locació si les característiques de la via ho aconsellen.",
+   "source": "RGC",
+   "article": "Art. 92.1"
+  },
+  {
+   "id": "t161q4",
+   "theme": 161,
+   "block": 15,
+   "q": "Quin precepte legal permet als ajuntaments cobrar una taxa per l'estacionament a les zones regulades de les vies municipals?",
+   "options": [
+    "L'art. 7.b del TRLSV",
+    "L'art. 94.2 del RGC",
+    "L'art. 13 del Decret 132/2024",
+    "L'art. 20.3.u del TRLHL"
+   ],
+   "correct": 3,
+   "explain": "L'art. 20.3.u del TRLHL inclou entre els supòsits de TAXA per utilització privativa o aprofitament especial del domini públic l'ESTACIONAMENT de vehicles de tracció mecànica a les vies dels municipis dins de les zones que es determinin.",
+   "source": "TRLHL",
+   "article": "Art. 20.3.u"
+  },
+  {
+   "id": "t161q5",
+   "theme": 161,
+   "block": 15,
+   "q": "Quins vehicles poden utilitzar, com a norma general, la zona blava segons l'ordenança de circulació de Cornellà?",
+   "options": [
+    "Turismes i vehicles mixtos",
+    "Només motocicletes i ciclomotors",
+    "Tots els vehicles de menys de 12 tones",
+    "Només vehicles amb distintiu ZERO"
+   ],
+   "correct": 0,
+   "explain": "L'art. 23.7 de l'esborrany d'ordenança de circulació de Cornellà estableix que, com a norma general, només poden utilitzar les zones blaves els TURISMES i els VEHICLES MIXTOS destinats al transport de persones i coses.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 23.7"
+  },
+  {
+   "id": "t161q6",
+   "theme": 161,
+   "block": 15,
+   "q": "Quan pot ser retirat un vehicle estacionat a la zona blava de Cornellà amb el comprovant visible?",
+   "options": [
+    "Si supera en deu minuts el temps abonat",
+    "Si supera el doble del temps abonat",
+    "Només si està estacionat en doble fila",
+    "Mai, si el comprovant és vàlid"
+   ],
+   "correct": 1,
+   "explain": "L'art. 25.1 de l'esborrany d'ordenança de Cornellà permet retirar el vehicle quan no té visible el distintiu o quan SOBREPASSA EL DOBLE DEL TEMPS ABONAT; també en cas de reincidència en les infraccions de la zona blava.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 25"
+  },
+  {
+   "id": "t161q7",
+   "theme": 161,
+   "block": 15,
+   "q": "Quins barris de Cornellà tenien zona verda per a residents segons l'esborrany d'ordenança de circulació?",
+   "options": [
+    "Sant Ildefons i Almeda",
+    "El Centre i Fontsanta",
+    "El Padró i Riera",
+    "La Gavarra i Can Mercader"
+   ],
+   "correct": 2,
+   "explain": "L'art. 27.3 de l'esborrany d'ordenança de Cornellà indica que la zona verda, exclusiva per a residents i comerciants autoritzats, actualment només es dona al barri del PADRÓ i al barri RIERA, per un dèficit d'aparcament molt elevat.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 27"
+  },
+  {
+   "id": "t161q8",
+   "theme": 161,
+   "block": 15,
+   "q": "Amb quina antelació mínima s'ha de sol·licitar a Cornellà una reserva temporal d'estacionament?",
+   "options": [
+    "24 hores",
+    "15 dies",
+    "48 hores",
+    "72 hores"
+   ],
+   "correct": 3,
+   "explain": "L'art. 31.3 de l'esborrany d'ordenança de Cornellà fixa que la sol·licitud de reserva temporal d'estacionament es fa amb un mínim de 72 HORES d'antelació i s'ha de senyalitzar almenys 48 hores abans de l'inici.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 31.3"
+  },
+  {
+   "id": "t161q9",
+   "theme": 161,
+   "block": 15,
+   "q": "Què han de fer els plans de mobilitat dels municipis de més de 20.000 habitants en zones amb superacions, segons l'art. 13 del Decret 132/2024?",
+   "options": [
+    "Reduir les places no regulades",
+    "Suprimir tota la zona blava del municipi",
+    "Duplicar les places d'estacionament lliure",
+    "Prohibir l'aparcament nocturn als residents"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13.a del Decret 132/2024 obliga aquests plans a incorporar mesures per REDUIR el nombre de places d'estacionament SENSE REGULAR i augmentar-ne les regulades, a més de regular les dels polígons i preveure tarificació en episodis.",
+   "source": "D132_2024",
+   "article": "Art. 13.a"
+  },
+  {
+   "id": "t161q10",
+   "theme": 161,
+   "block": 15,
+   "q": "Quina ocupació de l'estacionament regulat es considera adequada per evitar el trànsit de recerca de plaça?",
+   "options": [
+    "El 100% de les places",
+    "Al voltant del 85%",
+    "Menys del 50%",
+    "Entre el 60 i el 65%"
+   ],
+   "correct": 1,
+   "explain": "En la gestió de l'estacionament es considera adequada una ocupació AL VOLTANT DEL 85%: garanteix que hi hagi alguna plaça lliure a cada carrer i redueix el TRÀNSIT DE RECERCA; ocupacions properes al 100% indiquen que el preu és massa baix.",
+   "source": "CORN",
+   "article": "Gestió de l'estacionament"
+  },
+  {
+   "id": "t162q1",
+   "theme": 162,
+   "block": 15,
+   "q": "Quin contingut dels plans directors de mobilitat de l'art. 7 de la Llei 9/2003 té relació directa amb un pla d'aparcaments?",
+   "options": [
+    "La xarxa de ports i d'aeroports",
+    "El règim de sancions de trànsit",
+    "L'aparcament intrazonal",
+    "El finançament de les autopistes"
+   ],
+   "correct": 2,
+   "explain": "L'art. 7 de la Llei 9/2003 inclou entre els continguts dels plans directors de mobilitat l'ORGANITZACIÓ DE L'APARCAMENT INTRAZONAL, que els plans de mobilitat urbana concreten a escala municipal.",
+   "source": "L9_2003",
+   "article": "Art. 7"
+  },
+  {
+   "id": "t162q2",
+   "theme": 162,
+   "block": 15,
+   "q": "Quina dada de camp aproxima millor la demanda d'aparcament dels residents?",
+   "options": [
+    "L'ocupació a migdia",
+    "La rotació del matí",
+    "La durada de les zones C/D",
+    "L'ocupació nocturna"
+   ],
+   "correct": 3,
+   "explain": "En els estudis d'aparcament, l'OCUPACIÓ NOCTURNA aproxima la DEMANDA RESIDENCIAL, perquè de nit la major part dels vehicles estacionats són dels veïns; es completa amb el padró de vehicles de l'IVTM i les places privades.",
+   "source": "CORN",
+   "article": "Treball de camp"
+  },
+  {
+   "id": "t162q3",
+   "theme": 162,
+   "block": 15,
+   "q": "Com s'obté habitualment la rotació de l'estacionament en un estudi de camp?",
+   "options": [
+    "Anotant matrícules a intervals regulars",
+    "Comptant els parquímetres que hi ha al sector",
+    "Amb l'enquesta domiciliària EMEF de l'ATM",
+    "Amb el padró de l'impost de vehicles (IVTM)"
+   ],
+   "correct": 0,
+   "explain": "La ROTACIÓ (vehicles diferents per plaça en un període) es mesura ANOTANT LES MATRÍCULES a intervals regulars (per exemple cada 30 o 60 minuts), cosa que també permet calcular la durada mitjana de l'estacionament.",
+   "source": "CORN",
+   "article": "Treball de camp"
+  },
+  {
+   "id": "t162q4",
+   "theme": 162,
+   "block": 15,
+   "q": "Què indica un índex d'ocupació superior al 100% en un sector?",
+   "options": [
+    "Que hi sobren places de rotació a la zona",
+    "Que hi ha estacionament il·legal",
+    "Que la tarifa de la zona blava és massa alta",
+    "Que l'aforament de trànsit està mal fet"
+   ],
+   "correct": 1,
+   "explain": "L'ÍNDEX D'OCUPACIÓ es calcula com a vehicles estacionats dividit per les places legals; si supera el 100% vol dir que hi ha vehicles en llocs no permesos (ESTACIONAMENT IL·LEGAL: doble fila, voreres, guals, passos).",
+   "source": "CORN",
+   "article": "Treball de camp"
+  },
+  {
+   "id": "t162q5",
+   "theme": 162,
+   "block": 15,
+   "q": "Quina mesura de mobilitat metropolitana del pdM 2020-2025 es refereix a l'aparcament?",
+   "options": [
+    "El peatge urbà a totes les rondes",
+    "La supressió de la zona blava",
+    "Cap a un model metropolità d'aparcament",
+    "La gratuïtat dels aparcaments soterranis"
+   ],
+   "correct": 2,
+   "explain": "La mesura 1.4 del pdM 2020-2025 de l'ATM és 'CAP A UN MODEL METROPOLITÀ D'APARCAMENT', amb una gestió coordinada entre tots els municipis per a una major eficiència de la mobilitat en vehicle privat.",
+   "source": "PDM2020",
+   "article": "Mesura 1.4"
+  },
+  {
+   "id": "t162q6",
+   "theme": 162,
+   "block": 15,
+   "q": "Quina actuació han d'incloure com a prioritària els plans de mobilitat afectats per l'art. 13.c del Decret 132/2024?",
+   "options": [
+    "Aparcaments gratuïts al centre de la ciutat",
+    "Places per a autocaravanes als polígons",
+    "Noves places d'aparcament lliure a les rondes",
+    "Places regulades a prop de les estacions"
+   ],
+   "correct": 3,
+   "explain": "L'art. 13.c del Decret 132/2024 exigeix, com a actuació prioritària, PLACES D'ESTACIONAMENT REGULADES en un radi inferior a 500 m de les ESTACIONS FERROVIÀRIES, per promoure la intermodalitat entre transport públic i vehicle privat.",
+   "source": "D132_2024",
+   "article": "Art. 13.c"
+  },
+  {
+   "id": "t162q7",
+   "theme": 162,
+   "block": 15,
+   "q": "Què han de preveure, segons l'art. 13.d del Decret 132/2024, els plans de mobilitat en relació amb l'estacionament?",
+   "options": [
+    "Tarifes especials en episodis de contaminació",
+    "Aparcament gratuït tots els dies festius de l'any",
+    "La supressió de totes les places de residents",
+    "Noves places d'aparcament a les voreres amples"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13.d del Decret 132/2024 obliga a incorporar elements específics de GESTIÓ i TARIFICACIÓ de l'estacionament durant els EPISODIS DE CONTAMINACIÓ de l'aire, com a eina per reduir l'ús del cotxe en aquests dies.",
+   "source": "D132_2024",
+   "article": "Art. 13.d"
+  },
+  {
+   "id": "t162q8",
+   "theme": 162,
+   "block": 15,
+   "q": "Quines dimensions mínimes fixa l'annex 3 del Decret 344/2006 per a les places de turisme fora de la via pública?",
+   "options": [
+    "5,00 x 2,5 metres",
+    "4,75 x 2,4 metres",
+    "4,50 x 2,2 metres",
+    "3,00 x 8,0 metres"
+   ],
+   "correct": 1,
+   "explain": "L'annex 3 del Decret 344/2006, de reserves mínimes d'aparcament de vehicles fora de la via pública, fixa unes places mínimes de 4,75 x 2,4 M per a turismes i de 2,20 x 1,00 m per a motocicletes.",
+   "source": "D344_2006",
+   "article": "Annex 3"
+  },
+  {
+   "id": "t162q9",
+   "theme": 162,
+   "block": 15,
+   "q": "Com es finança la zona blava quan la presta en gestió indirecta un concessionari?",
+   "options": [
+    "Amb una contribució especial dels veïns",
+    "Amb un recàrrec municipal sobre l'IBI",
+    "Amb una prestació patrimonial no tributària",
+    "Amb un preu privat sense cap control públic"
+   ],
+   "correct": 2,
+   "explain": "Quan el servei es presta en gestió indirecta (concessió de serveis), les tarifes que paguen els usuaris són PRESTACIONS PATRIMONIALS DE CARÀCTER PÚBLIC NO TRIBUTARI; si el presta directament l'ajuntament, es finança amb una taxa (TRLHL art. 20.3.u).",
+   "source": "LCSP",
+   "article": "Gestió de serveis"
+  },
+  {
+   "id": "t162q10",
+   "theme": 162,
+   "block": 15,
+   "q": "Què recomana la Guia de l'ATM de gènere als PMUS en relació amb els aparcaments de vehicles?",
+   "options": [
+    "Situar-los als afores, lluny dels serveis",
+    "Construir-los sempre en plantes soterrades",
+    "Reduir-ne al mínim la senyalització vertical",
+    "Il·luminar-los i eliminar-ne racons i murs"
+   ],
+   "correct": 3,
+   "explain": "La Guia de l'ATM per integrar la perspectiva de gènere als PMUS recomana una IL·LUMINACIÓ homogènia dels aparcaments de vehicles i l'ELIMINACIÓ DE RACONS I MURS en els aparcaments i el seu entorn, per millorar la seguretat percebuda.",
+   "source": "GUIAPMUS",
+   "article": "Propostes"
+  },
+  {
+   "id": "t163q1",
+   "theme": 163,
+   "block": 15,
+   "q": "Què és un aparcament 'kiss & ride' en un intercanviador?",
+   "options": [
+    "Una zona per deixar o recollir passatgers",
+    "Un aparcament de llarga durada per a residents",
+    "Un aparcament tancat i segur de bicicletes",
+    "Una plaça de recàrrega ràpida per a taxis"
+   ],
+   "correct": 0,
+   "explain": "El KISS & RIDE (K+R) és una zona de PARADA BREU a l'estació per DEIXAR O RECOLLIR PASSATGERS que continuen en transport públic, a diferència del park & ride, on el conductor deixa el cotxe estacionat.",
+   "source": "CORN",
+   "article": "Tipologies"
+  },
+  {
+   "id": "t163q2",
+   "theme": 163,
+   "block": 15,
+   "q": "On és més eficaç situar un aparcament d'intercanvi en un corredor d'accés a la ciutat?",
+   "options": [
+    "Al centre de la ciutat de destinació",
+    "Abans del punt on comença la congestió",
+    "Al costat del destí final dels usuaris",
+    "En una via local de barri residencial"
+   ],
+   "correct": 1,
+   "explain": "Un aparcament d'intercanvi és eficaç si intercepta el cotxe AL PRINCIPI DEL RECORREGUT, ABANS que comenci la CONGESTIÓ, amb accés des de la xarxa principal i en una estació amb servei freqüent; a prop del destí només desplaça el problema.",
+   "source": "CORN",
+   "article": "Ubicació"
+  },
+  {
+   "id": "t163q3",
+   "theme": 163,
+   "block": 15,
+   "q": "Què ha de fer l'usuari per estacionar al Park & Ride de Cornellà segons l'ordenança de circulació?",
+   "options": [
+    "Pagar una taxa diària al parquímetre",
+    "Tenir la targeta de resident del barri",
+    "Alta a l'app de l'AMB i validar el títol",
+    "Reservar la plaça a la Guàrdia Urbana"
+   ],
+   "correct": 2,
+   "explain": "L'art. 35 de l'esborrany d'ordenança de Cornellà defineix el Park & Ride com a espais per a usuaris del transport públic que s'hi han DONAT D'ALTA a l'APLICACIÓ DE L'AMB i VALIDEN un títol de transport declarat vàlid per a l'ús de l'aparcament.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 35"
+  },
+  {
+   "id": "t163q4",
+   "theme": 163,
+   "block": 15,
+   "q": "Quins vehicles de dues rodes poden utilitzar el Park & Ride de Cornellà segons l'art. 36 de l'ordenança?",
+   "options": [
+    "Només els ciclomotors de fins a 50 cm³",
+    "Les motocicletes que tenen distintiu ECO",
+    "Totes les motocicletes elèctriques i híbrides",
+    "Cap, motos i ciclomotors hi són exclosos"
+   ],
+   "correct": 3,
+   "explain": "L'art. 36 de l'esborrany d'ordenança de Cornellà limita el Park & Ride a turismes de fins a 5 m de llarg i 2,20 m d'alçada i hi EXCLOU MOTOCICLETES I CICLOMOTORS, llevat dels quadricicles lleugers.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 36"
+  },
+  {
+   "id": "t163q5",
+   "theme": 163,
+   "block": 15,
+   "q": "Quin horari té el Park & Ride de Cornellà segons l'art. 37 de l'ordenança de circulació?",
+   "options": [
+    "Lligat al primer i al darrer tren",
+    "De 7 a 21 hores els dies feiners",
+    "Les 24 hores sense cap limitació",
+    "De 6 a 22 hores tots els dies"
+   ],
+   "correct": 0,
+   "explain": "L'art. 37 de l'esborrany d'ordenança fixa l'horari des de 30 MINUTS ABANS DEL PRIMER TREN fins a 30 minuts després del DARRER TREN, cada dia de l'any, amb una estada màxima de 24 hores.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 37"
+  },
+  {
+   "id": "t163q6",
+   "theme": 163,
+   "block": 15,
+   "q": "Quantes places d'aparcament de turisme per cada 30 places ofertes de circulació exigeix l'annex 3 del Decret 344/2006 a les estacions?",
+   "options": [
+    "1 plaça",
+    "5 places",
+    "10 places",
+    "15 places"
+   ],
+   "correct": 1,
+   "explain": "L'annex 3 del Decret 344/2006 fixa per a les ESTACIONS DE FERROCARRIL i d'autobusos interurbans una reserva mínima de 5 PLACES de turisme i 5 de motocicleta per cada 30 places ofertes de circulació.",
+   "source": "D344_2006",
+   "article": "Annex 3"
+  },
+  {
+   "id": "t163q7",
+   "theme": 163,
+   "block": 15,
+   "q": "Com qualifica el Decret 132/2024 l'augment d'aparcaments d'enllaç en punts estratègics d'intercanvi modal?",
+   "options": [
+    "Com a requisit per poder tenir carrils bus",
+    "Com a obligació de les grans empreses",
+    "Com a mesura complementària de la ZBE",
+    "Com a mesura només per als polígons industrials"
+   ],
+   "correct": 2,
+   "explain": "L'art. 20.4.b del Decret 132/2024 inclou l'AUGMENT D'APARCAMENTS D'ENLLAÇ en punts estratègics d'intercanvi modal entre les MESURES COMPLEMENTÀRIES que han de preveure els projectes de ZBE per afavorir el canvi modal.",
+   "source": "D132_2024",
+   "article": "Art. 20.4.b"
+  },
+  {
+   "id": "t163q8",
+   "theme": 163,
+   "block": 15,
+   "q": "Quin risc té un aparcament d'intercanvi mal plantejat a l'estació?",
+   "options": [
+    "Reduir massa l'ocupació dels trens de rodalies",
+    "Eliminar tota la demanda dels taxis de la zona",
+    "Augmentar els accidents als passos a nivell",
+    "Induir viatges en cotxe fins a l'estació"
+   ],
+   "correct": 3,
+   "explain": "Un P+R pot INDUIR VIATGES EN COTXE fins a l'estació que abans es feien a peu, en bici o en bus d'aproximació, o allargar recorreguts si se situa a prop del destí; per això cal prioritzar l'accés sostenible a l'estació.",
+   "source": "CORN",
+   "article": "Riscos"
+  },
+  {
+   "id": "t163q9",
+   "theme": 163,
+   "block": 15,
+   "q": "Per què és útil vincular la gratuïtat del P+R a la validació d'un títol de transport?",
+   "options": [
+    "Perquè només l'usin qui agafa el tren",
+    "Perquè així no cal senyalitzar les places",
+    "Perquè així es poden cobrar multes més altes",
+    "Perquè elimina la necessitat de controlar"
+   ],
+   "correct": 0,
+   "explain": "Vincular l'ús gratuït a la VALIDACIÓ D'UN TÍTOL de transport, com fa el Park & Ride de Cornellà amb l'app de l'AMB, evita que les places les ocupin usuaris que NO AGAFEN EL TRANSPORT PÚBLIC (residents o treballadors propers).",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 35"
+  },
+  {
+   "id": "t163q10",
+   "theme": 163,
+   "block": 15,
+   "q": "Quina infracció específica preveu l'art. 38 de l'ordenança de Cornellà per al Park & Ride?",
+   "options": [
+    "Estacionar sense distintiu ambiental",
+    "La falta de títol o comprovant",
+    "Ocupar la plaça amb una bicicleta",
+    "Rentar el vehicle dins del recinte"
+   ],
+   "correct": 1,
+   "explain": "L'art. 38 de l'esborrany d'ordenança de Cornellà estableix com a infraccions específiques del Park & Ride la FALTA DE TÍTOL O COMPROVANT i EXCEDIR EL TEMPS AUTORITZAT.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 38"
+  },
+  {
+   "id": "t164q1",
+   "theme": 164,
+   "block": 15,
+   "q": "Amb qui han de cooperar els municipis en les mesures de DUM dels plans de mobilitat segons l'art. 24.3 de la Llei 9/2025?",
+   "options": [
+    "Amb les empreses de paqueteria",
+    "Amb la Direcció General de Trànsit",
+    "Amb els municipis colindants",
+    "Amb les cambres de comerç"
+   ],
+   "correct": 2,
+   "explain": "L'art. 24.3 de la Llei 9/2025 estableix que els plans de mobilitat sostenible contenen necessàriament mesures d'ordenació de la DUM, COOPERANT AMB ELS MUNICIPIS COLINDANTS per establir CRITERIS HOMOGENIS.",
+   "source": "L9_2025",
+   "article": "Art. 24.3"
+  },
+  {
+   "id": "t164q2",
+   "theme": 164,
+   "block": 15,
+   "q": "Com qualifica l'art. 94 de la Llei 9/2025 el transport de mercaderies?",
+   "options": [
+    "Com a activitat econòmica lliure",
+    "Com a servei d'interès autonòmic",
+    "Com a activitat sotmesa a llicència",
+    "Com a servei públic essencial"
+   ],
+   "correct": 3,
+   "explain": "L'art. 94 de la Llei 9/2025 declara que el transport de mercaderies és un SERVEI PÚBLIC ESSENCIAL per a la societat i que les administracions n'han de garantir l'eficàcia i la continuïtat minimitzant els impactes sobre el clima, el medi ambient i la salut.",
+   "source": "L9_2025",
+   "article": "Art. 94"
+  },
+  {
+   "id": "t164q3",
+   "theme": 164,
+   "block": 15,
+   "q": "Quin percentatge mínim del sostre han de destinar a magatzem els locals comercials segons l'art. 6.1 del Decret 344/2006?",
+   "options": [
+    "El 10%",
+    "El 5%",
+    "El 20%",
+    "El 25%"
+   ],
+   "correct": 0,
+   "explain": "L'art. 6.1 del Decret 344/2006 estableix que, per reduir el nombre d'operacions de càrrega i descàrrega, els locals comercials han de destinar a MAGATZEM un mínim del 10% DEL SOSTRE, llevat de justificació per les característiques de l'activitat.",
+   "source": "D344_2006",
+   "article": "Art. 6.1"
+  },
+  {
+   "id": "t164q4",
+   "theme": 164,
+   "block": 15,
+   "q": "A partir de quina superfície de venda exigeix el Decret 344/2006 un moll de càrrega de 3 x 8 m integrat a l'establiment?",
+   "options": [
+    "Més de 400 m²",
+    "Més de 1.300 m²",
+    "Més de 800 m²",
+    "Més de 2.500 m²"
+   ],
+   "correct": 1,
+   "explain": "L'art. 6.2.a del Decret 344/2006 exigeix als establiments comercials amb superfície de venda SUPERIOR A 1.300 m² un moll o espai mínim de càrrega de 3 x 8 M integrat a la instal·lació o al mateix solar, i més molls a mesura que creix la superfície.",
+   "source": "D344_2006",
+   "article": "Art. 6.2"
+  },
+  {
+   "id": "t164q5",
+   "theme": 164,
+   "block": 15,
+   "q": "Quantes places de càrrega i descàrrega ha de reservar un pla urbanístic per a l'ús comercial segons l'art. 6.3 del Decret 344/2006?",
+   "options": [
+    "1 per cada 100 m² de sostre",
+    "1 per cada 5.000 m² de sòl edificable",
+    "1 per cada 1.000 m² de venda",
+    "1 per cada 3 establiments comercials"
+   ],
+   "correct": 2,
+   "explain": "L'art. 6.3 del Decret 344/2006 fixa per a l'ús comercial 1 PLAÇA de 3 x 8 m PER CADA 1.000 m² de superfície de venda o 1 per cada 8 establiments, i per a oficines 1 plaça per cada 2.000 m² de sostre.",
+   "source": "D344_2006",
+   "article": "Art. 6.3"
+  },
+  {
+   "id": "t164q6",
+   "theme": 164,
+   "block": 15,
+   "q": "Quina característica exigeix l'art. 13.e del Decret 132/2024 a la regulació de les zones de DUM a la via pública?",
+   "options": [
+    "Que sigui sempre gratuïta",
+    "Que la gestioni la Generalitat",
+    "Que només funcioni de nit",
+    "Que estigui digitalitzada"
+   ],
+   "correct": 3,
+   "explain": "L'art. 13.e del Decret 132/2024 demana ordenances que regulin les zones de DUM a la via pública, que incentivin els vehicles menys contaminants i amb una regulació DIGITALITZADA i publicitada amb senyalització vertical.",
+   "source": "D132_2024",
+   "article": "Art. 13.e"
+  },
+  {
+   "id": "t164q7",
+   "theme": 164,
+   "block": 15,
+   "q": "Quin és l'horari general de càrrega i descàrrega els dies feiners a Cornellà segons l'ordenança de circulació?",
+   "options": [
+    "De 8 a 13 h i de 16 a 20 h",
+    "De 7 a 11 h i de 15 a 17 h",
+    "De 9 a 14 h i de 17 a 21 h",
+    "De 6 a 10 h i de 14 a 16 h"
+   ],
+   "correct": 0,
+   "explain": "L'art. 30.10 de l'esborrany d'ordenança de Cornellà fixa l'horari general de C/D DE 8 A 13 H I DE 16 A 20 H de dilluns a divendres i de 8 a 13 h els dissabtes, si la senyalització no indica un altre horari.",
+   "source": "ORDCIRCCORN",
+   "article": "Art. 30.10"
+  },
+  {
+   "id": "t164q8",
+   "theme": 164,
+   "block": 15,
+   "q": "Quin percentatge dels lliuraments de compres en línia es deuen a segones visites o devolucions segons el pdM 2020-2025?",
+   "options": [
+    "El 5%",
+    "El 23%",
+    "El 41%",
+    "El 73%"
+   ],
+   "correct": 1,
+   "explain": "La diagnosi del pdM 2020-2025 estima 9 milions de desplaçaments l'any (EL 23% DELS LLIURAMENTS de compres en línia) generats per segones visites de missatgeria o devolucions de mercaderies.",
+   "source": "PDM2020",
+   "article": "Diagnosi"
+  },
+  {
+   "id": "t164q9",
+   "theme": 164,
+   "block": 15,
+   "q": "Quin objectiu fixa el pdM 2020-2025 per a les operacions en buit en desplaçaments intramunicipals de mercaderies?",
+   "options": [
+    "Reduir-les del 23% al 10%",
+    "Reduir-les del 60% al 45%",
+    "Reduir-les del 41% al 28%",
+    "Eliminar-les del tot el 2025"
+   ],
+   "correct": 2,
+   "explain": "Entre els indicadors destacats de l'eix 5 del pdM 2020-2025 hi ha REDUIR DEL 41% AL 28% el nombre d'OPERACIONS EN BUIT en desplaçaments intramunicipals, juntament amb plans de logística urbana i més centres de consolidació.",
+   "source": "PDM2020",
+   "article": "Eix 5"
+  },
+  {
+   "id": "t164q10",
+   "theme": 164,
+   "block": 15,
+   "q": "Quin període màxim d'exempció a la ZBE tenen les furgonetes N1 sense etiqueta de la DUM segons el Decret 132/2024?",
+   "options": [
+    "Sis mesos",
+    "Quatre anys",
+    "Cinc anys",
+    "Dos anys"
+   ],
+   "correct": 3,
+   "explain": "L'art. 21.5.b del Decret 132/2024 dona a les furgonetes i vehicles sense etiqueta de la distribució de mercaderies una exempció màxima de DOS ANYS per a la categoria N1 (fins a 3,5 t) i de tres anys per a les categories N2 i N3.",
+   "source": "D132_2024",
+   "article": "Art. 21.5.b"
+  },
+  {
+   "id": "t165q1",
+   "theme": 165,
+   "block": 15,
+   "q": "Què és una microplataforma logística urbana?",
+   "options": [
+    "Un petit espai de transbordament al barri",
+    "Un gran port sec de mercaderies a la perifèria",
+    "Un centre de dades de les empreses logístiques",
+    "Una estació de servei per a camions pesants"
+   ],
+   "correct": 0,
+   "explain": "Una microplataforma o micro-hub és un PETIT ESPAI LOGÍSTIC dins o molt a prop de l'àrea de repartiment on la mercaderia es TRANSBORDA per fer l'última milla amb bicicletes de càrrega, vehicles elèctrics lleugers o a peu.",
+   "source": "PDM2020",
+   "article": "Eix 5"
+  },
+  {
+   "id": "t165q2",
+   "theme": 165,
+   "block": 15,
+   "q": "Quines solucions per a la DUM obliga a incentivar l'art. 28.2 de la Llei 9/2025?",
+   "options": [
+    "Camions de més de 40 tones als centres urbans",
+    "Vehicles zero emissions i ciclologística",
+    "Repartiments diürns en doble fila autoritzada",
+    "Furgonetes dièsel de nova generació Euro 6"
+   ],
+   "correct": 1,
+   "explain": "L'art. 28.2 de la Llei 9/2025 demana a les administracions incentivar la reducció d'externalitats del transport urbà de mercaderies potenciant els VEHICLES ZERO EMISSIONS, la CICLOLOGÍSTICA i els nous models de distribució que optimitzin els repartiments.",
+   "source": "L9_2025",
+   "article": "Art. 28.2"
+  },
+  {
+   "id": "t165q3",
+   "theme": 165,
+   "block": 15,
+   "q": "Com defineix l'art. 2.o de la Llei 9/2025 el node logístic?",
+   "options": [
+    "Magatzem privat d'una sola empresa",
+    "Punt de recàrrega elèctrica per a camions",
+    "Àrea d'intercanvi modal de mercaderies",
+    "Oficina pública de gestió del transport"
+   ],
+   "correct": 2,
+   "explain": "L'art. 2.o de la Llei 9/2025 defineix el NODE LOGÍSTIC com una ÀREA geogràfica D'INTERCANVI MODAL DE MERCADERIES on es fan activitats que aporten valor afegit a la cadena de transport, com la manipulació, el processament i, si escau, l'emmagatzematge.",
+   "source": "L9_2025",
+   "article": "Art. 2.o"
+  },
+  {
+   "id": "t165q4",
+   "theme": 165,
+   "block": 15,
+   "q": "Quin objectiu fixa el pdM 2020-2025 per a la superfície coberta per centres de consolidació urbana de la DUM?",
+   "options": [
+    "Duplicar-la, fins a 10 km²",
+    "Mantenir-la estable fins al 2025",
+    "Multiplicar-la per 5, fins a 50 km²",
+    "Multiplicar-la per 3, fins a 30 km²"
+   ],
+   "correct": 3,
+   "explain": "L'eix 5 del pdM 2020-2025 té com a indicador destacat MULTIPLICAR PER 3 la superfície coberta per CENTRES DE CONSOLIDACIÓ URBANA de la DUM, fins a arribar als 30 km².",
+   "source": "PDM2020",
+   "article": "Eix 5"
+  },
+  {
+   "id": "t165q5",
+   "theme": 165,
+   "block": 15,
+   "q": "Quin és el principal inconvenient econòmic d'una microplataforma respecte del repartiment directe?",
+   "options": [
+    "El cost del doble manipulatge",
+    "L'impost especial sobre les bicicletes",
+    "L'obligació de tenir trens propis",
+    "La prohibició de repartir de dia"
+   ],
+   "correct": 0,
+   "explain": "La microplataforma afegeix un TRANSBORDAMENT: el COST DEL DOBLE MANIPULATGE, juntament amb el preu del sòl o del lloguer en zones centrals i la capacitat limitada dels cicles, és la principal limitació de viabilitat.",
+   "source": "PDM2020",
+   "article": "Eix 5"
+  },
+  {
+   "id": "t165q6",
+   "theme": 165,
+   "block": 15,
+   "q": "Quin percentatge del pressupost cobrien les subvencions de l'AMB als ajuntaments per a la ciclologística d'últim quilòmetre?",
+   "options": [
+    "Fins al 25%",
+    "Fins al 90%",
+    "Fins al 50%",
+    "El 100% sense límit"
+   ],
+   "correct": 1,
+   "explain": "La subvenció de l'AMB als ajuntaments per a l'impuls de la CICLOLOGÍSTICA D'ÚLTIM QUILÒMETRE cobria FINS AL 90% del pressupost del projecte, amb un màxim de 100.000 € per ajuntament.",
+   "source": "AMBCICLO",
+   "article": "Bases"
+  },
+  {
+   "id": "t165q7",
+   "theme": 165,
+   "block": 15,
+   "q": "Quin d'aquests criteris valoraven les bases de l'AMB per a la ciclologística municipal?",
+   "options": [
+    "Que el projecte usés furgonetes dièsel",
+    "Que el municipi no tingués ZBE",
+    "Que el gestor fos d'economia social",
+    "Que l'operador fos una multinacional"
+   ],
+   "correct": 2,
+   "explain": "Les bases de la subvenció de l'AMB a la ciclologística valoraven, entre altres criteris, tenir ZBE, que el GESTOR del servei fos una entitat d'ECONOMIA SOCIAL o d'inserció i que el projecte potenciés el comerç local.",
+   "source": "AMBCICLO",
+   "article": "Criteris"
+  },
+  {
+   "id": "t165q8",
+   "theme": 165,
+   "block": 15,
+   "q": "Quin instrument permet a l'ajuntament cedir un local o espai municipal per a una microplataforma d'un operador privat?",
+   "options": [
+    "Una contribució especial",
+    "Un conveni urbanístic de planejament",
+    "Una llicència de primera ocupació",
+    "Una concessió d'ús del domini públic"
+   ],
+   "correct": 3,
+   "explain": "L'ús privatiu d'un espai o local de DOMINI PÚBLIC municipal per un operador logístic es fa mitjançant AUTORITZACIÓ o CONCESSIÓ D'ÚS DEL DOMINI PÚBLIC, a més de les llicències o comunicacions d'activitat que corresponguin.",
+   "source": "D336_1988",
+   "article": "Concessions"
+  },
+  {
+   "id": "t165q9",
+   "theme": 165,
+   "block": 15,
+   "q": "Quins espais municipals s'esmenten sovint com a ubicació de microplataformes urbanes?",
+   "options": [
+    "Aparcaments soterranis infrautilitzats",
+    "Estacions de servei de les autopistes",
+    "Pistes dels aeroports regionals propers",
+    "Dipòsits d'aigua dels parcs urbans"
+   ],
+   "correct": 0,
+   "explain": "Els APARCAMENTS SOTERRANIS municipals INFRAUTILITZATS, els mercats i els locals de titularitat pública són ubicacions habituals de micro-hubs, perquè són a prop dels destins i poden rebre furgonetes en hores vall.",
+   "source": "PDM2020",
+   "article": "Eix 5"
+  },
+  {
+   "id": "t165q10",
+   "theme": 165,
+   "block": 15,
+   "q": "Què exigeix l'art. 15.1 del Decret 132/2024 als nous plans urbanístics en relació amb la distribució de mercaderies?",
+   "options": [
+    "Construir un port sec a cada municipi",
+    "Millorar l'operativa de la darrera etapa",
+    "Prohibir tots els repartiments nocturns",
+    "Reservar sòl per a un ferrocarril propi"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15.1 del Decret 132/2024 obliga els nous plans urbanístics i implantacions singulars a incrementar l'eficiència de la DUM i facilitar-ne la recollida pel destinatari MILLORANT L'OPERATIVA DE LA DARRERA ETAPA de la cadena de distribució.",
+   "source": "D132_2024",
+   "article": "Art. 15.1"
   }
  ]
 }
