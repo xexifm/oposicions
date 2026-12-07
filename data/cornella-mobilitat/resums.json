@@ -9952,6 +9952,552 @@
      ]
     }
    ]
+  },
+  "166": {
+   "intro": "El PROJECTE D'OBRES és el document tècnic que DEFINEIX AMB PRECISIÓ una obra perquè es pugui aprovar, contractar, executar i valorar. És un requisit previ de l'adjudicació del contracte d'obres (LCSP art. 231) i, en l'àmbit local català, el Reglament d'obres, activitats i serveis dels ens locals (ROAS, Decret 179/1995) en regula la classificació, el contingut i un procediment d'aprovació amb INFORMACIÓ PÚBLICA. Per a l'enginyer municipal de mobilitat és l'instrument de les actuacions de vialitat, carrils bici, pacificació o semaforització.",
+   "sections": [
+    {
+     "h": "1. Naturalesa i règim",
+     "list": [
+      "LCSP art. 13: és obra el resultat d'un conjunt de treballs de CONSTRUCCIÓ o d'ENGINYERIA CIVIL destinat a complir per si mateix una funció econòmica o tècnica, que té per objecte un BÉ IMMOBLE; els contractes s'han de referir a una OBRA COMPLETA, susceptible de ser lliurada a l'ús general.",
+      "LCSP art. 231.1: l'adjudicació d'un contracte d'obres requereix l'ELABORACIÓ, SUPERVISIÓ, APROVACIÓ i REPLANTEIG previs del projecte; l'aprovació correspon a l'ÒRGAN DE CONTRACTACIÓ.",
+      "ROAS art. 8: són OBRES LOCALS les que executen els ens locals per a la prestació dels serveis de la seva competència (nova planta, reforma, reparació, conservació o manteniment).",
+      "ROAS art. 9 i 10: les obres locals poden ser D'URBANITZACIÓ, regides per la LEGISLACIÓ URBANÍSTICA, o ORDINÀRIES, regides per la normativa de RÈGIM LOCAL.",
+      "ROAS art. 13 i 14: els projectes s'han de referir a obres COMPLETES; el FRACCIONAMENT només és possible si les parts són d'utilització independent, amb resolució prèvia, i mai per eludir la concurrència.",
+      "ROAS art. 19: els projectes tenen una DURACIÓ INDEFINIDA, però si sobrevenen circumstàncies que en condicionen l'execució s'han de revisar i adaptar."
+     ]
+    },
+    {
+     "h": "2. Classificació de les obres",
+     "table": {
+      "headers": [
+       "LCSP art. 232",
+       "ROAS art. 12 (obres ordinàries)"
+      ],
+      "rows": [
+       [
+        "a) Primer establiment, reforma, restauració, rehabilitació o gran reparació",
+        "a) Primer establiment, reforma o gran reparació"
+       ],
+       [
+        "b) Reparació simple",
+        "b) Reparacions menors"
+       ],
+       [
+        "c) Conservació i manteniment",
+        "c) Conservació i manteniment"
+       ],
+       [
+        "d) Demolició",
+        "—"
+       ]
+      ],
+      "cap": "Primer establiment: crea un bé immoble. Reforma: ampliació, millora, modernització, adaptació o reforç. Reparació: esmena un dany per causes fortuïtes (gran reparació si afecta l'estructura). Conservació: deteriorament pel temps o l'ús natural."
+     }
+    },
+    {
+     "h": "3. Contingut del projecte",
+     "list": [
+      "LCSP art. 233.1: MEMÒRIA (antecedents, necessitats i justificació de la solució), PLÀNOLS de conjunt i de detall, PLEC DE PRESCRIPCIONS TÈCNIQUES PARTICULARS, PRESSUPOST amb preus unitaris i descompostos i amidaments, PROGRAMA DE TREBALLS indicatiu, referències per al REPLANTEIG, ESTUDI DE SEGURETAT I SALUT (o estudi bàsic) i la resta de documentació exigida per normes.",
+      "LCSP art. 233.2: per a obres de primer establiment, reforma o gran reparació de MENYS DE 500.000 € (PBL, IVA exclòs) i per a la resta d'obres es poden SIMPLIFICAR, refondre o suprimir documents, però NO l'estudi de seguretat i salut si la seva normativa l'exigeix.",
+      "LCSP art. 233.3: el projecte ha d'incloure un ESTUDI GEOTÈCNIC, llevat que sigui incompatible amb la naturalesa de l'obra.",
+      "ROAS art. 24: documents MÍNIMS de les obres de primer establiment, reforma o gran reparació: memòria (amb el compliment de la normativa d'ACCESSIBILITAT), pressupost, plec de prescripcions tècniques i plànols.",
+      "ROAS art. 25: documents ADDICIONALS si escau: programa de treballs, proposta de classificació del contractista, relació de béns a OCUPAR o EXPROPIAR, estudi de seguretat, control de qualitat, impacte ambiental i estudi d'accessibilitat.",
+      "ROAS art. 18: el projecte s'ha de definir de manera que un FACULTATIU DIFERENT DE L'AUTOR en pugui dirigir l'execució, i amb rigor per evitar modificacions posteriors.",
+      "ROAS art. 34: per a les REPARACIONS MENORS només és preceptiu el PRESSUPOST (amb memòria i documentació tècnica si superen l'import que es fixi)."
+     ]
+    },
+    {
+     "h": "4. Pressupostos (ROAS art. 27)",
+     "list": [
+      "PRESSUPOST D'EXECUCIÓ MATERIAL (PEM): suma dels amidaments de cada unitat d'obra pel seu preu unitari i les partides alçades.",
+      "PRESSUPOST D'EXECUCIÓ PER CONTRACTA: PEM + DESPESES GENERALS (del 13% al 17%, segons fixi cada ens local) + BENEFICI INDUSTRIAL (6%) + IVA.",
+      "ROAS art. 28: els preus es basen en COSTOS DIRECTES (mà d'obra, materials, maquinària) i INDIRECTES (instal·lacions d'obra, personal tècnic adscrit, imprevistos), aquests darrers com a percentatge sobre els directes.",
+      "Obres per la mateixa administració: pressupost d'execució material, més el que cobrin els empresaris col·laboradors, i l'IVA com a partida independent."
+     ]
+    },
+    {
+     "h": "5. Procediment d'aprovació",
+     "list": [
+      "SUPERVISIÓ (LCSP art. 235): informe PRECEPTIU de l'oficina de supervisió de projectes si el PBL és IGUAL O SUPERIOR A 500.000 € (IVA exclòs); per sota és facultatiu, llevat que l'obra afecti l'ESTABILITAT, la SEGURETAT o l'ESTANQUEÏTAT.",
+      "ROAS art. 36: si el projecte no l'han fet els serveis tècnics propis, aquests n'han d'emetre un INFORME previ; si l'ens no en té, l'emet el consell comarcal, la diputació o la Generalitat.",
+      "ROAS art. 37: APROVACIÓ INICIAL, INFORMACIÓ PÚBLICA mínima de TRENTA DIES (amb notificació individual als afectats) i APROVACIÓ DEFINITIVA, en un termini màxim de SIS MESOS des de l'aprovació inicial; si no, CADUCITAT.",
+      "ROAS art. 37.6: les obres de conservació i manteniment, les reparacions menors i les meres instal·lacions complementàries només requereixen l'aprovació de la documentació per l'òrgan competent.",
+      "ROAS art. 38: aprova l'òrgan competent per contractar, però el PLE si comporta EXPROPIACIÓ FORÇOSA; l'aprovació definitiva es publica al BOP, al DOGC i al tauler d'anuncis.",
+      "ROAS art. 40: l'aprovació del projecte comporta la DECLARACIÓ D'UTILITAT PÚBLICA i la necessitat d'ocupació dels béns afectats.",
+      "LCSP DA 2a: l'ALCALDE és òrgan de contractació si el valor estimat no supera el 10% dels recursos ordinaris ni 6 milions d'euros; si no, el PLE.",
+      "LCSP art. 236 i 237: REPLANTEIG previ (realitat geomètrica i DISPONIBILITAT DELS TERRENYS) i ACTA DE COMPROVACIÓ DEL REPLANTEIG en el termini màxim d'un mes des de la formalització, amb què comença l'execució."
+     ]
+    },
+    {
+     "h": "6. Projecte i obra conjunts",
+     "list": [
+      "LCSP art. 234: la contractació conjunta de projecte i obra és EXCEPCIONAL: motius tècnics que vinculin l'empresari als estudis o obres de dimensió excepcional o dificultat tècnica singular.",
+      "Cal un AVANTPROJECTE o, si escau, unes bases tècniques redactades per l'administració; el contractista presenta el projecte per a la seva supervisió, aprovació i replanteig.",
+      "ROAS art. 21: l'AVANTPROJECTE s'usa en obres de gran magnitud o complexitat o amb diverses solucions possibles; no té caràcter executiu."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Seqüència LCSP",
+     "p": [
+      "Elaboració, supervisió, aprovació i replanteig; després, acta de comprovació del replanteig."
+     ]
+    },
+    {
+     "h": "ROAS",
+     "p": [
+      "Aprovació inicial, informació pública de 30 dies i aprovació definitiva en 6 mesos."
+     ]
+    },
+    {
+     "h": "Llindar de 500.000 €",
+     "p": [
+      "Supervisió preceptiva i límit per simplificar documents del projecte."
+     ]
+    }
+   ]
+  },
+  "167": {
+   "intro": "La MOBILITAT AMB PERSPECTIVA DE GÈNERE analitza com els ROLS DE GÈNERE condicionen la manera de desplaçar-se i planifica la mobilitat a partir de la VIDA QUOTIDIANA i no només del viatge laboral. Històricament els sistemes de transport s'han dissenyat amb un enfocament ANDROCÈNTRIC: desplaçaments lineals i radials, per feina i en vehicle privat. Les dones, que assumeixen la major part de les tasques de CURA, tenen una mobilitat més sostenible, complexa i encadenada. La Llei 9/2025 i la Guia de l'ATM (2023) en fan un criteri de planificació.",
+   "sections": [
+    {
+     "h": "1. Marc normatiu i guies",
+     "list": [
+      "Llei 9/2025, art. 5.3: principi rector de PERSPECTIVES DE GÈNERE i igualtat de tracte i no-discriminació en els sistemes de transport.",
+      "Llei 9/2025, art. 31: les administracions han d'ANALITZAR les seves polítiques per detectar dificultats d'accés segons SEXE, EDAT o PODER ADQUISITIU, adoptar mesures amb INDICADORS de seguiment i es recomana incloure l'anàlisi en els PLANS DE MOBILITAT.",
+      "Llei 9/2025, art. 89.1: les dades estadístiques de transport i mobilitat s'han de publicar DESAGREGADES PER SEXE I EDAT.",
+      "Llei 9/2025, art. 29.3.f: la planificació del mobiliari i la IL·LUMINACIÓ ha de considerar la percepció de SEGURETAT, especialment a la nit.",
+      "Decret 344/2006, art. 10: els estudis d'avaluació de la mobilitat generada han d'incloure INDICADORS DE GÈNERE.",
+      "Guia per a la integració de la perspectiva de gènere als PMUS (ATM, 2023): metodologia per fases (marc conceptual, diagnosi, propostes i indicadors) i eines participatives com les MARXES EXPLORATÒRIES."
+     ]
+    },
+    {
+     "h": "2. Patrons de mobilitat (EMEF 2021, SIMMB)",
+     "table": {
+      "headers": [
+       "Indicador",
+       "Dones",
+       "Homes"
+      ],
+      "rows": [
+       [
+        "A peu",
+        "50,6%",
+        "42,1%"
+       ],
+       [
+        "Transport públic",
+        "17,0%",
+        "10,9%"
+       ],
+       [
+        "Vehicle privat motoritzat",
+        "30,8%",
+        "43%"
+       ],
+       [
+        "Bicicleta",
+        "0,9%",
+        "2,8%"
+       ],
+       [
+        "Motiu: acompanyar o tenir cura de persones",
+        "10,1%",
+        "7,0%"
+       ],
+       [
+        "Motiu: compres quotidianes",
+        "10,1%",
+        "8,0%"
+       ],
+       [
+        "Mobilitat ocupacional (feina i estudis)",
+        "15,0%",
+        "19,4%"
+       ]
+      ],
+      "cap": "Font: EMEF 2021, recollida a la Guia de l'ATM. Les dones fan també més desplaçaments intermunicipals."
+     }
+    },
+    {
+     "h": "3. Conceptes clau",
+     "list": [
+      "MOBILITAT DE LA CURA: desplaçaments per compres quotidianes, acompanyar infants o persones grans, anar al metge o fer gestions de la llar; tradicionalment invisibilitzats en les enquestes, que els agrupaven com a 'altres'.",
+      "Desplaçaments POLIGONALS o ENCADENATS: les dones fan més desplaçaments i per més motius, enllaçant activitats en una mateixa sortida; recorren distàncies més curtes i properes.",
+      "DOBLE I TRIPLE JORNADA: treball remunerat, domèstic i de cura; segons l'Enquesta d'ús del temps de l'Institut Català de les Dones (2017), les dones fan el 63% de les tasques domèstiques.",
+      "INTERSECCIONALITAT: el gènere es combina amb l'edat, l'origen, la renda, la discapacitat o el territori.",
+      "PERCEPCIÓ DE SEGURETAT: la por a l'espai públic, sobretot de nit, condiciona horaris, recorreguts i modes; l'Enquesta d'assetjament sexual del 2020 (ATM i IERMB) indica que el 57% de les usuàries habituals del transport públic n'ha patit algun tipus en dos anys, i el 91,6% de les dones de 16 a 29 anys."
+     ]
+    },
+    {
+     "h": "4. Diagnosi amb perspectiva de gènere",
+     "list": [
+      "Dades DESAGREGADES per sexe i edat i enquestes que recullin la cadena de desplaçaments i els motius de cura.",
+      "Eines qualitatives: MARXES EXPLORATÒRIES (recorreguts en grup per avaluar l'entorn), grups de discussió, mapes de percepció i entrevistes.",
+      "Anàlisi de l'entorn: il·luminació, visibilitat, racons, passos soterranis, ponts, activitat a planta baixa, presència de persones i manteniment.",
+      "Anàlisi del transport públic: freqüències fora de l'hora punta, cobertura de les connexions transversals i de barri, accessibilitat dels vehicles i parades, servei nocturn.",
+      "Participació diversa en la taula de mobilitat i lideratge femení en la planificació."
+     ]
+    },
+    {
+     "h": "5. Propostes",
+     "list": [
+      "Prioritzar la mobilitat A PEU, en BICICLETA i en TRANSPORT PÚBLIC, que són més sostenibles i més EQUITATIUS.",
+      "Itineraris de vianants continus i accessibles que connectin equipaments de cura, comerç i transport; espais de DESCANS i ESPERA.",
+      "Transport públic amb bones FREQÜÈNCIES tot el dia, xarxes en malla i no només radials, PARADES A DEMANDA nocturnes al bus i bon servei als equipaments.",
+      "Integració tarifària que no penalitzi els TRANSBORDAMENTS de les cadenes de viatges.",
+      "Entorns SEGURS: il·luminació a escala de vianant, visibilitat, senyalització i eliminació de racons; protocols contra l'assetjament al transport públic.",
+      "Indicadors de seguiment desagregats (quota modal per sexe, percepció de seguretat, ús nocturn) incorporats al PMUS."
+     ]
+    },
+    {
+     "h": "6. Aplicació a Cornellà",
+     "list": [
+      "El PMUS 2024-2030 de Cornellà, com a pla de mobilitat sostenible, ha d'incorporar l'anàlisi, les mesures i els indicadors recomanats per l'art. 31 de la Llei 9/2025.",
+      "Els estudis de mobilitat generada dels nous desenvolupaments han d'incloure indicadors de gènere (Decret 344/2006).",
+      "Les auditories de la Bicivia mostren una presència femenina molt inferior a la masculina en l'ús de la bicicleta, cosa que demana xarxes més segures i contínues."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Paradigma",
+     "p": [
+      "De la mobilitat laboral i en cotxe a la mobilitat de la vida quotidiana i de la cura."
+     ]
+    },
+    {
+     "h": "Dades EMEF 2021",
+     "p": [
+      "Dones: 50,6% a peu i 17% en transport públic; homes: 43% en vehicle privat."
+     ]
+    },
+    {
+     "h": "Llei 9/2025",
+     "p": [
+      "Art. 5.3 (principi), art. 31 (anàlisi i indicadors) i art. 89 (dades per sexe i edat)."
+     ]
+    }
+   ]
+  },
+  "168": {
+   "intro": "Les NOVES TECNOLOGIES transformen la gestió de la mobilitat: SISTEMES DE TRANSPORT INTEL·LIGENTS (STI o ITS), sensors i dades massives, vehicles connectats i AUTOMATITZATS, electrificació, aplicacions mòbils i intel·ligència artificial. Per a l'administració local són eines per GESTIONAR millor el trànsit i el transport públic, INFORMAR en temps real, CONTROLAR (ZBE, zona blava, carrils bus) i PLANIFICAR amb dades. La Llei 9/2025 fa de la DIGITALITZACIÓ un principi rector i regula les dades obertes, els vehicles automatitzats i un espai controlat de proves.",
+   "sections": [
+    {
+     "h": "1. Marc normatiu",
+     "list": [
+      "Llei 9/2025, art. 5.6: principi rector de DIGITALITZACIÓ: aprofitar el potencial de la tecnologia per adequar el sistema a les necessitats de la ciutadania i del sector productiu.",
+      "Directrius Nacionals de Mobilitat, directriu 2: aplicar les NOVES TECNOLOGIES a la millora de la INFORMACIÓ EN TEMPS REAL per als usuaris del vehicle privat i del transport públic.",
+      "Llei 9/2025, art. 13: l'ESPAI DE DADES INTEGRAT DE MOBILITAT (EDIM), instrument digital del Sistema General de Mobilitat Sostenible amb dades d'oferta, demanda, serveis, costos i infraestructures.",
+      "Llei 9/2025, art. 85-91: DADES OBERTES dels serveis i infraestructures de transport, gratuïtes i actualitzades, a través del PUNT D'ACCÉS NACIONAL DE TRANSPORT MULTIMODAL (Directiva 2010/40/UE de sistemes de transport intel·ligents).",
+      "Llei 9/2025, art. 62-79: ESPAI CONTROLAT DE PROVES (sandbox) per a projectes pilot d'innovació en mobilitat sense cobertura en la regulació existent.",
+      "Llei 9/2025, art. 81-84: introducció progressiva dels VEHICLES AUTOMATITZATS i OFICINA per a la Facilitació de Proves de Vehicles Automatitzats en Vies Públiques (OFVA), gestionada per la DGT.",
+      "Decret 344/2006, art. 14.l: les implantacions singulars han de preveure infraestructures que enviïn VÍDEO i DADES en temps real al centre de control de trànsit."
+     ]
+    },
+    {
+     "h": "2. Tecnologies i aplicacions",
+     "table": {
+      "headers": [
+       "Àmbit",
+       "Tecnologies"
+      ],
+      "rows": [
+       [
+        "Gestió del trànsit",
+        "Semàfors ADAPTATIUS i centralitzats, detectors (espires, radar, vídeo), panells de missatge variable, centre de control"
+       ],
+       [
+        "Transport públic",
+        "Sistema d'ajuda a l'explotació (SAE) amb GPS, PRIORITAT SEMAFÒRICA al bus, informació a les parades, validació sense contacte (T-mobilitat)"
+       ],
+       [
+        "Control i disciplina",
+        "Càmeres de LECTURA DE MATRÍCULES (ZBE, carrils bus, zones d'accés restringit), aplicacions de zona blava, sensors de places"
+       ],
+       [
+        "Dades",
+        "Aforaments automàtics, comptadors de bicis i vianants, dades de telefonia mòbil, big data, plataformes de ciutat"
+       ],
+       [
+        "Vehicle",
+        "Electrificació, vehicle CONNECTAT (comunicació vehicle-infraestructura) i AUTOMATITZAT"
+       ],
+       [
+        "Usuari",
+        "Aplicacions d'informació, planificació i pagament, serveis compartits i a demanda (MaaS, tema 169)"
+       ]
+      ],
+      "cap": "Totes comparteixen la seqüència: CAPTAR dades, PROCESSAR-LES, ACTUAR sobre el sistema i INFORMAR l'usuari."
+     }
+    },
+    {
+     "h": "3. Vehicles automatitzats",
+     "list": [
+      "Principis de l'art. 81 de la Llei 9/2025: seguretat física i CIBERSEGURETAT, sostenibilitat, bona regulació, protecció dels drets i de les dades (inclusiva i no discriminatòria), col·laboració público-privada i coordinació entre administracions.",
+      "OFVA (art. 82): FINESTRETA ÚNICA per informar i tramitar les autoritzacions de proves en vies públiques, desenvolupada i gestionada per la DGT.",
+      "Art. 83: les sol·licituds per a serveis amb vehicles automatitzats tenen PREFERÈNCIA per accedir a l'espai controlat de proves.",
+      "Reptes: convivència amb vianants i ciclistes, responsabilitat, ocupació de l'espai, risc d'augment de quilòmetres recorreguts si no es combinen amb el transport públic i el vehicle compartit."
+     ]
+    },
+    {
+     "h": "4. L'espai controlat de proves (sandbox)",
+     "list": [
+      "Permet provar de manera CONTROLADA i DELIMITADA projectes pilot innovadors que no tenen cobertura en la regulació existent, sota un PROTOCOL de proves.",
+      "Els projectes han de tenir un PROTOTIP amb una funcionalitat mínima i mesures de SEGURETAT adequades (art. 65).",
+      "L'admissió NO és una autorització per exercir l'activitat regulada ni té caràcter indefinit (art. 64.2).",
+      "Principis: PROPORCIONALITAT, SEGURETAT JURÍDICA, transparència i rendició de comptes (art. 62); la Secretaria d'Estat de Transports n'exerceix d'Oficina gestora."
+     ]
+    },
+    {
+     "h": "5. Riscos i criteris de l'administració local",
+     "list": [
+      "PROTECCIÓ DE DADES: les càmeres i els sensors tracten dades personals (matrícules, posicions), amb necessitat d'avaluació d'impacte, minimització i informació.",
+      "CIBERSEGURETAT dels sistemes semafòrics i de control.",
+      "INTEROPERABILITAT i estàndards oberts per evitar la dependència d'un proveïdor (per exemple, protocols OCPI en la recàrrega, Decret 132/2024).",
+      "BRETXA DIGITAL: mantenir canals presencials i accessibles (la Llei 9/2025 exigeix que les aplicacions compleixin la normativa d'accessibilitat).",
+      "La tecnologia és un MITJÀ: ha de servir els objectius del PMUS (seguretat, canvi modal, qualitat de l'aire) i avaluar-se amb indicadors."
+     ]
+    },
+    {
+     "h": "6. Exemples propers",
+     "list": [
+      "CIVICAT del Servei Català de Trànsit i el BESSÓ DIGITAL de l'anell metropolità previst al Pla de seguretat viària 2024-2026.",
+      "T-MOBILITAT: el nou sistema de validació i pagament del transport públic de Catalunya.",
+      "Serveis de bus A DEMANDA digitalitzats (El Meu Bus de TMB, Clic.cat de la Generalitat).",
+      "Punts de recàrrega de vehicle elèctric amb pagament amb targeta i interoperabilitat (Decret 132/2024, art. 14)."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Principi",
+     "p": [
+      "Digitalització (Llei 9/2025, art. 5.6) i informació en temps real (DNM, directriu 2)."
+     ]
+    },
+    {
+     "h": "Dades",
+     "p": [
+      "EDIM (art. 13) i Punt d'Accés Nacional de Transport Multimodal (art. 90)."
+     ]
+    },
+    {
+     "h": "Innovació",
+     "p": [
+      "Sandbox (art. 62-79) i OFVA de la DGT per als vehicles automatitzats (art. 82)."
+     ]
+    }
+   ]
+  },
+  "169": {
+   "intro": "La MOBILITAT COM A SERVEI (MaaS, Mobility as a Service) integra en una sola plataforma digital la INFORMACIÓ, la PLANIFICACIÓ, la RESERVA i el PAGAMENT de diferents modes (transport públic, bicicleta i vehicles compartits, taxi, bus a demanda, aparcament), de manera que l'usuari 'compra mobilitat' i no vehicles. L'objectiu públic és fer que la combinació de modes sostenibles sigui tan còmoda com el cotxe propi. La Llei 9/2025 en dona la definició (art. 2.b) i obliga les administracions a fomentar-la (art. 92).",
+   "sections": [
+    {
+     "h": "1. Definició i marc legal",
+     "list": [
+      "Llei 9/2025, art. 2.b: APLICACIÓ DE MOBILITAT COM A SERVEI és una eina digital que INTEGRA informació de l'oferta de transport en diversos modes i la posa a disposició de manera INDIVIDUALITZADA perquè l'usuari decideixi les etapes del viatge optimitzant temps, cost o emissions.",
+      "Llei 9/2025, art. 92.1: les administracions FOMENTARAN les aplicacions MaaS i els SISTEMES INTEGRATS D'INFORMACIÓ I VENDA, prioritzant la MOBILITAT QUOTIDIANA i incorporant informació en TEMPS REAL de retards, incidències i cancel·lacions.",
+      "Art. 92.2: el Fòrum Territorial de Mobilitat Sostenible aprovarà un PLA per implantar aquests sistemes, fomentant solucions INTEROPERABLES.",
+      "Art. 92.3: les aplicacions han de complir la normativa d'ACCESSIBILITAT de les persones amb discapacitat a les tecnologies de la informació.",
+      "Art. 92.4 i 92.5: els acords entre operadors i venedors independents de bitllets multimodals han de ser RAONABLES, JUSTOS, TRANSPARENTS i PROPORCIONATS, amb supervisió de la COMISSIÓ NACIONAL DELS MERCATS I LA COMPETÈNCIA (CNMC).",
+      "Llei 9/2025, art. 85 i 90: obligació de DADES OBERTES dels serveis de transport, base tècnica perquè les plataformes MaaS funcionin."
+     ]
+    },
+    {
+     "h": "2. Nivells d'integració",
+     "table": {
+      "headers": [
+       "Nivell",
+       "Integració"
+      ],
+      "rows": [
+       [
+        "0",
+        "Cap integració: serveis i aplicacions separats per a cada mode"
+       ],
+       [
+        "1",
+        "D'INFORMACIÓ: planificador multimodal amb horaris, preus i temps real"
+       ],
+       [
+        "2",
+        "De RESERVA i PAGAMENT: un sol compte per trobar, reservar i pagar els viatges"
+       ],
+       [
+        "3",
+        "De l'OFERTA: paquets o subscripcions (abonaments que combinen transport públic, bici compartida, taxi...)"
+       ],
+       [
+        "4",
+        "D'objectius SOCIALS: la plataforma incorpora incentius i polítiques públiques (reducció del cotxe, sostenibilitat)"
+       ]
+      ],
+      "cap": "Tipologia habitual a la literatura tècnica; el rol públic creix als nivells 3 i 4."
+     }
+    },
+    {
+     "h": "3. Serveis que s'integren",
+     "list": [
+      "TRANSPORT PÚBLIC (columna vertebral del MaaS): metro, bus, tramvia, rodalies.",
+      "Llei 9/2025, art. 2.w: SERVEIS DE MOBILITAT COMPARTIDA: posada a disposició de vehicles per a lloguer SENSE CONDUCTOR per períodes curts (carsharing, motosharing, bicicleta compartida, patinets).",
+      "Llei 9/2025, art. 2.x: MOBILITAT COL·LABORATIVA o carpooling: diverses persones comparteixen un viatge en turisme, a títol no onerós llevat de compartir despeses.",
+      "Llei 9/2025, art. 2.u: TRANSPORT PÚBLIC A LA DEMANDA, prestat prèvia sol·licitud de l'usuari en el marc d'un contracte públic.",
+      "Taxi, VTC, aparcaments (zona blava, P+R) i punts de recàrrega.",
+      "Llei 9/2025, art. 2.p: NODES DE SERVEIS DE MOBILITAT: instal·lacions d'intercanvi on es connecten el transport públic, els serveis compartits i la mobilitat activa (la dimensió física del MaaS)."
+     ]
+    },
+    {
+     "h": "4. Actors i models de governança",
+     "list": [
+      "USUARIS, OPERADORS de transport, PROVEÏDOR DE LA PLATAFORMA MaaS (integrador), proveïdors de dades i pagament i AUTORITAT PÚBLICA de transport.",
+      "Models: liderat pel SECTOR PÚBLIC (l'autoritat del transport fa d'integradora), liderat pel SECTOR PRIVAT o MIXT; a l'àrea de Barcelona l'ATM i la T-MOBILITAT són la base tarifària i tecnològica.",
+      "Riscos d'un model privat: priorització de serveis rendibles, competència amb el transport públic, captura de dades i bretxa digital.",
+      "Rol de l'administració: garantir DADES OBERTES i estàndards, INTEGRACIÓ TARIFÀRIA, regulació dels serveis compartits a la via pública (llicències, aparcament de vehicles compartits) i protecció de dades."
+     ]
+    },
+    {
+     "h": "5. Digitalització del transport públic",
+     "list": [
+      "Validació sense contacte i compte en línia (T-mobilitat): permet tarifes per ús, topalls i descomptes automàtics.",
+      "Informació en temps real (SAE) a les parades i a les aplicacions; dades obertes en formats estàndard (com GTFS).",
+      "Serveis A DEMANDA digitals (El Meu Bus de TMB, Clic.cat de la Generalitat) per cobrir zones i horaris de baixa demanda.",
+      "Pagament integrat de l'aparcament d'intercanvi i del transport (el P+R de Cornellà es vincula a l'app de l'AMB i a la validació del títol)."
+     ]
+    },
+    {
+     "h": "6. Beneficis i avaluació",
+     "list": [
+      "Beneficis potencials: reducció de la dependència del COTXE PROPI, més ús del transport públic i dels modes compartits, millor experiència d'usuari i dades per a la planificació.",
+      "Condicions d'èxit: OFERTA de transport públic de qualitat, densitat de serveis compartits, integració tarifària i confiança en la plataforma.",
+      "Indicadors: usuaris actius, viatges multimodals, quota modal del cotxe dels usuaris, vendes de paquets i satisfacció.",
+      "Inclusió: mantenir canals no digitals i tarifes socials perquè la digitalització no exclogui ningú."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Definició",
+     "p": [
+      "Eina digital que integra l'oferta de diversos modes i permet planificar, reservar i pagar (Llei 9/2025, art. 2.b)."
+     ]
+    },
+    {
+     "h": "Art. 92",
+     "p": [
+      "Fomentar aplicacions MaaS i sistemes integrats d'informació i venda, interoperables i accessibles."
+     ]
+    },
+    {
+     "h": "Clau",
+     "p": [
+      "El transport públic és la columna vertebral; dades obertes i integració tarifària en són la base."
+     ]
+    }
+   ]
+  },
+  "170": {
+   "intro": "La CIUTAT DELS QUINZE MINUTS és un model urbà en què les persones poden accedir a les necessitats bàsiques de la vida quotidiana (habitatge, feina, comerç, salut, educació i lleure) en uns QUINZE MINUTS A PEU o en BICICLETA des de casa. El concepte es va formular el 2016 a la Universitat de la Sorbona i es va popularitzar a partir del 2020 amb la seva aplicació a París. Connecta urbanisme i mobilitat: més que fer el desplaçament més ràpid, es tracta de fer-lo MÉS CURT o innecessari. La Llei 9/2025 el recull com a principi de 'CIUTAT DE PROXIMITAT'.",
+   "sections": [
+    {
+     "h": "1. Marc normatiu",
+     "list": [
+      "Llei 9/2025, art. 5.11: principi de FOMENT DE LA CIUTAT DE PROXIMITAT: coordinar les polítiques urbanes, econòmiques i de mobilitat perquè s'ESCURCI LA LONGITUD dels desplaçaments, es redueixin els desplaçaments contaminants i disminueixin els impactes ambientals.",
+      "Llei 9/2025, art. 29.1: promoure models territorials i urbans de PROXIMITAT amb una planificació que fomenti la CIUTAT COMPACTA, els USOS MIXTOS del sòl i la proximitat a les activitats, serveis, dotacions i llocs de treball i lleure.",
+      "Llei 9/2025, art. 29.3: reforçar el paper dels carrers i places com a espais de vida i relació, amb repartiment equilibrat de l'espai, CALMAT DEL TRÀNSIT, itineraris a peu continus, xarxa ciclable protegida, accessibilitat, entorns escolars segurs i MOBILIARI (bancs, fonts, ombra).",
+      "Llei 9/2003, art. 3.a: integrar les polítiques de desenvolupament urbà i de mobilitat per minimitzar els desplaçaments habituals.",
+      "Guia de l'ATM de gènere als PMUS: activitats quotidianes accessibles en un radi de mobilitat a peu d'entre VUIT I DEU MINUTS."
+     ]
+    },
+    {
+     "h": "2. Components del model",
+     "table": {
+      "headers": [
+       "Component",
+       "Contingut"
+      ],
+      "rows": [
+       [
+        "DENSITAT",
+        "Població suficient per sostenir comerç, serveis i transport públic a prop"
+       ],
+       [
+        "PROXIMITAT",
+        "Distàncies curtes entre habitatge i activitats; xarxa de carrers permeable"
+       ],
+       [
+        "DIVERSITAT",
+        "USOS MIXTOS: habitatge, comerç, feina, equipaments i espais verds barrejats"
+       ],
+       [
+        "DIGITALITZACIÓ",
+        "Teletreball, tràmits i serveis en línia que eviten desplaçaments"
+       ]
+      ],
+      "cap": "Funcions socials que ha de cobrir cada barri: viure, treballar, proveir-se, tenir cura (salut), aprendre i gaudir."
+     }
+    },
+    {
+     "h": "3. Condicions urbanes",
+     "list": [
+      "DOTACIONS de proximitat distribuïdes per barris: escoles, CAP, mercats, biblioteques, centres esportius i parcs.",
+      "COMERÇ DE PROXIMITAT a planta baixa i activitat econòmica integrada a la trama urbana (no només polígons monofuncionals).",
+      "ESPAI PÚBLIC de qualitat: voreres amples, zones de vianants i de prioritat invertida, verd urbà, ombra i llocs per seure.",
+      "XARXA CICLABLE contínua i segura i aparcaments de bicicleta.",
+      "TRANSPORT PÚBLIC per als desplaçaments que no es poden fer en proximitat (feina metropolitana, hospitals, universitats): la ciutat de 15 minuts no substitueix la xarxa metropolitana sinó que la complementa.",
+      "HABITATGE assequible i divers per evitar que la millora del barri en expulsi els residents (gentrificació)."
+     ]
+    },
+    {
+     "h": "4. Instruments de l'administració local",
+     "list": [
+      "PLANEJAMENT URBANÍSTIC: qualificacions que permetin usos mixtos, reserves per a equipaments i densitats adequades.",
+      "PMUS: pacificació, xarxes de vianants i bicicleta, aparcament i distribució de mercaderies coherents amb la proximitat.",
+      "Projectes de transformació de l'espai públic: superilles, eixos verds, entorns escolars i urbanisme tàctic.",
+      "Polítiques de COMERÇ, equipaments i horaris; descentralització de serveis municipals.",
+      "Indicadors d'ACCESSIBILITAT: percentatge de població amb cada servei bàsic a menys de 15 minuts a peu (isòcrones), quota de desplaçaments a peu i en bici, longitud mitjana dels desplaçaments."
+     ]
+    },
+    {
+     "h": "5. Crítiques i límits",
+     "list": [
+      "No tots els serveis poden ser de proximitat (hospitals, universitats, llocs de treball especialitzats): cal una bona XARXA METROPOLITANA.",
+      "Risc de GENTRIFICACIÓ i d'augment del preu de l'habitatge als barris millorats.",
+      "Necessita DENSITAT: és difícil d'aplicar en urbanitzacions disperses de baixa densitat.",
+      "Debat públic i desinformació: el model no restringeix la llibertat de moviment, sinó que amplia les opcions properes."
+     ]
+    },
+    {
+     "h": "6. Aplicació a Cornellà",
+     "list": [
+      "Ciutat COMPACTA i densa, amb barris ben dotats i bona cobertura de transport públic (metro, tramvia, rodalies i FGC), condicions favorables al model.",
+      "El projecte CORNELLÀ NATURA (eixos verds, pacificació i mobilitat activa) i el PMUS 2024-2030 són els instruments locals per reforçar la proximitat.",
+      "Els CAMINS ESCOLARS i els entorns escolars segurs aproximen el model a la mobilitat autònoma dels infants (Llei 9/2025, art. 29.4.h)."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Concepte",
+     "p": [
+      "Serveis bàsics a uns 15 minuts a peu o en bici; desplaçaments més curts, no més ràpids."
+     ]
+    },
+    {
+     "h": "Llei 9/2025",
+     "p": [
+      "Art. 5.11 (ciutat de proximitat) i art. 29 (ciutat compacta i usos mixtos)."
+     ]
+    },
+    {
+     "h": "Components",
+     "p": [
+      "Densitat, proximitat, diversitat d'usos i digitalització."
+     ]
+    }
+   ]
   }
  },
  "_meta": {
