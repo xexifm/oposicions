@@ -1,91 +1,18 @@
 {
  "_meta": {
-  "info": "Temari general per a les convocatòries de places del grup A1 (part comuna, 18 temes), Annex III aprovat pel Ple de l'Ajuntament de Cornellà de Llobregat el 31-01-2024. Material d'estudi no oficial generat amb IA."
+  "info": "Oposició de tècnic/a superior enginyer/a industrial (ENGINYER/A D'ACTIVITATS, FA130, i CAP D'OBRES I SERVEIS DE MANTENIMENT, FA127; grup A1) de l'Ajuntament de Cornellà de Llobregat: bases específiques BOPB 18-12-2026 (CVE 202610197995). Temes 1-18: temari general A1 (Annex III de les Bases Generals). Temes 101-172: temari específic 1-72 de l'Annex I (tema 1NN = específic NN). Material d'estudi no oficial generat amb IA; contrasta sempre amb la normativa vigent abans de l'examen."
  },
- "norms": {
-  "CE1978": {
-   "name": "Constitució espanyola de 1978",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
-  },
-  "LOPJ": {
-   "name": "LO 6/1985 del poder judicial",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
-  },
-  "EAC2006": {
-   "name": "Estatut d'autonomia de Catalunya (LO 6/2006)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"
-  },
-  "TUE": {
-   "name": "Tractat de la Unió Europea (versió consolidada)",
-   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M/TXT"
-  },
-  "TFUE": {
-   "name": "Tractat de funcionament de la UE (versió consolidada)",
-   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"
-  },
-  "LRBRL": {
-   "name": "Llei 7/1985 reguladora de les bases del règim local",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
-  },
-  "TRRL": {
-   "name": "RDL 781/1986 (TR disposicions règim local)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-9865"
-  },
-  "DL2_2003": {
-   "name": "DL 2/2003 (TR Llei municipal i de règim local de Catalunya)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2003/04/28/2"
-  },
-  "CEAL": {
-   "name": "Carta europea de l'autonomia local (1985)",
-   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-4370"
-  },
-  "TRLHL": {
-   "name": "RDL 2/2004 (TR Llei reguladora de les hisendes locals)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
-  },
-  "L39_2015": {
-   "name": "Llei 39/2015 del procediment administratiu comú",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
-  },
-  "L40_2015": {
-   "name": "Llei 40/2015 de règim jurídic del sector públic",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
-  },
-  "LJCA": {
-   "name": "Llei 29/1998 de la jurisdicció contenciosa administrativa",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718"
-  },
-  "LCSP": {
-   "name": "Llei 9/2017 de contractes del sector públic",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
-  },
-  "L38_2003": {
-   "name": "Llei 38/2003 general de subvencions",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977"
-  },
-  "ROAS": {
-   "name": "Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1995/06/13/179"
-  },
-  "L33_2003": {
-   "name": "Llei 33/2003 del patrimoni de les administracions públiques",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254"
-  },
-  "RD1372_1986": {
-   "name": "RD 1372/1986 (Reglament de béns de les entitats locals)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958"
-  },
-  "D336_1988": {
-   "name": "Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1988/10/17/336"
-  },
-  "TREBEP": {
-   "name": "RDL 5/2015 (TR Estatut bàsic de l'empleat públic)",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
-  },
-  "CORN": {
-   "name": "Ajuntament de Cornellà de Llobregat",
-   "url": "https://www.cornella.cat"
+ "format": {
+  "label": "l'Exercici 1 de la Base 10.1 (20 preguntes tipus test, 19 punts, mínim 9,5)",
+  "questions": 20,
+  "minutes": 30,
+  "maxPoints": 19,
+  "penalty": 0.25,
+  "minScore": 9.5,
+  "cases": {
+   "maxPoints": 38,
+   "minScore": 19,
+   "minutesPerCase": 60
   }
  },
  "blocks": {
@@ -93,7 +20,18 @@
   "2": "Règim local i hisendes locals",
   "3": "Fonts, acte i procediment administratiu",
   "4": "Contractació, foment, serveis i béns",
-  "5": "Sanció, responsabilitat i funció pública"
+  "5": "Sanció, responsabilitat i funció pública",
+  "6": "Específic · Contractació d'obres, subministraments i serveis",
+  "7": "Específic · Obres locals i seguretat i salut",
+  "8": "Específic · CTE (HS, HR, SUA), accessibilitat i ascensors",
+  "9": "Específic · Seguretat contra incendis i autoprotecció",
+  "10": "Específic · Baixa tensió i enllumenat públic",
+  "11": "Específic · Energia, eficiència i renovables",
+  "12": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+  "13": "Específic · Sanejament i serveis en sòl públic",
+  "14": "Específic · Intervenció administrativa en les activitats",
+  "15": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+  "16": "Específic · Cornellà: residus, equipaments, ZBE i ordenances"
  },
  "temari": [
   {
@@ -282,6 +220,1044 @@
     "TREBEP",
     "CE1978"
    ]
+  },
+  {
+   "num": 101,
+   "title": "La contractació administrativa en l'àmbit tècnic municipal (Llei 9/2017, de 8 de novembre, de contractes del sector públic). Tipologia de contractes aplicables a obres, subministraments i serveis. La tramitació d'urgència i d'emergència.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 102,
+   "title": "L'expedient de contractació. La memòria justificativa. Plecs de clàusules administratives particulars i plecs de prescripcions tècniques d'un contracte.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 103,
+   "title": "La selecció del contractista. Procediments, formes i criteris d'adjudicació. Garanties.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 104,
+   "title": "El contracte d'obres. Projectes d'obres, avantprojectes i estudis previs. Estructura documental dels projectes. Supervisió i aprovació. Direcció d'obra, certificacions, modificacions del contracte, recepció i liquidació.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP",
+    "ROAS"
+   ]
+  },
+  {
+   "num": 105,
+   "title": "El contracte de subministrament: règim jurídic, execució, modificació, compliment i resolució.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 106,
+   "title": "El contracte de serveis: règim jurídic, execució, modificació, compliment i resolució.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 107,
+   "title": "El contracte de concessió de serveis: actuacions preparatòries, drets i obligacions del concessionari, prerrogatives i drets de l'Administració, règim econòmic, subcontractació i extinció.",
+   "block": 6,
+   "blockName": "Específic · Contractació d'obres, subministraments i serveis",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "num": 108,
+   "title": "El Reglament d'obres, activitats i serveis dels ens locals (ROAS, Decret 179/1995, de 13 de juny). Tipologia d'obres locals i procediment d'aprovació de projectes.",
+   "block": 7,
+   "blockName": "Específic · Obres locals i seguretat i salut",
+   "sources": [
+    "ROAS",
+    "DL2_2003",
+    "LCSP"
+   ]
+  },
+  {
+   "num": 109,
+   "title": "La seguretat i salut a les obres de construcció (Reial decret 1627/1997). Normativa d'aplicació. Documentació i tràmits necessaris. Estudi i estudi bàsic de seguretat i salut.",
+   "block": 7,
+   "blockName": "Específic · Obres locals i seguretat i salut",
+   "sources": [
+    "RD1627_1997",
+    "L31_1995"
+   ]
+  },
+  {
+   "num": 110,
+   "title": "Coordinació de seguretat i salut. Pla de seguretat i salut en el treball. Aprovació dels plans de seguretat i salut. Coordinació d'activitats empresarials (RD 171/2004).",
+   "block": 7,
+   "blockName": "Específic · Obres locals i seguretat i salut",
+   "sources": [
+    "RD1627_1997",
+    "RD171_2004",
+    "L31_1995"
+   ]
+  },
+  {
+   "num": 111,
+   "title": "Codi tècnic de l'edificació (CTE): Document bàsic HS. Salubritat. Higiene, salut i protecció del medi ambient.",
+   "block": 8,
+   "blockName": "Específic · CTE (HS, HR, SUA), accessibilitat i ascensors",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "num": 112,
+   "title": "Codi tècnic de l'edificació (CTE): Document bàsic HR. Protecció davant el soroll.",
+   "block": 8,
+   "blockName": "Específic · CTE (HS, HR, SUA), accessibilitat i ascensors",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "num": 113,
+   "title": "Codi tècnic de l'edificació (CTE): Document bàsic SUA. Seguretat d'utilització i accessibilitat. Objecte, àmbit d'aplicació, criteris generals i seguretat davant el risc de caigudes.",
+   "block": 8,
+   "blockName": "Específic · CTE (HS, HR, SUA), accessibilitat i ascensors",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "num": 114,
+   "title": "Accessibilitat a Catalunya: normativa tècnica. Llei 13/2014, de 30 d'octubre, d'accessibilitat; Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya, i Ordre TMA/851/2021, de 23 de juliol, per la qual es desenvolupa el document tècnic de condicions bàsiques d'accessibilitat i no discriminació per a l'accés i la utilització dels espais públics urbanitzats. Condicions d'accessibilitat en edificis, espais públics i establiments.",
+   "block": 8,
+   "blockName": "Específic · CTE (HS, HR, SUA), accessibilitat i ascensors",
+   "sources": [
+    "L13_2014",
+    "D209_2023",
+    "TMA851_2021",
+    "CTE"
+   ]
+  },
+  {
+   "num": 115,
+   "title": "Aparells elevadors: ITC AEM 1 \"Ascensors\" (RD 355/2024) i requisits de seguretat dels ascensors (RD 203/2016). Conceptes generals, tipus d'elevadors, instal·lació, manteniment i inspeccions.",
+   "block": 8,
+   "blockName": "Específic · CTE (HS, HR, SUA), accessibilitat i ascensors",
+   "sources": [
+    "RD355_2024",
+    "RD203_2016"
+   ]
+  },
+  {
+   "num": 116,
+   "title": "Codi tècnic de l'edificació (CTE): Document bàsic SI (modificat pel RD 164/2025). Seguretat en cas d'incendi. Objecte, àmbit d'aplicació, criteris generals, propagació interior, propagació exterior i evacuació d'ocupants.",
+   "block": 9,
+   "blockName": "Específic · Seguretat contra incendis i autoprotecció",
+   "sources": [
+    "CTE",
+    "RD164_2025"
+   ]
+  },
+  {
+   "num": 117,
+   "title": "Codi tècnic de l'edificació (CTE): Document bàsic SI. Detecció, control i extinció de l'incendi. Intervenció dels bombers. Resistència al foc de l'estructura.",
+   "block": 9,
+   "blockName": "Específic · Seguretat contra incendis i autoprotecció",
+   "sources": [
+    "CTE",
+    "RD513_2017"
+   ]
+  },
+  {
+   "num": 118,
+   "title": "Llei 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d'incendis en establiments, activitats, infraestructures i edificis. Àmbit d'aplicació. Competències de l'Administració de la Generalitat i competències municipals.",
+   "block": 9,
+   "blockName": "Específic · Seguretat contra incendis i autoprotecció",
+   "sources": [
+    "L3_2010",
+    "L20_2009"
+   ]
+  },
+  {
+   "num": 119,
+   "title": "Reglament de seguretat contra incendis en els establiments industrials (Reial decret 164/2025).",
+   "block": 9,
+   "blockName": "Específic · Seguretat contra incendis i autoprotecció",
+   "sources": [
+    "RD164_2025",
+    "RD513_2017"
+   ]
+  },
+  {
+   "num": 120,
+   "title": "Reglament d'instal·lacions de protecció contra incendis (Reial decret 513/2017, modificat pel RD 164/2025). Disseny, posada en servei, manteniment i inspeccions.",
+   "block": 9,
+   "blockName": "Específic · Seguretat contra incendis i autoprotecció",
+   "sources": [
+    "RD513_2017",
+    "RD164_2025"
+   ]
+  },
+  {
+   "num": 121,
+   "title": "L'autoprotecció a Catalunya (Decret 30/2015, de 3 de març). Catàleg d'activitats i centres obligats a adoptar mesures d'autoprotecció, contingut mínim i procediment d'aprovació d'un pla d'autoprotecció.",
+   "block": 9,
+   "blockName": "Específic · Seguretat contra incendis i autoprotecció",
+   "sources": [
+    "D30_2015",
+    "RD393_2007"
+   ]
+  },
+  {
+   "num": 122,
+   "title": "Reglament electrotècnic per a baixa tensió (REBT): documentació i posada en servei de les instal·lacions (ITC-BT-04). Verificacions i inspeccions (ITC-BT-05).",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "num": 123,
+   "title": "REBT: instal·lacions de posada a terra (ITC-BT-18) i protecció contra els contactes directes i indirectes (ITC-BT-24), contra sobreintensitats (ITC-BT-22) i contra sobretensions (ITC-BT-23).",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "num": 124,
+   "title": "REBT: previsió de càrregues per a subministraments en baixa tensió (ITC-BT-10), escomeses (ITC-BT-11) i instal·lacions d'enllaç i dispositius de comandament i protecció (ITC-BT-12 a ITC-BT-17). Instal·lacions interiors o receptores, prescripcions generals (ITC-BT-19) i instal·lacions elèctriques en locals de pública concurrència (ITC-BT-28). Dimensionament de línies i esquemes unifilars.",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "num": 125,
+   "title": "REBT: infraestructures per a la recàrrega de vehicles elèctrics (ITC-BT-52). Planificació, instal·lació i gestió a la via pública i als aparcaments municipals.",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "REBT",
+    "CTE"
+   ]
+  },
+  {
+   "num": 126,
+   "title": "REBT: instal·lacions en locals amb característiques especials. Instal·lacions en locals humits, mullats, amb risc de corrosió o polsegosos (ITC-BT-30), piscines i fonts (ITC-BT-31) i fires i estands (ITC-BT-34).",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "num": 127,
+   "title": "Instal·lacions d'enllumenat públic: criteris bàsics de dimensionament. Quadres de protecció, mesura i control. Elements bàsics de les instal·lacions. Instal·lacions d'enllumenat exterior (ITC-BT-09), proteccions elèctriques específiques i Reglament d'eficiència energètica en instal·lacions d'enllumenat exterior (REEEIE, RD 1890/2008).",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "REBT",
+    "RD1890_2008"
+   ]
+  },
+  {
+   "num": 128,
+   "title": "Enllumenat públic: tipus de làmpades i característiques principals. Sistemes de telegestió. Contaminació lluminosa: normativa d'aplicació (Llei 6/2001 i Decret 190/2015). Estudis lumínics.",
+   "block": 10,
+   "blockName": "Específic · Baixa tensió i enllumenat públic",
+   "sources": [
+    "L6_2001",
+    "D190_2015",
+    "RD1890_2008"
+   ]
+  },
+  {
+   "num": 129,
+   "title": "Subministrament elèctric i de gas natural. Estructura del mercat energètic. Tarifes, peatges d'accés i càrrecs. Distribució i comercialització. Nous subministraments i procediment de contractació.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "L24_2013",
+    "LCSP"
+   ]
+  },
+  {
+   "num": 130,
+   "title": "Mesura i control dels consums elèctrics. Optimització de tarifes. Maxímetre. L'energia reactiva i la millora del factor de potència.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "L24_2013",
+    "REBT"
+   ]
+  },
+  {
+   "num": 131,
+   "title": "Mesures d'eficiència energètica, d'estalvi i altres criteris ambientals a incorporar als diferents edificis i instal·lacions municipals. Criteris generals per a l'estalvi energètic en els edificis públics.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "RITE",
+    "CTE",
+    "L7_2021",
+    "L16_2017"
+   ]
+  },
+  {
+   "num": 132,
+   "title": "CTE: Document bàsic HE (Estalvi d'energia) (I). Limitació del consum energètic (HE 0), limitació de la demanda energètica (HE 1) i rendiment de les instal·lacions tèrmiques (HE 2).",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "CTE",
+    "RITE"
+   ]
+  },
+  {
+   "num": 133,
+   "title": "CTE: Document bàsic HE (Estalvi d'energia) (II). Eficiència energètica de les instal·lacions d'il·luminació (HE 3), contribució mínima d'energia renovable per a ACS (HE 4), generació mínima d'energia elèctrica renovable (HE 5) i dotació d'infraestructures per a la recàrrega de vehicles elèctrics (HE 6).",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "CTE",
+    "REBT"
+   ]
+  },
+  {
+   "num": 134,
+   "title": "Auditoria energètica d'edificis municipals, pla d'estalvi energètic i eines de gestió i control. Certificació d'eficiència energètica.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "RD390_2021",
+    "RD56_2016",
+    "L16_2017"
+   ]
+  },
+  {
+   "num": 135,
+   "title": "Emissions de CO₂, transició energètica i acció climàtica local. Càlcul de la petjada de carboni i Plans d'acció per l'energia sostenible i el clima (PAESC).",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "L7_2021",
+    "L16_2017"
+   ]
+  },
+  {
+   "num": 136,
+   "title": "Instal·lacions solars fotovoltaiques: principis físics, conceptes generals, components d'un sistema fotovoltaic, tipus d'instal·lacions. Càlcul i disseny.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "RD244_2019",
+    "REBT",
+    "CTE"
+   ]
+  },
+  {
+   "num": 137,
+   "title": "Instal·lacions solars tèrmiques: principis físics, conceptes generals, components d'un sistema solar tèrmic, tipus d'instal·lacions, normativa d'aplicació, càlcul i disseny.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "CTE",
+    "RITE"
+   ]
+  },
+  {
+   "num": 138,
+   "title": "Biomassa amb fins energètics: tipus de combustible, funcionament de calderes de biomassa per a generació d'energia tèrmica, aplicació en equipaments municipals.",
+   "block": 11,
+   "blockName": "Específic · Energia, eficiència i renovables",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "num": 139,
+   "title": "Reglament tècnic de distribució i utilització de combustibles gasosos (RD 919/2006) i ITC-ICG. Instal·lacions receptores de gas en usos domèstics, col·lectius i comercials. Instal·lació de comptadors. Ventilació i evacuació dels productes de la combustió.",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RD919_2006"
+   ]
+  },
+  {
+   "num": 140,
+   "title": "Reglament d'instal·lacions tèrmiques en els edificis (RITE) (I). Objecte, àmbit d'aplicació, documentació tècnica i posada en servei. Disseny i dimensionament: exigència de benestar i higiene (IT 1.1). Qualitat tèrmica de l'ambient, qualitat de l'aire interior i qualitat de l'ambient acústic.",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "num": 141,
+   "title": "RITE (II). Disseny i dimensionament: exigència d'eficiència energètica i energies renovables i residuals (IT 1.2). Càlcul de càrregues tèrmiques, generació de calor i fred, xarxes de canonades i conductes, control, comptabilització de consums i recuperació d'energia.",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "num": 142,
+   "title": "RITE (III). Disseny i dimensionament: exigència de seguretat (IT 1.3). Generació de calor i fred, sales de màquines, xemeneies i evacuació dels productes de la combustió, xarxes de canonades i conductes, protecció contra incendis i seguretat d'utilització.",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "num": 143,
+   "title": "RITE (IV). Muntatge (IT 2): proves, ajustament i equilibrat i eficiència energètica. Manteniment i ús (IT 3): programa de manteniment preventiu, gestió energètica, instruccions i limitació de temperatures. Inspecció (IT 4).",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "num": 144,
+   "title": "Instal·lacions d'aigua freda de consum humà i d'aigua calenta sanitària (ACS). Càlcul i disseny. Tipus d'instal·lacions. Normativa d'aplicació (CTE DB HS4).",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "CTE",
+    "RD3_2023",
+    "RD487_2022"
+   ]
+  },
+  {
+   "num": 145,
+   "title": "Legionel·la: prevenció i control. Instal·lacions afectades en equipaments municipals. Normativa d'aplicació (RD 487/2022, RD 614/2024 i Decret 352/2004) i protocols d'actuació: Pla de Prevenció i Control de Legionel·la (PPCL) i Pla Sanitari de Legionel·la (PSL).",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RD487_2022",
+    "D352_2004"
+   ]
+  },
+  {
+   "num": 146,
+   "title": "Criteris tecnicosanitaris en el manteniment de piscines. Sistemes de desinfecció. Tractament d'aigües, depuració, protocols d'autocontrol i manteniment, i normativa d'aplicació (RD 742/2013).",
+   "block": 12,
+   "blockName": "Específic · Gas, RITE, aigua, legionel·la i piscines",
+   "sources": [
+    "RD742_2013"
+   ]
+  },
+  {
+   "num": 147,
+   "title": "Les xarxes de clavegueram: tipologies i sistemes constructius per a la recollida de les aigües pluvials i residuals.",
+   "block": 13,
+   "blockName": "Específic · Sanejament i serveis en sòl públic",
+   "sources": [
+    "CTE",
+    "D130_2003"
+   ]
+  },
+  {
+   "num": 148,
+   "title": "Anàlisi i dimensionament d'una xarxa d'evacuació d'aigües residuals i de pluja. Control d'abocaments a la xarxa de clavegueram (Reglament Metropolità d'Abocament d'Aigües Residuals (RMAAR) de l'AMB i el Decret 130/2003).",
+   "block": 13,
+   "blockName": "Específic · Sanejament i serveis en sòl públic",
+   "sources": [
+    "CTE",
+    "RMAAR",
+    "D130_2003"
+   ]
+  },
+  {
+   "num": 149,
+   "title": "Dipòsits anti-DSU: concepte, funcionament i aplicació a la xarxa de sanejament urbana.",
+   "block": 13,
+   "blockName": "Específic · Sanejament i serveis en sòl públic",
+   "sources": [
+    "D130_2003"
+   ]
+  },
+  {
+   "num": 150,
+   "title": "Sistemes constructius per a l'execució de les canalitzacions d'aigua, electricitat, gas, telèfon i fibra òptica. Galeries de serveis en sòl públic.",
+   "block": 13,
+   "blockName": "Específic · Sanejament i serveis en sòl públic",
+   "sources": [
+    "REBT",
+    "RD919_2006",
+    "ORDDPCORN"
+   ]
+  },
+  {
+   "num": 151,
+   "title": "Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats. Comunicació ambiental, llicència ambiental i autorització ambiental: àmbit d'aplicació i competències municipals.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "L20_2009"
+   ]
+  },
+  {
+   "num": 152,
+   "title": "Llei 16/2015 de simplificació de l'activitat administrativa i Llei 18/2020 de facilitació de l'activitat econòmica a Catalunya. Règims de comunicació prèvia i declaració responsable.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "L16_2015",
+    "L18_2020",
+    "L39_2015"
+   ]
+  },
+  {
+   "num": 153,
+   "title": "Control posterior, inspecció tècnica i règim sancionador en matèria d'activitats i establiments. Mesures provisionals, restabliment de la legalitat i col·laboració de les entitats ambientals de control (EAC).",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "L20_2009",
+    "L18_2020"
+   ]
+  },
+  {
+   "num": 154,
+   "title": "Espectacles públics i activitats recreatives a Catalunya (Llei 11/2009 i Decret 112/2010). Llicències, comunicacions, aforaments, horaris i mesures de seguretat.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "L11_2009",
+    "D112_2010"
+   ]
+  },
+  {
+   "num": 155,
+   "title": "Fires, mercats no sedentaris i actes festius a la via pública. Instal·lacions elèctriques temporals, atraccions de fira i condicions de seguretat.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "D112_2010",
+    "REBT"
+   ]
+  },
+  {
+   "num": 156,
+   "title": "Emmagatzematge de productes químics (RD 656/2017, APQ) en establiments i activitats. Instruccions tècniques complementàries, cubetes de retenció, distàncies de seguretat i mesures de protecció.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "RD656_2017"
+   ]
+  },
+  {
+   "num": 157,
+   "title": "Règim urbanístic del sòl i planejament municipal (PGM/POUM). Qualificació urbanística i compatibilitat d'usos industrials, comercials i de serveis.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "TRLUC"
+   ]
+  },
+  {
+   "num": 158,
+   "title": "Càlcul de la càrrega de foc, determinació del nivell de risc intrínsec i verificació de les condicions de seguretat contra incendis en establiments i activitats.",
+   "block": 14,
+   "blockName": "Específic · Intervenció administrativa en les activitats",
+   "sources": [
+    "RD164_2025",
+    "CTE"
+   ]
+  },
+  {
+   "num": 159,
+   "title": "La protecció contra la contaminació acústica (I): Llei 16/2002, de 28 de juny, i Decret 176/2009, de 10 de novembre (Reglament). Mapes de capacitat acústica, zones de protecció acústica especial. Marc estatal (Llei 37/2003 i RD 1367/2007).",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L16_2002",
+    "D176_2009",
+    "L37_2003",
+    "RD1367_2007"
+   ]
+  },
+  {
+   "num": 160,
+   "title": "La protecció contra la contaminació acústica (II): control del soroll en activitats i establiments. Aïllament acústic, mesuraments sonomètrics, estudis d'impacte acústic i limitadors-registradors de so.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L16_2002",
+    "D176_2009",
+    "CTE"
+   ]
+  },
+  {
+   "num": 161,
+   "title": "L'avaluació d'impacte ambiental de projectes i l'avaluació ambiental estratègica (Llei 21/2013). Àmbit d'aplicació, procediment ordinari i simplificat, i integració en la tramitació municipal d'activitats.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L21_2013",
+    "L20_2009"
+   ]
+  },
+  {
+   "num": 162,
+   "title": "Contaminació atmosfèrica i qualitat de l'aire (Llei 34/2007 i Decret 139/2018). Activitats potencialment contaminadores de l'atmosfera (CAPCA, RD 100/2011), focus d'emissió, xemeneies, control d'emissions i gestió de molèsties per fums i olors.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L34_2007",
+    "D139_2018",
+    "RD100_2011"
+   ]
+  },
+  {
+   "num": 163,
+   "title": "Regulació i marc normatiu de sòls contaminats (RD 9/2005 i Llei 7/2022). Activitats potencialment contaminants del sòl, informes de situació i descontaminació.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "RD9_2005",
+    "L7_2022"
+   ]
+  },
+  {
+   "num": 164,
+   "title": "Residus industrials: regulació estatal i autonòmica (Llei 7/2022 i DL 1/2009) sobre producció, recollida, transport, tractament i eliminació de residus industrials.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L7_2022",
+    "DL1_2009"
+   ]
+  },
+  {
+   "num": 165,
+   "title": "Gestió dels residus urbans: generalitats i aspectes legals específics. Sistemes de recollida i de selecció.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L7_2022",
+    "DL1_2009",
+    "LRBRL"
+   ]
+  },
+  {
+   "num": 166,
+   "title": "Gestió d'altres residus: construcció i demolició, voluminosos, llots d'EDAR, vehicles fora d'ús, olis usats, residus sanitaris, residus d'origen animal, pneumàtics fora d'ús, RAEE i piles.",
+   "block": 15,
+   "blockName": "Específic · Soroll, avaluació ambiental, aire, sòls i residus",
+   "sources": [
+    "L7_2022",
+    "RD105_2008",
+    "DL1_2009"
+   ]
+  },
+  {
+   "num": 167,
+   "title": "Ordenança reguladora de la gestió dels residus municipals de Cornellà de Llobregat.",
+   "block": 16,
+   "blockName": "Específic · Cornellà: residus, equipaments, ZBE i ordenances",
+   "sources": [
+    "ORDRESCORN",
+    "L7_2022"
+   ]
+  },
+  {
+   "num": 168,
+   "title": "Reglament d'ús de la deixalleria municipal de Cornellà de Llobregat.",
+   "block": 16,
+   "blockName": "Específic · Cornellà: residus, equipaments, ZBE i ordenances",
+   "sources": [
+    "DEIXCORN",
+    "L7_2022"
+   ]
+  },
+  {
+   "num": 169,
+   "title": "Equipaments i espais públics de l'Ajuntament de Cornellà de Llobregat.",
+   "block": 16,
+   "blockName": "Específic · Cornellà: residus, equipaments, ZBE i ordenances",
+   "sources": [
+    "CORN"
+   ]
+  },
+  {
+   "num": 170,
+   "title": "Mobilitat urbana sostenible. Plans de mobilitat urbana sostenible (PMUS), zones de baixes emissions (ZBE) i electrificació de flotes municipals. Marc normatiu (Llei 9/2003, RD 1052/2022) i Ordenança reguladora de la Zona de Baixes Emissions (ZBE) de Cornellà de Llobregat.",
+   "block": 16,
+   "blockName": "Específic · Cornellà: residus, equipaments, ZBE i ordenances",
+   "sources": [
+    "L9_2003",
+    "RD1052_2022",
+    "ORDZBECORN",
+    "L7_2021"
+   ]
+  },
+  {
+   "num": 171,
+   "title": "Ordenança relativa a la intervenció administrativa municipal en les activitats de Cornellà de Llobregat.",
+   "block": 16,
+   "blockName": "Específic · Cornellà: residus, equipaments, ZBE i ordenances",
+   "sources": [
+    "ORDACTCORN",
+    "L20_2009",
+    "L18_2020"
+   ]
+  },
+  {
+   "num": 172,
+   "title": "Ordenança sobre obres, instal·lacions i serveis en domini públic de Cornellà de Llobregat.",
+   "block": 16,
+   "blockName": "Específic · Cornellà: residus, equipaments, ZBE i ordenances",
+   "sources": [
+    "ORDDPCORN"
+   ]
   }
- ]
+ ],
+ "norms": {
+  "CE1978": {
+   "name": "Constitució espanyola de 1978",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  "LOPJ": {
+   "name": "LO 6/1985 del poder judicial",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666"
+  },
+  "EAC2006": {
+   "name": "Estatut d'autonomia de Catalunya (LO 6/2006)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"
+  },
+  "TUE": {
+   "name": "Tractat de la Unió Europea (versió consolidada)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016M/TXT"
+  },
+  "TFUE": {
+   "name": "Tractat de funcionament de la UE (versió consolidada)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12016E/TXT"
+  },
+  "LRBRL": {
+   "name": "Llei 7/1985 reguladora de les bases del règim local",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+  },
+  "TRRL": {
+   "name": "RDL 781/1986 (TR disposicions règim local)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-9865"
+  },
+  "DL2_2003": {
+   "name": "DL 2/2003 (TR Llei municipal i de règim local de Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2003/04/28/2"
+  },
+  "CEAL": {
+   "name": "Carta europea de l'autonomia local (1985)",
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-4370"
+  },
+  "TRLHL": {
+   "name": "RDL 2/2004 (TR Llei reguladora de les hisendes locals)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+  },
+  "L39_2015": {
+   "name": "Llei 39/2015 del procediment administratiu comú",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  "L40_2015": {
+   "name": "Llei 40/2015 de règim jurídic del sector públic",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  "LJCA": {
+   "name": "Llei 29/1998 de la jurisdicció contenciosa administrativa",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718"
+  },
+  "LCSP": {
+   "name": "Llei 9/2017 de contractes del sector públic",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  "L38_2003": {
+   "name": "Llei 38/2003 general de subvencions",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977"
+  },
+  "ROAS": {
+   "name": "Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1995/06/13/179"
+  },
+  "L33_2003": {
+   "name": "Llei 33/2003 del patrimoni de les administracions públiques",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254"
+  },
+  "RD1372_1986": {
+   "name": "RD 1372/1986 (Reglament de béns de les entitats locals)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958"
+  },
+  "D336_1988": {
+   "name": "Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1988/10/17/336"
+  },
+  "TREBEP": {
+   "name": "RDL 5/2015 (TR Estatut bàsic de l'empleat públic)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+  },
+  "CORN": {
+   "name": "Ajuntament de Cornellà de Llobregat",
+   "url": "https://www.cornella.cat"
+  },
+  "RD1627_1997": {
+   "name": "RD 1627/1997, disposicions mínimes de seguretat i salut a les obres de construcció",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-22614"
+  },
+  "RD171_2004": {
+   "name": "RD 171/2004, coordinació d'activitats empresarials",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-1848"
+  },
+  "L31_1995": {
+   "name": "Llei 31/1995, de prevenció de riscos laborals",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+  },
+  "LOE": {
+   "name": "Llei 38/1999, d'ordenació de l'edificació",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567"
+  },
+  "CTE": {
+   "name": "RD 314/2006, Codi tècnic de l'edificació",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-5515"
+  },
+  "L13_2014": {
+   "name": "Llei 13/2014, del 30 d'octubre, d'accessibilitat",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2014/10/30/13"
+  },
+  "D209_2023": {
+   "name": "Decret 209/2023, de 28 de novembre, Codi d'accessibilitat de Catalunya",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2023/11/28/209"
+  },
+  "TMA851_2021": {
+   "name": "Ordre TMA/851/2021, de 23 de juliol, condicions bàsiques d'accessibilitat dels espais públics urbanitzats",
+   "url": "https://www.boe.es/eli/es/o/2021/07/23/tma851"
+  },
+  "RD355_2024": {
+   "name": "RD 355/2024, ITC AEM 1 «Ascensors»",
+   "url": "https://www.boe.es/buscar/legislacion.php"
+  },
+  "RD203_2016": {
+   "name": "RD 203/2016, requisits essencials de seguretat dels ascensors",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-4953"
+  },
+  "RD164_2025": {
+   "name": "RD 164/2025, Reglament de seguretat contra incendis en els establiments industrials",
+   "url": "https://www.boe.es/buscar/legislacion.php"
+  },
+  "L3_2010": {
+   "name": "Llei 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d'incendis",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2010/02/18/3"
+  },
+  "RD513_2017": {
+   "name": "RD 513/2017, Reglament d'instal·lacions de protecció contra incendis",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-6606"
+  },
+  "D30_2015": {
+   "name": "Decret 30/2015, de 3 de març, catàleg d'activitats obligades a autoprotecció",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2015/03/03/30"
+  },
+  "RD393_2007": {
+   "name": "RD 393/2007, Norma bàsica d'autoprotecció",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6237"
+  },
+  "REBT": {
+   "name": "RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099"
+  },
+  "RD1890_2008": {
+   "name": "RD 1890/2008, Reglament d'eficiència energètica en instal·lacions d'enllumenat exterior",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-18634"
+  },
+  "L6_2001": {
+   "name": "Llei 6/2001, de 31 de maig, d'ordenació ambiental de l'enllumenament per a la protecció del medi nocturn",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2001/05/31/6"
+  },
+  "D190_2015": {
+   "name": "Decret 190/2015, de 25 d'agost, de desplegament de la Llei 6/2001",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2015/08/25/190"
+  },
+  "L24_2013": {
+   "name": "Llei 24/2013, del sector elèctric",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-13645"
+  },
+  "RD244_2019": {
+   "name": "RD 244/2019, autoconsum d'energia elèctrica",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089"
+  },
+  "RD390_2021": {
+   "name": "RD 390/2021, procediment bàsic de certificació de l'eficiència energètica dels edificis",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9176"
+  },
+  "RD56_2016": {
+   "name": "RD 56/2016, auditories energètiques",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2016-1460"
+  },
+  "L7_2021": {
+   "name": "Llei 7/2021, de canvi climàtic i transició energètica (estatal)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-8447"
+  },
+  "L16_2017": {
+   "name": "Llei 16/2017, de l'1 d'agost, del canvi climàtic (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2017/08/01/16"
+  },
+  "RD919_2006": {
+   "name": "RD 919/2006, Reglament tècnic de distribució i utilització de combustibles gasosos",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-15345"
+  },
+  "RITE": {
+   "name": "RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-15820"
+  },
+  "RD487_2022": {
+   "name": "RD 487/2022, requisits sanitaris per a la prevenció i el control de la legionel·losi",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-10297"
+  },
+  "D352_2004": {
+   "name": "Decret 352/2004, de 27 de juliol, condicions higienicosanitàries per a la prevenció de la legionel·losi",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2004/07/27/352"
+  },
+  "RD742_2013": {
+   "name": "RD 742/2013, criteris tecnicosanitaris de les piscines",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-10580"
+  },
+  "RD3_2023": {
+   "name": "RD 3/2023, criteris tecnicosanitaris de la qualitat de l'aigua de consum",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-628"
+  },
+  "D130_2003": {
+   "name": "Decret 130/2003, de 13 de maig, Reglament dels serveis públics de sanejament",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2003/05/13/130"
+  },
+  "RMAAR": {
+   "name": "Reglament metropolità d'abocament d'aigües residuals (AMB)",
+   "url": "https://www.amb.cat"
+  },
+  "L20_2009": {
+   "name": "Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2009/12/04/20"
+  },
+  "L16_2015": {
+   "name": "Llei 16/2015, del 21 de juliol, de simplificació de l'activitat administrativa",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/21/16"
+  },
+  "L18_2020": {
+   "name": "Llei 18/2020, del 28 de desembre, de facilitació de l'activitat econòmica",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2020/12/28/18"
+  },
+  "L11_2009": {
+   "name": "Llei 11/2009, del 6 de juliol, de regulació administrativa dels espectacles públics i les activitats recreatives",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2009/07/06/11"
+  },
+  "D112_2010": {
+   "name": "Decret 112/2010, de 31 d'agost, Reglament d'espectacles públics i activitats recreatives",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2010/08/31/112"
+  },
+  "RD656_2017": {
+   "name": "RD 656/2017, Reglament d'emmagatzematge de productes químics (APQ)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-8755"
+  },
+  "TRLUC": {
+   "name": "DL 1/2010, text refós de la Llei d'urbanisme de Catalunya",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2010/08/03/1"
+  },
+  "L16_2002": {
+   "name": "Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2002/06/28/16"
+  },
+  "D176_2009": {
+   "name": "Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2009/11/10/176"
+  },
+  "L37_2003": {
+   "name": "Llei 37/2003, del soroll (estatal)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20976"
+  },
+  "RD1367_2007": {
+   "name": "RD 1367/2007, zonificació acústica, objectius de qualitat i emissions acústiques",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-18397"
+  },
+  "L21_2013": {
+   "name": "Llei 21/2013, d'avaluació ambiental",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913"
+  },
+  "L34_2007": {
+   "name": "Llei 34/2007, de qualitat de l'aire i protecció de l'atmosfera",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-19744"
+  },
+  "RD100_2011": {
+   "name": "RD 100/2011, catàleg d'activitats potencialment contaminadores de l'atmosfera (CAPCA)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-1645"
+  },
+  "D139_2018": {
+   "name": "Decret 139/2018, sobre els règims d'intervenció ambiental de l'atmosfera",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/"
+  },
+  "RD9_2005": {
+   "name": "RD 9/2005, activitats potencialment contaminants del sòl i criteris de sòls contaminats",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-895"
+  },
+  "L7_2022": {
+   "name": "Llei 7/2022, de residus i sòls contaminats per a una economia circular",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809"
+  },
+  "DL1_2009": {
+   "name": "DL 1/2009, de 21 de juliol, text refós de la Llei reguladora dels residus (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2009/07/21/1"
+  },
+  "RD105_2008": {
+   "name": "RD 105/2008, producció i gestió dels residus de construcció i demolició",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2008-2486"
+  },
+  "L9_2003": {
+   "name": "Llei 9/2003, de 13 de juny, de la mobilitat (Catalunya)",
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2003/06/13/9"
+  },
+  "RD1052_2022": {
+   "name": "RD 1052/2022, pel qual es regulen les zones de baixes emissions",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22689"
+  },
+  "ORDZBECORN": {
+   "name": "Ordenança de restricció de vehicles per la qualitat de l'aire (ZBE) de Cornellà de Llobregat (BOPB 2-12-2025)",
+   "url": "https://bop.diba.cat/anuncio/descargar-pdf/3868490"
+  },
+  "ORDRESCORN": {
+   "name": "Ordenança reguladora de la gestió dels residus municipals de Cornellà de Llobregat",
+   "url": "https://www.cornella.cat"
+  },
+  "DEIXCORN": {
+   "name": "Reglament d'ús de la deixalleria municipal de Cornellà de Llobregat",
+   "url": "https://www.cornella.cat"
+  },
+  "ORDACTCORN": {
+   "name": "Ordenança relativa a la intervenció administrativa municipal en les activitats de Cornellà de Llobregat",
+   "url": "https://www.cornella.cat"
+  },
+  "ORDDPCORN": {
+   "name": "Ordenança sobre obres, instal·lacions i serveis en domini públic de Cornellà de Llobregat",
+   "url": "https://www.cornella.cat"
+  }
+ }
 }

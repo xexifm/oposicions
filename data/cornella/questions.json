@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "info": "Preguntes tipus test del temari general A1 (part comuna) de Cornellà de Llobregat. Material no oficial generat amb IA; contrasta sempre amb la normativa consolidada."
+  "info": "Preguntes tipus test de l'oposició de tècnic/a superior enginyer/a industrial (activitats i manteniment, A1) de Cornellà de Llobregat: temari general (1-18) i específic (101-172). Material no oficial generat amb IA; contrasta sempre amb la normativa consolidada."
  },
  "questions": [
   {
@@ -2882,6 +2882,806 @@
    "explain": "L'art. 61.6 i 61.7 TREBEP fixa com a sistemes ordinaris l'OPOSICIÓ i el CONCURS OPOSICIÓ; el CONCURS de valoració de mèrits és EXCEPCIONAL i només SI HO PREVEU UNA LLEI (com la Llei 20/2021 per a l'estabilització de places de llarga temporalitat). Les proves han de guardar RELACIÓ amb les funcions dels llocs.",
    "source": "TREBEP",
    "article": "Art. 61 TREBEP"
+  },
+  {
+   "id": "t101q1",
+   "theme": 101,
+   "block": 6,
+   "q": "Segons l'art. 13 LCSP, s'entén per «obra»:",
+   "options": [
+    "El resultat de treballs de construcció o d'enginyeria civil que compleix per si mateix una funció econòmica o tècnica sobre un immoble",
+    "Qualsevol prestació de fer el resultat de la qual sigui un bé moble fabricat segons les indicacions de l'Administració",
+    "El conjunt de treballs de manteniment d'edificis i instal·lacions municipals amb una durada superior a un any",
+    "Qualsevol actuació sobre un bé immoble el valor estimat de la qual superi el llindar del contracte menor"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13.2 LCSP defineix l'OBRA com el resultat d'un conjunt de treballs de CONSTRUCCIÓ O D'ENGINYERIA CIVIL destinat a complir per si mateix una FUNCIÓ ECONÒMICA O TÈCNICA, que tingui per objecte un BÉ IMMOBLE. La fabricació de béns mobles a mida és SUBMINISTRAMENT (art. 16.3.c) i el manteniment periòdic sol ser un contracte de SERVEIS.",
+   "source": "LCSP",
+   "article": "Art. 13 LCSP"
+  },
+  {
+   "id": "t101q2",
+   "theme": 101,
+   "block": 6,
+   "q": "L'adquisició de productes que es lliuren de manera successiva i per preu unitari, sense que la quantia total es defineixi amb exactitud en el moment de contractar, és un contracte de:",
+   "options": [
+    "Serveis",
+    "Subministrament",
+    "Concessió de serveis",
+    "Obres de conservació"
+   ],
+   "correct": 1,
+   "explain": "L'art. 16.3.a LCSP inclou expressament dins del SUBMINISTRAMENT aquell en què l'empresari s'obliga a lliurar una pluralitat de béns de forma SUCCESSIVA i per PREU UNITARI sense que la quantia total es defineixi amb exactitud, perquè depèn de les necessitats de l'Administració (p. ex. material elèctric de manteniment). L'art. 17 preveu una figura paral·lela per als serveis de prestació successiva.",
+   "source": "LCSP",
+   "article": "Art. 16.3.a LCSP"
+  },
+  {
+   "id": "t101q3",
+   "theme": 101,
+   "block": 6,
+   "q": "Un contracte mixt que inclou prestacions de serveis i de subministraments es regeix, segons l'art. 18 LCSP, per les normes de:",
+   "options": [
+    "La prestació que s'executa primer en el temps",
+    "El contracte de serveis, que sempre preval",
+    "La prestació amb el valor estimat més elevat",
+    "La prestació que triï l'adjudicatari a la seva oferta"
+   ],
+   "correct": 2,
+   "explain": "En els contractes MIXTOS de serveis i subministraments, l'art. 18.1.a LCSP determina l'objecte principal en funció de QUIN DELS VALORS ESTIMATS és MÉS GRAN, i el contracte es regeix per les normes d'aquella prestació. Per a contractes mixtos amb obres i concessions hi ha regles específiques als apartats següents del mateix article.",
+   "source": "LCSP",
+   "article": "Art. 18 LCSP"
+  },
+  {
+   "id": "t101q4",
+   "theme": 101,
+   "block": 6,
+   "q": "Segons l'art. 17 LCSP, NO poden ser objecte d'un contracte de serveis:",
+   "options": [
+    "Els serveis de manteniment de les instal·lacions dels edificis públics",
+    "Els serveis que s'executin de manera successiva i per preu unitari",
+    "Els serveis de redacció de projectes i de direcció facultativa d'obres municipals",
+    "Els serveis que impliquin exercici de l'autoritat inherent als poders públics"
+   ],
+   "correct": 3,
+   "explain": "L'art. 17 LCSP defineix els SERVEIS com a prestacions de fer consistents en el desenvolupament d'una activitat o dirigides a obtenir un resultat diferent d'una obra o un subministrament, i n'exclou els que impliquin EXERCICI DE L'AUTORITAT INHERENT ALS PODERS PÚBLICS. El manteniment, els serveis per preu unitari i la redacció de projectes o la direcció d'obra són serveis habituals.",
+   "source": "LCSP",
+   "article": "Art. 17 LCSP"
+  },
+  {
+   "id": "t101q5",
+   "theme": 101,
+   "block": 6,
+   "q": "La declaració d'urgència d'un expedient de contractació (art. 119 LCSP) correspon a:",
+   "options": [
+    "L'òrgan de contractació, amb una declaració degudament motivada",
+    "El ple de la corporació, per majoria absoluta, en tots els casos",
+    "La intervenció municipal, dins de l'informe de fiscalització prèvia",
+    "La secretaria general, a proposta del servei tècnic promotor"
+   ],
+   "correct": 0,
+   "explain": "L'art. 119.1 LCSP permet la TRAMITACIÓ URGENT dels expedients de contractes la celebració dels quals respongui a una NECESSITAT INAJORNABLE o l'adjudicació dels quals calgui accelerar per RAONS D'INTERÈS PÚBLIC. L'expedient ha de contenir la DECLARACIÓ D'URGÈNCIA feta per l'ÒRGAN DE CONTRACTACIÓ, degudament motivada.",
+   "source": "LCSP",
+   "article": "Art. 119.1 LCSP"
+  },
+  {
+   "id": "t101q6",
+   "theme": 101,
+   "block": 6,
+   "q": "En la tramitació urgent de l'art. 119 LCSP, els terminis de licitació, adjudicació i formalització del procediment:",
+   "options": [
+    "Es redueixen a una tercera part en tots els procediments",
+    "Es redueixen a la meitat, amb les excepcions que preveu la llei",
+    "Es mantenen, però s'eximeix de la fiscalització prèvia",
+    "Es fixen en cinc dies hàbils, sigui quin sigui el procediment escollit"
+   ],
+   "correct": 1,
+   "explain": "Els expedients urgents segueixen la tramitació ordinària amb preferència per al despatx i amb els terminis de LICITACIÓ, ADJUDICACIÓ I FORMALITZACIÓ REDUÏTS A LA MEITAT (art. 119.2.b LCSP), amb excepcions (com el termini d'espera del recurs especial). La fiscalització de la intervenció no se suprimeix: només s'escurça.",
+   "source": "LCSP",
+   "article": "Art. 119.2 LCSP"
+  },
+  {
+   "id": "t101q7",
+   "theme": 101,
+   "block": 6,
+   "q": "En un contracte tramitat per urgència, el termini d'inici de l'execució comptat des de la formalització no pot excedir:",
+   "options": [
+    "15 dies",
+    "2 mesos",
+    "1 mes",
+    "10 dies hàbils"
+   ],
+   "correct": 2,
+   "explain": "L'art. 119.2.c LCSP estableix que el termini d'inici de l'execució del contracte NO pot ser superior a UN MES comptat des de la FORMALITZACIÓ. És coherent amb la raó de ser de la urgència: si l'execució no comença aviat, no estava justificat escurçar els terminis.",
+   "source": "LCSP",
+   "article": "Art. 119.2.c LCSP"
+  },
+  {
+   "id": "t101q8",
+   "theme": 101,
+   "block": 6,
+   "q": "Quin d'aquests supòsits NO habilita la tramitació d'emergència de l'art. 120 LCSP?",
+   "options": [
+    "Els esdeveniments catastròfics, com un aiguat que fa caure un mur de contenció",
+    "Les situacions que suposin un greu perill per a les persones",
+    "Les necessitats que afectin la defensa nacional",
+    "La necessitat d'accelerar l'adjudicació per raons d'interès públic"
+   ],
+   "correct": 3,
+   "explain": "L'EMERGÈNCIA (art. 120 LCSP) només escau quan l'Administració ha d'actuar de manera IMMEDIATA per ESDEVENIMENTS CATASTRÒFICS, situacions que suposin GREU PERILL o necessitats que afectin la DEFENSA NACIONAL. Accelerar l'adjudicació per raons d'interès públic és el supòsit de la tramitació URGENT (art. 119), que manté el procediment ordinari.",
+   "source": "LCSP",
+   "article": "Art. 120.1 LCSP"
+  },
+  {
+   "id": "t101q9",
+   "theme": 101,
+   "block": 6,
+   "q": "En la tramitació d'emergència, l'òrgan de contractació pot ordenar l'execució de les prestacions necessàries:",
+   "options": [
+    "Sense tramitar expedient, fins i tot sense l'existència prèvia de crèdit suficient",
+    "Només després d'obtenir l'informe favorable de la intervenció municipal",
+    "Només si l'import de les actuacions no supera el llindar del contracte menor",
+    "Només mitjançant un procediment negociat sense publicitat amb tres ofertes"
+   ],
+   "correct": 0,
+   "explain": "L'art. 120.1.a LCSP permet a l'òrgan de contractació, SENSE OBLIGACIÓ DE TRAMITAR EXPEDIENT, ordenar l'execució o contractar lliurement el seu objecte sense subjectar-se als requisits formals de la llei, FINS I TOT el de l'EXISTÈNCIA DE CRÈDIT SUFICIENT; si no n'hi ha, cal procedir després a la modificació pressupostària corresponent.",
+   "source": "LCSP",
+   "article": "Art. 120.1.a LCSP"
+  },
+  {
+   "id": "t101q10",
+   "theme": 101,
+   "block": 6,
+   "q": "Si l'execució de les prestacions contractades per emergència no s'inicia dins del termini d'un mes des de l'acord:",
+   "options": [
+    "L'acord d'emergència es prorroga automàticament per un altre mes",
+    "La contractació d'aquelles prestacions requereix la tramitació d'un procediment ordinari",
+    "L'òrgan de contractació ha d'imposar una penalitat del 3% al contractista",
+    "S'ha de demanar autorització prèvia a la Junta Consultiva de Contractació"
+   ],
+   "correct": 1,
+   "explain": "L'art. 120.1.c LCSP fixa que el termini d'inici de l'execució NO pot ser superior a UN MES des de l'adopció de l'acord. Si se supera, la contractació d'aquelles prestacions exigeix tramitar un PROCEDIMENT ORDINARI: l'emergència justifica actuar immediatament, no deixar passar el temps.",
+   "source": "LCSP",
+   "article": "Art. 120.1.c LCSP"
+  },
+  {
+   "id": "t102q1",
+   "theme": 102,
+   "block": 6,
+   "q": "L'expedient de contractació s'inicia per l'òrgan de contractació, que ha de motivar:",
+   "options": [
+    "L'import exacte de l'adjudicació i la identitat del contractista",
+    "La urgència de la contractació i la manca de crèdit pressupostari",
+    "La necessitat del contracte, en els termes de l'art. 28 LCSP",
+    "L'elecció del procediment negociat sense publicitat en tot cas"
+   ],
+   "correct": 2,
+   "explain": "Segons l'art. 116.1 LCSP, l'expedient s'inicia per l'ÒRGAN DE CONTRACTACIÓ motivant la NECESSITAT del contracte en els termes de l'art. 28 (natura i extensió de les necessitats i idoneïtat de l'objecte), i s'ha de publicar al PERFIL DEL CONTRACTANT. L'adjudicatari no es coneix fins al final del procediment.",
+   "source": "LCSP",
+   "article": "Art. 116.1 LCSP"
+  },
+  {
+   "id": "t102q2",
+   "theme": 102,
+   "block": 6,
+   "q": "Quins documents econòmics s'han d'incorporar a l'expedient de contractació segons l'art. 116.3 LCSP?",
+   "options": [
+    "El pressupost general aprovat i l'informe de la Sindicatura de Comptes",
+    "L'oferta econòmica del licitador i el seu certificat d'estar al corrent",
+    "La liquidació de l'exercici anterior i el pla de tresoreria municipal",
+    "El certificat d'existència de crèdit i la fiscalització prèvia de la intervenció"
+   ],
+   "correct": 3,
+   "explain": "A l'expedient s'hi incorpora el CERTIFICAT D'EXISTÈNCIA DE CRÈDIT (o el document que el substitueixi) i la FISCALITZACIÓ PRÈVIA DE LA INTERVENCIÓ, juntament amb els plecs (art. 116.3 LCSP). La documentació dels licitadors forma part de la fase d'adjudicació, no de la preparació.",
+   "source": "LCSP",
+   "article": "Art. 116.3 LCSP"
+  },
+  {
+   "id": "t102q3",
+   "theme": 102,
+   "block": 6,
+   "q": "En un contracte de serveis, a més de les justificacions generals, l'expedient ha d'incloure (art. 116.4.f LCSP):",
+   "options": [
+    "L'informe d'insuficiència de mitjans propis",
+    "L'autorització prèvia del Consell de Govern",
+    "El compromís de subrogació de tot el personal",
+    "L'estudi de viabilitat economicofinancera"
+   ],
+   "correct": 0,
+   "explain": "L'art. 116.4.f LCSP exigeix, en els contractes de SERVEIS, justificar la INSUFICIÈNCIA DE MITJANS de l'Administració per cobrir les necessitats que es pretenen satisfer amb el contracte. L'informe es publica al perfil del contractant (art. 63). L'estudi de viabilitat és propi de les CONCESSIONS.",
+   "source": "LCSP",
+   "article": "Art. 116.4.f LCSP"
+  },
+  {
+   "id": "t102q4",
+   "theme": 102,
+   "block": 6,
+   "q": "Respecte de la divisió en lots de l'objecte del contracte, la LCSP estableix que:",
+   "options": [
+    "La divisió és excepcional i només es pot fer en contractes d'obres",
+    "La divisió és la regla general i, si no es fa, cal justificar-ho a l'expedient",
+    "La divisió està prohibida perquè fracciona indegudament el contracte",
+    "La divisió només és possible amb autorització prèvia del ple"
+   ],
+   "correct": 1,
+   "explain": "L'art. 99.3 LCSP estableix que, sempre que la naturalesa o l'objecte ho permetin, s'ha de preveure la REALITZACIÓ INDEPENDENT de cada part mitjançant la DIVISIÓ EN LOTS (afavoreix l'accés de les pimes); la decisió de NO DIVIDIR s'ha de JUSTIFICAR a l'expedient (art. 116.4.g). El que està prohibit és el fraccionament per eludir requisits de publicitat o de procediment.",
+   "source": "LCSP",
+   "article": "Arts. 99.3 i 116.4.g LCSP"
+  },
+  {
+   "id": "t102q5",
+   "theme": 102,
+   "block": 6,
+   "q": "La resolució motivada de l'òrgan de contractació que aprova l'expedient (art. 117 LCSP):",
+   "options": [
+    "Adjudica el contracte al licitador que hagi presentat l'oferta econòmica més baixa",
+    "Aprova els plecs però exigeix un acord posterior per obrir el procediment",
+    "Disposa l'obertura del procediment d'adjudicació i comporta també l'aprovació de la despesa",
+    "Només té efectes si la ratifica el ple dins dels 15 dies següents"
+   ],
+   "correct": 2,
+   "explain": "Completat l'expedient, l'òrgan de contractació dicta RESOLUCIÓ MOTIVADA que l'APROVA i disposa l'OBERTURA DEL PROCEDIMENT D'ADJUDICACIÓ; aquesta resolució implica també l'APROVACIÓ DE LA DESPESA, llevat dels supòsits en què la normativa pressupostària ho reservi a un altre òrgan (art. 117.1 LCSP).",
+   "source": "LCSP",
+   "article": "Art. 117.1 LCSP"
+  },
+  {
+   "id": "t102q6",
+   "theme": 102,
+   "block": 6,
+   "q": "Un expedient de contractació l'execució del qual ha de començar l'exercici següent:",
+   "options": [
+    "No es pot iniciar fins que s'aprovi el pressupost de l'exercici següent",
+    "Només es pot tramitar si el contracte és de valor inferior a 15.000 €",
+    "S'ha de tramitar com a menor i convalidar-lo quan hi hagi crèdit",
+    "Es pot tramitar anticipadament fins a l'adjudicació i la formalització"
+   ],
+   "correct": 3,
+   "explain": "L'art. 117.2 LCSP admet la TRAMITACIÓ ANTICIPADA: els expedients es poden ULTIMAR fins a l'ADJUDICACIÓ I FORMALITZACIÓ del contracte encara que l'execució, amb un o diversos pagaments, hagi de començar l'exercici següent, subjecte a la condició suspensiva d'existència de crèdit adequat i suficient.",
+   "source": "LCSP",
+   "article": "Art. 117.2 LCSP"
+  },
+  {
+   "id": "t102q7",
+   "theme": 102,
+   "block": 6,
+   "q": "Els plecs de clàusules administratives particulars s'han d'aprovar (art. 122.1 LCSP):",
+   "options": [
+    "Abans de l'autorització de la despesa o conjuntament, i sempre abans de la licitació",
+    "Després de l'adjudicació, perquè hi constin les condicions de l'oferta guanyadora del licitador",
+    "Dins dels 15 dies següents a la formalització, juntament amb el programa de treball",
+    "En qualsevol moment, sempre que sigui abans de la recepció de la prestació"
+   ],
+   "correct": 0,
+   "explain": "Els PCAP s'aproven PRÈVIAMENT a l'autorització de la despesa o CONJUNTAMENT amb ella, i SEMPRE ABANS DE LA LICITACIÓ o, si no n'hi ha, abans de l'adjudicació (art. 122.1 LCSP). Hi consten els criteris de solvència i d'adjudicació, les consideracions socials, laborals i ambientals i els drets i obligacions de les parts.",
+   "source": "LCSP",
+   "article": "Art. 122.1 LCSP"
+  },
+  {
+   "id": "t102q8",
+   "theme": 102,
+   "block": 6,
+   "q": "Un cop aprovat, el plec de clàusules administratives particulars només es pot modificar:",
+   "options": [
+    "Per acord de la mesa de contractació, sempre que no afecti el preu ni la durada del contracte inicial",
+    "Per error material, de fet o aritmètic; si no, la modificació comporta la retroacció d'actuacions",
+    "Lliurement fins a l'obertura de les ofertes, sense necessitat de tornar a publicar l'anunci",
+    "Per decret d'alcaldia, amb un informe tècnic que justifiqui la conveniència del canvi"
+   ],
+   "correct": 1,
+   "explain": "L'últim paràgraf de l'art. 122.1 LCSP disposa que els PCAP només poden ser MODIFICATS amb posterioritat per ERROR MATERIAL, DE FET O ARITMÈTIC; en qualsevol altre cas, la modificació comporta la RETROACCIÓ D'ACTUACIONS (tornar a la fase en què es va produir el canvi, amb nova publicitat).",
+   "source": "LCSP",
+   "article": "Art. 122.1 LCSP"
+  },
+  {
+   "id": "t102q9",
+   "theme": 102,
+   "block": 6,
+   "q": "Quan és indispensable fer referència en un plec de prescripcions tècniques a una marca o un tipus determinat (art. 126.6 LCSP), la menció ha d'anar acompanyada de:",
+   "options": [
+    "La justificació de l'exclusivitat del fabricant",
+    "Un informe de la Junta Consultiva",
+    "L'expressió «o equivalent»",
+    "El preu de referència del producte"
+   ],
+   "correct": 2,
+   "explain": "L'art. 126.6 LCSP prohibeix que les prescripcions tècniques facin referència a una FABRICACIÓ, PROCEDÈNCIA, MARCA, PATENT O TIPUS determinats que afavoreixin o descartin empreses, llevat que ho justifiqui l'objecte del contracte o que no sigui possible descriure'l amb prou precisió; en aquest cas, la referència ha d'anar acompanyada de l'esment «O EQUIVALENT».",
+   "source": "LCSP",
+   "article": "Art. 126.6 LCSP"
+  },
+  {
+   "id": "t102q10",
+   "theme": 102,
+   "block": 6,
+   "q": "El document contractual que defineix les qualitats i característiques tècniques que ha de complir la prestació és:",
+   "options": [
+    "El plec de clàusules administratives particulars",
+    "La memòria justificativa de la necessitat",
+    "L'anunci de licitació al perfil del contractant",
+    "El plec de prescripcions tècniques particulars"
+   ],
+   "correct": 3,
+   "explain": "El PLEC DE PRESCRIPCIONS TÈCNIQUES PARTICULARS (arts. 124-126 LCSP) conté les prescripcions que han de regir la realització de la prestació i en defineixen les QUALITATS; també s'aprova abans de la licitació. El PCAP regula els aspectes JURÍDICS I ECONÒMICS (criteris, drets i obligacions, penalitats).",
+   "source": "LCSP",
+   "article": "Arts. 124-125 LCSP"
+  },
+  {
+   "id": "t103q1",
+   "theme": 103,
+   "block": 6,
+   "q": "Quan s'utilitza un únic criteri d'adjudicació (art. 146.1 LCSP), aquest ha d'estar relacionat amb:",
+   "options": [
+    "Els costos: el preu o un criteri de rendibilitat com el cost del cicle de vida",
+    "La qualitat tècnica de la proposta, valorada per un comitè d'experts",
+    "L'experiència prèvia de l'empresa en contractes de la mateixa naturalesa",
+    "El termini d'execució, que s'ha de valorar sempre de manera automàtica"
+   ],
+   "correct": 0,
+   "explain": "L'adjudicació es fa normalment amb PLURALITAT DE CRITERIS basats en la MILLOR RELACIÓ QUALITAT-PREU (art. 145); si se n'utilitza UN DE SOL, ha d'estar relacionat amb els COSTOS: el PREU o un criteri basat en la RENDIBILITAT, com el COST DEL CICLE DE VIDA (art. 146.1). L'experiència de l'empresa és criteri de SOLVÈNCIA, no d'adjudicació.",
+   "source": "LCSP",
+   "article": "Art. 146.1 LCSP"
+  },
+  {
+   "id": "t103q2",
+   "theme": 103,
+   "block": 6,
+   "q": "En els contractes de serveis que tinguin per objecte prestacions de caràcter intel·lectual, els criteris relacionats amb la qualitat han de representar com a mínim:",
+   "options": [
+    "El 25% de la puntuació assignable",
+    "El 51% de la puntuació assignable",
+    "El 45% de la puntuació assignable",
+    "El 75% de la puntuació assignable"
+   ],
+   "correct": 1,
+   "explain": "L'art. 145.4 LCSP disposa que en els contractes de serveis de l'annex IV i en els que tinguin per objecte PRESTACIONS DE CARÀCTER INTEL·LECTUAL (com la redacció de projectes o la direcció d'obres), els criteris relacionats amb la QUALITAT han de representar, almenys, el 51% de la puntuació. No confondre amb el 25% / 45% de l'obert simplificat.",
+   "source": "LCSP",
+   "article": "Art. 145.4 LCSP"
+  },
+  {
+   "id": "t103q3",
+   "theme": 103,
+   "block": 6,
+   "q": "Quan els criteris avaluables mitjançant judici de valor tenen més ponderació que els avaluables amb fórmules, la seva valoració correspon a:",
+   "options": [
+    "La mesa de contractació, amb l'assistència de l'interventor municipal",
+    "L'òrgan de contractació directament, sense intervenció de la mesa",
+    "Un comitè d'experts d'almenys tres membres o un organisme tècnic especialitzat",
+    "Un tècnic municipal designat lliurement per l'alcaldia per a cada licitació convocada"
+   ],
+   "correct": 2,
+   "explain": "Segons l'art. 146.2.a LCSP, quan els criteris de JUDICI DE VALOR tenen una ponderació SUPERIOR als automàtics, la seva valoració s'encomana a un COMITÈ D'EXPERTS amb un MÍNIM DE TRES MEMBRES (amb qualificació apropiada i no integrats en l'òrgan proposant) o a un ORGANISME TÈCNIC ESPECIALITZAT identificat als plecs.",
+   "source": "LCSP",
+   "article": "Art. 146.2.a LCSP"
+  },
+  {
+   "id": "t103q4",
+   "theme": 103,
+   "block": 6,
+   "q": "En quin ordre s'avaluen les ofertes quan hi ha criteris automàtics i criteris de judici de valor?",
+   "options": [
+    "Primer els quantificables mitjançant fórmules i després els de judici de valor",
+    "Tots alhora, en un únic acte públic d'obertura de sobres",
+    "Segons l'ordre que triï cada licitador a la seva proposició",
+    "Primer els de judici de valor i després els quantificables mitjançant fórmules"
+   ],
+   "correct": 3,
+   "explain": "L'art. 146.2.b LCSP exigeix que l'avaluació dels criteris AUTOMÀTICS es faci DESPRÉS de la dels criteris de JUDICI DE VALOR, i per això la documentació va en sobres diferents. Així s'evita que el coneixement del preu o d'altres dades objectives condicioni la valoració subjectiva.",
+   "source": "LCSP",
+   "article": "Art. 146.2.b LCSP"
+  },
+  {
+   "id": "t103q5",
+   "theme": 103,
+   "block": 6,
+   "q": "El licitador que ha presentat la millor oferta ha d'aportar la documentació requerida en el termini de:",
+   "options": [
+    "10 dies hàbils; si no ho fa, l'oferta es considera retirada i se li exigeix un 3% de penalitat",
+    "5 dies naturals; si no ho fa, l'òrgan de contractació declara deserta la licitació",
+    "15 dies hàbils; si no ho fa, se li incauta la garantia definitiva que ja hagi constituït",
+    "1 mes; si no ho fa, se li imposa una sanció de prohibició de contractar d'un any"
+   ],
+   "correct": 0,
+   "explain": "L'art. 150.2 LCSP: l'òrgan de contractació requereix el millor licitador perquè en 10 DIES HÀBILS presenti la documentació (inclosa la GARANTIA DEFINITIVA). Si no ho fa, s'entén que RETIRA L'OFERTA, se li exigeix el 3% DEL PRESSUPOST BASE DE LICITACIÓ (IVA exclòs) en concepte de PENALITAT i es demana la documentació al següent licitador per ordre de classificació.",
+   "source": "LCSP",
+   "article": "Art. 150.2 LCSP"
+  },
+  {
+   "id": "t103q6",
+   "theme": 103,
+   "block": 6,
+   "q": "Rebuda la documentació del millor licitador, l'òrgan de contractació ha d'adjudicar el contracte dins dels:",
+   "options": [
+    "10 dies hàbils següents",
+    "5 dies hàbils següents",
+    "15 dies naturals següents",
+    "2 mesos següents"
+   ],
+   "correct": 1,
+   "explain": "L'art. 150.3 LCSP obliga a ADJUDICAR dins dels 5 DIES HÀBILS següents a la recepció de la documentació. L'adjudicació s'ha de motivar, notificar als licitadors i publicar al perfil del contractant en 15 dies (art. 151).",
+   "source": "LCSP",
+   "article": "Art. 150.3 LCSP"
+  },
+  {
+   "id": "t103q7",
+   "theme": 103,
+   "block": 6,
+   "q": "Si l'únic criteri d'adjudicació és el preu, l'adjudicació s'ha de fer en el termini màxim de (art. 158 LCSP):",
+   "options": [
+    "2 mesos des de l'obertura de les proposicions",
+    "1 mes des de la publicació de l'anunci",
+    "15 dies des de l'obertura de les proposicions",
+    "10 dies hàbils des de la classificació"
+   ],
+   "correct": 2,
+   "explain": "L'art. 158 LCSP: amb el PREU com a ÚNIC CRITERI, l'adjudicació s'ha de fer en 15 DIES des de l'obertura de les proposicions; amb PLURALITAT DE CRITERIS, en 2 MESOS (llevat que el plec fixi un altre termini). Si no s'adjudica en termini, els licitadors poden RETIRAR la seva proposició.",
+   "source": "LCSP",
+   "article": "Art. 158 LCSP"
+  },
+  {
+   "id": "t103q8",
+   "theme": 103,
+   "block": 6,
+   "q": "En un procediment obert d'obres no subjecte a regulació harmonitzada, el termini de presentació de proposicions no pot ser inferior a:",
+   "options": [
+    "15 dies des de la publicació de l'anunci al perfil del contractant",
+    "35 dies des de la tramesa de l'anunci al Diari Oficial de la UE",
+    "20 dies hàbils des de la publicació de l'anunci al butlletí provincial",
+    "26 dies des de la publicació de l'anunci al perfil del contractant"
+   ],
+   "correct": 3,
+   "explain": "L'art. 156.6 LCSP fixa per als contractes NO SARA un termini mínim de 15 DIES (subministraments i serveis) i de 26 DIES en els contractes d'OBRES i de concessió, comptats des de l'endemà de la publicació de l'anunci al PERFIL DEL CONTRACTANT. Els 35 dies des de la tramesa al DOUE són el termini general dels contractes SARA.",
+   "source": "LCSP",
+   "article": "Art. 156.6 LCSP"
+  },
+  {
+   "id": "t103q9",
+   "theme": 103,
+   "block": 6,
+   "q": "En el procediment obert simplificat ordinari (art. 159.3 LCSP), el termini de presentació de proposicions no pot ser inferior a:",
+   "options": [
+    "15 dies, o 20 dies en els contractes d'obres",
+    "10 dies hàbils en tots els contractes",
+    "26 dies, o 35 dies en els contractes d'obres",
+    "5 dies hàbils si es tracta de béns corrents"
+   ],
+   "correct": 0,
+   "explain": "Al SIMPLIFICAT ordinari, el termini és de 15 DIES (20 en OBRES) des de l'endemà de la publicació de l'anunci al perfil del contractant (art. 159.3). Al simplificat ABREUJAT o sumari (art. 159.6), 10 DIES HÀBILS, o 5 per a compres corrents de béns disponibles al mercat.",
+   "source": "LCSP",
+   "article": "Art. 159.3 LCSP"
+  },
+  {
+   "id": "t103q10",
+   "theme": 103,
+   "block": 6,
+   "q": "Si al contractista se li fan efectives penalitats o indemnitzacions amb càrrec a la garantia definitiva, ha de reposar-la o ampliar-la en el termini de:",
+   "options": [
+    "10 dies hàbils, sense que l'incompliment tingui cap conseqüència",
+    "15 dies des de l'execució, sota pena d'incórrer en causa de resolució",
+    "1 mes, prorrogable a petició del contractista per un altre mes",
+    "3 mesos, coincidint amb la certificació final de les obres"
+   ],
+   "correct": 1,
+   "explain": "Segons l'art. 109 LCSP, quan es fan efectives penalitats o indemnitzacions a càrrec de la GARANTIA, l'adjudicatari l'ha de REPOSAR en la quantia corresponent en 15 DIES des de l'execució, i incorre, si no ho fa, en causa de RESOLUCIÓ. També s'ha de reajustar en 15 dies si el preu es modifica.",
+   "source": "LCSP",
+   "article": "Art. 109 LCSP"
+  },
+  {
+   "id": "t104q1",
+   "theme": 104,
+   "block": 6,
+   "q": "L'adjudicació d'un contracte d'obres requereix, segons l'art. 231 LCSP, l'elaboració prèvia del projecte i, a més, la seva:",
+   "options": [
+    "Exposició pública i aprovació plenària",
+    "Visat col·legial i informe de la Generalitat",
+    "Supervisió, aprovació i replanteig",
+    "Licitació separada i adjudicació a un tercer"
+   ],
+   "correct": 2,
+   "explain": "L'art. 231.1 LCSP subordina l'adjudicació d'un contracte d'obres a la prèvia ELABORACIÓ, SUPERVISIÓ (quan escaigui), APROVACIÓ i REPLANTEIG del PROJECTE corresponent, que definirà amb precisió l'objecte del contracte. Si el projecte el fa un tercer, el contracte de redacció és un contracte de SERVEIS.",
+   "source": "LCSP",
+   "article": "Art. 231.1 LCSP"
+  },
+  {
+   "id": "t104q2",
+   "theme": 104,
+   "block": 6,
+   "q": "Segons l'art. 232 LCSP, són obres de primer establiment les que:",
+   "options": [
+    "Reparen danys produïts per causes fortuïtes",
+    "Mantenen l'immoble en el seu estat original",
+    "Enderroquen un edifici per alliberar el sòl",
+    "Donen lloc a la creació d'un bé immoble"
+   ],
+   "correct": 3,
+   "explain": "L'art. 232 LCSP classifica les obres en: a) PRIMER ESTABLIMENT, reforma, restauració, rehabilitació o gran reparació; b) REPARACIÓ simple; c) CONSERVACIÓ I MANTENIMENT; d) DEMOLICIÓ. Són de PRIMER ESTABLIMENT les que donen lloc a la CREACIÓ D'UN BÉ IMMOBLE.",
+   "source": "LCSP",
+   "article": "Art. 232 LCSP"
+  },
+  {
+   "id": "t104q3",
+   "theme": 104,
+   "block": 6,
+   "q": "Quin d'aquests documents NO forma part del contingut d'un projecte d'obres segons l'art. 233.1 LCSP?",
+   "options": [
+    "El plec de clàusules administratives particulars",
+    "L'estudi de seguretat i salut o l'estudi bàsic",
+    "El programa de desenvolupament dels treballs",
+    "Les referències per al replanteig de l'obra"
+   ],
+   "correct": 0,
+   "explain": "L'art. 233.1 LCSP enumera el contingut del projecte: MEMÒRIA, PLÀNOLS, PLEC DE PRESCRIPCIONS TÈCNIQUES PARTICULARS, PRESSUPOST (amb preus unitaris i descompostos i amidaments), PROGRAMA DE DESENVOLUPAMENT DELS TREBALLS, REFERÈNCIES PER AL REPLANTEIG, ESTUDI DE SEGURETAT I SALUT (o bàsic) i la documentació d'altres normes. El PCAP és un document de l'EXPEDIENT de contractació, no del projecte.",
+   "source": "LCSP",
+   "article": "Art. 233.1 LCSP"
+  },
+  {
+   "id": "t104q4",
+   "theme": 104,
+   "block": 6,
+   "q": "Abans d'aprovar un projecte d'obres, l'informe de les oficines o unitats de supervisió és preceptiu quan el pressupost és:",
+   "options": [
+    "Superior a 40.000 €, IVA exclòs, en tots els casos i sigui quina sigui la naturalesa de l'obra",
+    "Igual o superior a 500.000 €, IVA exclòs, o quan l'obra afecta l'estabilitat, la seguretat o l'estanquitat",
+    "Superior a 1.000.000 €, IVA inclòs, o quan l'obra s'ha d'executar en un edifici protegit",
+    "Superior al llindar de regulació harmonitzada, o quan ho demani la intervenció municipal"
+   ],
+   "correct": 1,
+   "explain": "L'art. 235 LCSP exigeix l'INFORME DE SUPERVISIÓ quan la quantia del projecte és IGUAL O SUPERIOR A 500.000 € (IVA exclòs); per sota és facultatiu, llevat que es tracti d'obres que afectin l'ESTABILITAT, la SEGURETAT o l'ESTANQUITAT de l'obra, en què també és preceptiu. La supervisió verifica que s'han tingut en compte les disposicions generals de caràcter legal o reglamentari.",
+   "source": "LCSP",
+   "article": "Art. 235 LCSP"
+  },
+  {
+   "id": "t104q5",
+   "theme": 104,
+   "block": 6,
+   "q": "En projectes d'obres de primer establiment, reforma o gran reparació inferiors a 500.000 € (IVA exclòs), l'art. 233.2 LCSP permet:",
+   "options": [
+    "Prescindir íntegrament del projecte i adjudicar l'obra amb una memòria valorada d'una sola pàgina",
+    "Substituir l'estudi de seguretat i salut per una declaració responsable del contractista",
+    "Simplificar, refondre o suprimir algun document si la resta basta per definir, valorar i executar l'obra",
+    "Aprovar el projecte sense replanteig, que es farà en el moment de la recepció de l'obra"
+   ],
+   "correct": 2,
+   "explain": "L'art. 233.2 LCSP preveu que en aquests projectes, i en els de reparació, conservació, manteniment i demolició, es pugui SIMPLIFICAR, REFONDRE o fins i tot SUPRIMIR algun dels documents, sempre que la documentació resultant sigui SUFICIENT per DEFINIR, VALORAR I EXECUTAR les obres. L'estudi de seguretat i salut no pot desaparèixer: és exigència del RD 1627/1997.",
+   "source": "LCSP",
+   "article": "Art. 233.2 LCSP"
+  },
+  {
+   "id": "t104q6",
+   "theme": 104,
+   "block": 6,
+   "q": "La comprovació del replanteig de l'obra s'ha de fer dins del termini fixat al contracte, que no pot ser superior a:",
+   "options": [
+    "15 dies des de l'adjudicació, en tots els casos sense excepció",
+    "2 mesos des de la formalització, prorrogables per acord de les parts",
+    "3 mesos des de l'aprovació del projecte per l'òrgan de contractació",
+    "1 mes des de la formalització, llevat de casos excepcionals justificats"
+   ],
+   "correct": 3,
+   "explain": "L'art. 237 LCSP disposa que l'execució del contracte d'obres comença amb l'ACTA DE COMPROVACIÓ DEL REPLANTEIG, que s'ha de fer dins del termini consignat al contracte, que NO pot ser superior a UN MES des de la data de FORMALITZACIÓ, llevat de casos excepcionals justificats. La demora pot ser causa de resolució (art. 245).",
+   "source": "LCSP",
+   "article": "Art. 237 LCSP"
+  },
+  {
+   "id": "t104q7",
+   "theme": 104,
+   "block": 6,
+   "q": "En el contracte d'obres, NO té la consideració de modificació l'excés d'amidaments que, en global, no suposi un increment de la despesa superior al:",
+   "options": [
+    "10% del preu del contracte inicial",
+    "20% del preu del contracte inicial",
+    "15% del preu del contracte inicial",
+    "5% del pressupost base de licitació"
+   ],
+   "correct": 0,
+   "explain": "L'art. 242.4 LCSP exclou del concepte de MODIFICACIÓ l'EXCÉS D'AMIDAMENTS (variació en el nombre d'unitats realment executades sobre les previstes al projecte) sempre que en global no representi un increment de despesa SUPERIOR AL 10% del preu del contracte inicial; es recull a la certificació final. El 20% és el límit de les modificacions obligatòries per al contractista.",
+   "source": "LCSP",
+   "article": "Art. 242.4 LCSP"
+  },
+  {
+   "id": "t104q8",
+   "theme": 104,
+   "block": 6,
+   "q": "Un cop rebudes les obres, la certificació final s'ha d'aprovar dins del termini de:",
+   "options": [
+    "1 mes des de la data de l'acta de recepció",
+    "3 mesos des de la data de l'acta de recepció",
+    "15 dies des del final del termini de garantia",
+    "6 mesos des de l'acabament material de l'obra"
+   ],
+   "correct": 1,
+   "explain": "L'art. 243.1 LCSP: la RECEPCIÓ es fa dins del MES següent a l'acabament de l'obra; en el termini de TRES MESOS comptats des de la recepció, l'òrgan de contractació ha d'APROVAR LA CERTIFICACIÓ FINAL de les obres executades, que s'abona a compte de la liquidació del contracte.",
+   "source": "LCSP",
+   "article": "Art. 243.1 LCSP"
+  },
+  {
+   "id": "t104q9",
+   "theme": 104,
+   "block": 6,
+   "q": "El termini de garantia del contracte d'obres, llevat de casos especials, no pot ser inferior a:",
+   "options": [
+    "6 mesos",
+    "2 anys",
+    "1 any",
+    "3 anys"
+   ],
+   "correct": 2,
+   "explain": "L'art. 243.3 LCSP fixa que el TERMINI DE GARANTIA, establert al PCAP atenent la naturalesa i complexitat de l'obra, NO pot ser INFERIOR A UN ANY, llevat de casos especials. Dins dels 15 dies anteriors al seu compliment, el director facultatiu redacta un INFORME sobre l'estat de les obres i, si és favorable, es retorna la garantia i es liquida el contracte.",
+   "source": "LCSP",
+   "article": "Art. 243.3 LCSP"
+  },
+  {
+   "id": "t104q10",
+   "theme": 104,
+   "block": 6,
+   "q": "Si una obra s'arruïna per vicis ocults de la construcció deguts a l'incompliment del contractista, aquest en respon durant (art. 244 LCSP):",
+   "options": [
+    "10 anys comptats des de la recepció",
+    "5 anys comptats des de la liquidació",
+    "3 anys comptats des de la certificació final",
+    "15 anys comptats des de la recepció"
+   ],
+   "correct": 3,
+   "explain": "L'art. 244 LCSP fa respondre el contractista dels danys i perjudicis durant un termini de QUINZE ANYS a comptar des de la RECEPCIÓ si l'obra s'arruïna amb posterioritat a l'expiració del termini de garantia per VICIS OCULTS deguts a l'incompliment del contracte. Esgotat aquest termini sense cap manifestació del dany, la responsabilitat queda extingida.",
+   "source": "LCSP",
+   "article": "Art. 244 LCSP"
+  },
+  {
+   "id": "t105q1",
+   "theme": 105,
+   "block": 6,
+   "q": "Segons l'art. 16 LCSP, el contracte de subministrament té per objecte:",
+   "options": [
+    "L'adquisició, l'arrendament financer o l'arrendament, amb opció de compra o sense, de béns mobles",
+    "L'adquisició o l'arrendament de béns immobles destinats a equipaments i serveis públics",
+    "Qualsevol prestació de fer el resultat de la qual sigui l'entrega d'un bé a l'Administració",
+    "La compra d'energia i aigua, però no l'adquisició d'equips i maquinària municipal"
+   ],
+   "correct": 0,
+   "explain": "El SUBMINISTRAMENT (art. 16.1 LCSP) té per objecte l'ADQUISICIÓ, l'ARRENDAMENT FINANCER o l'ARRENDAMENT, amb opció de compra o sense, de PRODUCTES O BÉNS MOBLES. L'adquisició o l'arrendament d'IMMOBLES són contractes PRIVATS exclosos que es regeixen per la legislació patrimonial (art. 9).",
+   "source": "LCSP",
+   "article": "Art. 16.1 LCSP"
+  },
+  {
+   "id": "t105q2",
+   "theme": 105,
+   "block": 6,
+   "q": "La fabricació d'un bé moble que l'empresari ha de lliurar d'acord amb característiques peculiars fixades per l'Administració és un contracte de:",
+   "options": [
+    "Serveis, perquè consisteix en una prestació de fer",
+    "Subministrament, encara que l'Administració aporti materials",
+    "Obres, perquè requereix un projecte tècnic previ",
+    "Mixt de serveis i subministraments a parts iguals"
+   ],
+   "correct": 1,
+   "explain": "L'art. 16.3.c LCSP considera SUBMINISTRAMENT el contracte de FABRICACIÓ pel qual la cosa a lliurar s'ha d'elaborar d'acord amb CARACTERÍSTIQUES PECULIARS fixades prèviament per l'entitat contractant, ENCARA QUE aquesta s'obligui a aportar, totalment o parcialment, els materials necessaris.",
+   "source": "LCSP",
+   "article": "Art. 16.3.c LCSP"
+  },
+  {
+   "id": "t105q3",
+   "theme": 105,
+   "block": 6,
+   "q": "Un contracte per desenvolupar un programa informàtic a mida per a la gestió del manteniment municipal és un contracte de:",
+   "options": [
+    "Subministrament",
+    "Concessió de serveis",
+    "Serveis",
+    "Obres"
+   ],
+   "correct": 2,
+   "explain": "L'art. 16.3.b LCSP inclou en el SUBMINISTRAMENT l'adquisició i l'arrendament d'equips i sistemes de telecomunicacions o de tractament de la informació i el seu programari, però EXCLOU l'adquisició de PROGRAMES D'ORDINADOR DESENVOLUPATS A MIDA, que es consideren contractes de SERVEIS.",
+   "source": "LCSP",
+   "article": "Art. 16.3.b LCSP"
+  },
+  {
+   "id": "t105q4",
+   "theme": 105,
+   "block": 6,
+   "q": "Pel que fa a les pèrdues o avaries dels béns abans del lliurament a l'Administració (art. 300 LCSP), el contractista de subministrament:",
+   "options": [
+    "Té dret a indemnització sempre que acrediti que les avaries són degudes a causes de força major",
+    "Té dret a ser indemnitzat pel 50% del valor dels béns perduts abans del lliurament",
+    "Pot exigir a l'Administració que assumeixi el risc des de la formalització del contracte",
+    "No té dret a indemnització, llevat que l'Administració hagi incorregut en mora en rebre'ls"
+   ],
+   "correct": 3,
+   "explain": "L'art. 300.2 LCSP aplica el principi de RISC I VENTURA: el contractista NO té dret a indemnització per pèrdues, avaries o perjudicis en els béns ABANS DEL LLIURAMENT, llevat que l'Administració hagi incorregut en MORA EN REBRE'LS. Un cop rebuts de conformitat, la responsabilitat de la custòdia passa a l'Administració.",
+   "source": "LCSP",
+   "article": "Art. 300 LCSP"
+  },
+  {
+   "id": "t105q5",
+   "theme": 105,
+   "block": 6,
+   "q": "En el contracte de subministrament, el pagament d'una part del preu en béns de la mateixa classe que els adquirits no pot superar:",
+   "options": [
+    "El 50% del preu total",
+    "El 20% del preu total",
+    "El 25% del preu total",
+    "El 75% del preu total"
+   ],
+   "correct": 0,
+   "explain": "L'art. 302 LCSP permet que, quan raons tècniques o econòmiques ho aconsellin, els plecs prevegin el PAGAMENT DEL PREU en part en metàl·lic i en part en ALTRES BÉNS DE LA MATEIXA CLASSE (p. ex. lliurament de vehicles vells en la compra de nous), sense que en cap cas l'import d'aquests pugui SUPERAR EL 50% DEL PREU TOTAL.",
+   "source": "LCSP",
+   "article": "Art. 302 LCSP"
+  },
+  {
+   "id": "t105q6",
+   "theme": 105,
+   "block": 6,
+   "q": "És causa de resolució del contracte de subministrament la suspensió de la iniciació del subministrament per causa imputable a l'entitat contractant per un termini superior a:",
+   "options": [
+    "2 mesos a partir de la data de formalització",
+    "4 mesos a partir de la data de lliurament prevista",
+    "6 mesos a partir de la data d'adjudicació",
+    "1 any a partir de la data de lliurament prevista"
+   ],
+   "correct": 1,
+   "explain": "L'art. 306 LCSP preveu com a causes específiques de resolució del SUBMINISTRAMENT el DESISTIMENT abans d'iniciar-lo o la SUSPENSIÓ de la iniciació per causa imputable a l'entitat contractant per un termini SUPERIOR A 4 MESOS, i el desistiment un cop iniciat o la suspensió per un termini SUPERIOR A 8 MESOS, amb indemnitzacions al contractista.",
+   "source": "LCSP",
+   "article": "Art. 306 LCSP"
+  },
+  {
+   "id": "t105q7",
+   "theme": 105,
+   "block": 6,
+   "q": "La durada d'un acord marc per a subministraments, llevat de casos excepcionals degudament justificats, no pot excedir de:",
+   "options": [
+    "2 anys",
+    "5 anys",
+    "4 anys",
+    "6 anys"
+   ],
+   "correct": 2,
+   "explain": "L'art. 219.2 LCSP limita la durada dels ACORDS MARC a QUATRE ANYS, llevat de casos excepcionals degudament justificats; els contractes basats s'han d'adjudicar mentre l'acord és vigent, però la seva durada és independent. Els contractes de subministrament de prestació successiva tenen, en canvi, un màxim de 5 anys amb pròrrogues.",
+   "source": "LCSP",
+   "article": "Art. 219.2 LCSP"
+  },
+  {
+   "id": "t105q8",
+   "theme": 105,
+   "block": 6,
+   "q": "Les modificacions previstes al plec de clàusules administratives particulars (art. 204 LCSP) poden arribar, com a màxim, a:",
+   "options": [
+    "El 10% del preu inicial del contracte",
+    "El 50% del preu inicial del contracte",
+    "El 30% del valor estimat del contracte",
+    "El 20% del preu inicial del contracte"
+   ],
+   "correct": 3,
+   "explain": "L'art. 204 LCSP admet les MODIFICACIONS PREVISTES al PCAP fins a un MÀXIM DEL 20% DEL PREU INICIAL, sempre que la clàusula sigui CLARA, PRECISA I INEQUÍVOCA i en detalli l'abast, els límits i el procediment. Les no previstes de l'art. 205 (prestacions addicionals, circumstàncies imprevisibles) tenen un límit del 50%.",
+   "source": "LCSP",
+   "article": "Art. 204 LCSP"
+  },
+  {
+   "id": "t105q9",
+   "theme": 105,
+   "block": 6,
+   "q": "Les modificacions no previstes al plec acordades per l'òrgan de contractació són obligatòries per al contractista quan:",
+   "options": [
+    "No excedeixen, aïllada o conjuntament, el 20% del preu inicial, IVA exclòs",
+    "No excedeixen el 50% del preu inicial i les accepta per escrit el contractista",
+    "Les aprova el ple, sigui quin sigui el seu import respecte al preu inicial",
+    "No afecten el termini d'execució, encara que superin el 30% del preu inicial"
+   ],
+   "correct": 0,
+   "explain": "L'art. 206.1 LCSP declara OBLIGATÒRIES per al contractista les modificacions de l'art. 205 que impliquin, aïllada o conjuntament, una alteració de la quantia NO SUPERIOR AL 20% DEL PREU INICIAL (IVA exclòs). Si la superen, cal la conformitat del contractista; si no hi és, el contracte es resol (art. 211.1.g).",
+   "source": "LCSP",
+   "article": "Art. 206.1 LCSP"
+  },
+  {
+   "id": "t105q10",
+   "theme": 105,
+   "block": 6,
+   "q": "En els contractes de subministrament que comprenen la fabricació dels béns, l'Administració té la facultat de:",
+   "options": [
+    "Fixar unilateralment el preu final un cop acabada la fabricació",
+    "Inspeccionar i ser informada del procés de fabricació o elaboració",
+    "Adquirir la propietat dels béns des de l'inici de la fabricació",
+    "Substituir el contractista per un mitjà propi durant tota l'elaboració"
+   ],
+   "correct": 1,
+   "explain": "L'art. 304 LCSP reconeix a l'Administració la facultat d'INSPECCIONAR i de ser INFORMADA del procés de FABRICACIÓ o elaboració dels béns, i pot ordenar o fer per si mateixa anàlisis, assaigs i proves dels materials, establir sistemes de control de qualitat i dictar les disposicions oportunes per al compliment del que s'ha convingut.",
+   "source": "LCSP",
+   "article": "Art. 304 LCSP"
   }
  ]
 }

@@ -338,6 +338,29 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
 
 ---
 
+## 6 bis bis bis. Cornellà · Enginyer/a industrial: activitats i manteniment (`data/cornella`)
+
+- Bases específiques: BOPB 18-12-2026 (CVE 202610197995), 2 places d'enginyer/a industrial A1:
+  CAP D'OBRES I SERVEIS DE MANTENIMENT (FA127) i ENGINYER/A D'ACTIVITATS (FA130). Concurs-oposició:
+  **Exercici 1** test de 20 preguntes (19 punts, mínim 9,5), **Exercici 2** cas pràctic amb preguntes
+  tancades (38 punts, mínim 19), entrevista (3 punts), català C1 (apte/no apte). Concurs: 40 punts.
+- **Numeració** com a Mobilitat: temes **1-18** = temari general A1; temes **101-172** = temari
+  específic 1-72 de l'Annex I (tema `1NN` = específic NN), en 11 blocs (6-16) amb el prefix «Específic ·».
+  El temari específic és DIFERENT del de Mobilitat (contractació, CTE, incendis, REBT, RITE, energia,
+  activitats, medi ambient i ordenances de Cornellà).
+- `format` general: el mateix que Mobilitat (20 preguntes, 30 min, 19 punts, mínim 9,5, −25 %;
+  temps i penalització són hipòtesis de pràctica).
+- Volum per tema específic: **10 preguntes** (resums pendents). Lots de 5 temes.
+- **Avís de verificació**: la sessió del 19-12-2026 no tenia accés de xarxa a `www.boe.es`,
+  `portaljuridic.gencat.cat` ni `www.cornella.cat` (entorn Default; l'entorn «oposicions» sí que en té).
+  Les preguntes d'aquesta tanda s'han escrit amb fets normatius consolidats i coneguts, evitant les
+  xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
+  sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
+  BOE perquè no se n'ha pogut confirmar l'identificador.
+- Progrés: temes 101-105 (contractació: 50 preguntes).
+
+---
+
 ## 6 ter. UOC MBA (dades privades)
 
 - **On són les dades:** NO a `data/` (aquest repositori és públic), sinó al repositori

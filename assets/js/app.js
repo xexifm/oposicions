@@ -30,11 +30,12 @@ const MUNIS = {
   cornella: {
     id:'cornella', dir:'cornella',
     name:'Cornellà de Llobregat · Activitats', short:'Cornellà · Activitats',
-    role:'Enginyer/a d\'activitats · temari general A1 (18 temes)',
+    role:'Enginyer/a industrial (activitats i manteniment) · general (1-18) i específic (101-172)',
     crest:'C', color:'#a61a2f', shield:'assets/icons/cornella-escut.png',
     web:'https://www.cornella.cat',
-    grader:'Ets un membre del tribunal qualificador d\'una oposició A1 de l\'Ajuntament de Cornellà de Llobregat (temari general, part comuna). Corregeixes un supòsit pràctic amb rigor jurídic i criteri professional.',
+    grader:'Ets un membre del tribunal qualificador de l\'oposició de tècnic/a superior enginyer/a industrial (enginyer/a d\'activitats i cap d\'obres i serveis de manteniment, A1) de l\'Ajuntament de Cornellà de Llobregat. Corregeixes un cas pràctic de l\'Exercici 2 amb rigor tècnic i jurídic i criteri professional.',
     portal:{ name:'Ajuntament de Cornellà', url:'https://www.cornella.cat' },
+    footnote:'Convocatòria BOPB 18-12-2026, CVE 202610197995. Temes 101-172 = temari específic 1-72.',
   },
   'cornella-mobilitat': {
     id:'cornella-mobilitat', dir:'cornella-mobilitat',
@@ -354,6 +355,17 @@ const LAW_TOKENS = [
   ['Norma 8.1-IC','N81IC'], ['Ordre FOM/534/2014','N81IC'], ['Norma 8.3-IC','N83IC'], ['RD 184/2022','RD184_2022'], ['PIRVEC','ICAENMUN'], ['PIVE','PIVE'],
   ['CIVICAT','CIVICAT'], ['Pla de seguretat viària 2024-2026','PSV2426'], ['Pacte nacional per a la mobilitat segura i sostenible','PNMSS'], ['EDUMS','EDUMS'],
   ['ciclologística d\'últim quilòmetre','AMBCICLO'],
+  ['RD 1627/1997','RD1627_1997'], ['RD 842/2002','REBT'], ['REBT','REBT'], ['RD 1027/2007','RITE'], ['RITE','RITE'],
+  ['RD 513/2017','RD513_2017'], ['RIPCI','RD513_2017'], ['RD 164/2025','RD164_2025'], ['RSCIEI','RD164_2025'],
+  ['Llei 3/2010','L3_2010'], ['Decret 30/2015','D30_2015'], ['RD 393/2007','RD393_2007'], ['RD 1890/2008','RD1890_2008'],
+  ['REEEIE','RD1890_2008'], ['Llei 6/2001','L6_2001'], ['Decret 190/2015','D190_2015'], ['Llei 24/2013','L24_2013'],
+  ['RD 244/2019','RD244_2019'], ['RD 390/2021','RD390_2021'], ['RD 56/2016','RD56_2016'], ['RD 919/2006','RD919_2006'],
+  ['RD 487/2022','RD487_2022'], ['Decret 352/2004','D352_2004'], ['RD 742/2013','RD742_2013'], ['RD 3/2023','RD3_2023'],
+  ['Decret 130/2003','D130_2003'], ['RMAAR','RMAAR'], ['Llei 16/2015','L16_2015'], ['Llei 18/2020','L18_2020'],
+  ['Decret 112/2010','D112_2010'], ['RD 656/2017','RD656_2017'], ['RD 1367/2007','RD1367_2007'], ['Llei 21/2013','L21_2013'],
+  ['RD 100/2011','RD100_2011'], ['Decret 139/2018','D139_2018'], ['RD 9/2005','RD9_2005'], ['Llei 7/2022','L7_2022'],
+  ['DL 1/2009','DL1_2009'], ['RD 105/2008','RD105_2008'], ['RD 203/2016','RD203_2016'], ['RD 355/2024','RD355_2024'],
+  ['Ordre TMA/851/2021','TMA851_2021'],
   ['CTE','CTE'], ['EAC','EAC2006'], ['CEAL','CEAL'], ['CE','CE1978'], ['Constitució','CE1978'],
 ];
 const _escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
