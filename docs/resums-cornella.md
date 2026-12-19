@@ -3017,3 +3017,259 @@ La corba de rendiment d'un captador s'expressa amb un rendiment òptic (η0) i u
 - **Components**: Primari amb anticongelant, intercanviador, acumulador, auxiliar, control diferencial
 - **Sistemes**: Termosifó vs circulació forçada; Directes vs indirectes
 - **Disseny**: Demanda d'ACS + radiació; sud, inclinació ≈ latitud; Fracció solar (f-chart); Acumulació 50-180 l/m²; Evitar sobreescalfaments i glaçades; legionel·la
+
+---
+
+## Tema 138. Biomassa amb fins energètics: tipus de combustible, funcionament de calderes de biomassa per a generació d'energia tèrmica, aplicació en equipaments municipals.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+La BIOMASSA és la matèria orgànica d'origen vegetal (fusta, residus forestals i agrícoles) que es fa servir com a combustible. Es considera una energia RENOVABLE i neutra en emissions de CO₂ en el seu cicle, i és útil per a la calefacció i l'ACS d'equipaments amb demanda tèrmica alta (escoles, piscines, pavellons) o per a xarxes de calor. Cal conèixer els combustibles, el funcionament de les calderes, l'emmagatzematge i les exigències d'emissions i manteniment.
+
+### 1. Tipus de combustible
+| Combustible | Característiques |
+|---|---|
+| PÈL·LET | Serradures premsades en cilindres; humitat baixa (menys del 10 %) i alt poder calorífic; molt homogeni; certificacions de qualitat (ENplus A1, A2...) |
+| ESTELLA | Fusta triturada en trossos; més econòmica i local; humitat variable que condiciona el rendiment i el tipus de caldera |
+| Llenya | Troncs; calderes de càrrega manual, poc adequades a equipaments |
+| Residus agroindustrials | Pinyolada d'oliva, closca d'ametlla o d'avellana; disponibilitat i qualitat variables |
+*El PODER CALORÍFIC disminueix molt amb la HUMITAT, per això el combustible s'ha de comprar i emmagatzemar sec.*
+
+### 2. Funcionament d'una caldera de biomassa
+- SITJA o magatzem de combustible, amb sistema d'ALIMENTACIÓ AUTOMÀTICA (cargol sens fi, sistema pneumàtic o fons mòbil).
+- CREMADOR o graella amb control de l'aire primari i secundari i encesa automàtica; la SONDA LAMBDA ajusta la combustió segons l'oxigen dels fums.
+- INTERCANVIADOR de calor amb neteja automàtica, extracció automàtica de CENDRES i filtres de partícules (ciclons o filtres electrostàtics).
+- Habitualment, DIPÒSIT D'INÈRCIA per estabilitzar el funcionament i evitar arrencades i aturades freqüents.
+- Sistemes de SEGURETAT contra el retrocés de flama cap a la sitja.
+
+### 3. Emmagatzematge i subministrament
+- El magatzem ha de tenir capacitat suficient per a una autonomia raonable (el RITE en fixa un mínim) i accés fàcil per als camions de descàrrega.
+- Condicions de seguretat: separació de la sala de calderes, protecció contra incendis i ventilació adequada.
+- Contractació del subministrament per preu per tona o per energia (€/MWh), amb especificació de qualitat (humitat, granulometria, contingut de cendres).
+- La proximitat de la biomassa (forestal local) millora el balanç ambiental i econòmic.
+
+### 4. Normativa i emissions
+- RITE: les instal·lacions de biomassa són instal·lacions tèrmiques sotmeses a les seves exigències d'eficiència, seguretat, sala de màquines i manteniment (temes 140-143).
+- Requisits d'ECODISSENY de les calderes de combustible sòlid (Reglament UE 2015/1189): rendiment estacional mínim i límits d'emissions de partícules, CO, compostos orgànics i NOx.
+- Les emissions de PARTÍCULES són el principal impacte local: cal un bon control de la combustió i filtres, i en zones amb problemes de qualitat de l'aire pot haver-hi limitacions.
+- En instal·lacions grans, poden aplicar-se els règims d'intervenció de l'atmosfera (tema 162).
+
+### 5. Aplicació en equipaments municipals
+- Adequada per a equipaments amb DEMANDA TÈRMICA ALTA i continuada: piscines cobertes, poliesportius, escoles, residències, o XARXES DE CALOR que alimenten diversos edificis.
+- Requereix ESPAI per a la sitja i accés de vehicles de subministrament, i una gestió activa del manteniment (cendres, neteges).
+- La inversió és més alta que la d'una caldera de gas, però el cost del combustible és més baix i estable; la viabilitat s'estudia amb el consum anual i el preu de l'energia.
+- Contribueix a la contribució renovable de l'HE 4 i a la reducció d'emissions del PAESC.
+
+### Punts clau
+- **Combustibles**: Pèl·let (homogeni, < 10 % d'humitat), estella (local, humitat variable), llenya, residus agroindustrials; Humitat ↑ = poder calorífic ↓
+- **Caldera**: Sitja + alimentació automàtica + cremador amb sonda lambda; Neteja i extracció de cendres automàtiques; filtres de partícules; Dipòsit d'inèrcia
+- **Normes**: RITE i ecodisseny (Reglament UE 2015/1189); Partícules: principal impacte local
+- **Ús municipal**: Piscines, pavellons, escoles, xarxes de calor; Renovable i neutra en CO₂ en el cicle
+
+---
+
+## Tema 139. Reglament tècnic de distribució i utilització de combustibles gasosos (RD 919/2006) i ITC-ICG. Instal·lacions receptores de gas en usos domèstics, col·lectius i comercials. Instal·lació de comptadors. Ventilació i evacuació dels productes de la combustió.
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RD919_2006** (RD 919/2006, Reglament tècnic de distribució i utilització de combustibles gasosos).
+
+El REGLAMENT TÈCNIC DE DISTRIBUCIÓ I UTILITZACIÓ DE COMBUSTIBLES GASOSOS (RD 919/2006) i les seves instruccions tècniques complementàries (ITC-ICG) regulen les xarxes de distribució de gas i les instal·lacions RECEPTORES dels edificis (domèstiques, col·lectives i comercials), els APARELLS de gas, la ventilació dels locals i l'evacuació dels productes de la combustió. Per a l'enginyer municipal és rellevant en llicències d'activitats amb cuines, calderes o forns i en el manteniment dels equipaments.
+
+### 1. Estructura del reglament
+| ITC | Objecte |
+|---|---|
+| ITC-ICG 01 | Instal·lacions de DISTRIBUCIÓ de combustibles gasosos per canalització |
+| ITC-ICG 02 a 06 | Emmagatzematge de GLP, plantes satèl·lit de GNL, estacions de servei per a vehicles a gas i envasos de GLP |
+| ITC-ICG 07 | INSTAL·LACIONS RECEPTORES de combustibles gasosos |
+| ITC-ICG 08 | APARELLS de gas |
+| ITC-ICG 09 | INSTAL·LADORS i empreses instal·ladores |
+| ITC-ICG 11 | Normes de referència (UNE 60670 per a instal·lacions receptores) |
+*Les instal·lacions receptores es dissenyen i executen segons la norma UNE 60670, a la qual remet la ITC-ICG 07.*
+
+### 2. Instal·lacions receptores
+- Comprenen el conjunt de conduccions i accessoris des de la clau d'escomesa (sortida de la xarxa de la distribuïdora) fins als aparells: ESCOMESA INTERIOR, instal·lació COMUNA, instal·lació INDIVIDUAL, COMPTADORS, reguladors i claus.
+- Requereixen PROJECTE signat per tècnic competent quan la POTÈNCIA ÚTIL supera els 70 kW; per sota, n'hi ha prou amb la documentació i el CERTIFICAT de l'empresa instal·ladora.
+- Abans de la posada en servei cal fer PROVES D'ESTANQUITAT i la distribuïdora fa les comprovacions de la posada en servei.
+- Els materials (coure, acer, polietilè en soterrat) i el traçat han de complir la norma UNE 60670: canonades vistes o protegides, ventilades si van per buits tancats, separades d'altres instal·lacions.
+
+### 3. Comptadors
+- S'instal·len en ARMARIS o RECINTES ventilats, preferentment a l'exterior o en zones comunes, accessibles a la distribuïdora per a la lectura i el manteniment.
+- Els recintes de centralització de comptadors han de tenir ventilació directa a l'exterior i no poden contenir altres instal·lacions que en comprometin la seguretat.
+- En locals i habitatges, la ubicació ha de permetre la lectura sense entrar a l'habitatge o amb lectura remota.
+
+### 4. Aparells i ventilació
+| Tipus d'aparell | Aire de combustió i evacuació |
+|---|---|
+| Tipus A | Agafa l'aire del local i evacua els productes al mateix local (cuines, forns domèstics) |
+| Tipus B | Agafa l'aire del local i evacua els productes a l'exterior per un conducte (atmosfèrics) |
+| Tipus C (estancs) | Agafa l'aire de l'exterior i hi evacua els productes per un circuit estanc respecte del local |
+*Els locals amb aparells de tipus A i B han de tenir ENTRADES D'AIRE i, si escau, sortides d'aire, segons el volum del local i la potència dels aparells.*
+
+### 5. Evacuació dels productes de la combustió
+- Els aparells de tipus B i C han d'evacuar per CONDUCTES o XEMENEIES adequats, amb el traçat i la sortida que fixa la UNE 60670 i, per a calderes de calefacció, el RITE.
+- Es prohibeix connectar aparells de tipus B en locals on hi hagi extractors mecànics que puguin invertir el tiratge, llevat de sistemes de seguretat.
+- Les calderes de calefacció i ACS han de complir, a més, les exigències del RITE i l'ecodisseny (calderes de condensació estanques en la majoria dels casos).
+
+### 6. Revisions i inspeccions
+- Les instal·lacions receptores alimentades des de xarxes de distribució se sotmeten a una INSPECCIÓ PERIÒDICA cada 5 ANYS, que fa la distribuïdora.
+- Els aparells s'han de mantenir segons les instruccions del fabricant i, si són calderes, segons el programa de manteniment del RITE.
+- Els defectes detectats en la inspecció s'han d'esmenar en els terminis fixats; si hi ha perill, es talla el subministrament.
+- Les empreses instal·ladores han d'estar habilitades (ITC-ICG 09) per a les categories de les instal·lacions que fan.
+
+### Punts clau
+- **Reglament**: RD 919/2006 + ITC-ICG 01 a 11; ICG 07 receptores (UNE 60670), 08 aparells, 09 instal·ladors
+- **Receptores**: Projecte si potència útil > 70 kW; Proves d'estanquitat i certificat de l'instal·lador; Comptadors en armaris o recintes ventilats
+- **Aparells**: A: sense evacuació; B: atmosfèrics amb conducte; C: estancs; Entrades d'aire en locals amb aparells A i B
+- **Revisions**: Inspecció periòdica cada 5 anys per la distribuïdora; Instal·ladors habilitats
+
+---
+
+## Tema 140. Reglament d'instal·lacions tèrmiques en els edificis (RITE) (I). Objecte, àmbit d'aplicació, documentació tècnica i posada en servei. Disseny i dimensionament: exigència de benestar i higiene (IT 1.1). Qualitat tèrmica de l'ambient, qualitat de l'aire interior i qualitat de l'ambient acústic.
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+El REGLAMENT D'INSTAL·LACIONS TÈRMIQUES EN ELS EDIFICIS (RITE, RD 1027/2007) regula les instal·lacions de CALEFACCIÓ, CLIMATITZACIÓ, VENTILACIÓ i ACS destinades al BENESTAR TÈRMIC i a la HIGIENE de les persones. S'estructura en una part I (disposicions generals) i una part II (instruccions tècniques: IT 1 disseny, IT 2 muntatge, IT 3 manteniment i ús, IT 4 inspecció). Aquest primer tema tracta l'àmbit, la documentació, la posada en servei i l'exigència de BENESTAR I HIGIENE (IT 1.1).
+
+### 1. Objecte i àmbit
+- S'aplica a les instal·lacions tèrmiques FIXES de climatització (calefacció, refrigeració i ventilació) i de producció d'ACS dels EDIFICIS de nova construcció i de les reformes d'edificis existents.
+- En edificis existents, s'aplica a la part reformada en els supòsits de REFORMA de la instal·lació (incorporació o substitució de generadors, canvi de combustible, ampliació, canvi d'ús).
+- NO s'aplica a les instal·lacions destinades a PROCESSOS INDUSTRIALS, agrícoles o d'altres tipus en la part que no és per al benestar de les persones.
+- Exigències de la part I: BENESTAR I HIGIENE, EFICIÈNCIA ENERGÈTICA i SEGURETAT.
+
+### 2. Documentació tècnica
+| Potència tèrmica nominal de la instal·lació | Documentació |
+|---|---|
+| Més de 70 kW | PROJECTE signat per tècnic titulat competent |
+| Entre 5 i 70 kW | MEMÒRIA TÈCNICA (per l'instal·lador habilitat o un tècnic) |
+| Menys de 5 kW | No cal documentació (excepte els equips que ho requereixin) |
+*Els escalfadors d'ACS de fins a 70 kW instantanis i altres equips autònoms poden tenir tractaments específics.*
+
+### 3. Execució i posada en servei
+- Les instal·lacions les executen EMPRESES INSTAL·LADORES habilitades; en les de més de 70 kW, sota la DIRECCIÓ D'UN TÈCNIC.
+- En acabar, es fan les PROVES de la IT 2 (estanquitat, lliure dilatació, ajustament i equilibrat) i l'instal·lador emet el CERTIFICAT DE LA INSTAL·LACIÓ.
+- Per a la POSADA EN SERVEI cal registrar el certificat davant l'ÒRGAN COMPETENT de la comunitat autònoma (a Catalunya, pels canals del departament d'Empresa).
+- El titular rep el MANUAL D'ÚS I MANTENIMENT i ha de contractar el manteniment (IT 3).
+
+### 4. IT 1.1: benestar i higiene
+| Exigència | Contingut |
+|---|---|
+| Qualitat tèrmica de l'ambient (IT 1.1.4.1) | Temperatura operativa i humitat: estiu 23-25 °C (HR 45-60 %); hivern 21-23 °C (HR 40-50 %), amb valors per defecte de vestimenta i activitat |
+| Qualitat de l'aire interior (IT 1.1.4.2) | Categories IDA i cabals mínims d'aire exterior, filtració |
+| Higiene (IT 1.1.4.3) | Prevenció de la legionel·la, humidificadors, aptitud de les xarxes per a la neteja |
+| Qualitat de l'ambient acústic (IT 1.1.4.4) | Compliment del DB HR del CTE |
+*Les velocitats de l'aire a la zona ocupada també es limiten per evitar molèsties per corrents.*
+
+### 5. Qualitat de l'aire interior
+| Categoria | Qualitat | Exemples d'ús | Cabal per persona |
+|---|---|---|---|
+| IDA 1 | Òptima | Hospitals, clíniques, llars d'infants | 20 dm³/s |
+| IDA 2 | Bona | Oficines, residències, aules, museus, sales de lectura | 12,5 dm³/s |
+| IDA 3 | Mitjana | Comerços, cinemes, teatres, restaurants, gimnasos | 8 dm³/s |
+| IDA 4 | Baixa | Usos sense presència continuada | 5 dm³/s |
+*Als habitatges la qualitat de l'aire es regula pel CTE DB HS 3; l'aire exterior s'ha de filtrar segons la seva qualitat (categories ODA).*
+
+### Punts clau
+- **Àmbit**: Calefacció, refrigeració, ventilació i ACS per al benestar; Exclou processos industrials; Exigències: benestar, eficiència, seguretat
+- **Documentació**: > 70 kW: projecte; 5-70 kW: memòria tècnica; < 5 kW: res; Certificat de l'instal·lador i registre
+- **Benestar**: Estiu 23-25 °C i 45-60 %; hivern 21-23 °C i 40-50 %; Acústica: DB HR
+- **Aire**: IDA 1 hospitals 20 dm³/s; IDA 2 oficines i aules 12,5; IDA 3 comerços 8; IDA 4 baixa 5; Habitatges: DB HS 3
+
+---
+
+## Tema 141. RITE (II). Disseny i dimensionament: exigència d'eficiència energètica i energies renovables i residuals (IT 1.2). Càlcul de càrregues tèrmiques, generació de calor i fred, xarxes de canonades i conductes, control, comptabilització de consums i recuperació d'energia.
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+L'exigència d'EFICIÈNCIA ENERGÈTICA del RITE (IT 1.2) és la que més incideix en el consum dels equipaments: fixa com s'han de calcular les càrregues, quins rendiments han de tenir els generadors, com s'han d'aïllar les xarxes, quin control i comptabilització cal i quan s'ha de recuperar energia. També imposa limitacions d'ús de l'energia convencional i obliga a aprofitar les renovables i l'energia residual.
+
+### 1. Càlcul de càrregues tèrmiques
+- La potència dels generadors es dimensiona segons les CÀRREGUES TÈRMIQUES màximes simultànies de calefacció i refrigeració.
+- Es calculen amb les CONDICIONS EXTERIORS de projecte de la localitat i les INTERIORS de la IT 1.1, considerant transmissió per l'envolupant, radiació solar, ocupació, il·luminació, equips, ventilació i infiltracions.
+- Cal evitar el SOBREDIMENSIONAMENT, que redueix el rendiment estacional dels equips.
+- Quan la potència és elevada, cal FRACCIONAR-LA en diversos generadors per adaptar-se a la demanda parcial (per sobre de 400 kW en calefacció, amb dos o més generadors).
+
+### 2. Generació de calor i fred
+- Els generadors han de tenir els RENDIMENTS mínims exigits pel RITE i per la normativa d'ECODISSENY (calderes de condensació, bombes de calor amb SCOP i SEER adequats).
+- La generació de fred ha de considerar el rendiment a càrrega parcial i, en grans instal·lacions, l'escalonament de potència.
+- Es limita la calefacció amb EFECTE JOULE (resistències elèctriques) com a sistema principal, i la climatització d'ESPAIS OBERTS (terrasses, exteriors).
+- S'han d'aprofitar les ENERGIES RENOVABLES i RESIDUALS sempre que sigui possible.
+
+### 3. Xarxes de canonades i conductes
+- Les canonades i accessoris han d'estar AÏLLATS tèrmicament amb els GRUIXOS MÍNIMS que fixa el RITE segons el diàmetre, la temperatura del fluid i si discorren per l'interior o l'exterior.
+- Els CONDUCTES d'aire han de tenir aïllament i ESTANQUITAT segons la classe exigida, i la pèrdua de pressió es limita per reduir el consum dels ventiladors.
+- Cal dimensionar les xarxes per limitar la potència de bombes i ventiladors (potència específica dels ventiladors i bombes de cabal variable).
+- Els aïllaments exteriors s'han de protegir de la intempèrie i dels rajos UV.
+
+### 4. Control i comptabilització
+| Element | Exigència |
+|---|---|
+| Control automàtic | Les instal·lacions han de disposar de sistemes de control automàtic que mantinguin les condicions de disseny i adaptin la potència a la demanda |
+| Control per zones | Zonificació segons usos, horaris i orientacions; control de la temperatura de cada zona o local |
+| Comptabilització | Les instal·lacions col·lectives han de permetre repartir les despeses entre usuaris; les de més de 70 kW han de mesurar l'energia o el combustible consumit |
+| Qualitat de l'aire | Control de la ventilació segons l'ocupació o la qualitat de l'aire (sondes de CO₂) en locals d'ocupació variable |
+*El control és la mesura d'eficiència amb millor relació cost/estalvi.*
+
+### 5. Recuperació d'energia
+- REFREDAMENT GRATUÏT (free-cooling) per aire exterior en els subsistemes de climatització tot aire de potència tèrmica nominal en refrigeració superior a 70 kW.
+- RECUPERACIÓ DE CALOR de l'aire d'extracció quan el cabal d'aire expulsat a l'exterior per mitjans mecànics és superior a 0,5 m³/s, amb eficiències mínimes segons les hores de funcionament.
+- ESTRATIFICACIÓ en locals d'altura gran, i zonificació per evitar barrejar calor i fred.
+- Aprofitament de calor residual (condensació d'equips frigorífics, processos) per a ACS o calefacció.
+
+### Punts clau
+- **Càrregues**: Condicions exteriors i interiors de projecte; Evitar sobredimensionar; fraccionar > 400 kW
+- **Generació**: Rendiments RITE i ecodisseny; Limitació de l'efecte Joule i dels espais oberts; Renovables i residuals
+- **Xarxes**: Aïllament amb gruixos mínims; Estanquitat de conductes i potència específica
+- **Control i recuperació**: Control automàtic i per zones; comptabilització (> 70 kW); Free-cooling en tot aire > 70 kW; Recuperació de calor si l'extracció > 0,5 m³/s
+
+---
+
+## Tema 142. RITE (III). Disseny i dimensionament: exigència de seguretat (IT 1.3). Generació de calor i fred, sales de màquines, xemeneies i evacuació dels productes de la combustió, xarxes de canonades i conductes, protecció contra incendis i seguretat d'utilització.
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+L'exigència de SEGURETAT del RITE (IT 1.3) vol garantir que les instal·lacions tèrmiques no comportin riscos per a les persones ni per als béns: explosió, incendi, intoxicació per gasos de combustió, cremades o fallades per pressió. Regula els generadors, les SALES DE MÀQUINES, les XEMENEIES i l'evacuació dels productes de la combustió, les xarxes de canonades i conductes, la protecció contra incendis i la seguretat d'utilització.
+
+### 1. Generadors de calor i fred
+- Han de disposar dels dispositius de seguretat que exigeix la normativa de producte: control de flama, termòstat de seguretat, limitadors de pressió.
+- Els generadors de combustible han d'estar en locals adequats (sales de màquines quan la potència ho exigeix) o ser aparells estancs.
+- Els equips frigorífics s'han d'ajustar a més al Reglament de seguretat per a instal·lacions frigorífiques, segons el refrigerant i la càrrega.
+- Cal un INTERRUPTOR o dispositiu de tall que permeti aturar la instal·lació en cas d'emergència.
+
+### 2. Sales de màquines
+- Cal SALA DE MÀQUINES quan la potència tèrmica nominal dels generadors de calor o fred instal·lats en el local supera els 70 kW (amb excepcions, com els equips autònoms de cobertes).
+- La sala es considera de RISC ALT quan la potència supera els 600 kW (o en altres supòsits de combustible), amb exigències addicionals de compartimentació i accessos.
+- Condicions: PORTES amb obertura cap a l'exterior i tancament, accés restringit a personal autoritzat, VENTILACIÓ adequada, il·luminació, desguàs, i INTERRUPTOR GENERAL fora de la sala, a prop de la porta d'accés.
+- No es pot fer servir la sala de màquines com a magatzem ni per a altres usos.
+- Han de complir les condicions de locals de risc especial del DB SI del CTE.
+
+### 3. Xemeneies i evacuació
+- Els productes de la combustió dels generadors s'han d'evacuar a l'exterior per XEMENEIES o conductes adequats, normalment per sobre de la COBERTA de l'edifici.
+- Les xemeneies han de ser d'un material adequat a la temperatura i a la condensació dels fums (les calderes de condensació requereixen xemeneies resistents als condensats).
+- El RITE limita les sortides a FAÇANA i les admet només en els supòsits que preveu (per exemple, determinades calderes estanques en reformes) per evitar molèsties i riscos.
+- Les xemeneies s'han de dimensionar segons les normes UNE i garantir el tiratge.
+
+### 4. Xarxes, pressió i protecció
+| Element | Requisit de seguretat |
+|---|---|
+| Circuits tancats | VAS D'EXPANSIÓ i VÀLVULA DE SEGURETAT per absorbir les dilatacions i limitar la pressió |
+| Omplert i buidat | Dispositius d'omplert amb desconnector per evitar retorns a la xarxa d'aigua potable |
+| Purga d'aire | Purgadors als punts alts de la xarxa |
+| Dilatacions | Compensadors i suports que permetin la lliure dilatació |
+| Conductes | Materials amb la classe de reacció al foc exigida i comportes tallafoc al pas entre sectors |
+*Les proves d'estanquitat i resistència a pressió es fan en el muntatge (IT 2).*
+
+### 5. Seguretat d'utilització
+- Les SUPERFÍCIES CALENTS accessibles de les unitats terminals i de les canonades no poden superar les temperatures fixades pel RITE per evitar cremades.
+- Els equips han de ser accessibles per al MANTENIMENT, amb espais lliures al voltant i, si cal, accessos segurs a cobertes.
+- Les instal·lacions han d'incloure la SENYALITZACIÓ i el dibuix esquemàtic a la sala de màquines, i les instruccions d'emergència.
+- Les TORRES DE REFRIGERACIÓ i els condensadors evaporatius han de complir la normativa de prevenció de la legionel·losi (RD 487/2022, tema 145).
+
+### Punts clau
+- **Generadors**: Dispositius de seguretat i tall d'emergència; Frigorífiques: reglament específic
+- **Sales de màquines**: Obligatòria si > 70 kW; Risc alt si > 600 kW; Porta cap a l'exterior, ventilació, interruptor general fora; no magatzem
+- **Evacuació**: Xemeneies per sobre de coberta; façana només en supòsits taxats; Materials resistents als condensats
+- **Xarxes**: Vas d'expansió i vàlvula de seguretat; Desconnector a l'omplert; Temperatura de superfícies limitada; torres: legionel·la
