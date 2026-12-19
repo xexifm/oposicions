@@ -8482,6 +8482,806 @@
    "explain": "En els sistemes INDIRECTES, el fluid del circuit primari i l'aigua de consum no es barregen: la calor es transfereix a través d'un INTERCANVIADOR (serpentí intern a l'acumulador o intercanviador de plaques extern). El vas d'expansió absorbeix les dilatacions i la vàlvula de seguretat limita la pressió.",
    "source": "RITE",
    "article": "Solar tèrmica (components)"
+  },
+  {
+   "id": "t138q1",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin combustible de biomassa es caracteritza per una humitat molt baixa (inferior al 10 %) i una gran homogeneïtat?",
+   "options": [
+    "L'estella forestal",
+    "La llenya en troncs",
+    "El pèl·let",
+    "La pinyolada fresca"
+   ],
+   "correct": 2,
+   "explain": "El PÈL·LET està fet de serradures PREMSADES; té una HUMITAT molt baixa (inferior al 10 %), alt poder calorífic i gran HOMOGENEÏTAT, i està sotmès a certificacions de qualitat (ENplus). L'ESTELLA és més econòmica però amb humitat i granulometria més variables.",
+   "source": "RITE",
+   "article": "Biomassa (combustibles)"
+  },
+  {
+   "id": "t138q2",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin efecte té una humitat elevada de l'estella sobre una caldera de biomassa?",
+   "options": [
+    "Augmenta el poder calorífic perquè l'aigua millora la combustió",
+    "No té cap efecte, perquè la caldera evapora l'aigua sense consum",
+    "Redueix només la producció de cendres, sense altres conseqüències",
+    "Redueix el poder calorífic útil i el rendiment, i augmenta les emissions"
+   ],
+   "correct": 3,
+   "explain": "L'aigua del combustible s'ha d'evaporar a costa de la seva energia: com més HUMITAT, menys PODER CALORÍFIC útil, pitjor RENDIMENT i combustió més incompleta (més partícules i CO). Per això els plecs fixen la humitat màxima del subministrament.",
+   "source": "RITE",
+   "article": "Biomassa (humitat)"
+  },
+  {
+   "id": "t138q3",
+   "theme": 138,
+   "block": 11,
+   "q": "En una caldera de biomassa, la sonda lambda serveix per:",
+   "options": [
+    "Ajustar l'aire de combustió segons l'oxigen present en els fums",
+    "Mesurar el nivell de combustible que queda a la sitja",
+    "Detectar el retrocés de flama cap al sistema d'alimentació",
+    "Controlar la temperatura de retorn del circuit de calefacció"
+   ],
+   "correct": 0,
+   "explain": "La SONDA LAMBDA mesura el contingut d'OXIGEN en els fums i permet que el control de la caldera ajusti l'AIRE PRIMARI I SECUNDARI per aconseguir una combustió completa, amb més rendiment i menys emissions.",
+   "source": "RITE",
+   "article": "Biomassa (combustió)"
+  },
+  {
+   "id": "t138q4",
+   "theme": 138,
+   "block": 11,
+   "q": "La funció del dipòsit d'inèrcia en una instal·lació amb caldera de biomassa és:",
+   "options": [
+    "Emmagatzemar el pèl·let fins que l'alimentador el porti al cremador",
+    "Estabilitzar el funcionament i reduir les arrencades de la caldera",
+    "Recollir les cendres produïdes per la combustió per retirar-les",
+    "Filtrar les partícules dels fums abans de la xemeneia"
+   ],
+   "correct": 1,
+   "explain": "El DIPÒSIT D'INÈRCIA acumula aigua calenta i desacobla la producció de la caldera de la demanda: les calderes de biomassa responen lentament i funcionen millor amb cicles llargs, de manera que s'eviten arrencades i aturades freqüents que redueixen el rendiment i augmenten les emissions.",
+   "source": "RITE",
+   "article": "Biomassa (inèrcia)"
+  },
+  {
+   "id": "t138q5",
+   "theme": 138,
+   "block": 11,
+   "q": "El principal impacte ambiental local de les calderes de biomassa, que obliga a un bon control de la combustió i a filtres, és l'emissió de:",
+   "options": [
+    "Diòxid de sofre",
+    "Clorofluorocarbonis",
+    "Partícules",
+    "Radó"
+   ],
+   "correct": 2,
+   "explain": "La combustió de la biomassa genera sobretot PARTÍCULES (PM10, PM2,5), a més de CO, compostos orgànics i NOx. Per reduir-les cal una combustió ben controlada i FILTRES (multiciclons, electrostàtics); el reglament d'ecodisseny 2015/1189 en fixa límits.",
+   "source": "RITE",
+   "article": "Reglament (UE) 2015/1189"
+  },
+  {
+   "id": "t138q6",
+   "theme": 138,
+   "block": 11,
+   "q": "La biomassa es considera una font d'energia neutra en emissions de CO₂ perquè:",
+   "options": [
+    "La seva combustió no produeix CO₂, sinó només vapor d'aigua i cendres",
+    "Les calderes de biomassa capturen i emmagatzemen el CO₂ dels fums",
+    "Es crema a temperatures tan baixes que no es forma diòxid de carboni",
+    "El CO₂ emès és el que la planta va absorbir en créixer"
+   ],
+   "correct": 3,
+   "explain": "La BIOMASSA allibera en cremar el CO₂ que les plantes havien captat de l'atmosfera durant el seu creixement: si la gestió forestal és sostenible, el balanç del cicle és pràcticament NEUTRE. Sí que genera altres contaminants locals, com les partícules.",
+   "source": "L7_2021",
+   "article": "Biomassa (balanç de CO₂)"
+  },
+  {
+   "id": "t138q7",
+   "theme": 138,
+   "block": 11,
+   "q": "El reglament europeu que fixa els requisits d'ecodisseny de les calderes de combustible sòlid és:",
+   "options": [
+    "El Reglament (UE) 2015/1189",
+    "El Reglament (UE) 2016/679",
+    "La Directiva 2014/33/UE",
+    "La Directiva 2012/27/UE"
+   ],
+   "correct": 0,
+   "explain": "El Reglament (UE) 2015/1189 estableix els requisits d'ECODISSENY de les CALDERES DE COMBUSTIBLE SÒLID (rendiment estacional i límits d'emissions). El 2016/679 és el RGPD, la Directiva 2014/33/UE la d'ascensors i la 2012/27/UE l'antiga directiva d'eficiència energètica.",
+   "source": "RITE",
+   "article": "Reglament (UE) 2015/1189"
+  },
+  {
+   "id": "t138q8",
+   "theme": 138,
+   "block": 11,
+   "q": "Quin tipus d'equipament municipal és, en general, més adequat per a una caldera de biomassa?",
+   "options": [
+    "Un petit local social amb ús esporàdic d'unes hores al mes",
+    "Una piscina coberta amb demanda tèrmica alta i continuada",
+    "Una oficina amb refrigeració com a principal necessitat",
+    "Un aparcament soterrani sense calefacció ni ACS"
+   ],
+   "correct": 1,
+   "explain": "La biomassa és més viable on hi ha una DEMANDA TÈRMICA ALTA I CONTINUADA (piscines cobertes, poliesportius, escoles, residències o xarxes de calor), que amortitza la inversió i permet que la caldera treballi amb cicles llargs.",
+   "source": "RITE",
+   "article": "Biomassa (aplicacions)"
+  },
+  {
+   "id": "t138q9",
+   "theme": 138,
+   "block": 11,
+   "q": "En una caldera de biomassa amb alimentació automàtica, el combustible arriba des de la sitja fins al cremador habitualment mitjançant:",
+   "options": [
+    "Una bomba centrífuga de líquids",
+    "Una canonada de gas a pressió",
+    "Un cargol sens fi o un sistema pneumàtic",
+    "Una cinta d'escales mecàniques"
+   ],
+   "correct": 2,
+   "explain": "L'ALIMENTACIÓ AUTOMÀTICA de les calderes de biomassa porta el combustible des de la SITJA fins al cremador amb un CARGOL SENS FI (vis sens fi), un sistema PNEUMÀTIC (aspiració, habitual en pèl·let) o un fons mòbil en sitges grans d'estella.",
+   "source": "RITE",
+   "article": "Biomassa (alimentació)"
+  },
+  {
+   "id": "t138q10",
+   "theme": 138,
+   "block": 11,
+   "q": "Un dels requisits de disseny del magatzem de biomassa d'un equipament és:",
+   "options": [
+    "Situar-lo dins de la sala de calderes per reduir la longitud de l'alimentador",
+    "Ubicar-lo a més de 500 m de l'edifici per evitar riscos d'incendi",
+    "Mantenir-lo humit per evitar l'autocombustió del combustible",
+    "Garantir l'accés dels camions i la separació de la sala de calderes"
+   ],
+   "correct": 3,
+   "explain": "El MAGATZEM o SITJA ha de tenir capacitat suficient, ACCÉS per a la descàrrega dels camions i condicions de SEGURETAT: separació de la sala de calderes, sistemes contra el retrocés de flama, protecció contra incendis i ventilació. El combustible s'ha de mantenir SEC.",
+   "source": "RITE",
+   "article": "IT 1.3 RITE (biomassa)"
+  },
+  {
+   "id": "t139q1",
+   "theme": 139,
+   "block": 12,
+   "q": "La instrucció tècnica del RD 919/2006 que regula les instal·lacions receptores de combustibles gasosos és:",
+   "options": [
+    "La ITC-ICG 07",
+    "La ITC-ICG 01",
+    "La ITC-ICG 08",
+    "La ITC-ICG 09"
+   ],
+   "correct": 0,
+   "explain": "La ITC-ICG 07 regula les INSTAL·LACIONS RECEPTORES de combustibles gasosos (i remet a la norma UNE 60670); la 01, les xarxes de DISTRIBUCIÓ; la 08, els APARELLS de gas; i la 09, els INSTAL·LADORS i les empreses instal·ladores.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07"
+  },
+  {
+   "id": "t139q2",
+   "theme": 139,
+   "block": 12,
+   "q": "Una instal·lació receptora de gas requereix projecte signat per tècnic competent quan la seva potència útil supera:",
+   "options": [
+    "30 kW",
+    "70 kW",
+    "100 kW",
+    "400 kW"
+   ],
+   "correct": 1,
+   "explain": "La ITC-ICG 07 exigeix PROJECTE quan la POTÈNCIA ÚTIL de la instal·lació receptora supera els 70 kW; per sota, n'hi ha prou amb la documentació tècnica i el CERTIFICAT de l'empresa instal·ladora habilitada.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07"
+  },
+  {
+   "id": "t139q3",
+   "theme": 139,
+   "block": 12,
+   "q": "Un aparell de gas de tipus C es caracteritza per:",
+   "options": [
+    "Prendre l'aire del local i evacuar els productes de la combustió al mateix local",
+    "Prendre l'aire del local i evacuar els fums a l'exterior per un conducte",
+    "Tenir un circuit estanc que pren l'aire de l'exterior i hi evacua els fums",
+    "Funcionar sense combustió, amb resistències elèctriques d'escalfament"
+   ],
+   "correct": 2,
+   "explain": "Classificació dels aparells: TIPUS A, prenen l'aire i evacuen els productes al mateix local; TIPUS B (atmosfèrics), prenen l'aire del local i evacuen a l'exterior per un conducte; TIPUS C (ESTANCS), prenen l'aire de l'EXTERIOR i hi EVACUEN els fums per un circuit estanc respecte del local.",
+   "source": "RD919_2006",
+   "article": "UNE 60670 i ITC-ICG 08"
+  },
+  {
+   "id": "t139q4",
+   "theme": 139,
+   "block": 12,
+   "q": "Les instal·lacions receptores de gas alimentades des de xarxes de distribució s'han de sotmetre a una inspecció periòdica cada:",
+   "options": [
+    "2 anys",
+    "10 anys",
+    "4 anys",
+    "5 anys"
+   ],
+   "correct": 3,
+   "explain": "El RD 919/2006 estableix que les instal·lacions receptores alimentades des de xarxes de distribució han de passar una INSPECCIÓ PERIÒDICA cada 5 ANYS, que fa l'empresa DISTRIBUÏDORA; els defectes s'han d'esmenar i, si hi ha perill, es talla el subministrament.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07, ap. 4"
+  },
+  {
+   "id": "t139q5",
+   "theme": 139,
+   "block": 12,
+   "q": "La norma UNE a la qual remet la ITC-ICG 07 per al disseny i l'execució de les instal·lacions receptores de gas és la:",
+   "options": [
+    "UNE 60670",
+    "UNE 100030",
+    "UNE 23035",
+    "UNE 12354"
+   ],
+   "correct": 0,
+   "explain": "La ITC-ICG 07 declara d'aplicació obligatòria la sèrie UNE 60670, que fixa els materials, el traçat, la ventilació dels locals, la ubicació dels comptadors i l'evacuació dels productes de la combustió de les instal·lacions receptores. La UNE 100030 és de prevenció de la legionel·la.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07 (UNE 60670)"
+  },
+  {
+   "id": "t139q6",
+   "theme": 139,
+   "block": 12,
+   "q": "Els locals on hi ha aparells de gas de tipus A o B han de disposar de:",
+   "options": [
+    "Un sistema d'extinció automàtica per gas inert",
+    "Entrades d'aire per a la combustió i la ventilació del local",
+    "Una porta resistent al foc EI 120 cap a l'exterior",
+    "Un detector de radó connectat a la xarxa elèctrica"
+   ],
+   "correct": 1,
+   "explain": "Com que els aparells de TIPUS A i B prenen l'aire de COMBUSTIÓ del mateix local, la UNE 60670 exigeix ENTRADES D'AIRE (i, en alguns casos, sortides) dimensionades segons el volum del local i la potència dels aparells. Els aparells de tipus C no ho necessiten perquè són estancs.",
+   "source": "RD919_2006",
+   "article": "UNE 60670-6"
+  },
+  {
+   "id": "t139q7",
+   "theme": 139,
+   "block": 12,
+   "q": "Els comptadors de gas d'un edifici s'han d'instal·lar preferentment:",
+   "options": [
+    "Dins de la cuina de cada habitatge, a sota de la placa de cocció",
+    "En soterranis sense ventilació per protegir-los de la intempèrie",
+    "En armaris o recintes ventilats i accessibles",
+    "A la sala de màquines de l'ascensor per facilitar-ne el control"
+   ],
+   "correct": 2,
+   "explain": "La UNE 60670 i la ITC-ICG 07 exigeixen que els COMPTADORS s'instal·lin en ARMARIS o RECINTES amb VENTILACIÓ directa a l'exterior, preferentment en zones comunes o a l'exterior, accessibles a la distribuïdora i separats d'altres instal·lacions que en comprometin la seguretat.",
+   "source": "RD919_2006",
+   "article": "UNE 60670-5"
+  },
+  {
+   "id": "t139q8",
+   "theme": 139,
+   "block": 12,
+   "q": "Abans de posar en servei una instal·lació receptora de gas, l'empresa instal·ladora ha de fer:",
+   "options": [
+    "Una inspecció per organisme de control cada cinc anys",
+    "Una prova de pressió de les mànegues contra incendis",
+    "Una mesura de la resistència d'aïllament dels conductors",
+    "La prova d'estanquitat i emetre el certificat d'instal·lació"
+   ],
+   "correct": 3,
+   "explain": "Abans de la posada en servei cal fer les PROVES D'ESTANQUITAT de la instal·lació receptora i l'empresa instal·ladora habilitada ha d'emetre el CERTIFICAT D'INSTAL·LACIÓ; la distribuïdora fa les comprovacions de posada en servei abans de subministrar el gas.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07, ap. 3"
+  },
+  {
+   "id": "t139q9",
+   "theme": 139,
+   "block": 12,
+   "q": "Les empreses instal·ladores de gas s'han d'habilitar d'acord amb:",
+   "options": [
+    "La ITC-ICG 09",
+    "La ITC-ICG 01",
+    "La ITC-BT-03",
+    "La IT 2 del RITE"
+   ],
+   "correct": 0,
+   "explain": "La ITC-ICG 09 regula els INSTAL·LADORS i les EMPRESES INSTAL·LADORES de gas (categories i requisits d'habilitació). La ITC-BT-03 és l'equivalent per als instal·ladors elèctrics i la IT 2 del RITE regula el muntatge de les instal·lacions tèrmiques.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 09"
+  },
+  {
+   "id": "t139q10",
+   "theme": 139,
+   "block": 12,
+   "q": "La instrucció del RD 919/2006 aplicable a les xarxes de distribució de gas per canalització és:",
+   "options": [
+    "La ITC-ICG 07",
+    "La ITC-ICG 01",
+    "La ITC-ICG 05",
+    "La ITC-ICG 11"
+   ],
+   "correct": 1,
+   "explain": "La ITC-ICG 01 regula les INSTAL·LACIONS DE DISTRIBUCIÓ de combustibles gasosos per CANALITZACIÓ (xarxes de la distribuïdora fins a les escomeses). La 05 tracta les estacions de servei per a vehicles a gas i la 11 recull les normes de referència.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 01"
+  },
+  {
+   "id": "t140q1",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons el RITE, una instal·lació tèrmica amb una potència tèrmica nominal de 50 kW requereix:",
+   "options": [
+    "Un projecte",
+    "Cap documentació",
+    "Una memòria tècnica",
+    "Un estudi d'impacte"
+   ],
+   "correct": 2,
+   "explain": "El RITE exigeix PROJECTE per a les instal·lacions de MÉS DE 70 kW, MEMÒRIA TÈCNICA per a les d'entre 5 i 70 kW (elaborada per l'instal·lador habilitat o un tècnic) i cap documentació específica per a les de menys de 5 kW.",
+   "source": "RITE",
+   "article": "Art. 15 RITE"
+  },
+  {
+   "id": "t140q2",
+   "theme": 140,
+   "block": 12,
+   "q": "El RITE NO s'aplica a les instal·lacions tèrmiques destinades a:",
+   "options": [
+    "La calefacció i l'ACS d'edificis de titularitat pública",
+    "La ventilació dels locals de pública concurrència",
+    "La refrigeració d'oficines de nova construcció",
+    "Processos industrials aliens al benestar de les persones"
+   ],
+   "correct": 3,
+   "explain": "El RITE regula les instal·lacions tèrmiques destinades a atendre la demanda de BENESTAR TÈRMIC i HIGIENE de les persones (calefacció, refrigeració, ventilació i ACS). N'exclou les instal·lacions de PROCESSOS INDUSTRIALS, agrícoles o d'altres tipus en la part que no és per al benestar.",
+   "source": "RITE",
+   "article": "Art. 2 RITE"
+  },
+  {
+   "id": "t140q3",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.1 del RITE, la temperatura operativa de disseny a l'estiu, amb els valors per defecte de vestimenta i activitat, és:",
+   "options": [
+    "Entre 23 i 25 °C",
+    "Entre 20 i 22 °C",
+    "Entre 25 i 27 °C",
+    "Entre 18 i 20 °C"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.1.4.1 fixa per a persones amb activitat sedentària i vestimenta típica: ESTIU, temperatura operativa de 23 a 25 °C i humitat relativa del 45 al 60 %; HIVERN, 21 a 23 °C i humitat del 40 al 50 %. Per als edificis d'ús públic, la IT 3.8 limita a més les temperatures d'ús.",
+   "source": "RITE",
+   "article": "IT 1.1.4.1 RITE"
+  },
+  {
+   "id": "t140q4",
+   "theme": 140,
+   "block": 12,
+   "q": "La categoria de qualitat de l'aire interior exigida a una oficina o a una aula segons el RITE és:",
+   "options": [
+    "IDA 1",
+    "IDA 2",
+    "IDA 3",
+    "IDA 4"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.1.4.2 classifica l'aire interior: IDA 1 (òptima: hospitals, llars d'infants), IDA 2 (bona: OFICINES, residències, AULES, museus), IDA 3 (mitjana: comerços, cinemes, restaurants, gimnasos) i IDA 4 (baixa). Per a IDA 2 el cabal mínim és de 12,5 dm³/s per persona.",
+   "source": "RITE",
+   "article": "IT 1.1.4.2 RITE"
+  },
+  {
+   "id": "t140q5",
+   "theme": 140,
+   "block": 12,
+   "q": "El cabal mínim d'aire exterior per persona per a una qualitat d'aire IDA 2 és:",
+   "options": [
+    "20 dm³/s",
+    "8 dm³/s",
+    "12,5 dm³/s",
+    "5 dm³/s"
+   ],
+   "correct": 2,
+   "explain": "Pel mètode indirecte de cabal d'aire exterior per persona, la IT 1.1.4.2 fixa: IDA 1, 20 dm³/s; IDA 2, 12,5 dm³/s; IDA 3, 8 dm³/s; IDA 4, 5 dm³/s per persona, sempre que no es fumi al local.",
+   "source": "RITE",
+   "article": "IT 1.1.4.2 RITE, taula 1.4.2.1"
+  },
+  {
+   "id": "t140q6",
+   "theme": 140,
+   "block": 12,
+   "q": "La qualitat de l'aire interior dels habitatges es regula per:",
+   "options": [
+    "La IT 1.1.4.2 del RITE",
+    "El DB HR del CTE",
+    "La ITC-BT-28 del REBT",
+    "El DB HS 3 del CTE"
+   ],
+   "correct": 3,
+   "explain": "El RITE (IT 1.1.4.2) regula la qualitat de l'aire interior dels edificis d'ús no residencial; per als HABITATGES, l'exigència de ventilació és la del DB HS 3 del CTE, que s'aplica també als magatzems de residus, trasters i aparcaments.",
+   "source": "CTE",
+   "article": "IT 1.1.4.2 RITE i DB HS 3"
+  },
+  {
+   "id": "t140q7",
+   "theme": 140,
+   "block": 12,
+   "q": "Per a la posada en servei d'una instal·lació tèrmica sotmesa al RITE, cal:",
+   "options": [
+    "Registrar el certificat de la instal·lació davant la comunitat autònoma",
+    "Obtenir una llicència específica de l'Ajuntament per a cada equip instal·lat",
+    "Inscriure la instal·lació al registre de petjada de carboni del MITECO",
+    "Sol·licitar una inspecció prèvia del Consell de Seguretat Nuclear"
+   ],
+   "correct": 0,
+   "explain": "Segons el RITE, en acabar la instal·lació l'empresa instal·ladora (i, si n'hi ha, la direcció facultativa) emet el CERTIFICAT DE LA INSTAL·LACIÓ, que s'ha de REGISTRAR davant l'ÒRGAN COMPETENT de la comunitat autònoma per poder-la posar en servei.",
+   "source": "RITE",
+   "article": "Arts. 22-24 RITE"
+  },
+  {
+   "id": "t140q8",
+   "theme": 140,
+   "block": 12,
+   "q": "L'exigència de qualitat de l'ambient acústic de les instal·lacions tèrmiques (IT 1.1.4.4 del RITE) es compleix:",
+   "options": [
+    "Instal·lant limitadors de so",
+    "Aplicant el DB HR del CTE",
+    "Amb filtres de classe F9",
+    "Amb free-cooling nocturn"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.1.4.4 del RITE remet al DB HR (Protecció davant el soroll) del CTE: les instal·lacions tèrmiques han de complir les seves exigències de soroll i vibracions (antivibratoris, velocitats d'aire limitades, aïllament dels recintes d'instal·lacions).",
+   "source": "RITE",
+   "article": "IT 1.1.4.4 RITE"
+  },
+  {
+   "id": "t140q9",
+   "theme": 140,
+   "block": 12,
+   "q": "Un hospital o una llar d'infants requereixen, segons el RITE, una qualitat de l'aire interior:",
+   "options": [
+    "IDA 2 (bona)",
+    "IDA 3 (mitjana)",
+    "IDA 1 (òptima)",
+    "IDA 4 (baixa)"
+   ],
+   "correct": 2,
+   "explain": "La categoria IDA 1 (aire de qualitat ÒPTIMA) s'exigeix a HOSPITALS, clíniques, laboratoris i LLARS D'INFANTS, amb un cabal mínim de 20 dm³/s per persona; és la categoria més exigent del RITE.",
+   "source": "RITE",
+   "article": "IT 1.1.4.2 RITE"
+  },
+  {
+   "id": "t140q10",
+   "theme": 140,
+   "block": 12,
+   "q": "Les instal·lacions tèrmiques de potència superior a 70 kW, segons el RITE, s'han d'executar:",
+   "options": [
+    "Per qualsevol empresa constructora sense requisits específics",
+    "Directament pel personal de manteniment de l'Ajuntament",
+    "Per l'empresa subministradora de l'energia o del combustible",
+    "Per un instal·lador habilitat sota la direcció d'un tècnic"
+   ],
+   "correct": 3,
+   "explain": "El RITE exigeix que les instal·lacions les facin EMPRESES INSTAL·LADORES HABILITADES i que, en les que requereixen PROJECTE (més de 70 kW), l'execució es faci sota la DIRECCIÓ D'UN TÈCNIC titulat competent, que signa el certificat juntament amb l'instal·lador.",
+   "source": "RITE",
+   "article": "Arts. 20-22 RITE"
+  },
+  {
+   "id": "t141q1",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons el RITE, el refredament gratuït per aire exterior (free-cooling) és obligatori en els subsistemes de climatització tot aire de potència en refrigeració superior a:",
+   "options": [
+    "70 kW",
+    "20 kW",
+    "400 kW",
+    "1.000 kW"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.2.4.5.1 obliga a disposar de REFREDAMENT GRATUÏT per AIRE EXTERIOR (free-cooling) en els subsistemes de climatització del tipus TOT AIRE amb una potència tèrmica nominal en REFRIGERACIÓ superior a 70 kW: quan l'aire exterior és fresc, es fa servir per refrigerar sense engegar el compressor.",
+   "source": "RITE",
+   "article": "IT 1.2.4.5.1 RITE"
+  },
+  {
+   "id": "t141q2",
+   "theme": 141,
+   "block": 12,
+   "q": "La recuperació de calor de l'aire d'extracció és obligatòria quan el cabal d'aire expulsat a l'exterior per mitjans mecànics supera:",
+   "options": [
+    "0,1 m³/s",
+    "0,5 m³/s",
+    "1,5 m³/s",
+    "5 m³/s"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.2.4.5.2 exigeix RECUPERAR L'ENERGIA de l'aire expulsat quan el cabal extret mecànicament és superior a 0,5 m³/s, amb eficiències mínimes que augmenten amb les hores anuals de funcionament i amb el cabal.",
+   "source": "RITE",
+   "article": "IT 1.2.4.5.2 RITE"
+  },
+  {
+   "id": "t141q3",
+   "theme": 141,
+   "block": 12,
+   "q": "Pel que fa a la calefacció amb efecte Joule (resistències elèctriques), el RITE:",
+   "options": [
+    "L'obliga en tots els edificis d'ús públic per la seva senzillesa",
+    "L'admet sense limitacions perquè no produeix emissions locals",
+    "En limita l'ús com a generació de calor, llevat dels supòsits admesos",
+    "Només en prohibeix l'ús en els edificis d'habitatges unifamiliars"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.2.4.7 del RITE limita la UTILITZACIÓ D'ENERGIA CONVENCIONAL: no admet la calefacció amb EFECTE JOULE com a sistema general de generació (llevat dels supòsits previstos) i prohibeix la climatització d'ESPAIS OBERTS, per la baixa eficiència en energia primària.",
+   "source": "RITE",
+   "article": "IT 1.2.4.7 RITE"
+  },
+  {
+   "id": "t141q4",
+   "theme": 141,
+   "block": 12,
+   "q": "Les canonades de les instal·lacions tèrmiques s'han d'aïllar, segons el RITE, amb un gruix mínim que depèn de:",
+   "options": [
+    "El material de la canonada, l'any d'instal·lació i el pressupost de l'obra",
+    "La longitud total de la xarxa i el nombre d'unitats terminals connectades",
+    "La potència elèctrica de les bombes i l'altura de l'edifici",
+    "El diàmetre, la temperatura del fluid i si discorren per l'interior o l'exterior"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.2.4.2.1 fixa els GRUIXOS MÍNIMS d'AÏLLAMENT de canonades i accessoris en taules segons el DIÀMETRE exterior, la TEMPERATURA del fluid (calent o fred) i si la canonada va per l'INTERIOR o l'EXTERIOR de l'edifici, per a un material de conductivitat de referència.",
+   "source": "RITE",
+   "article": "IT 1.2.4.2.1 RITE"
+  },
+  {
+   "id": "t141q5",
+   "theme": 141,
+   "block": 12,
+   "q": "Quan la potència tèrmica nominal de calefacció és molt elevada, el RITE obliga a fraccionar-la en diversos generadors per:",
+   "options": [
+    "Adaptar-se a la demanda parcial i millorar el rendiment",
+    "Reduir el cost de la inversió inicial dels equips de generació",
+    "Complir les exigències de protecció contra incendis de la sala",
+    "Facilitar la comptabilització individual de cada usuari"
+   ],
+   "correct": 0,
+   "explain": "El RITE (IT 1.2.4.1.2) exigeix FRACCIONAR LA POTÈNCIA en diversos generadors quan és elevada (en calefacció, a partir de 400 kW) perquè el sistema s'adapti a la DEMANDA PARCIAL, que és la situació més habitual, i millori el RENDIMENT ESTACIONAL.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1.2 RITE"
+  },
+  {
+   "id": "t141q6",
+   "theme": 141,
+   "block": 12,
+   "q": "En un local d'ocupació molt variable, com una sala d'actes, el RITE afavoreix controlar la ventilació:",
+   "options": [
+    "Mantenint el cabal màxim les 24 hores del dia tots els dies de l'any",
+    "Segons l'ocupació o la qualitat de l'aire, per exemple amb sondes de CO₂",
+    "Aturant-la completament quan la temperatura exterior és agradable",
+    "Amb un temporitzador fix que no depèn de l'ús real del local"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.2.4.3 preveu sistemes de CONTROL DE LA QUALITAT DE L'AIRE: en locals d'ocupació variable, la ventilació es pot regular segons l'OCUPACIÓ (detecció de presència) o la QUALITAT DE L'AIRE (sondes de CO₂), cosa que garanteix la higiene i redueix el consum.",
+   "source": "RITE",
+   "article": "IT 1.2.4.3.3 RITE"
+  },
+  {
+   "id": "t141q7",
+   "theme": 141,
+   "block": 12,
+   "q": "En les instal·lacions tèrmiques col·lectives, el RITE exigeix sistemes de comptabilització per:",
+   "options": [
+    "Mesurar la qualitat de l'aire interior de cada local",
+    "Controlar l'estanquitat dels conductes de climatització",
+    "Repartir les despeses entre els usuaris segons el consum",
+    "Calcular la càrrega de foc de la sala de màquines"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.2.4.4 exigeix que les instal·lacions tèrmiques que donen servei a més d'un usuari disposin d'algun sistema que permeti REPARTIR LES DESPESES de calefacció, refrigeració i ACS entre els usuaris segons el consum, i que les de més de 70 kW mesurin l'energia o el combustible consumit.",
+   "source": "RITE",
+   "article": "IT 1.2.4.4 RITE"
+  },
+  {
+   "id": "t141q8",
+   "theme": 141,
+   "block": 12,
+   "q": "Per al càlcul de les càrregues tèrmiques de refrigeració d'un local, quin d'aquests factors s'ha de tenir en compte?",
+   "options": [
+    "El poder calorífic del combustible",
+    "La pressió de la xarxa d'aigua",
+    "La potència del grup electrogen",
+    "La radiació solar a través de les finestres"
+   ],
+   "correct": 3,
+   "explain": "Les CÀRREGUES TÈRMIQUES de refrigeració inclouen la RADIACIÓ SOLAR a través dels vidres, la transmissió per l'envolupant, l'OCUPACIÓ (calor sensible i latent), la IL·LUMINACIÓ, els EQUIPS i la VENTILACIÓ i infiltració d'aire exterior, amb les condicions de projecte de la localitat.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1 RITE (càrregues)"
+  },
+  {
+   "id": "t141q9",
+   "theme": 141,
+   "block": 12,
+   "q": "El RITE prohibeix la climatització d'espais oberts, com ara les terrasses exteriors, perquè:",
+   "options": [
+    "L'energia es perd sense poder mantenir condicions controlades",
+    "Està reservada als establiments que tenen llicència de pública concurrència",
+    "Requereix sempre un projecte signat per un tècnic competent",
+    "Està regulada exclusivament per les ordenances municipals de terrasses"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.2.4.7.2 del RITE no permet la CLIMATITZACIÓ D'ESPAIS OBERTS, és a dir, sense tancaments o amb obertures permanents a l'exterior, perquè l'energia es perd a l'ambient sense possibilitat de mantenir condicions de confort controlades.",
+   "source": "RITE",
+   "article": "IT 1.2.4.7.2 RITE"
+  },
+  {
+   "id": "t141q10",
+   "theme": 141,
+   "block": 12,
+   "q": "Una caldera de condensació aconsegueix un rendiment més alt que una de convencional perquè:",
+   "options": [
+    "Funciona amb una temperatura d'impulsió més elevada que les convencionals",
+    "Aprofita la calor latent del vapor d'aigua dels fums en condensar-lo",
+    "No necessita xemeneia perquè no produeix productes de combustió",
+    "Utilitza electricitat en lloc de gas per escalfar l'aigua"
+   ],
+   "correct": 1,
+   "explain": "Les CALDERES DE CONDENSACIÓ refreden els fums per sota del punt de rosada i recuperen la CALOR LATENT del vapor d'aigua; el rendiment és màxim amb temperatures de retorn baixes (terra radiant, radiadors sobredimensionats). Requereixen xemeneies resistents als condensats i evacuació dels condensats.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1 RITE (generadors)"
+  },
+  {
+   "id": "t142q1",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons el RITE, els generadors de calor o fred d'un local han d'estar en una sala de màquines quan la potència tèrmica nominal supera:",
+   "options": [
+    "5 kW",
+    "200 kW",
+    "70 kW",
+    "600 kW"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.3.4.1.2 exigeix SALA DE MÀQUINES quan la potència tèrmica nominal dels generadors instal·lats en el local supera els 70 kW (amb excepcions, com els equips autònoms a l'exterior). Per sobre de 600 kW la sala es considera de RISC ALT.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.2 RITE"
+  },
+  {
+   "id": "t142q2",
+   "theme": 142,
+   "block": 12,
+   "q": "Una sala de màquines del RITE es considera de risc alt, entre altres supòsits, quan la potència tèrmica nominal supera:",
+   "options": [
+    "70 kW",
+    "200 kW",
+    "1.000 kW",
+    "600 kW"
+   ],
+   "correct": 3,
+   "explain": "Segons el RITE, la sala de màquines és de RISC ALT quan la potència tèrmica nominal supera els 600 kW (i en altres supòsits), amb exigències addicionals; és coherent amb la classificació de locals de risc especial alt del DB SI (sales de calderes de més de 600 kW).",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.2.2 RITE"
+  },
+  {
+   "id": "t142q3",
+   "theme": 142,
+   "block": 12,
+   "q": "L'interruptor general de la instal·lació d'una sala de màquines del RITE s'ha de situar:",
+   "options": [
+    "Fora de la sala, a prop de la porta d'accés",
+    "Dins de la sala, al costat del generador principal",
+    "Al quadre general de l'edifici, sigui on sigui",
+    "A la coberta, al costat de la sortida de la xemeneia"
+   ],
+   "correct": 0,
+   "explain": "El RITE exigeix que el quadre de la sala de màquines disposi d'un INTERRUPTOR GENERAL situat FORA de la sala i a prop de la PORTA principal d'accés, de manera que es pugui tallar la instal·lació en cas d'emergència sense entrar-hi.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.2.1 RITE"
+  },
+  {
+   "id": "t142q4",
+   "theme": 142,
+   "block": 12,
+   "q": "Quin d'aquests usos està prohibit en una sala de màquines del RITE?",
+   "options": [
+    "Instal·lar-hi bombes de circulació",
+    "Utilitzar-la com a magatzem",
+    "Disposar-hi un desguàs al terra",
+    "Tenir-hi l'esquema de la instal·lació"
+   ],
+   "correct": 1,
+   "explain": "La sala de màquines no es pot utilitzar per a altres finalitats ni com a MAGATZEM; hi ha d'haver l'esquema de la instal·lació i les instruccions, i ha de disposar de ventilació, il·luminació, desguàs i accés restringit a personal autoritzat.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.2.1 RITE"
+  },
+  {
+   "id": "t142q5",
+   "theme": 142,
+   "block": 12,
+   "q": "Les portes de les sales de màquines del RITE han d'obrir:",
+   "options": [
+    "Cap a l'interior de la sala",
+    "En sentit indistint",
+    "Cap a l'exterior de la sala",
+    "Corredisses, sense tancament"
+   ],
+   "correct": 2,
+   "explain": "El RITE exigeix que les PORTES d'accés a la sala de màquines obrin cap a l'EXTERIOR (en el sentit de l'evacuació), amb tancament i accés restringit al personal autoritzat, a més de complir la resistència al foc exigida per a locals de risc especial.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.2.1 RITE"
+  },
+  {
+   "id": "t142q6",
+   "theme": 142,
+   "block": 12,
+   "q": "Els productes de la combustió dels generadors de calor de les instal·lacions tèrmiques s'han d'evacuar, amb caràcter general:",
+   "options": [
+    "Directament a la façana mitjançant reixes a l'altura de cada planta",
+    "Al pati interior de l'edifici mitjançant un extractor mecànic",
+    "A la xarxa de clavegueram mitjançant un sifó amb tancament hidràulic",
+    "Per xemeneies amb sortida per sobre de la coberta de l'edifici"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.3.4.1.3 del RITE estableix com a regla general l'evacuació dels productes de la combustió per XEMENEIES amb SORTIDA PER SOBRE DE LA COBERTA; les sortides a FAÇANA només s'admeten en els supòsits que preveu, per evitar molèsties i riscos per a les persones.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.3 RITE"
+  },
+  {
+   "id": "t142q7",
+   "theme": 142,
+   "block": 12,
+   "q": "En un circuit tancat d'aigua de calefacció, el vas d'expansió serveix per:",
+   "options": [
+    "Absorbir les dilatacions de l'aigua del circuit",
+    "Augmentar el cabal de la bomba quan la demanda és màxima",
+    "Recollir l'aire que es desprèn de l'aigua als punts alts",
+    "Evitar el retorn d'aigua de calefacció a la xarxa potable"
+   ],
+   "correct": 0,
+   "explain": "El VAS D'EXPANSIÓ absorbeix les DILATACIONS de l'aigua dels circuits tancats quan canvia la temperatura, mantenint la pressió dins de límits; es complementa amb la VÀLVULA DE SEGURETAT. L'aire s'elimina amb PURGADORS i el retorn a la xarxa potable s'evita amb el DESCONNECTOR de l'omplert.",
+   "source": "RITE",
+   "article": "IT 1.3.4.2 RITE"
+  },
+  {
+   "id": "t142q8",
+   "theme": 142,
+   "block": 12,
+   "q": "El dispositiu d'omplert d'un circuit de calefacció connectat a la xarxa d'aigua potable ha d'incorporar:",
+   "options": [
+    "Un vas d'expansió obert a l'atmosfera per absorbir les dilatacions",
+    "Un desconnector que eviti el retorn cap a la xarxa potable",
+    "Una vàlvula reductora que mantingui sempre 500 kPa al circuit",
+    "Un filtre de partícules de classe F7 a l'entrada del circuit"
+   ],
+   "correct": 1,
+   "explain": "Per evitar que l'aigua del circuit (amb additius o brutícia) retorni a la xarxa de consum, el RITE exigeix que l'omplert es faci amb un DESCONNECTOR o dispositiu que impedeixi el RETORN cap a la xarxa d'aigua potable.",
+   "source": "RITE",
+   "article": "IT 1.3.4.2.2 RITE"
+  },
+  {
+   "id": "t142q9",
+   "theme": 142,
+   "block": 12,
+   "q": "Les torres de refrigeració i els condensadors evaporatius de les instal·lacions tèrmiques han de complir, a més del RITE:",
+   "options": [
+    "El Reglament electrotècnic per a baixa tensió, ITC-BT-31",
+    "La normativa d'emmagatzematge de productes químics APQ",
+    "La normativa de prevenció i control de la legionel·losi",
+    "El Reglament de seguretat contra incendis industrial"
+   ],
+   "correct": 2,
+   "explain": "Les TORRES DE REFRIGERACIÓ i els CONDENSADORS EVAPORATIUS són instal·lacions de risc de proliferació i dispersió de LEGIONEL·LA, i han de complir el RD 487/2022 (i el Decret 352/2004 a Catalunya): notificació, programa de manteniment, neteja i desinfecció i controls analítics (tema 145).",
+   "source": "RD487_2022",
+   "article": "RD 487/2022"
+  },
+  {
+   "id": "t142q10",
+   "theme": 142,
+   "block": 12,
+   "q": "Quin és l'objectiu de limitar la temperatura de les superfícies calentes accessibles de les instal·lacions tèrmiques segons el RITE?",
+   "options": [
+    "Millorar el rendiment de la caldera",
+    "Reduir el soroll de les canonades",
+    "Evitar la condensació als conductes",
+    "Evitar cremades a les persones per contacte"
+   ],
+   "correct": 3,
+   "explain": "Dins de l'exigència de SEGURETAT D'UTILITZACIÓ (IT 1.3.4.4), el RITE limita la temperatura de les SUPERFÍCIES CALENTS accessibles (unitats terminals, canonades, elements dels generadors) per EVITAR CREMADES per contacte, mitjançant aïllament o proteccions.",
+   "source": "RITE",
+   "article": "IT 1.3.4.4 RITE"
   }
  ]
 }
