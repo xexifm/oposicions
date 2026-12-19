@@ -2532,6 +2532,751 @@
      ]
     }
    ]
+  },
+  "111": {
+   "intro": "El Document bàsic HS (Salubritat) del CTE desplega l'exigència bàsica de HIGIENE, SALUT I PROTECCIÓ DEL MEDI AMBIENT (art. 13 de la part I del CTE, RD 314/2006): reduir a límits acceptables el risc que els usuaris pateixin molèsties o malalties dins dels edificis i que els edificis deteriorin el medi ambient. Té sis seccions, de HS1 a HS6. A l'examen cauen la llista de seccions, l'àmbit de l'HS3 (habitatges) i les xifres de l'HS4 i l'HS5, que es tornen a estudiar al tema 144 (aigua) i al 147-148 (evacuació).",
+   "sections": [
+    {
+     "h": "1. Estructura del DB HS",
+     "table": {
+      "headers": [
+       "Secció",
+       "Exigència",
+       "Idea clau"
+      ],
+      "rows": [
+       [
+        "HS 1",
+        "Protecció davant la HUMITAT",
+        "Limitar la presència d'aigua procedent de precipitacions, del terreny o de condensacions"
+       ],
+       [
+        "HS 2",
+        "Recollida i evacuació de RESIDUS",
+        "Espais per a la recollida selectiva i l'evacuació dels residus ordinaris"
+       ],
+       [
+        "HS 3",
+        "Qualitat de l'AIRE INTERIOR",
+        "Ventilació suficient per eliminar contaminants (habitatges)"
+       ],
+       [
+        "HS 4",
+        "SUBMINISTRAMENT D'AIGUA",
+        "Aigua apta per al consum de manera sostenible, amb estalvi i sense retorns"
+       ],
+       [
+        "HS 5",
+        "EVACUACIÓ D'AIGÜES",
+        "Evacuació de les aigües residuals i pluvials de manera independent o conjunta"
+       ],
+       [
+        "HS 6",
+        "Protecció davant l'exposició al RADÓ",
+        "Limitar l'entrada de radó procedent del terreny"
+       ]
+      ],
+      "cap": "L'HS 6 es va incorporar amb la modificació del CTE del RD 732/2019."
+     }
+    },
+    {
+     "h": "2. HS 1: protecció davant la humitat",
+     "list": [
+      "S'aplica als MURS i SÒLS en contacte amb el terreny i als TANCAMENTS en contacte amb l'aire exterior (façanes i cobertes).",
+      "Per a murs i sòls, el GRAU D'IMPERMEABILITAT mínim depèn de la PRESÈNCIA D'AIGUA al terreny (baixa, mitjana o alta) i del COEFICIENT DE PERMEABILITAT del terreny.",
+      "Per a façanes, depèn de la ZONA PLUVIOMÈTRICA i del GRAU D'EXPOSICIÓ AL VENT; per a cobertes, es fixen solucions constructives (pendents, impermeabilització, desguassos).",
+      "El DB defineix solucions constructives segons el grau exigit i condicions dels punts singulars (juntes, trobades, arrencades)."
+     ]
+    },
+    {
+     "h": "3. HS 2 i HS 3: residus i qualitat de l'aire",
+     "list": [
+      "HS 2: els edificis d'habitatges han de disposar d'un ESPAI D'EMMAGATZEMATGE IMMEDIAT a cada habitatge per a les fraccions de residus i, segons el sistema de recollida municipal, d'un MAGATZEM DE CONTENIDORS o d'un ESPAI DE RESERVA.",
+      "HS 3: s'aplica als HABITATGES i, en tots els edificis, als MAGATZEMS DE RESIDUS, TRASTERS, APARCAMENTS I GARATGES; als locals d'altres usos (oficines, escoles, equipaments) la qualitat de l'aire es regula pel RITE (IT 1.1.4.2).",
+      "Els habitatges han de tenir un sistema de ventilació GENERAL (híbrid o mecànic) que garanteixi els cabals mínims, amb ADMISSIÓ als locals secs (dormitoris, estar) i EXTRACCIÓ als humits (cuina, banys).",
+      "Les cuines han de tenir, a més, un sistema d'extracció addicional dels vapors i contaminants de la cocció."
+     ]
+    },
+    {
+     "h": "4. HS 4: subministrament d'aigua",
+     "table": {
+      "headers": [
+       "Paràmetre",
+       "Valor"
+      ],
+      "rows": [
+       [
+        "Pressió mínima als punts de consum",
+        "100 kPa en aixetes comunes; 150 kPa en fluxors i escalfadors"
+       ],
+       [
+        "Pressió màxima als punts de consum",
+        "500 kPa"
+       ],
+       [
+        "Temperatura de l'ACS als punts de consum",
+        "Entre 50 °C i 65 °C"
+       ],
+       [
+        "Xarxa de retorn d'ACS",
+        "Obligatòria si la canonada d'anada fins al punt més allunyat fa 15 m o més"
+       ]
+      ],
+      "cap": "Cal instal·lar dispositius ANTIRETORN per evitar la inversió del sentit del flux i comptadors que permetin la comptabilització dels consums."
+     },
+     "p2": "L'aigua subministrada ha de complir la normativa de qualitat d'aigua de consum humà (avui el RD 3/2023) i els materials no l'han d'alterar."
+    },
+    {
+     "h": "5. HS 5: evacuació d'aigües",
+     "list": [
+      "La xarxa pot ser SEPARATIVA (residuals i pluvials per conductes diferents) o MIXTA; si la xarxa pública és separativa, la de l'edifici també ho ha de ser.",
+      "Els TANCAMENTS HIDRÀULICS (sifons, pericons sifònics) impedeixen el pas de l'aire de la xarxa als locals; la seva altura mínima és de 50 mm (70 mm en usos discontinus) i la màxima de 100 mm.",
+      "La VENTILACIÓ PRIMÀRIA prolonga les baixants per sobre de la coberta; en edificis alts o amb molts aparells pot caldre ventilació secundària o terciària.",
+      "Les xarxes horitzontals han de tenir PENDENT suficient i registres als canvis de direcció per permetre'n el manteniment."
+     ]
+    },
+    {
+     "h": "6. HS 6: protecció davant el radó",
+     "list": [
+      "El RADÓ és un gas radioactiu natural que prové del terreny; el DB fixa un NIVELL DE REFERÈNCIA de 300 Bq/m³ de concentració mitjana anual a l'interior dels locals habitables.",
+      "S'aplica als edificis situats en els municipis de les ZONES I i II que figuren a l'apèndix del DB, segons el potencial de radó.",
+      "Solucions: BARRERA DE PROTECCIÓ (membrana sota els locals), ESPAI DE CONTENCIÓ VENTILAT entre el terreny i l'edifici, o DESPRESSURITZACIÓ del terreny.",
+      "A la ZONA II, que té més potencial, cal combinar la barrera amb un espai de contenció ventilat o amb la despressurització; a la ZONA I, n'hi ha prou amb una de les solucions."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Estructura",
+     "p": [
+      "HS1 humitat · HS2 residus · HS3 aire · HS4 aigua · HS5 evacuació · HS6 radó",
+      "Exigència de l'art. 13 de la part I del CTE"
+     ]
+    },
+    {
+     "h": "HS 3",
+     "p": [
+      "Habitatges + magatzems de residus, trasters i aparcaments",
+      "Resta d'usos: RITE",
+      "Admissió en locals secs, extracció en humits"
+     ]
+    },
+    {
+     "h": "HS 4",
+     "p": [
+      "Pressió mínima 100 kPa (150 fluxors i escalfadors), màxima 500 kPa",
+      "ACS entre 50 i 65 °C",
+      "Retorn d'ACS si l'anada fa 15 m o més"
+     ]
+    },
+    {
+     "h": "HS 5 i HS 6",
+     "p": [
+      "Tancament hidràulic 50-100 mm (70 en ús discontinu)",
+      "Radó: 300 Bq/m³; zones I i II",
+      "Barrera, espai de contenció ventilat o despressurització"
+     ]
+    }
+   ]
+  },
+  "112": {
+   "intro": "El Document bàsic HR (Protecció davant el soroll) del CTE limita el risc de molèsties o malalties que el SOROLL pot produir als usuaris dels edificis. Fixa valors límit d'AÏLLAMENT ACÚSTIC a soroll aeri i a soroll d'impactes, de TEMPS DE REVERBERACIÓ i condicions per al soroll i les vibracions de les instal·lacions. A l'examen cauen l'àmbit (i les exclusions), la nomenclatura dels índexs i els valors de 50/55 dBA i 65/60 dB.",
+   "sections": [
+    {
+     "h": "1. Àmbit d'aplicació",
+     "p": "S'aplica als edificis de nova construcció i, en edificis existents, a les rehabilitacions integrals. En queden EXCLOSOS:",
+     "list": [
+      "Els RECINTES I EDIFICIS DE PÚBLICA CONCURRÈNCIA destinats a ESPECTACLES (auditoris, sales de música, teatres, cinemes), que són objecte d'un estudi especial.",
+      "Els recintes i edificis d'ACTIVITATS INDUSTRIALS.",
+      "Els recintes HABITABLES I PROTEGITS destinats a activitats amb nivells de soroll elevat que requereixen un estudi específic, i les AULES i sales de conferències de volum superior a 350 m³ quant al temps de reverberació.",
+      "Les obres d'ampliació, modificació, reforma o rehabilitació d'edificis existents, llevat de la rehabilitació integral."
+     ]
+    },
+    {
+     "h": "2. Recintes i magnituds",
+     "table": {
+      "headers": [
+       "Concepte",
+       "Definició o significat"
+      ],
+      "rows": [
+       [
+        "Recinte PROTEGIT",
+        "Recinte habitable amb exigències acústiques més altes: dormitoris, estances, aules, biblioteques, despatxos, sales d'estar"
+       ],
+       [
+        "Recinte HABITABLE",
+        "Destinat a l'ús de persones (inclou cuines, banys, passadissos d'habitatge)"
+       ],
+       [
+        "Recinte d'INSTAL·LACIONS / d'ACTIVITAT",
+        "Conté equips d'instal·lacions o hi té lloc una activitat amb soroll superior al de l'ús residencial"
+       ],
+       [
+        "DnT,A",
+        "Diferència de nivells estandarditzada ponderada A entre recintes interiors (soroll aeri), en dBA"
+       ],
+       [
+        "L'nT,w",
+        "Nivell global de pressió de soroll d'impactes estandarditzat, en dB"
+       ],
+       [
+        "D2m,nT,Atr",
+        "Diferència de nivells estandarditzada ponderada A per a soroll de trànsit, entre l'exterior i l'interior (façanes)"
+       ],
+       [
+        "T",
+        "Temps de reverberació, en segons"
+       ]
+      ],
+      "cap": "Com més alt és el DnT,A millor és l'aïllament; com més baix és L'nT,w millor és la protecció enfront dels impactes."
+     }
+    },
+    {
+     "h": "3. Valors límit d'aïllament",
+     "table": {
+      "headers": [
+       "Situació",
+       "Soroll aeri",
+       "Soroll d'impactes"
+      ],
+      "rows": [
+       [
+        "Recinte protegit i recinte d'una ALTRA unitat d'ús",
+        "DnT,A ≥ 50 dBA",
+        "L'nT,w ≤ 65 dB"
+       ],
+       [
+        "Recinte protegit i recinte d'INSTAL·LACIONS o d'ACTIVITAT",
+        "DnT,A ≥ 55 dBA",
+        "L'nT,w ≤ 60 dB"
+       ],
+       [
+        "Recinte habitable i recinte d'una altra unitat d'ús",
+        "DnT,A ≥ 45 dBA",
+        "Sense exigència general"
+       ]
+      ],
+      "cap": "Per a les façanes, l'aïllament D2m,nT,Atr exigit depèn de l'índex de soroll dia Ld de la zona; el mínim és de 30 dBA."
+     }
+    },
+    {
+     "h": "4. Temps de reverberació i absorció",
+     "list": [
+      "AULES i SALES DE CONFERÈNCIES buides (sense ocupació ni mobiliari) de volum fins a 350 m³: T ≤ 0,7 s; si s'inclouen les butaques: T ≤ 0,5 s.",
+      "RESTAURANTS i MENJADORS buits: T ≤ 0,9 s.",
+      "ZONES COMUNES d'edificis d'ús residencial públic, docent o hospitalari confrontants amb recintes protegits: s'exigeix una àrea d'absorció acústica equivalent mínima (0,2 m² per cada m³ de volum).",
+      "La reverberació es controla amb materials absorbents (falsos sostres, revestiments) i amb el mobiliari."
+     ]
+    },
+    {
+     "h": "5. Soroll i vibracions de les instal·lacions",
+     "list": [
+      "Els equips s'han d'instal·lar sobre SISTEMES ANTIVIBRATORIS (bancades, suports elàstics) i les conduccions han de tenir connexions flexibles i passos per elements constructius amb materials elàstics.",
+      "Els recintes d'instal·lacions han de tenir l'aïllament exigit i els equips han de respectar els nivells d'emissió fixats per la normativa de soroll (a Catalunya, Llei 16/2002 i Decret 176/2009).",
+      "Cal limitar la velocitat de l'aire als conductes i els nivells de potència acústica dels equips exteriors (per exemple, unitats de climatització en cobertes)."
+     ]
+    },
+    {
+     "h": "6. Justificació i control",
+     "list": [
+      "OPCIÓ SIMPLIFICADA: solucions constructives tabulades per a elements de separació verticals i horitzontals i per a façanes.",
+      "OPCIÓ GENERAL: mètode de càlcul basat en les normes UNE-EN ISO 12354, que té en compte les transmissions indirectes pels flancs.",
+      "Mesures IN SITU: es considera que es compleix si els valors mesurats no difereixen dels exigits més d'una tolerància de 3 dBA (soroll aeri), 3 dB (impactes) i 0,1 s (reverberació).",
+      "La Guia d'aplicació del DB HR i el Catàleg d'elements constructius faciliten la tria de solucions."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Àmbit",
+     "p": [
+      "Obra nova i rehabilitació integral",
+      "Exclosos: espectacles, activitats industrials, reformes parcials"
+     ]
+    },
+    {
+     "h": "Límits",
+     "p": [
+      "Protegit vs altra unitat d'ús: 50 dBA i 65 dB",
+      "Protegit vs instal·lacions o activitat: 55 dBA i 60 dB",
+      "Habitable vs altra unitat d'ús: 45 dBA",
+      "Façanes: segons Ld, mínim 30 dBA"
+     ]
+    },
+    {
+     "h": "Reverberació",
+     "p": [
+      "Aules buides ≤ 0,7 s (amb butaques ≤ 0,5 s)",
+      "Restaurants i menjadors ≤ 0,9 s",
+      "Zones comunes: 0,2 m² d'absorció per m³"
+     ]
+    },
+    {
+     "h": "Control",
+     "p": [
+      "Opció simplificada o general (UNE-EN ISO 12354)",
+      "Toleràncies in situ: 3 dBA, 3 dB, 0,1 s"
+     ]
+    }
+   ]
+  },
+  "113": {
+   "intro": "El Document bàsic SUA (Seguretat d'utilització i accessibilitat) del CTE desplega l'exigència bàsica de l'art. 12 de la part I: reduir a límits acceptables el risc que els usuaris pateixin DANYS IMMEDIATS en l'ús previst de l'edifici, i facilitar l'accés i la utilització NO DISCRIMINATORIA, independent i segura a les persones amb discapacitat. Té nou seccions; el tema se centra en l'objecte, l'àmbit, els criteris generals i la SUA 1 (risc de caigudes), plena de xifres que es pregunten sovint.",
+   "sections": [
+    {
+     "h": "1. Objecte i seccions",
+     "table": {
+      "headers": [
+       "Secció",
+       "Risc que limita"
+      ],
+      "rows": [
+       [
+        "SUA 1",
+        "Caigudes"
+       ],
+       [
+        "SUA 2",
+        "Impacte o atrapament"
+       ],
+       [
+        "SUA 3",
+        "Immobilització en recintes"
+       ],
+       [
+        "SUA 4",
+        "Il·luminació inadequada"
+       ],
+       [
+        "SUA 5",
+        "Situacions d'alta ocupació"
+       ],
+       [
+        "SUA 6",
+        "Ofegament"
+       ],
+       [
+        "SUA 7",
+        "Vehicles en moviment"
+       ],
+       [
+        "SUA 8",
+        "Acció del llamp"
+       ],
+       [
+        "SUA 9",
+        "Accessibilitat"
+       ]
+      ],
+      "cap": "Fins a la reforma de 2010 era el DB SU; l'accessibilitat (SUA 9) s'hi va afegir arran de la normativa estatal de no-discriminació."
+     }
+    },
+    {
+     "h": "2. Àmbit i criteris generals d'aplicació",
+     "list": [
+      "S'aplica als edificis inclosos a l'art. 2 de la part I del CTE: obra nova i intervencions en edificis existents (ampliació, reforma o canvi d'ús), a la part afectada.",
+      "En les intervencions en edificis existents s'ha d'evitar que la intervenció EMPITJORI les condicions de seguretat i d'accessibilitat prèvies.",
+      "Quan l'aplicació de les condicions d'accessibilitat no sigui tècnicament o econòmicament viable, o sigui incompatible amb la protecció d'un edifici, es poden aplicar les solucions que permetin el MÀXIM GRAU D'ADEQUACIÓ EFECTIVA (ajustos raonables), justificant-ho al projecte.",
+      "Els documents de suport (DA DB-SUA) i la Guia d'aplicació aclareixen l'aplicació a edificis existents."
+     ]
+    },
+    {
+     "h": "3. SUA 1: relliscositat dels sòls",
+     "table": {
+      "headers": [
+       "Classe",
+       "Resistència Rd",
+       "Ús típic"
+      ],
+      "rows": [
+       [
+        "0",
+        "Rd ≤ 15",
+        "Sense exigència (zones d'ús restringit)"
+       ],
+       [
+        "1",
+        "15 < Rd ≤ 35",
+        "Zones interiors SEQUES amb pendent inferior al 6 %"
+       ],
+       [
+        "2",
+        "35 < Rd ≤ 45",
+        "Zones interiors HUMIDES (entrades des de l'exterior, banys, cuines, terrasses cobertes) amb pendent inferior al 6 %"
+       ],
+       [
+        "3",
+        "Rd > 45",
+        "Zones EXTERIORS, PISCINES i DUTXES"
+       ]
+      ],
+      "cap": "Les zones interiors amb pendent igual o superior al 6 % i les escales pugen una classe."
+     }
+    },
+    {
+     "h": "4. SUA 1: discontinuïtats i desnivells",
+     "list": [
+      "Les imperfeccions o irregularitats del paviment no poden suposar una diferència de nivell de més de 6 mm.",
+      "Els desnivells que no excedeixin 5 cm s'han de resoldre amb un pendent que no superi el 25 %.",
+      "En zones de circulació, el sòl no pot tenir perforacions per on es pugui introduir una esfera de 1,5 cm de diàmetre.",
+      "Cal BARRERA DE PROTECCIÓ als desnivells superiors a 55 cm (llevat que la disposició constructiva faci molt improbable la caiguda).",
+      "Altura de les barreres: com a mínim 0,90 m quan la diferència de cota que protegeixen no excedeix 6 m, i 1,10 m en la resta de casos.",
+      "Les barreres no poden tenir obertures que deixin passar una ESFERA DE 10 cm de diàmetre i, on hi pugui haver infants, no han de ser fàcilment ESCALABLES."
+     ]
+    },
+    {
+     "h": "5. SUA 1: escales i rampes",
+     "table": {
+      "headers": [
+       "Element",
+       "Condició (ús general)"
+      ],
+      "rows": [
+       [
+        "Estesa (H)",
+        "Mínim 28 cm"
+       ],
+       [
+        "Contrapetja (C)",
+        "Entre 13 i 17,5 cm"
+       ],
+       [
+        "Relació",
+        "54 cm ≤ 2C + H ≤ 70 cm"
+       ],
+       [
+        "Trams",
+        "Mínim 3 esglaons; altura màxima salvada per tram 3,20 m"
+       ],
+       [
+        "Rampes en general",
+        "Pendent màxim del 12 %"
+       ],
+       [
+        "Rampes d'itinerari accessible",
+        "10 % (tram < 3 m), 8 % (tram < 6 m), 6 % (resta)"
+       ]
+      ],
+      "cap": "L'amplada útil dels trams d'escala depèn de l'ús i del nombre d'ocupants (DB SI per a l'evacuació)."
+     }
+    },
+    {
+     "h": "6. Altres seccions d'interès municipal",
+     "list": [
+      "SUA 4: l'ENLLUMENAT D'EMERGÈNCIA ha de proporcionar com a mínim 1 lux a l'eix dels recorreguts d'evacuació i 5 lux als equips de seguretat i quadres de distribució, amb una autonomia mínima d'1 hora.",
+      "SUA 6: piscines d'ús col·lectiu: profunditat i senyalització de zones de fins a 1,40 m i de més, i pendent del fons limitat.",
+      "SUA 8: cal instal·lació de protecció contra el llamp quan la FREQÜÈNCIA ESPERADA d'impactes (Ne) és superior al RISC ADMISSIBLE (Na).",
+      "SUA 9: itinerari accessible, ascensor accessible quan hi ha més de 2 plantes o més de 12 habitatges per sobre de l'entrada, places d'aparcament i seients reservats, serveis higiènics accessibles i senyalització."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "SUA",
+     "p": [
+      "Art. 12 part I CTE: danys immediats + accessibilitat",
+      "9 seccions: caigudes, impacte, immobilització, il·luminació, alta ocupació, ofegament, vehicles, llamp, accessibilitat"
+     ]
+    },
+    {
+     "h": "Relliscositat",
+     "p": [
+      "Classe 1: interiors secs; 2: interiors humits; 3: exteriors, piscines i dutxes",
+      "Pendent ≥ 6 %: una classe més"
+     ]
+    },
+    {
+     "h": "Desnivells",
+     "p": [
+      "Irregularitats ≤ 6 mm; desnivell ≤ 5 cm amb pendent ≤ 25 %",
+      "Barrera si desnivell > 55 cm",
+      "Barrera 0,90 m (fins a 6 m de cota) o 1,10 m; esfera de 10 cm"
+     ]
+    },
+    {
+     "h": "Escales i rampes",
+     "p": [
+      "Estesa ≥ 28 cm; contrapetja 13-17,5 cm; 54 ≤ 2C+H ≤ 70",
+      "Mínim 3 esglaons; màxim 3,20 m per tram",
+      "Rampes ≤ 12 %; accessibles 10/8/6 %"
+     ]
+    }
+   ]
+  },
+  "114": {
+   "intro": "L'accessibilitat a Catalunya es regeix per la LLEI 13/2014, d'accessibilitat, i el seu reglament, el CODI D'ACCESSIBILITAT DE CATALUNYA (Decret 209/2023), que va derogar el Codi de 1995. Per als espais públics urbanitzats hi ha, a més, la normativa bàsica estatal de l'ORDRE TMA/851/2021, i per als edificis, el DB SUA 9 del CTE. El tema demana els conceptes de la llei, l'estructura del Codi, les condicions dels itineraris i l'obligació municipal dels plans d'accessibilitat.",
+   "sections": [
+    {
+     "h": "1. Marc normatiu",
+     "table": {
+      "headers": [
+       "Norma",
+       "Àmbit"
+      ],
+      "rows": [
+       [
+        "RDL 1/2013 (Llei general de drets de les persones amb discapacitat)",
+        "Marc estatal d'igualtat d'oportunitats i accessibilitat universal"
+       ],
+       [
+        "Ordre TMA/851/2021",
+        "Condicions bàsiques d'accessibilitat dels ESPAIS PÚBLICS URBANITZATS (substitueix l'Ordre VIV/561/2010)"
+       ],
+       [
+        "CTE DB SUA 9",
+        "Accessibilitat als EDIFICIS"
+       ],
+       [
+        "Llei 13/2014, del 30 d'octubre",
+        "Llei catalana d'accessibilitat"
+       ],
+       [
+        "Decret 209/2023, de 28 de novembre",
+        "Codi d'accessibilitat de Catalunya (deroga el Decret 135/1995 i el Decret 97/2002)"
+       ]
+      ],
+      "cap": "Quan concorren normes, s'aplica la més exigent en cada aspecte."
+     }
+    },
+    {
+     "h": "2. Conceptes de la Llei 13/2014",
+     "list": [
+      "ACCESSIBILITAT (art. 3.a): condicions de comprensibilitat i usabilitat perquè tothom pugui fer servir l'entorn amb seguretat, comoditat i la màxima autonomia.",
+      "DISSENY UNIVERSAL o per a tothom (art. 3.b): dissenyar perquè, SENSE ADAPTACIONS, totes les persones hi puguin accedir.",
+      "BARRERES (art. 3.c): ARQUITECTÒNIQUES, EN LA COMUNICACIÓ i D'ACTITUD.",
+      "Espais urbans d'ús públic (art. 6): ESPAIS VIARIS i ESPAIS LLIURES.",
+      "El planejament, els projectes d'urbanització i els d'obres ordinàries han d'incloure a la memòria un APARTAT JUSTIFICATIU de l'accessibilitat (art. 7.2)."
+     ]
+    },
+    {
+     "h": "3. El Codi d'accessibilitat (Decret 209/2023)",
+     "list": [
+      "Estructura: un article únic que aprova el Codi, amb 11 CAPÍTOLS, 199 ARTICLES i 15 ANNEXOS (territori, edificació, transport, productes, serveis, gestió, targeta d'aparcament, Consell per a la Promoció de l'Accessibilitat, inspecció i sancions, distintiu de qualitat).",
+      "Objecte (art. 1): accessibilitat universal FÍSICA, SENSORIAL i COGNITIVA.",
+      "Entrada en vigor: 3 MESOS després de la publicació al DOGC.",
+      "Ens locals: ordenances, projectes i planejament han de respectar el Codi; l'ens local ha d'ordenar la SUSPENSIÓ D'OBRES si en detecta incompliments (art. 4.2), i el planejament i els projectes d'urbanització no s'aproven si tenen mancances d'accessibilitat (art. 7).",
+      "Elements NOUS i EXISTENTS (art. 5): les reformes d'elements nous han de complir les condicions d'obra nova."
+     ]
+    },
+    {
+     "h": "4. Espais públics urbanitzats",
+     "table": {
+      "headers": [
+       "Element",
+       "Condició"
+      ],
+      "rows": [
+       [
+        "Itinerari de vianants accessible (Ordre TMA/851/2021)",
+        "Amplada lliure mínima 1,80 m; altura lliure mínima 2,20 m"
+       ],
+       [
+        "Pendents de l'itinerari accessible",
+        "Transversal màxim 2 %; longitudinal màxim 6 %"
+       ],
+       [
+        "Passos intermedis (Codi, art. 9.5)",
+        "Cada 250 m com a màxim en trams llargs"
+       ],
+       [
+        "Reurbanització integral (Codi, art. 13.2)",
+        "Tram de més de 250 m, més del 50 % de la via o 4 carrers transversals: compliment complet"
+       ],
+       [
+        "Reforma puntual (Codi, art. 13.3)",
+        "Tram més curt: com a mínim l'apartat 1.3 de l'annex 2a"
+       ]
+      ],
+      "cap": "Les solucions alternatives s'admeten amb un informe tècnic adjunt al projecte quan l'orografia o l'ús ho justifiquen (art. 13.11)."
+     }
+    },
+    {
+     "h": "5. Edificis i establiments",
+     "list": [
+      "Els edificis d'ús públic han de disposar d'un ITINERARI ACCESSIBLE que comuniqui l'entrada principal amb la via pública i amb els espais d'ús públic.",
+      "Cal ASCENSOR ACCESSIBLE (o rampa) quan s'han de salvar més de 2 plantes des d'alguna entrada accessible o quan hi ha més de 12 habitatges en plantes sense entrada accessible (DB SUA 9).",
+      "Places d'aparcament accessibles i seients reservats per a usuaris de cadira de rodes en espais amb seients fixos, i serveis higiènics accessibles.",
+      "Senyalització i informació accessible (sistemes de bucle magnètic, senyalització tàctil) als establiments d'ús públic."
+     ]
+    },
+    {
+     "h": "6. Plans municipals d'accessibilitat",
+     "list": [
+      "Els municipis han d'ELABORAR, APROVAR I EXECUTAR el pla municipal d'accessibilitat i fixar ANUALMENT les actuacions i el pressupost (art. 5.1.b Llei 13/2014).",
+      "Contingut mínim (art. 42.2): DIAGNOSI, ACTUACIONS, PRIORITATS, CONTROL I MANTENIMENT i termini de REVISIÓ.",
+      "El Codi (art. 13.1) dona un màxim de 3 ANYS des de la seva entrada en vigor per elaborar o revisar el pla; l'execució té un termini de 8 ANYS als municipis de més de 50.000 habitants, com CORNELLÀ.",
+      "El pla es pot integrar al pla d'actuació municipal o al pla de mobilitat urbana, i s'ha de publicar a internet (art. 44)."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Normes",
+     "p": [
+      "Llei 13/2014 + Codi (Decret 209/2023)",
+      "Ordre TMA/851/2021 (espais públics) i CTE DB SUA 9 (edificis)"
+     ]
+    },
+    {
+     "h": "Codi",
+     "p": [
+      "11 capítols, 199 articles, 15 annexos",
+      "Vigor 3 mesos després del DOGC",
+      "Suspensió d'obres si hi ha incompliments"
+     ]
+    },
+    {
+     "h": "Espai públic",
+     "p": [
+      "Itinerari 1,80 m d'amplada i 2,20 m d'altura",
+      "Pendents: transversal 2 %, longitudinal 6 %",
+      "Reurbanització integral > 250 m, > 50 % o 4 transversals"
+     ]
+    },
+    {
+     "h": "Plans",
+     "p": [
+      "Diagnosi, actuacions, prioritats, manteniment, revisió",
+      "Execució en 8 anys (> 50.000 hab.)"
+     ]
+    }
+   ]
+  },
+  "115": {
+   "intro": "Els ASCENSORS són aparells d'elevació amb un règim propi de seguretat industrial: la seva COMERCIALITZACIÓ i els requisits essencials de disseny i fabricació els regula el RD 203/2016 (que transposa la Directiva 2014/33/UE), i la POSADA EN SERVEI, el MANTENIMENT i les INSPECCIONS, la ITC AEM 1 «Ascensors», aprovada pel RD 355/2024 en el marc del Reglament d'aparells d'elevació i manteniment. Per a un tècnic municipal interessen els conceptes, els agents, els tipus d'ascensor i les obligacions del titular dels edificis públics.",
+   "sections": [
+    {
+     "h": "1. Marc normatiu",
+     "table": {
+      "headers": [
+       "Norma",
+       "Què regula"
+      ],
+      "rows": [
+       [
+        "Directiva 2014/33/UE i RD 203/2016",
+        "Requisits essencials de SEGURETAT, avaluació de la conformitat, MARCAT CE dels ascensors i dels components de seguretat"
+       ],
+       [
+        "RD 355/2024 (ITC AEM 1 «Ascensors»)",
+        "Instal·lació, posada en servei, MANTENIMENT, INSPECCIONS PERIÒDIQUES i modificacions dels ascensors"
+       ],
+       [
+        "CTE DB SUA 9",
+        "Condicions de l'ASCENSOR ACCESSIBLE"
+       ],
+       [
+        "Normes UNE-EN 81-20 i 81-50",
+        "Regles de seguretat per a la construcció i la instal·lació (presumpció de conformitat)"
+       ]
+      ],
+      "cap": "La ITC AEM 1 de 2024 substitueix la del RD 88/2013."
+     }
+    },
+    {
+     "h": "2. Concepte i àmbit",
+     "list": [
+      "ASCENSOR (RD 203/2016): aparell d'elevació que serveix NIVELLS DEFINITS, amb un HABITACLE que es desplaça al llarg de GUIES RÍGIDES inclinades MÉS DE 15° respecte de l'horitzontal, destinat al transport de persones, de persones i objectes o només d'objectes si l'habitacle és accessible.",
+      "Queden fora de la Directiva, entre d'altres, els aparells la VELOCITAT dels quals no supera 0,15 m/s (regulats per la directiva de màquines), els ascensors de les obres de construcció i els funiculars.",
+      "Els COMPONENTS DE SEGURETAT (annex III) també porten marcat CE: dispositius de BLOQUEIG DE PORTES, PARACAIGUDES, LIMITADORS DE VELOCITAT, AMORTIDORS, dispositius contra el moviment incontrolat de la cabina i vàlvules de ruptura en hidràulics.",
+      "Abans de comercialitzar-lo, l'INSTAL·LADOR ha de sotmetre l'ascensor a un procediment d'avaluació de la conformitat, posar-hi el MARCAT CE i emetre la DECLARACIÓ UE DE CONFORMITAT."
+     ]
+    },
+    {
+     "h": "3. Tipus d'ascensors",
+     "table": {
+      "headers": [
+       "Tipus",
+       "Funcionament",
+       "Observacions"
+      ],
+      "rows": [
+       [
+        "ELECTROMECÀNIC (tracció)",
+        "Cables d'acer i politja motora accionats per un grup tractor, amb CONTRAPÈS",
+        "Amb sala de màquines o SENSE SALA DE MÀQUINES (motor dins del recinte); avui amb motors síncrons i variador de freqüència"
+       ],
+       [
+        "HIDRÀULIC",
+        "Pistó i central hidràulica que impulsa oli",
+        "Recorreguts curts; consum més alt; sense contrapès"
+       ],
+       [
+        "Plataformes elevadores i salvaescales",
+        "Per a persones amb mobilitat reduïda",
+        "Velocitat baixa; règim de la directiva de màquines"
+       ],
+       [
+        "Muntacàrregues",
+        "Només objectes, habitacle no accessible",
+        "Règim de màquines si no és accessible"
+       ]
+      ],
+      "cap": "La tria depèn del recorregut, del trànsit, de l'espai disponible i del consum energètic."
+     }
+    },
+    {
+     "h": "4. Agents i obligacions",
+     "list": [
+      "TITULAR o propietari (per exemple, l'Ajuntament en els seus equipaments): ha de CONTRACTAR el MANTENIMENT amb una EMPRESA CONSERVADORA habilitada, impedir-ne l'ús quan no ofereixi garanties de seguretat i encarregar les INSPECCIONS PERIÒDIQUES dins dels terminis.",
+      "EMPRESA CONSERVADORA: revisa i manté l'ascensor en les condicions de seguretat, atén les avaries i ha de comunicar a l'òrgan competent qualsevol situació de risc greu i immobilitzar l'aparell si cal.",
+      "INSTAL·LADOR: munta l'ascensor, fa les proves i lliura la documentació per a la posada en servei.",
+      "ORGANISMES DE CONTROL (a Catalunya, ENTITATS D'INSPECCIÓ I CONTROL): fan les inspeccions inicials i periòdiques i qualifiquen els defectes (lleus, greus o molt greus)."
+     ]
+    },
+    {
+     "h": "5. Instal·lació, manteniment i inspeccions",
+     "list": [
+      "La POSADA EN SERVEI exigeix la inscripció de l'ascensor al registre de l'òrgan competent de la comunitat autònoma, amb la documentació de l'instal·lador i el contracte de manteniment.",
+      "El MANTENIMENT PREVENTIU és periòdic i obligatori; les revisions i les actuacions s'han de registrar.",
+      "Les INSPECCIONS PERIÒDIQUES tenen una periodicitat que depèn de l'ús de l'edifici: més freqüent als LLOCS DE PÚBLICA CONCURRÈNCIA i edificis industrials que als edificis d'habitatges.",
+      "Un defecte MOLT GREU comporta la PARALITZACIÓ immediata de l'ascensor fins a la seva esmena; els GREUS s'han d'esmenar en el termini que fixi l'inspector, amb nova inspecció.",
+      "Les MODIFICACIONS IMPORTANTS (canvi de velocitat, de càrrega, de recorregut, de maniobra, substitució de components) requereixen tramitació i inspecció abans de tornar a posar-lo en servei."
+     ]
+    },
+    {
+     "h": "6. Ascensor accessible (DB SUA 9)",
+     "list": [
+      "Ha de tenir una cabina d'1,00 × 1,25 m com a mínim en edificis de fins a 1.000 m² de superfície útil per planta (una porta o dues enfrontades) i d'1,10 × 1,40 m en edificis de superfície superior.",
+      "Botoneres amb caràcters en alt relleu i braille, indicadors acústics i visuals de planta i comunicació bidireccional amb el servei de rescat.",
+      "Cal ascensor accessible quan s'han de salvar més de 2 plantes o hi ha més de 12 habitatges per sobre de l'entrada accessible."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Normes",
+     "p": [
+      "RD 203/2016 (Directiva 2014/33/UE): comercialització i marcat CE",
+      "RD 355/2024: ITC AEM 1, manteniment i inspeccions",
+      "CTE DB SUA 9: ascensor accessible"
+     ]
+    },
+    {
+     "h": "Concepte",
+     "p": [
+      "Habitacle per guies rígides inclinades > 15°",
+      "Exclosos: velocitat ≤ 0,15 m/s, ascensors d'obra, funiculars",
+      "Components de seguretat amb marcat CE"
+     ]
+    },
+    {
+     "h": "Agents",
+     "p": [
+      "Titular: contracte de manteniment i inspeccions",
+      "Empresa conservadora i entitats d'inspecció i control",
+      "Defecte molt greu: paralització immediata"
+     ]
+    },
+    {
+     "h": "Accessible",
+     "p": [
+      "Cabina 1,00 × 1,25 m (≤ 1.000 m²/planta) o 1,10 × 1,40 m",
+      "Braille, alt relleu, senyals acústics i visuals"
+     ]
+    }
+   ]
   }
  },
  "_meta": {

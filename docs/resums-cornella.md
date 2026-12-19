@@ -1,6 +1,6 @@
-# Resums del temari general A1 (part comuna) — Cornellà de Llobregat
+# Resums · Cornellà · Enginyer/a industrial (activitats i manteniment)
 
-Recull dels resums per a revisió. Material d'estudi generat amb IA: cal contrastar-lo amb la normativa vigent. Temari aprovat pel Ple el 31-01-2024 (Annex III).
+Recull dels resums per a revisió. Material d'estudi generat amb IA: cal contrastar-lo amb la normativa vigent.
 
 ---
 
@@ -18,6 +18,7 @@ El procés constituent culmina amb quatre dates que cal saber de memòria:
 - Ratificada en REFERÈNDUM pel poble espanyol el 6 de desembre de 1978 (per això el dia de la Constitució).
 - SANCIONADA i promulgada pel Rei davant les Corts el 27 de desembre de 1978.
 - PUBLICADA al BOE el 29 de desembre de 1978, data en què va entrar en vigor (mateix dia de la publicació).
+
 És una constitució ESCRITA, RÍGIDA (procediments agreujats de reforma), EXTENSA (la més llarga després de la de 1812), derivada (recull influències del constitucionalisme comparat) i de consens.
 
 ### 2. Estructura: 169 articles
@@ -39,7 +40,6 @@ Consta d'un preàmbul (sense valor normatiu directe), un títol preliminar, 10 t
 *Part dogmàtica: títol preliminar i títol I. Part orgànica: títols II a X.*
 
 ### 3. Principis del títol preliminar
-
 - Art. 1.1: Espanya es constitueix en un ESTAT SOCIAL I DEMOCRÀTIC DE DRET, amb els VALORS SUPERIORS de l'ordenament: LLIBERTAT, JUSTÍCIA, IGUALTAT i PLURALISME POLÍTIC.
 - Art. 1.2: la SOBIRANIA NACIONAL resideix en el POBLE espanyol, del qual emanen els poders de l'Estat.
 - Art. 1.3: la forma política de l'Estat és la MONARQUIA PARLAMENTÀRIA.
@@ -79,36 +79,20 @@ La iniciativa correspon al Govern, al Congrés, al Senat i a les assemblees de l
 | Art. 168 (agreujada) | Títol preliminar, secció 1a del cap. II del títol I, i títol II (Corona) | Majoria de 2/3 de cada cambra + DISSOLUCIÓ de les Corts + ratificació per les noves Corts per 2/3 + REFERÈNDUM OBLIGATORI |
 *La CE s'ha reformat dues vegades: art. 13.2 (1992, sufragi passiu d'estrangers) i art. 135 (2011, estabilitat pressupostària).*
 
-### 🧠 Repàs ràpid · esquema clau
-- **Dates**
-  - Corts 31-10-1978 · referèndum 6-12-1978
-  - Sanció 27-12-1978 · BOE i vigor 29-12-1978
-- **Estructura**
-  - Preàmbul + títol preliminar + 10 títols
-  - 169 articles; 4 DA, 9 DT, 1 derogatòria, 1 final
-  - Dogmàtica: t. preliminar + títol I; orgànica: II-X
-- **Art. 1**
-  - Estat social i democràtic de dret
-  - Valors: llibertat, justícia, igualtat, pluralisme polític
-  - Sobirania nacional en el poble; monarquia parlamentària
-- **Art. 9.3 (7 garanties)**
-  - Legalitat · jerarquia · publicitat
-  - Irretroactivitat sancionadora desfavorable
-  - Seguretat jurídica · responsabilitat · interdicció arbitrarietat
-- **Garanties de drets**
-  - Art. 53: preferent i sumari + empara (14-29 i 30.2)
-  - Art. 54: Defensor del Poble
-- **Reforma**
-  - 167: 3/5; referèndum si 1/10 en 15 dies
-  - 168: 2/3 + dissolució + 2/3 + referèndum obligatori
-  - Reformes fetes: 1992 (art. 13.2) i 2011 (art. 135)
+### Punts clau
+- **Dates**: Corts 31-10-1978 · referèndum 6-12-1978; Sanció 27-12-1978 · BOE i vigor 29-12-1978
+- **Estructura**: Preàmbul + títol preliminar + 10 títols; 169 articles; 4 DA, 9 DT, 1 derogatòria, 1 final; Dogmàtica: t. preliminar + títol I; orgànica: II-X
+- **Art. 1**: Estat social i democràtic de dret; Valors: llibertat, justícia, igualtat, pluralisme polític; Sobirania nacional en el poble; monarquia parlamentària
+- **Art. 9.3 (7 garanties)**: Legalitat · jerarquia · publicitat; Irretroactivitat sancionadora desfavorable; Seguretat jurídica · responsabilitat · interdicció arbitrarietat
+- **Garanties de drets**: Art. 53: preferent i sumari + empara (14-29 i 30.2); Art. 54: Defensor del Poble
+- **Reforma**: 167: 3/5; referèndum si 1/10 en 15 dies; 168: 2/3 + dissolució + 2/3 + referèndum obligatori; Reformes fetes: 1992 (art. 13.2) i 2011 (art. 135)
 
 ---
 
 ## Tema 2. El poder legislatiu, el poder executiu i el poder judicial: estructura a l'Estat espanyol.
 *Bloc 1 · Dret constitucional, Estatut i Unió Europea*
 
-Normes: **CE1978** (Constitució espanyola de 1978), **LOPJ** (LO 6/1985 del poder judicial).
+Normes: **CE1978** (Constitució espanyola de 1978); **LOPJ** (LO 6/1985 del poder judicial).
 
 La Constitució organitza l'Estat sobre la DIVISIÓ DE PODERS: les Corts Generals exerceixen el poder legislatiu (títol III), el Govern dirigeix l'executiu (títol IV) i jutges i magistrats exerceixen el judicial (títol VI). A l'examen cauen la composició de cada òrgan, les majories (investidura, moció de censura, elecció del CGPJ), els tipus de lleis i els terminis (30 dies del decret llei, 2 mesos de l'art. 99.5).
 
@@ -120,6 +104,7 @@ Representen el poble espanyol i són BICAMERALS de manera imperfecta o asimètri
 | Congrés dels Diputats | Entre 300 i 400 diputats (la LOREG en fixa 350) | Circumscripció provincial; sistema proporcional D'Hondt; mandat de 4 anys |
 | Senat | 4 senadors per província; 3 per Gran Canària, Mallorca i Tenerife; 1 per la resta d'illes; 2 per Ceuta i 2 per Melilla; + 1 designat per cada CA i 1 més per milió d'habitants | Cambra de REPRESENTACIÓ TERRITORIAL (art. 69.1); sistema majoritari; mandat de 4 anys |
 *Estatut dels parlamentaris: INVIOLABILITAT per les opinions, IMMUNITAT (detenció només en delicte flagrant; suplicatori per inculpar) i aforament davant la Sala Penal del TS (art. 71).*
+
 Funcionen en PLE i COMISSIONS; dos períodes ordinaris de sessions (setembre-desembre i febrer-juny). La DIPUTACIÓ PERMANENT de cada cambra (mínim 21 membres) vetlla pels poders de la cambra quan no està reunida o el mandat ha expirat (art. 78).
 
 ### 2. El procediment legislatiu i els tipus de normes amb rang de llei
@@ -129,6 +114,7 @@ La INICIATIVA legislativa (art. 87) correspon al Govern (PROJECTES de llei, amb 
 - LLEI ORDINÀRIA: la resta de matèries; majoria simple.
 - DECRET LLEI (art. 86): norma provisional del Govern en cas d'EXTRAORDINÀRIA I URGENT NECESSITAT; no pot afectar les institucions bàsiques de l'Estat, els drets del títol I, el règim de les CCAA ni el dret electoral general; s'ha de sotmetre al Congrés en 30 DIES per convalidar-lo o derogar-lo (i es pot tramitar com a llei per urgència).
 - DECRET LEGISLATIU (arts. 82-85): el Govern dicta normes amb rang de llei per DELEGACIÓ de les Corts: llei de BASES per formar textos articulats, o llei ordinària per REFONDRE textos legals en un TEXT REFÓS. La delegació és expressa, per a matèria concreta i amb termini.
+
 El Senat disposa de 2 mesos per vetar (majoria absoluta) o esmenar; el Congrés pot aixecar el vet per majoria absoluta o, passats 2 mesos, per majoria simple (art. 90).
 
 ### 3. El Govern (arts. 97-107)
@@ -149,7 +135,6 @@ La justícia emana del POBLE i s'administra en nom del Rei per JUTGES I MAGISTRA
 - Altres previsions: justícia GRATUÏTA quan ho disposi la llei (art. 119), publicitat de les actuacions (art. 120), indemnització per error judicial (art. 121) i institució del JURAT (art. 125).
 
 ### 5. Ordres jurisdiccionals i planta judicial
-
 | Ordre | Matèria | Òrgans principals |
 |---|---|---|
 | Civil | Conflictes privats | Jutjats 1a instància; audiències provincials; sales civils TSJ i TS |
@@ -158,38 +143,22 @@ La justícia emana del POBLE i s'administra en nom del Rei per JUTGES I MAGISTRA
 | Social | Treball i Seguretat Social | Jutjats socials; sales TSJ, AN i TS |
 *El TSJ culmina l'organització judicial a la comunitat autònoma (art. 152 CE), sens perjudici del TS.*
 
-### 🧠 Repàs ràpid · esquema clau
-- **Corts**
-  - Bicameralisme imperfecte; mandat 4 anys
-  - Congrés 300-400 (LOREG: 350); D'Hondt
-  - Senat: 4/província, 3 illes majors, 1 menors, 2+2 Ceuta i Melilla, 1+1/milió per CA
-  - Diputació Permanent: mínim 21 membres
-- **Lleis**
-  - ILP: 500.000 signatures; matèries excloses
-  - LO art. 81: majoria absoluta Congrés (votació de conjunt)
-  - Decret llei: urgent necessitat; Congrés 30 dies
-  - Decret legislatiu: bases→articulat; refosa→text refós
-- **Govern**
-  - Art. 97: política interior/exterior + reglament
-  - Investidura: absoluta, o simple a les 48 h; 2 mesos → dissolució
-  - Confiança: majoria simple · censura: constructiva, 1/10, absoluta
-- **Judicial**
-  - Art. 117: independents, inamovibles, responsables, imperi de la llei
-  - CGPJ: president TS + 20 vocals, 5 anys, 12+8, 3/5 cambres
-  - TS superior excepte garanties constitucionals (TC)
-  - MF: unitat d'actuació i dependència jeràrquica
+### Punts clau
+- **Corts**: Bicameralisme imperfecte; mandat 4 anys; Congrés 300-400 (LOREG: 350); D'Hondt; Senat: 4/província, 3 illes majors, 1 menors, 2+2 Ceuta i Melilla, 1+1/milió per CA; Diputació Permanent: mínim 21 membres
+- **Lleis**: ILP: 500.000 signatures; matèries excloses; LO art. 81: majoria absoluta Congrés (votació de conjunt); Decret llei: urgent necessitat; Congrés 30 dies; Decret legislatiu: bases→articulat; refosa→text refós
+- **Govern**: Art. 97: política interior/exterior + reglament; Investidura: absoluta, o simple a les 48 h; 2 mesos → dissolució; Confiança: majoria simple · censura: constructiva, 1/10, absoluta
+- **Judicial**: Art. 117: independents, inamovibles, responsables, imperi de la llei; CGPJ: president TS + 20 vocals, 5 anys, 12+8, 3/5 cambres; TS superior excepte garanties constitucionals (TC); MF: unitat d'actuació i dependència jeràrquica
 
 ---
 
 ## Tema 3. Organització territorial de l'Estat: l'Administració central, autonòmica i local.
 *Bloc 1 · Dret constitucional, Estatut i Unió Europea*
 
-Normes: **CE1978** (Constitució espanyola de 1978), **L40_2015** (Llei 40/2015 de règim jurídic del sector públic), **LRBRL** (Llei 7/1985 reguladora de les bases del règim local).
+Normes: **CE1978** (Constitució espanyola de 1978); **L40_2015** (Llei 40/2015 de règim jurídic del sector públic); **LRBRL** (Llei 7/1985 reguladora de les bases del règim local).
 
 L'art. 137 CE organitza territorialment l'Estat en MUNICIPIS, PROVÍNCIES i COMUNITATS AUTÒNOMES, totes amb AUTONOMIA per gestionar els interessos respectius. El tema demana conèixer els tres nivells d'administració: l'Administració General de l'Estat (Llei 40/2015), l'autonòmica (arts. 143-158 CE) i la local (LRBRL). Cauen les vies d'accés a l'autonomia, les institucions de l'art. 152 i l'estructura central i territorial de l'AGE.
 
 ### 1. El model constitucional (títol VIII)
-
 - Art. 137: municipis, províncies i comunitats autònomes; AUTONOMIA per a la gestió dels interessos respectius (política per a les CCAA, administrativa per als ens locals).
 - Art. 138: SOLIDARITAT i equilibri econòmic entre territoris; cap estatut pot comportar privilegis econòmics o socials.
 - Art. 139: igualtat de drets a tot el territori; llibertat de circulació i establiment.
@@ -206,7 +175,6 @@ La regula la Llei 40/2015 (arts. 54 i seg.). Actua amb personalitat jurídica ú
 *Els òrgans superiors i directius són alts càrrecs (excepte subdirectors generals i assimilats).*
 
 ### 3. L'AGE territorial i a l'exterior
-
 - DELEGAT DEL GOVERN a cada comunitat autònoma (art. 154 CE): dirigeix l'Administració de l'Estat al territori i la coordina, quan escaigui, amb la de la comunitat; rang de subsecretari.
 - SUBDELEGATS DEL GOVERN a les províncies (nivell de subdirector general) i DIRECTORS INSULARS a les illes.
 - Administració a l'EXTERIOR: ambaixades i consolats (missions diplomàtiques i oficines consulars).
@@ -228,10 +196,10 @@ L'Administració local té GARANTIA INSTITUCIONAL constitucional (arts. 137, 140
 - Entitats territorials NECESSÀRIES: el MUNICIPI, la PROVÍNCIA i l'ILLA (als arxipèlags).
 - Altres entitats locals: COMARQUES (o altres agrupacions de municipis creades per les CCAA), ÀREES METROPOLITANES i MANCOMUNITATS de municipis.
 - A Catalunya, l'EAC (arts. 83-93) estructura el govern local en MUNICIPIS i VEGUERIES, i garanteix les COMARQUES; el DL 2/2003 (TRLMRLC) desplega el règim local català.
+
 El municipi és l'entitat bàsica de l'organització territorial i el canal immediat de participació ciutadana; la província és entitat local i alhora divisió territorial per al compliment de les activitats de l'Estat (art. 141 CE).
 
 ### 6. Comparativa dels tres nivells
-
 | Nivell | Norma de capçalera | Govern | Autonomia |
 |---|---|---|---|
 | Estatal (AGE) | Llei 40/2015 | Govern de l'Estat; ministres | Sobirania (poble espanyol) |
@@ -239,42 +207,28 @@ El municipi és l'entitat bàsica de l'organització territorial i el canal imme
 | Local | LRBRL; DL 2/2003 a Catalunya | Alcalde i ple; president i ple de la diputació | ADMINISTRATIVA: potestat reglamentària, no legislativa |
 *Els tres nivells es relacionen amb els principis de col·laboració, cooperació i coordinació (arts. 140-141 Llei 40/2015).*
 
-### 🧠 Repàs ràpid · esquema clau
-- **Art. 137**
-  - Municipis, províncies i CCAA
-  - Autonomia per als interessos respectius
-- **AGE**
-  - Superiors: ministres i secretaris d'Estat
-  - Directius: subsecretaris, SG, SGT, DG, subdirectors
-  - Territorial: delegat del Govern (CA) i subdelegats (província)
-- **CCAA**
-  - Vies: art. 143 (lenta) i 151 (ràpida)
-  - Art. 152: assemblea + consell + president (nomenat pel Rei) + TSJ
-  - 149.3: supletorietat del dret estatal
-  - 155: requeriment + majoria absoluta del Senat
-- **Local**
-  - Necessàries: municipi, província, illa
-  - No necessàries: comarca, àrea metropolitana, mancomunitat
-  - Catalunya: EAC 83-93 (municipis, vegueries, comarques) + DL 2/2003
+### Punts clau
+- **Art. 137**: Municipis, províncies i CCAA; Autonomia per als interessos respectius
+- **AGE**: Superiors: ministres i secretaris d'Estat; Directius: subsecretaris, SG, SGT, DG, subdirectors; Territorial: delegat del Govern (CA) i subdelegats (província)
+- **CCAA**: Vies: art. 143 (lenta) i 151 (ràpida); Art. 152: assemblea + consell + president (nomenat pel Rei) + TSJ; 149.3: supletorietat del dret estatal; 155: requeriment + majoria absoluta del Senat
+- **Local**: Necessàries: municipi, província, illa; No necessàries: comarca, àrea metropolitana, mancomunitat; Catalunya: EAC 83-93 (municipis, vegueries, comarques) + DL 2/2003
 
 ---
 
 ## Tema 4. L'Estatut d'Autonomia de Catalunya: estructura, contingut essencial i principis fonamentals.
 *Bloc 1 · Dret constitucional, Estatut i Unió Europea*
 
-Normes: **EAC2006** (Estatut d'autonomia de Catalunya (LO 6/2006)), **CE1978** (Constitució espanyola de 1978).
+Normes: **EAC2006** (Estatut d'autonomia de Catalunya (LO 6/2006)); **CE1978** (Constitució espanyola de 1978).
 
 L'Estatut d'autonomia de Catalunya (EAC) és la NORMA INSTITUCIONAL BÀSICA de la comunitat autònoma (art. 147 CE): defineix drets i deures, institucions, competències i finançament. El vigent és la LO 6/2006, de 19 de juliol, ratificada en referèndum el 18 de juny de 2006, i retallada per la STC 31/2010. A l'examen cauen l'estructura (7 títols, 223 articles), els principis del títol preliminar (llengua, símbols, drets històrics) i la tipologia de competències (arts. 110-112).
 
 ### 1. Naturalesa i posició en l'ordenament
-
 - És una LLEI ORGÀNICA estatal (LO 6/2006) i alhora la norma institucional bàsica de Catalunya; forma part del BLOC DE LA CONSTITUCIONALITAT, paràmetre de validesa d'altres normes.
 - Procediment d'elaboració: aprovat pel Parlament de Catalunya (30-9-2005), tramitat a les Corts Generals, referèndum del poble de Catalunya el 18-6-2006, i sanció com a LO 6/2006, de 19 de juliol (vigor 9-8-2006).
 - La STC 31/2010, de 28 de juny, va declarar inconstitucionals alguns preceptes (entre d'altres, part del règim del Consell de Garanties Estatutàries i de la justícia) i va reinterpretar-ne molts altres; les referències del preàmbul a Catalunya com a NACIÓ no tenen eficàcia jurídica interpretativa.
 - Substitueix l'Estatut de 1979 (i entronca amb el de Núria de 1932).
 
 ### 2. Estructura: preàmbul, títol preliminar i 7 títols (223 articles)
-
 | Títol | Articles | Contingut |
 |---|---|---|
 | Preliminar | 1-14 | Principis: nacionalitat, Generalitat, llengua, símbols, territori |
@@ -288,7 +242,6 @@ L'Estatut d'autonomia de Catalunya (EAC) és la NORMA INSTITUCIONAL BÀSICA de l
 *Es completa amb disposicions addicionals, transitòries, una derogatòria (Estatut de 1979) i finals.*
 
 ### 3. Principis fonamentals del títol preliminar
-
 - Art. 1: Catalunya, com a NACIONALITAT, exerceix el seu autogovern constituïda en COMUNITAT AUTÒNOMA d'acord amb la Constitució i l'Estatut.
 - Art. 2: la GENERALITAT és el sistema institucional en què s'organitza políticament l'autogovern; la integren el PARLAMENT, la PRESIDÈNCIA, el GOVERN i les altres institucions del capítol V del títol II (Consell de Garanties Estatutàries, Síndic de Greuges, Sindicatura de Comptes i Consell de l'Audiovisual). Els poders de la Generalitat emanen del POBLE DE CATALUNYA.
 - Art. 5: l'autogovern es fonamenta també en els DRETS HISTÒRICS del poble català (interpretats per la STC 31/2010 dins del marc de la CE).
@@ -299,10 +252,10 @@ L'Estatut d'autonomia de Catalunya (EAC) és la NORMA INSTITUCIONAL BÀSICA de l
 
 ### 4. Drets, deures i principis rectors (títol I)
 L'EAC va ser el primer estatut a incorporar una carta de drets: drets de l'àmbit civil i social (arts. 15-28: persones, famílies, salut, serveis socials, habitatge, medi ambient), drets de participació política i d'accés als serveis públics i a una BONA ADMINISTRACIÓ (arts. 29-31), drets i deures LINGÜÍSTICS (arts. 32-36) i garanties (arts. 37-38: tutela pel Consell de Garanties Estatutàries i pels tribunals). Els PRINCIPIS RECTORS (arts. 39-54) orienten les polítiques públiques i només són exigibles segons les lleis que els despleguen.
+
 Aquests drets NO minven els drets fonamentals de la CE ni els amplien per a la resta d'espanyols (STC 31/2010): vinculen només els poders públics catalans.
 
 ### 5. Institucions i govern local (títol II)
-
 - PARLAMENT (arts. 55-66): representa el poble de Catalunya; entre un MÍNIM DE 100 i un MÀXIM DE 150 DIPUTATS (actualment 135, per la disposició transitòria de l'Estatut de 1979 i la LOREG supletòria), elegits per a 4 anys; inviolabilitat i immunitat limitada (no cal suplicatori).
 - PRESIDENT DE LA GENERALITAT (arts. 67): elegit pel Parlament d'entre els seus membres i nomenat pel REI; dirigeix el Govern i té la més alta representació de la Generalitat i l'ordinària de l'Estat a Catalunya.
 - GOVERN (arts. 68-69): òrgan superior col·legiat que dirigeix la política i l'administració; el formen el president, el conseller primer o vicepresident si escau, i els consellers.
@@ -310,7 +263,6 @@ Aquests drets NO minven els drets fonamentals de la CE ni els amplien per a la r
 - GOVERN LOCAL (arts. 83-93): Catalunya s'organitza territorialment en MUNICIPIS i VEGUERIES; l'àmbit supramunicipal el formen les COMARQUES i els altres ens que creï la Generalitat. L'art. 84 garanteix un nucli de COMPETÈNCIES PRÒPIES dels municipis.
 
 ### 6. Competències (títol IV) i reforma (títol VII)
-
 | Tipus (art.) | Abast |
 |---|---|
 | EXCLUSIVES (110) | Potestat legislativa, reglamentària i executiva íntegrament; dret català aplicable amb preferència al territori |
@@ -318,40 +270,27 @@ Aquests drets NO minven els drets fonamentals de la CE ni els amplien per a la r
 | EXECUTIVES (112) | Potestat reglamentària organitzativa i funció executiva sobre legislació estatal |
 *Reforma (arts. 222-223): aprovació pel Parlament per 2/3, tramitació a les Corts com a llei orgànica i REFERÈNDUM del poble de Catalunya; l'art. 222 regula la reforma dels títols I i II i el 223 la de la resta.*
 
-### 🧠 Repàs ràpid · esquema clau
-- **Norma**
-  - LO 6/2006, de 19 de juliol; referèndum 18-6-2006
-  - STC 31/2010: retalla i reinterpreta; «nació» sense eficàcia jurídica
-  - 223 articles; preàmbul + t. preliminar + 7 títols
-- **Títol preliminar**
-  - Art. 1: nacionalitat · art. 2: la Generalitat (sistema institucional)
-  - Art. 6: català llengua pròpia; oficials català i castellà; aranès oficial
-  - Art. 8: bandera, 11 de setembre, Els segadors; art. 10: capital Barcelona
-- **Institucions**
-  - Parlament: 100-150 diputats (avui 135), 4 anys
-  - President: elegit pel Parlament, nomenat pel Rei
-  - CGE, Síndic de Greuges, Sindicatura de Comptes, CAC
-- **Competències i reforma**
-  - 110 exclusives · 111 compartides (bases) · 112 executives
-  - Reforma: Parlament 2/3 + LO Corts + referèndum
+### Punts clau
+- **Norma**: LO 6/2006, de 19 de juliol; referèndum 18-6-2006; STC 31/2010: retalla i reinterpreta; «nació» sense eficàcia jurídica; 223 articles; preàmbul + t. preliminar + 7 títols
+- **Títol preliminar**: Art. 1: nacionalitat · art. 2: la Generalitat (sistema institucional); Art. 6: català llengua pròpia; oficials català i castellà; aranès oficial; Art. 8: bandera, 11 de setembre, Els segadors; art. 10: capital Barcelona
+- **Institucions**: Parlament: 100-150 diputats (avui 135), 4 anys; President: elegit pel Parlament, nomenat pel Rei; CGE, Síndic de Greuges, Sindicatura de Comptes, CAC
+- **Competències i reforma**: 110 exclusives · 111 compartides (bases) · 112 executives; Reforma: Parlament 2/3 + LO Corts + referèndum
 
 ---
 
 ## Tema 5. La Unió Europea: antecedents i objectius. Els tractats originaris i de modificació.
 *Bloc 1 · Dret constitucional, Estatut i Unió Europea*
 
-Normes: **TUE** (Tractat de la Unió Europea (versió consolidada)), **TFUE** (Tractat de funcionament de la UE (versió consolidada)).
+Normes: **TUE** (Tractat de la Unió Europea (versió consolidada)); **TFUE** (Tractat de funcionament de la UE (versió consolidada)).
 
 La Unió Europea és una organització supranacional de 27 ESTATS que neix de la integració econòmica de la postguerra i evoluciona amb successius tractats fins al de LISBOA, avui vigent (TUE i TFUE). A l'examen cauen les dates i el contingut de cada tractat (CECA 1951, Roma 1957, Acta Única 1986, Maastricht 1992, Amsterdam 1997, Niça 2001, Lisboa 2007), els objectius i valors (arts. 2 i 3 TUE) i l'adhesió d'Espanya (1986).
 
 ### 1. Antecedents
-
 - Després de la Segona Guerra Mundial sorgeixen els moviments europeistes (Congrés de l'Haia 1948; Consell d'Europa 1949, que no és institució de la UE).
 - DECLARACIÓ SCHUMAN, 9 DE MAIG DE 1950 (Dia d'Europa): el ministre francès d'exteriors proposa posar la producció francoalemanya de carbó i acer sota una autoritat comuna, com a primera pedra d'una federació europea.
 - Mètode funcionalista de Jean Monnet: integració econòmica sectorial i gradual com a via cap a la unió política.
 
 ### 2. Els tractats originaris
-
 | Tractat | Signatura | Vigor | Contingut |
 |---|---|---|---|
 | CECA (París) | 18-4-1951 | 23-7-1952 | Comunitat Europea del Carbó i de l'Acer; ELS SIS (França, RFA, Itàlia, Benelux); signat per 50 ANYS: es va extingir el 23-7-2002 |
@@ -360,7 +299,6 @@ La Unió Europea és una organització supranacional de 27 ESTATS que neix de la
 *El Tractat de fusió (Brussel·les 1965, vigor 1967) va unificar les institucions executives de les tres comunitats.*
 
 ### 3. Els tractats de modificació
-
 | Tractat | Signatura | Vigor | Aportacions clau |
 |---|---|---|---|
 | ACTA ÚNICA EUROPEA | 1986 | 1-7-1987 | Objectiu del MERCAT INTERIOR per al 31-12-1992; més vot per majoria qualificada; cooperació política europea |
@@ -371,7 +309,6 @@ La Unió Europea és una organització supranacional de 27 ESTATS que neix de la
 *Lisboa modifica el TUE i converteix el Tractat CE en TFUE (Tractat de funcionament de la UE).*
 
 ### 4. Aportacions del Tractat de Lisboa
-
 - CARTA DELS DRETS FONAMENTALS de la UE amb el MATEIX VALOR JURÍDIC que els tractats (art. 6 TUE).
 - PRESIDENT ESTABLE del Consell Europeu (mandat de 2 ANYS I MIG renovable) i ALT REPRESENTANT de la Unió per a Afers Exteriors i Política de Seguretat.
 - INICIATIVA CIUTADANA EUROPEA: UN MILIÓ de ciutadans d'un nombre significatiu d'estats poden demanar a la Comissió que presenti una proposta.
@@ -379,12 +316,10 @@ La Unió Europea és una organització supranacional de 27 ESTATS que neix de la
 - CLÀUSULA DE RETIRADA voluntària d'un estat membre (art. 50 TUE, aplicada pel Regne Unit).
 
 ### 5. Valors i objectius (arts. 2 i 3 TUE)
-
 - VALORS (art. 2): dignitat humana, llibertat, democràcia, igualtat, ESTAT DE DRET i respecte dels drets humans, incloent-hi els de les minories, en una societat pluralista, tolerant, justa i solidària i amb igualtat entre dones i homes.
 - OBJECTIUS (art. 3): promoure la PAU, els seus valors i el benestar dels pobles; espai de llibertat, seguretat i justícia sense fronteres interiors; MERCAT INTERIOR; desenvolupament sostenible amb creixement equilibrat, ESTABILITAT DE PREUS i economia social de mercat altament competitiva; plena ocupació i progrés social; medi ambient; cohesió econòmica, social i territorial; unió econòmica i monetària amb l'EURO; i afirmar els seus valors al món.
 
 ### 6. Ampliacions i Espanya
-
 | Any | Estats |
 |---|---|
 | 1973 | Regne Unit, Irlanda i Dinamarca (Europa dels 9) |
@@ -394,38 +329,25 @@ La Unió Europea és una organització supranacional de 27 ESTATS que neix de la
 | 2004 | 10 estats de l'est i el Mediterrani (Polònia, Hongria, Txèquia, Xipre, Malta...) |
 | 2007 / 2013 | Bulgària i Romania / Croàcia (la número 28) |
 *El Regne Unit es va retirar el 31-1-2020 (Brexit): la UE té avui 27 ESTATS MEMBRES.*
+
 El dret de la UE es divideix en DRET PRIMARI (tractats i Carta) i DRET DERIVAT (art. 288 TFUE): REGLAMENT (abast general, obligatori i DIRECTAMENT APLICABLE), DIRECTIVA (obliga quant al resultat, cal transposició), DECISIÓ (obligatòria per als destinataris) i recomanacions i dictàmens (no vinculants). Regeixen els principis de PRIMACIA i EFECTE DIRECTE.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Origen**
-  - Declaració Schuman 9-5-1950
-  - CECA París 1951 (50 anys, extingida 2002)
-  - Roma 25-3-1957: CEE i EURATOM (vigor 1-1-1958)
-- **Modificacions**
-  - Acta Única 1986: mercat interior 1992
-  - Maastricht 1992: UE, 3 pilars, ciutadania, UEM
-  - Amsterdam 1997: Schengen · Niça 2001: institucions
-  - Lisboa 2007 (vigor 1-12-2009): personalitat jurídica, TUE+TFUE
-- **Lisboa**
-  - Carta de drets = valor de tractat (art. 6 TUE)
-  - President Consell Europeu 2,5 anys; Alt Representant
-  - Iniciativa ciutadana: 1 milió · retirada art. 50
-- **Espanya i normes**
-  - Adhesió: signada 12-6-1985, vigor 1-1-1986
-  - 27 estats (Brexit 31-1-2020)
-  - Reglament directament aplicable; directiva cal transposar
+### Punts clau
+- **Origen**: Declaració Schuman 9-5-1950; CECA París 1951 (50 anys, extingida 2002); Roma 25-3-1957: CEE i EURATOM (vigor 1-1-1958)
+- **Modificacions**: Acta Única 1986: mercat interior 1992; Maastricht 1992: UE, 3 pilars, ciutadania, UEM; Amsterdam 1997: Schengen · Niça 2001: institucions; Lisboa 2007 (vigor 1-12-2009): personalitat jurídica, TUE+TFUE
+- **Lisboa**: Carta de drets = valor de tractat (art. 6 TUE); President Consell Europeu 2,5 anys; Alt Representant; Iniciativa ciutadana: 1 milió · retirada art. 50
+- **Espanya i normes**: Adhesió: signada 12-6-1985, vigor 1-1-1986; 27 estats (Brexit 31-1-2020); Reglament directament aplicable; directiva cal transposar
 
 ---
 
 ## Tema 6. El règim local espanyol: principis constitucionals i regulació jurídica. Relacions entre ens territorials. L'autonomia local.
 *Bloc 2 · Règim local i hisendes locals*
 
-Normes: **CE1978** (Constitució espanyola de 1978), **LRBRL** (Llei 7/1985 reguladora de les bases del règim local), **CEAL** (Carta europea de l'autonomia local (1985)), **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)).
+Normes: **CE1978** (Constitució espanyola de 1978); **LRBRL** (Llei 7/1985 reguladora de les bases del règim local); **CEAL** (Carta europea de l'autonomia local (1985)); **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)).
 
 El règim local espanyol descansa sobre la GARANTIA CONSTITUCIONAL de l'autonomia local (arts. 137, 140, 141 i 142 CE) i sobre la legislació bàsica estatal (LRBRL), completada a Catalunya pel text refós de la Llei municipal (DL 2/2003) i emmarcada per la CARTA EUROPEA DE L'AUTONOMIA LOCAL. A l'examen cauen els quatre articles constitucionals, el repartiment normatiu, el contingut de l'autonomia local i els mecanismes de relació i de control entre administracions (arts. 55-67 LRBRL).
 
 ### 1. Principis constitucionals
-
 - Art. 137: l'Estat s'organitza territorialment en municipis, províncies i CCAA; totes gaudeixen d'AUTONOMIA per a la gestió dels interessos respectius.
 - Art. 140: la CE garanteix l'AUTONOMIA DELS MUNICIPIS, amb PERSONALITAT JURÍDICA PLENA; el govern i l'administració corresponen a l'AJUNTAMENT, integrat per l'ALCALDE I ELS REGIDORS; els regidors s'elegeixen per SUFRAGI universal, igual, lliure, directe i secret, i l'alcalde l'elegeixen els regidors o els veïns.
 - Art. 141: la PROVÍNCIA és entitat local amb personalitat jurídica pròpia, agrupació de municipis i DIVISIÓ TERRITORIAL per al compliment de les activitats de l'Estat; qualsevol alteració dels límits provincials requereix LLEI ORGÀNICA; el govern correspon a DIPUTACIONS o altres corporacions representatives; es poden crear agrupacions de municipis diferents de la província; a les illes, CABILDOS o consells.
@@ -439,7 +361,6 @@ L'autonomia local és una GARANTIA INSTITUCIONAL (STC 32/1981): el legislador po
 - CONFLICTE EN DEFENSA DE L'AUTONOMIA LOCAL davant el TC (LO 7/1999, arts. 75 bis i seg. LOTC) contra lleis que la lesionin: legitimats el municipi o província DESTINATARI ÚNIC de la llei, o almenys 1/7 DELS MUNICIPIS de l'àmbit d'aplicació que representin 1/6 DE LA POBLACIÓ (per a províncies, la meitat i la meitat).
 
 ### 3. Regulació jurídica
-
 | Norma | Contingut |
 |---|---|
 | LRBRL (Llei 7/1985) | Legislació BÀSICA: elements del municipi, òrgans, competències, funcionament |
@@ -452,7 +373,6 @@ L'autonomia local és una GARANTIA INSTITUCIONAL (STC 32/1981): el legislador po
 *L'art. 3 LRBRL llista les entitats locals: municipi, província i illa (territorials), i comarques, àrees metropolitanes i mancomunitats.*
 
 ### 4. Relacions entre ens territorials (arts. 55-62 LRBRL i 140-144 Llei 40/2015)
-
 - Principis: LLEIALTAT INSTITUCIONAL, respecte de les competències alienes, ponderació dels interessos públics implicats, informació recíproca i COL·LABORACIÓ, COOPERACIÓ I COORDINACIÓ.
 - Deure d'INFORMACIÓ MÚTUA: les entitats locals han de trametre a l'Estat i a la CA còpia dels seus actes i acords (art. 56 LRBRL, en el termini dels 6 DIES següents a l'adopció).
 - COOPERACIÓ voluntària: consorcis, CONVENIS interadministratius i òrgans mixtos.
@@ -468,45 +388,31 @@ No hi ha tutela genèrica: el control ordinari dels actes locals és JUDICIAL. L
 | Art. 66 | Acte que envaeix competències estatals o autonòmiques | Impugnació DIRECTA davant el contenciós, amb petició de suspensió |
 | Art. 67 | Acte que atempta GREUMENT contra l'interès general d'Espanya | El DELEGAT DEL GOVERN, previ requeriment a l'alcalde (10 dies), pot SUSPENDRE'L i ha d'impugnar-lo davant el contenciós en 10 DIES |
 *L'art. 61 permet al Consell de Ministres, amb acord favorable del SENAT, dissoldre els òrgans d'una corporació per gestió greument danyosa per als interessos generals (cas de Marbella, 2006).*
+
 A més, l'art. 60 preveu l'execució SUBSTITUTÒRIA quan l'entitat local incompleixi obligacions imposades directament per la llei amb cobertura pressupostària, previ recordatori i termini no inferior a 1 MES.
 
-### 🧠 Repàs ràpid · esquema clau
-- **CE**
-  - 137: autonomia de municipis, províncies i CCAA
-  - 140: ajuntament = alcalde + regidors; sufragi
-  - 141: província; alteració de límits per LLEI ORGÀNICA
-  - 142: suficiència financera (tributs propis + participacions)
-- **Autonomia local**
-  - Garantia institucional (STC 32/1981): nucli indisponible
-  - CEAL 1985 art. 3: dret i capacitat efectiva
-  - Conflicte davant TC: 1/7 municipis + 1/6 població (LO 7/1999)
-- **Normes**
-  - LRBRL 7/1985 (bàsica) + TRRL + ROF + LRSAL
-  - Catalunya: EAC 83-93 + DL 2/2003 + ROAS 179/1995
-- **Relacions i control**
-  - Actes i acords: tramesa en 6 dies (art. 56)
-  - 65: requeriment 15 dies o contenciós 2 mesos
-  - 67: delegat del Govern suspèn; impugna en 10 dies
-  - 61: dissolució pel Consell de Ministres amb acord del Senat
+### Punts clau
+- **CE**: 137: autonomia de municipis, províncies i CCAA; 140: ajuntament = alcalde + regidors; sufragi; 141: província; alteració de límits per LLEI ORGÀNICA; 142: suficiència financera (tributs propis + participacions)
+- **Autonomia local**: Garantia institucional (STC 32/1981): nucli indisponible; CEAL 1985 art. 3: dret i capacitat efectiva; Conflicte davant TC: 1/7 municipis + 1/6 població (LO 7/1999)
+- **Normes**: LRBRL 7/1985 (bàsica) + TRRL + ROF + LRSAL; Catalunya: EAC 83-93 + DL 2/2003 + ROAS 179/1995
+- **Relacions i control**: Actes i acords: tramesa en 6 dies (art. 56); 65: requeriment 15 dies o contenciós 2 mesos; 67: delegat del Govern suspèn; impugna en 10 dies; 61: dissolució pel Consell de Ministres amb acord del Senat
 
 ---
 
 ## Tema 7. El municipi. Organització municipal. Òrgans necessaris. Òrgans complementaris. Competències.
 *Bloc 2 · Règim local i hisendes locals*
 
-Normes: **LRBRL** (Llei 7/1985 reguladora de les bases del règim local), **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)), **TRRL** (RDL 781/1986 (TR disposicions règim local)).
+Normes: **LRBRL** (Llei 7/1985 reguladora de les bases del règim local); **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)); **TRRL** (RDL 781/1986 (TR disposicions règim local)).
 
 El municipi és l'ENTITAT LOCAL BÀSICA de l'organització territorial de l'Estat (art. 1 LRBRL) i el canal immediat de participació ciutadana en els afers públics. El tema exigeix dominar els elements del municipi, els ÒRGANS NECESSARIS I COMPLEMENTARIS (arts. 20-24 LRBRL), les competències dels arts. 25-27 i els SERVEIS MÍNIMS de l'art. 26 per trams de població, que són pregunta segura de test.
 
 ### 1. Elements del municipi
-
 - TERRITORI: el TERME MUNICIPAL és l'àmbit on l'ajuntament exerceix les competències; l'alteració de termes es regula per la legislació autonòmica (a Catalunya, DL 2/2003 i Decret 244/2007) i mai no pot alterar límits provincials.
 - POBLACIÓ: el conjunt de persones inscrites al PADRÓ MUNICIPAL, registre administratiu que gestiona l'ajuntament; tota persona que viu a Espanya s'ha d'empadronar al municipi on resideix habitualment; les dades del padró són PROVA de la residència.
 - VEÍ: qui viu al municipi i hi consta empadronat. Drets i deures a l'art. 18 LRBRL: ser elector i elegible, usar els serveis públics, exigir la prestació dels serveis obligatoris, participar en la gestió municipal, la INICIATIVA POPULAR (art. 70 bis: signatures del 20%, 15% o 10% dels veïns segons població fins a 5.000, fins a 20.000 o més de 20.000 habitants) i la consulta popular.
 - ORGANITZACIÓ: el govern i l'administració municipal corresponen a l'AJUNTAMENT, integrat per l'alcalde i els regidors (art. 140 CE), llevat del règim de CONSELL OBERT (municipis de menys de 100 habitants: alcalde + assemblea veïnal).
 
 ### 2. Òrgans necessaris (art. 20 LRBRL)
-
 | Òrgan | Existència | Notes |
 |---|---|---|
 | ALCALDE | En tots els municipis | Presideix la corporació; elegit pels regidors (art. 196 LOREG) entre els caps de llista; és qui pot ser destituït per MOCIÓ DE CENSURA (majoria absoluta, candidat alternatiu) o perdre una QÜESTIÓ DE CONFIANÇA |
@@ -518,13 +424,11 @@ El municipi és l'ENTITAT LOCAL BÀSICA de l'organització territorial de l'Esta
 *El ple fa sessió ordinària com a mínim cada MES (>20.000 hab.), cada 2 MESOS (5.001-20.000) o cada 3 MESOS (fins a 5.000) — art. 46.2 LRBRL; quòrum de constitució: 1/3 del nombre legal, mai inferior a 3.*
 
 ### 3. Competències de l'alcalde i del ple
-
 - ALCALDE (art. 21): dirigir el govern i l'administració municipal; representar l'ajuntament; convocar i presidir les sessions; dictar BANS; desenvolupament de la gestió econòmica segons pressupost; aprovar l'oferta d'ocupació i les bases de selecció; sancions; APROVACIONS D'INSTRUMENTS de desenvolupament del planejament no atribuïdes al ple i atorgament de LLICÈNCIES; pot DELEGAR en la junta, els tinents i els regidors la majoria d'atribucions.
 - PLE (art. 22): control i fiscalització dels òrgans de govern; acords sobre alteració del terme; aprovació inicial del PLANEJAMENT GENERAL; REGLAMENT ORGÀNIC i ORDENANCES; PRESSUPOSTOS; plantilla; alteració de la qualificació jurídica dels béns; moció de censura; les seves atribucions dels apartats indelegables (per exemple pressupostos i ordenances NO es poden delegar).
 - JUNTA DE GOVERN (art. 23): assistència a l'alcalde i les atribucions que l'alcalde o el ple li deleguin.
 
 ### 4. Òrgans complementaris i règims especials
-
 - Òrgans COMPLEMENTARIS (legislació autonòmica i reglament orgànic municipal): regidors delegats, comissions informatives, CONSELLS SECTORIALS de participació, juntes de districte, defensor o SÍNDIC municipal de greuges (arts. 48 i seg. DL 2/2003), gerència.
 - MUNICIPIS DE GRAN POBLACIÓ (títol X LRBRL, arts. 121 i seg.): s'aplica als de més de 250.000 habitants, capitals de província de més de 175.000, capitals de província, autonòmiques o seus d'institucions autonòmiques i, si ho decideix l'assemblea legislativa autonòmica, als de MÉS DE 75.000 habitants amb circumstàncies especials; comporta ple amb comissions, junta de govern reforçada (hi poden ser nomenats no regidors fins a 1/3), districtes, òrgan de gestió tributària, assessoria jurídica i CONSELL SOCIAL DE LA CIUTAT.
 - Règims especials: consell obert (<100 hab.), Barcelona (Llei 22/1998, Carta municipal) i Madrid.
@@ -540,37 +444,23 @@ El municipi exerceix COMPETÈNCIES PRÒPIES (determinades per llei, en règim d'
 | Més de 50.000 hab. | A més: transport col·lectiu urbà de viatgers i medi ambient urbà |
 *Els veïns poden EXIGIR la prestació dels serveis mínims (art. 18.1.g LRBRL). Cornellà de Llobregat (Baix Llobregat, prop de 90.000 habitants) està obligat a tots els trams.*
 
-### 🧠 Repàs ràpid · esquema clau
-- **Elements**
-  - Territori (terme), població (padró) i organització
-  - Veí: art. 18; iniciativa popular 20/15/10% (art. 70 bis)
-- **Òrgans necessaris**
-  - Alcalde, tinents i ple: sempre
-  - Junta de govern: >5.000 hab.; màx 1/3 regidors
-  - Comissió especial de comptes: sempre (art. 116)
-  - Plens ordinaris: mensual >20.000; 2 mesos 5.001-20.000; 3 mesos resta
-- **Competències**
-  - Alcalde art. 21 (llicències, bans, gestió) · ple art. 22 (ordenances, pressupost, planejament general)
-  - Pròpies art. 25 · delegades art. 27 (100% finançades)
-- **Serveis mínims (art. 26)**
-  - Tots: llum, cementiri, residus, neteja, aigua, clavegueram, accés, pavimentació
-  - >5.000: parc, biblioteca, tractament de residus
-  - >20.000: protecció civil, serveis socials, bombers, esport
-  - >50.000: transport urbà i medi ambient urbà
-- **Gran població**
-  - Títol X: >250.000; capitals >175.000; >75.000 si ho aprova el parlament autonòmic
+### Punts clau
+- **Elements**: Territori (terme), població (padró) i organització; Veí: art. 18; iniciativa popular 20/15/10% (art. 70 bis)
+- **Òrgans necessaris**: Alcalde, tinents i ple: sempre; Junta de govern: >5.000 hab.; màx 1/3 regidors; Comissió especial de comptes: sempre (art. 116); Plens ordinaris: mensual >20.000; 2 mesos 5.001-20.000; 3 mesos resta
+- **Competències**: Alcalde art. 21 (llicències, bans, gestió) · ple art. 22 (ordenances, pressupost, planejament general); Pròpies art. 25 · delegades art. 27 (100% finançades)
+- **Serveis mínims (art. 26)**: Tots: llum, cementiri, residus, neteja, aigua, clavegueram, accés, pavimentació; >5.000: parc, biblioteca, tractament de residus; >20.000: protecció civil, serveis socials, bombers, esport; >50.000: transport urbà i medi ambient urbà
+- **Gran població**: Títol X: >250.000; capitals >175.000; >75.000 si ho aprova el parlament autonòmic
 
 ---
 
 ## Tema 8. Les hisendes locals.
 *Bloc 2 · Règim local i hisendes locals*
 
-Normes: **TRLHL** (RDL 2/2004 (TR Llei reguladora de les hisendes locals)), **CE1978** (Constitució espanyola de 1978).
+Normes: **TRLHL** (RDL 2/2004 (TR Llei reguladora de les hisendes locals)); **CE1978** (Constitució espanyola de 1978).
 
 Les hisendes locals es fonamenten en la SUFICIÈNCIA FINANCERA de l'art. 142 CE: es nodreixen de TRIBUTS PROPIS i de PARTICIPACIONS en els tributs de l'Estat i de les comunitats autònomes. La norma de capçalera és el text refós de la Llei reguladora de les hisendes locals (RDL 2/2004, TRLHL). A l'examen cauen la llista de recursos, els CINC IMPOSTOS municipals (tres obligatoris i dos potestatius), la distinció taxa/preu públic i el procediment de les ordenances fiscals i del pressupost.
 
 ### 1. Recursos de les hisendes locals (art. 2 TRLHL)
-
 - Ingressos de DRET PRIVAT (rendiments del patrimoni).
 - TRIBUTS PROPIS: taxes, contribucions especials i impostos, i recàrrecs sobre impostos d'altres administracions.
 - PARTICIPACIONS en els tributs de l'Estat i de les comunitats autònomes.
@@ -581,7 +471,6 @@ Les hisendes locals es fonamenten en la SUFICIÈNCIA FINANCERA de l'art. 142 CE:
 - Les altres prestacions de dret públic.
 
 ### 2. Els impostos municipals (arts. 59 i seg. TRLHL)
-
 | Impost | Caràcter | Fet imposable |
 |---|---|---|
 | IBI (béns immobles) | OBLIGATORI | Titularitat de drets sobre immobles rústics, urbans i de característiques especials; base: VALOR CADASTRAL |
@@ -592,7 +481,6 @@ Les hisendes locals es fonamenten en la SUFICIÈNCIA FINANCERA de l'art. 142 CE:
 *Els impostos potestatius requereixen ACORD D'IMPOSICIÓ i ordenança fiscal.*
 
 ### 3. Taxes, contribucions especials i preus públics
-
 | Figura | Pressupòsit | Límit econòmic |
 |---|---|---|
 | TAXA (tribut) | Utilització privativa del domini públic o serveis de SOL·LICITUD O RECEPCIÓ OBLIGATÒRIA, o que no presti el sector privat | El conjunt no pot EXCEDIR EL COST del servei (informe tècnic i econòmic previ) |
@@ -601,7 +489,6 @@ Les hisendes locals es fonamenten en la SUFICIÈNCIA FINANCERA de l'art. 142 CE:
 *Regla ràpida de test: obligatori o sense alternativa privada = TAXA; voluntari i amb mercat = PREU PÚBLIC.*
 
 ### 4. Ordenances fiscals (arts. 15-19 TRLHL)
-
 - La imposició i l'ordenació dels tributs propis exigeix ORDENANÇA FISCAL aprovada pel PLE (majoria simple des de la reforma de 2003).
 - Procediment (art. 17): aprovació PROVISIONAL, exposició pública al tauler, BOP (i un diari si el municipi supera els 10.000 habitants) durant 30 DIES mínim, resolució de reclamacions i aprovació DEFINITIVA (si no n'hi ha, l'acord provisional esdevé definitiu automàticament), i publicació del TEXT ÍNTEGRE al BOP abans d'entrar en vigor.
 - Contra les ordenances fiscals només es pot interposar recurs CONTENCIÓS ADMINISTRATIU (no reposició).
@@ -616,45 +503,29 @@ Expressió xifrada, conjunta i sistemàtica de les obligacions que, com a màxim
 - Execució: fases A-D-O-P (autorització, disposició, reconeixement de l'obligació i pagament); liquidació abans del 31 de març; ROMANENT DE TRESORERIA com a indicador de solvència.
 - Control: funció interventora (INTERVENCIÓ), control financer, i control extern de la SINDICATURA DE COMPTES i el Tribunal de Comptes.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Marc**
-  - Art. 142 CE: suficiència financera
-  - TRLHL: RDL 2/2004 + RD 500/1990 (pressupostos)
-- **Impostos**
-  - Obligatoris: IBI, IAE, IVTM
-  - Potestatius: ICIO (màx 4%) i IIVTNU
-  - IAE: exempts persones físiques i <1 M€ de negoci
-  - Plusvàlua: RDL 26/2021, doble mètode de càlcul
-- **Taxa vs preu públic**
-  - Taxa: obligatori/sense mercat; límit = cost
-  - Preu públic: voluntari/amb mercat; mínim = cost
-  - Contribucions especials: màx 90% del cost
-- **Ordenances fiscals**
-  - Ple → provisional → 30 dies → definitiva + text íntegre al BOP
-  - Només recurs contenciós
-- **Pressupost**
-  - Inicial pel ple → 15 dies → definitiva abans del 31-12
-  - Sense aprovació l'1 de gener: pròrroga automàtica
-  - Fases A-D-O-P; liquidació abans del 31-3
+### Punts clau
+- **Marc**: Art. 142 CE: suficiència financera; TRLHL: RDL 2/2004 + RD 500/1990 (pressupostos)
+- **Impostos**: Obligatoris: IBI, IAE, IVTM; Potestatius: ICIO (màx 4%) i IIVTNU; IAE: exempts persones físiques i <1 M€ de negoci; Plusvàlua: RDL 26/2021, doble mètode de càlcul
+- **Taxa vs preu públic**: Taxa: obligatori/sense mercat; límit = cost; Preu públic: voluntari/amb mercat; mínim = cost; Contribucions especials: màx 90% del cost
+- **Ordenances fiscals**: Ple → provisional → 30 dies → definitiva + text íntegre al BOP; Només recurs contenciós
+- **Pressupost**: Inicial pel ple → 15 dies → definitiva abans del 31-12; Sense aprovació l'1 de gener: pròrroga automàtica; Fases A-D-O-P; liquidació abans del 31-3
 
 ---
 
 ## Tema 9. Submissió de l'Administració a la llei. Fonts del dret públic. La llei: classes. El reglament: classes. Potestat reglamentària a l'àmbit local.
 *Bloc 3 · Fonts, acte i procediment administratiu*
 
-Normes: **CE1978** (Constitució espanyola de 1978), **L39_2015** (Llei 39/2015 del procediment administratiu comú), **LRBRL** (Llei 7/1985 reguladora de les bases del règim local).
+Normes: **CE1978** (Constitució espanyola de 1978); **L39_2015** (Llei 39/2015 del procediment administratiu comú); **LRBRL** (Llei 7/1985 reguladora de les bases del règim local).
 
 L'Administració està PLENAMENT SOTMESA A LA LLEI I AL DRET (arts. 9.1, 9.3 i 103.1 CE): és el principi de legalitat, amb VINCULACIÓ POSITIVA (només pot fer allò que l'ordenament li permet). El tema repassa el sistema de fonts del dret públic, les classes de lleis i de reglaments i, amb especial atenció per a l'àmbit local, la POTESTAT REGLAMENTÀRIA municipal: ordenances, reglaments i bans, i el procediment d'aprovació de l'art. 49 LRBRL (30 dies d'informació pública).
 
 ### 1. Submissió de l'Administració a la llei
-
 - Art. 9.1 CE: els ciutadans I ELS PODERS PÚBLICS resten subjectes a la Constitució i a la resta de l'ordenament jurídic.
 - Art. 103.1 CE: l'Administració serveix amb OBJECTIVITAT els interessos generals i actua amb SUBMISSIÓ PLENA A LA LLEI I AL DRET.
 - Art. 106.1 CE: els TRIBUNALS controlen la potestat reglamentària i la legalitat de l'actuació administrativa, i la submissió d'aquesta als fins que la justifiquen.
 - Conseqüències: les potestats administratives són ATRIBUÏDES per l'ordenament (vinculació positiva); la seva actuació fora de la legalitat és invàlida (nul·la o anul·lable) i genera responsabilitat.
 
 ### 2. Fonts del dret públic: jerarquia
-
 | Graó | Normes |
 |---|---|
 | 1. Constitució | Norma suprema; paràmetre de validesa de totes les altres |
@@ -665,7 +536,6 @@ L'Administració està PLENAMENT SOTMESA A LA LLEI I AL DRET (arts. 9.1, 9.3 i 1
 *Entre llei estatal i autonòmica no regeix la jerarquia sinó la COMPETÈNCIA.*
 
 ### 3. La llei: classes
-
 - LLEI ORGÀNICA (art. 81 CE): drets fonamentals i llibertats públiques, estatuts d'autonomia i règim electoral general, entre d'altres; MAJORIA ABSOLUTA del Congrés en votació final de conjunt; relació amb la llei ordinària per raó de matèria (reserva material), no de jerarquia.
 - LLEI ORDINÀRIA: estatal o autonòmica; majoria simple.
 - Lleis de l'art. 150 CE: lleis MARC, lleis orgàniques de TRANSFERÈNCIA O DELEGACIÓ i lleis d'HARMONITZACIÓ.
@@ -687,26 +557,14 @@ En virtut de l'autonomia local, municipis, províncies i altres ens locals tenen
 - REGLAMENTS: normes internes o organitzatives; el REGLAMENT ORGÀNIC MUNICIPAL (ROM) expressa la potestat d'autoorganització.
 - BANS de l'alcalde: recordatoris i crides al compliment; NO poden innovar l'ordenament (no són veritables reglaments).
 - Planejament urbanístic: els plans tenen naturalesa REGLAMENTÀRIA segons la jurisprudència.
+
 PROCEDIMENT D'APROVACIÓ (art. 49 LRBRL): 1) aprovació INICIAL pel PLE; 2) INFORMACIÓ PÚBLICA I AUDIÈNCIA als interessats per un MÍNIM DE 30 DIES per a reclamacions i suggeriments; 3) resolució de les reclamacions i aprovació DEFINITIVA pel ple; si no se'n presenten, l'acord inicial esdevé DEFINITIU sense necessitat de nou acord. L'entrada en vigor exigeix la PUBLICACIÓ DEL TEXT ÍNTEGRE al BOP i el transcurs del termini de 15 DIES de l'art. 65.2 (arts. 70.2 LRBRL). Abans de la redacció, l'art. 133 Llei 39/2015 imposa la CONSULTA PÚBLICA PRÈVIA al web municipal.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Legalitat**
-  - Arts. 9.1, 9.3, 103.1 CE: submissió plena a la llei i al dret
-  - Vinculació positiva; control judicial art. 106.1
-- **Lleis**
-  - Orgànica art. 81: majoria absoluta; reserva material
-  - Decret llei: 30 dies convalidació · decret legislatiu: bases/refosa
-  - Art. 150: marc, transferència, harmonització
-- **Reglaments**
-  - Executius, independents, de necessitat
-  - Inderogabilitat singular (art. 37 L39/2015)
-  - Control: directe, indirecte, qüestió d'il·legalitat; sense recurs administratiu
-- **Àmbit local**
-  - Ordenances (externes), reglaments/ROM, bans (no innoven)
-  - Art. 49 LRBRL: inicial pel ple + 30 dies + definitiva
-  - Sense al·legacions: definitiva automàtica
-  - Vigor: text íntegre al BOP + 15 dies (arts. 70.2 i 65.2)
-  - Consulta pública prèvia: art. 133 L39/2015
+### Punts clau
+- **Legalitat**: Arts. 9.1, 9.3, 103.1 CE: submissió plena a la llei i al dret; Vinculació positiva; control judicial art. 106.1
+- **Lleis**: Orgànica art. 81: majoria absoluta; reserva material; Decret llei: 30 dies convalidació · decret legislatiu: bases/refosa; Art. 150: marc, transferència, harmonització
+- **Reglaments**: Executius, independents, de necessitat; Inderogabilitat singular (art. 37 L39/2015); Control: directe, indirecte, qüestió d'il·legalitat; sense recurs administratiu
+- **Àmbit local**: Ordenances (externes), reglaments/ROM, bans (no innoven); Art. 49 LRBRL: inicial pel ple + 30 dies + definitiva; Sense al·legacions: definitiva automàtica; Vigor: text íntegre al BOP + 15 dies (arts. 70.2 i 65.2); Consulta pública prèvia: art. 133 L39/2015
 
 ---
 
@@ -718,21 +576,18 @@ Normes: **L39_2015** (Llei 39/2015 del procediment administratiu comú).
 L'acte administratiu és tota DECLARACIÓ DE VOLUNTAT, judici, coneixement o desig d'una administració pública en exercici d'una potestat administrativa. La Llei 39/2015 (LPAC) en regula els requisits (arts. 34-36), l'eficàcia i la NOTIFICACIÓ (arts. 38-46), la invalidesa (arts. 47-52) i el PROCEDIMENT administratiu comú amb les seves fases. Els terminis (10 dies per notificar, 3 mesos de termini supletori per resoldre, dos intents de notificació) i les llistes dels arts. 47 i 35 són preguntes segures.
 
 ### 1. Concepte i característiques
-
 - Requisits (arts. 34-36): els actes els dicta l'ÒRGAN COMPETENT seguint el procediment establert; el contingut s'ha d'ajustar a l'ordenament i ser DETERMINAT i adequat als fins; forma ESCRITA a través de mitjans electrònics, llevat que la naturalesa exigeixi una altra forma.
 - PRESUMPCIÓ DE VALIDESA (art. 39.1): els actes es presumeixen vàlids i produeixen efectes des que es dicten, llevat que s'hi disposi una altra cosa.
 - EXECUTIVITAT I EXECUTORIETAT (arts. 38 i 98-105): els actes són immediatament executius (excepcions: suspensió, necessitat d'aprovació superior, resolucions sancionadores no fermes en via administrativa) i l'Administració pot executar-los FORÇOSAMENT per: constrenyiment sobre el patrimoni, EXECUCIÓ SUBSIDIÀRIA, MULTA COERCITIVA i compulsió sobre les persones, amb apercebiment previ i pel mitjà menys restrictiu.
 - MOTIVACIÓ (art. 35): obligatòria, amb referència succinta de fets i fonaments, en els actes que limitin drets, resolguin recursos, se separin del criteri seguit o del dictamen d'òrgans consultius, acords de suspensió, mesures provisionals, actes discrecionals, etc.
 
 ### 2. Classes d'actes
-
 - DEFINITIUS (resolen el procediment) i DE TRÀMIT: aquests només són impugnables separadament si decideixen el fons, impedeixen continuar, o produeixen INDEFENSIÓ o perjudici irreparable (tràmit qualificat, art. 112).
 - FAVORABLES (declaratius de drets) i DE GRAVAMEN (limitatius): el règim de revisió és oposat (lesivitat vs revocació).
 - EXPRESSOS i PRESUMPTES (silenci administratiu, art. 24: en procediments iniciats a sol·licitud, regla general POSITIU; negatiu en dret de petició, facultats sobre domini públic i servei públic, activitats amb dany al medi ambient, responsabilitat patrimonial i impugnacions —llevat del DOBLE SILENCI en alçada—; en iniciats d'ofici: caducitat si són de gravamen, desestimació si són favorables).
 - Que POSEN FI O NO a la via administrativa (art. 114): en l'àmbit local, els actes del ple, de l'alcalde i de la junta de govern posen fi a la via administrativa (art. 52 LRBRL).
 
 ### 3. Nul·litat de ple dret (art. 47.1) — llista tancada
-
 - a) Actes que lesionen DRETS FONAMENTALS susceptibles d'empara constitucional.
 - b) Dictats per òrgan MANIFESTAMENT INCOMPETENT per raó de MATÈRIA O TERRITORI (mai per jerarquia: aquesta és convalidable).
 - c) Actes de CONTINGUT IMPOSSIBLE.
@@ -743,13 +598,11 @@ L'acte administratiu és tota DECLARACIÓ DE VOLUNTAT, judici, coneixement o des
 - També són nul·les de ple dret les DISPOSICIONS REGLAMENTÀRIES que vulnerin la CE, les lleis o altres normes de rang superior, regulin matèries reservades a la llei o estableixin retroactivitat de sancions desfavorables (art. 47.2).
 
 ### 4. Anul·labilitat (art. 48) i tècniques de conservació
-
 - Són ANUL·LABLES els actes amb QUALSEVOL ALTRA infracció de l'ordenament, INCLOSA LA DESVIACIÓ DE PODER (exercici de potestats per a fins diferents dels previstos).
 - El DEFECTE DE FORMA només anul·la si l'acte manca de requisits indispensables per assolir el fi o causa INDEFENSIÓ; les actuacions FORA DE TERMINI només si ho imposa la naturalesa del termini.
 - Tècniques de conservació: TRANSMISSIBILITAT (la invalidesa d'un acte no s'estén als següents independents, art. 49), CONVERSIÓ (art. 50), CONSERVACIÓ d'actes i tràmits (art. 51) i CONVALIDACIÓ dels anul·lables esmenant-ne els vicis (art. 52; la incompetència jeràrquica es convalida per l'òrgan superior).
 
 ### 5. El procediment administratiu: fases
-
 | Fase | Contingut i terminis clau |
 |---|---|
 | INICIACIÓ (54-69) | D'OFICI (pròpia iniciativa, ordre superior, petició raonada d'altres òrgans o DENÚNCIA) o A SOL·LICITUD de l'interessat (contingut mínim art. 66; ESMENA en 10 DIES sota advertiment de desistiment); mesures provisionals (art. 56) |
@@ -759,7 +612,6 @@ L'acte administratiu és tota DECLARACIÓ DE VOLUNTAT, judici, coneixement o des
 *Tramitació simplificada (art. 96): 30 dies. Obligació de resoldre (art. 21): el termini el fixa la norma (màxim 6 MESOS llevat de llei o dret UE); si no en fixa, 3 MESOS supletoris.*
 
 ### 6. La notificació (arts. 40-46)
-
 - S'ha de cursar dins dels 10 DIES següents a la data en què l'acte s'hagi dictat; conté el TEXT ÍNTEGRE, si posa fi o no a la via administrativa, els RECURSOS procedents, l'òrgan i el termini (la notificació DEFECTUOSA només fa efecte quan l'interessat actua o interposa recurs).
 - A l'efecte del termini per resoldre, n'hi ha prou amb l'INTENT DE NOTIFICACIÓ degudament acreditat (art. 40.4).
 - MITJANS: les notificacions es practiquen PREFERENTMENT PER MITJANS ELECTRÒNICS (obligatòriament per als subjectes de l'art. 14.2: persones jurídiques, entitats sense personalitat, professionals col·legiats, empleats públics i els seus representants); s'entenen practicades amb l'accés al contingut i REBUTJADES si passen 10 DIES NATURALS des de la posada a disposició sense accedir-hi.
@@ -767,38 +619,22 @@ L'acte administratiu és tota DECLARACIÓ DE VOLUNTAT, judici, coneixement o des
 - NOTIFICACIÓ EDICTAL (art. 44): quan els interessats són desconeguts o la notificació és infructuosa: anunci al BOE (a Catalunya també e-tauler segons normativa pròpia).
 - PUBLICACIÓ (art. 45): substitueix la notificació en procediments de concurrència competitiva i quan hi ha pluralitat indeterminada de destinataris.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Validesa i eficàcia**
-  - Presumpció de validesa (art. 39); executivitat (art. 38)
-  - Execució forçosa: constrenyiment, subsidiària, multa coercitiva, compulsió
-  - Motivació: art. 35 (llista); sancions no fermes no executives
-- **Invalidesa**
-  - Nul·litat 47.1: lletres a)-g), llista tancada
-  - Incompetència: matèria/territori = nul; jerarquia = anul·lable i convalidable
-  - Anul·labilitat 48: qualsevol infracció + desviació de poder
-  - Convalidació art. 52; conservació art. 51
-- **Procediment**
-  - Esmena sol·licitud: 10 dies · prova: 10-30 dies
-  - Audiència: 10-15 dies · informació pública: mín. 20 dies
-  - Resoldre: 3 mesos supletori; màx 6 llevat de llei
-  - Caducitat per inactivitat de l'interessat: 3 mesos
-- **Notificació**
-  - Cursar en 10 dies; text íntegre + recursos
-  - Electrònica: rebuig als 10 dies naturals
-  - Paper: 2n intent en 3 dies, hora diferent
-  - Edictal: BOE (art. 44); publicació: art. 45
+### Punts clau
+- **Validesa i eficàcia**: Presumpció de validesa (art. 39); executivitat (art. 38); Execució forçosa: constrenyiment, subsidiària, multa coercitiva, compulsió; Motivació: art. 35 (llista); sancions no fermes no executives
+- **Invalidesa**: Nul·litat 47.1: lletres a)-g), llista tancada; Incompetència: matèria/territori = nul; jerarquia = anul·lable i convalidable; Anul·labilitat 48: qualsevol infracció + desviació de poder; Convalidació art. 52; conservació art. 51
+- **Procediment**: Esmena sol·licitud: 10 dies · prova: 10-30 dies; Audiència: 10-15 dies · informació pública: mín. 20 dies; Resoldre: 3 mesos supletori; màx 6 llevat de llei; Caducitat per inactivitat de l'interessat: 3 mesos
+- **Notificació**: Cursar en 10 dies; text íntegre + recursos; Electrònica: rebuig als 10 dies naturals; Paper: 2n intent en 3 dies, hora diferent; Edictal: BOE (art. 44); publicació: art. 45
 
 ---
 
 ## Tema 11. Revisió dels actes administratius: d'ofici i en via de recurs administratiu. El recurs contenciós-administratiu.
 *Bloc 3 · Fonts, acte i procediment administratiu*
 
-Normes: **L39_2015** (Llei 39/2015 del procediment administratiu comú), **LJCA** (Llei 29/1998 de la jurisdicció contenciosa administrativa).
+Normes: **L39_2015** (Llei 39/2015 del procediment administratiu comú); **LJCA** (Llei 29/1998 de la jurisdicció contenciosa administrativa).
 
 Els actes administratius es poden revisar per la MATEIXA ADMINISTRACIÓ (revisió d'ofici, declaració de lesivitat, revocació i rectificació d'errors, arts. 106-111 Llei 39/2015), pels ciutadans mitjançant els RECURSOS ADMINISTRATIUS (alçada, reposició i extraordinari de revisió, arts. 112-126) i, finalment, pels tribunals del CONTENCIÓS ADMINISTRATIU (Llei 29/1998). Els terminis són la clau del tema: 4 anys de la lesivitat, 1 mes d'alçada i reposició, 2 mesos del contenciós.
 
 ### 1. Revisió d'ofici (art. 106)
-
 - Objecte: actes NULS DE PLE DRET (art. 47.1) que hagin exhaurit la via administrativa o no recorreguts en termini, i disposicions reglamentàries nul·les.
 - EN QUALSEVOL MOMENT, d'ofici o a sol·licitud de l'interessat (acció de nul·litat).
 - Requisit essencial: DICTAMEN PREVI FAVORABLE del Consell d'Estat o de l'òrgan consultiu autonòmic (a Catalunya, la COMISSIÓ JURÍDICA ASSESSORA): és preceptiu i HABILITANT.
@@ -806,7 +642,6 @@ Els actes administratius es poden revisar per la MATEIXA ADMINISTRACIÓ (revisi�
 - LÍMITS (art. 110): la revisió no es pot exercir quan, per prescripció, pel temps transcorregut o per altres circumstàncies, resulti contrària a l'EQUITAT, la BONA FE, els drets dels particulars o les lleis.
 
 ### 2. Lesivitat, revocació i rectificació
-
 | Via | Objecte | Règim |
 |---|---|---|
 | DECLARACIÓ DE LESIVITAT (art. 107) | Actes ANUL·LABLES favorables o declaratius de drets | L'Administració NO els pot anul·lar per si mateixa: els declara lesius (màxim 4 ANYS des que es van dictar, amb audiència; caducitat del procediment als 6 MESOS) i els impugna davant el CONTENCIÓS (2 mesos); en l'àmbit local la declara el PLE |
@@ -815,7 +650,6 @@ Els actes administratius es poden revisar per la MATEIXA ADMINISTRACIÓ (revisi�
 *Regla de test: acte favorable nul → revisió d'ofici; favorable anul·lable → lesivitat + contenciós; desfavorable → revocació.*
 
 ### 3. Recursos administratius: alçada i reposició
-
 | Element | ALÇADA (arts. 121-122) | REPOSICIÓ (arts. 123-124) |
 |---|---|---|
 | Contra | Actes que NO posen fi a la via administrativa | Actes que SÍ que hi posen fi |
@@ -825,17 +659,16 @@ Els actes administratius es poden revisar per la MATEIXA ADMINISTRACIÓ (revisi�
 | Termini de resolució | 3 MESOS; silenci DESESTIMATORI, llevat del DOBLE SILENCI (alçada contra desestimació presumpta: ESTIMATORI) | 1 MES; silenci desestimatori |
 | Després | Cap altre recurs administratiu ordinari | No es pot tornar a interposar reposició; resta el contenciós |
 *La interposició NO SUSPÈN l'execució (art. 117), llevat de ponderació o quan la impugnació es fonamenta en nul·litat de ple dret; suspensió automàtica si en 1 mes no es resol la sol·licitud de suspensió.*
+
 En l'àmbit local, els actes del PLE, de l'ALCALDE i de la JUNTA DE GOVERN posen fi a la via administrativa (art. 52.2 LRBRL): el recurs procedent és la REPOSICIÓ potestativa. El RECURS EXTRAORDINARI DE REVISIÓ (arts. 125-126) escau contra actes FERMS per 4 causes taxades: error de fet que resulti de l'expedient (termini de 4 ANYS), documents de valor essencial posteriors, documents o testimonis declarats falsos, i acte dictat amb prevaricació, suborn o violència (aquestes tres: 3 MESOS des del coneixement); resolució en 3 mesos, silenci desestimatori.
 
 ### 4. El recurs contenciós administratiu: àmbit i òrgans
-
 - Regulació: Llei 29/1998 (LJCA); els jutjats i tribunals del contenciós controlen la legalitat de l'ACTIVITAT ADMINISTRATIVA, la potestat reglamentària i la seva submissió als fins (art. 106 CE).
 - Activitat impugnable: actes exprés i presumptes que posin fi a la via administrativa, DISPOSICIONS GENERALS (recurs directe i INDIRECTE), INACTIVITAT de l'Administració (art. 29: reclamació prèvia i 3 mesos) i actuacions materials en VIA DE FET (art. 30: requeriment previ de 10 dies).
 - Òrgans: JUTJATS CONTENCIOSOS (coneixen en única o primera instància dels actes de les ENTITATS LOCALS, llevat d'impugnacions de plans), sales dels TSJ (actes de les CCAA i recursos contra jutjats), Audiència Nacional (ministres, alguns organismes estatals) i Tribunal Suprem (Consell de Ministres, cassació).
 - Parts: capacitat, LEGITIMACIÓ (dret o interès legítim; les administracions poden impugnar-se mútuament els actes; ACCIÓ PÚBLICA en urbanisme), postulació.
 
 ### 5. Terminis i procediment contenciós
-
 | Supòsit | Termini del recurs (art. 46 LJCA) |
 |---|---|
 | Acte exprés o reglament | 2 MESOS des de la publicació o notificació |
@@ -844,24 +677,13 @@ En l'àmbit local, els actes del PLE, de l'ALCALDE i de la JUNTA DE GOVERN posen
 | Via de fet (art. 30) | 10 dies des del requeriment desatès (o 20 sense requeriment) |
 | Lesivitat | 2 mesos des de la declaració |
 *Procediments: ORDINARI (demanda després de rebre l'expedient) i ABREUJAT (art. 78: personal, estrangeria i quanties fins a 30.000 €: judici oral).*
+
 Completen el sistema les MESURES CAUTELARS (arts. 129 i seg.: ponderació d'interessos, «periculum in mora»), els recursos d'APEL·LACIÓ (contra sentències dels jutjats) i de CASSACIÓ (interès cassacional objectiu, davant el TS), l'execució de sentències (arts. 103 i seg.) i la QÜESTIÓ D'IL·LEGALITAT contra reglaments (arts. 123-126 LJCA).
 
-### 🧠 Repàs ràpid · esquema clau
-- **Revisió per l'Administració**
-  - Nuls: revisió d'ofici en qualsevol moment + dictamen FAVORABLE (CJA a Catalunya); caducitat 6 mesos
-  - Anul·lables favorables: lesivitat 4 anys + contenciós
-  - Desfavorables: revocació · errors materials: sempre
-  - Límits art. 110: equitat i bona fe
-- **Recursos administratius**
-  - Alçada: no fi de via; 1 mes; resol superior en 3 mesos; doble silenci = estimatori
-  - Reposició: potestatiu; 1 mes; resol el mateix òrgan en 1 mes
-  - Local: ple, alcalde i junta posen fi a la via (art. 52 LRBRL)
-  - Revisió extraordinària: actes ferms; 4 causes; 4 anys / 3 mesos
-- **Contenciós**
-  - Jutjats contenciosos: actes de les entitats locals
-  - 2 mesos exprés · 6 mesos presumpte (no preclou el negatiu)
-  - Inactivitat art. 29 · via de fet art. 30
-  - Abreujat: personal i fins a 30.000 €
+### Punts clau
+- **Revisió per l'Administració**: Nuls: revisió d'ofici en qualsevol moment + dictamen FAVORABLE (CJA a Catalunya); caducitat 6 mesos; Anul·lables favorables: lesivitat 4 anys + contenciós; Desfavorables: revocació · errors materials: sempre; Límits art. 110: equitat i bona fe
+- **Recursos administratius**: Alçada: no fi de via; 1 mes; resol superior en 3 mesos; doble silenci = estimatori; Reposició: potestatiu; 1 mes; resol el mateix òrgan en 1 mes; Local: ple, alcalde i junta posen fi a la via (art. 52 LRBRL); Revisió extraordinària: actes ferms; 4 causes; 4 anys / 3 mesos
+- **Contenciós**: Jutjats contenciosos: actes de les entitats locals; 2 mesos exprés · 6 mesos presumpte (no preclou el negatiu); Inactivitat art. 29 · via de fet art. 30; Abreujat: personal i fins a 30.000 €
 
 ---
 
@@ -873,7 +695,6 @@ Normes: **LCSP** (Llei 9/2017 de contractes del sector públic).
 La contractació del sector públic es regeix per la Llei 9/2017 (LCSP), que transposa les directives europees de 2014 sobre la base dels principis de LLIBERTAT D'ACCÉS, PUBLICITAT, TRANSPARÈNCIA, IGUALTAT i INTEGRITAT (art. 1). El tema demana la TIPOLOGIA de contractes, els llindars (menors, SARA), els PROCEDIMENTS de selecció del contractista i el règim de drets, deures i PRERROGATIVES de l'Administració (art. 190).
 
 ### 1. Classes de contractes (arts. 12-18 i 24-26)
-
 | Tipus | Objecte | Tret clau |
 |---|---|---|
 | OBRES | Execució d'una obra o treballs sobre béns immobles (annex I) | Requereix PROJECTE aprovat i replanteig previ |
@@ -884,13 +705,11 @@ La contractació del sector públic es regeix per la Llei 9/2017 (LCSP), que tra
 *També: contractes MIXTOS (règim de la prestació principal), ADMINISTRATIUS vs PRIVATS (art. 25-26), i harmonitzats o no (SARA).*
 
 ### 2. Contractes menors i llindars SARA
-
 - CONTRACTE MENOR (art. 118): OBRES de valor estimat INFERIOR A 40.000 € i SUBMINISTRAMENTS I SERVEIS INFERIORS A 15.000 €; adjudicació directa amb informe de necessitat i factura; DURADA MÀXIMA 1 ANY, SENSE PRÒRROGA ni revisió de preus; publicitat trimestral al perfil.
 - Contractes SUBJECTES A REGULACIÓ HARMONITZADA (SARA, arts. 19-23): superen els llindars europeus i exigeixen publicitat al DOUE. Llindars vigents des de l'1-1-2024: OBRES I CONCESSIONS 5.538.000 €; SUBMINISTRAMENTS I SERVEIS 143.000 € (AGE) o 221.000 € (resta de poders adjudicadors, incloses les ENTITATS LOCALS); serveis socials i específics de l'annex IV: 750.000 €.
 - El VALOR ESTIMAT (art. 101) es calcula sense IVA, incloent pròrrogues i modificacions previstes.
 
 ### 3. La selecció del contractista: procediments (arts. 131 i seg.)
-
 | Procediment | Quan escau |
 |---|---|
 | OBERT | Ordinari; qualsevol empresari pot presentar proposició; prohibida tota negociació |
@@ -902,14 +721,12 @@ La contractació del sector públic es regeix per la Llei 9/2017 (LCSP), que tra
 *Adjudicació segons la MILLOR RELACIÓ QUALITAT-PREU (pluralitat de criteris; els avaluables per judici de valor, amb comitè d'experts si superen els automàtics); tractament de les OFERTES ANORMALMENT BAIXES amb audiència prèvia (art. 149).*
 
 ### 4. Garanties, perfeccionament i formalització
-
 - GARANTIA PROVISIONAL: excepcional i motivada, MÀXIM el 3% del pressupost base de licitació (sense IVA).
 - GARANTIA DEFINITIVA (art. 107): amb caràcter general, el 5% DEL PREU FINAL ofert (sense IVA); complementària fins a un 5% addicional en ofertes anormals: total màxim 10%.
 - Els contractes es PERFECCIONEN AMB LA FORMALITZACIÓ (art. 36); la formalització no pot ser anterior als 15 DIES HÀBILS des de la notificació de l'adjudicació en contractes susceptibles de RECURS ESPECIAL (art. 153.3).
 - RECURS ESPECIAL en matèria de contractació (arts. 44 i seg.): contra actes de preparació i adjudicació d'obres de més de 3.000.000 € i serveis i subministraments de més de 100.000 €, entre d'altres; POTESTATIU I GRATUÏT, davant el tribunal administratiu de recursos contractuals; la interposició contra l'adjudicació SUSPÈN la formalització.
 
 ### 5. Drets i deures del contractista i de l'Administració
-
 - PRERROGATIVES de l'Administració (art. 190): INTERPRETAR els contractes, resoldre els dubtes, MODIFICAR-LOS per raons d'interès públic (ius variandi, dins dels límits dels arts. 203-207), SUSPENDRE'N l'execució, acordar-ne la RESOLUCIÓ i determinar-ne els efectes, amb audiència del contractista i, en els casos greus, dictamen del Consell d'Estat o òrgan consultiu autonòmic.
 - Drets del CONTRACTISTA: percebre el PREU (l'Administració ha d'abonar-lo dins dels 30 DIES següents a l'aprovació de les certificacions d'obra o dels documents que acreditin la conformitat, i incorre en INTERESSOS DE DEMORA automàticament); revisió de preus limitada (només contractes de llarga durada amb fórmules); indemnització en supòsits de força major en obres; dret a la devolució de la garantia en acabar el TERMINI DE GARANTIA.
 - Deures: executar el contracte a RISC I VENTURA (art. 197); complir terminis; PENALITATS per demora o compliment defectuós (art. 192-193); obligacions en matèria mediambiental, social i laboral (art. 201); SUBCONTRACTACIÓ amb comunicació prèvia i límits de pagament a subcontractistes.
@@ -918,36 +735,22 @@ La contractació del sector públic es regeix per la Llei 9/2017 (LCSP), que tra
 ### 6. Àmbit subjectiu i òrgans locals
 La LCSP s'aplica a tot el SECTOR PÚBLIC en tres nivells: administracions públiques (règim complet), poders adjudicadors no administració pública i resta d'entitats. En les entitats locals (DA 2a LCSP), la competència com a ÒRGAN DE CONTRACTACIÓ correspon a l'ALCALDE quan el valor estimat no supera el 10% DELS RECURSOS ORDINARIS del pressupost ni els 6.000.000 €, incloses les pluriennals de fins a 4 anys; a la resta, al PLE. Cada entitat publica els anuncis al PERFIL DE CONTRACTANT allotjat a la Plataforma de Contractació del Sector Públic.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Tipus i llindars**
-  - Obres, concessions (risc operacional), subministrament, serveis
-  - Menors: <40.000 obres / <15.000 serveis; 1 any sense pròrroga
-  - SARA 2024: 5.538.000 obres; 221.000 serveis/subm. locals
-- **Procediments**
-  - Obert ordinari; simplificat: ≤2 M obres / fins SARA serveis
-  - Sumari 159.6: <80.000 obres, <60.000 serveis
-  - Restringit: mínim 5 candidats · negociat: casos taxats
-- **Garanties i recurs**
-  - Provisional ≤3% · definitiva 5% del preu (màx +5%)
-  - Perfeccionament amb la FORMALITZACIÓ
-  - Recurs especial: obres >3 M, serveis >100.000; suspèn adjudicació
-- **Execució**
-  - Prerrogatives art. 190: interpretar, modificar, resoldre
-  - Pagament en 30 dies; interessos automàtics
-  - Risc i ventura (art. 197); penalitats art. 192
-  - DA 2a: alcalde fins al 10% recursos ordinaris i 6 M€
+### Punts clau
+- **Tipus i llindars**: Obres, concessions (risc operacional), subministrament, serveis; Menors: <40.000 obres / <15.000 serveis; 1 any sense pròrroga; SARA 2024: 5.538.000 obres; 221.000 serveis/subm. locals
+- **Procediments**: Obert ordinari; simplificat: ≤2 M obres / fins SARA serveis; Sumari 159.6: <80.000 obres, <60.000 serveis; Restringit: mínim 5 candidats · negociat: casos taxats
+- **Garanties i recurs**: Provisional ≤3% · definitiva 5% del preu (màx +5%); Perfeccionament amb la FORMALITZACIÓ; Recurs especial: obres >3 M, serveis >100.000; suspèn adjudicació
+- **Execució**: Prerrogatives art. 190: interpretar, modificar, resoldre; Pagament en 30 dies; interessos automàtics; Risc i ventura (art. 197); penalitats art. 192; DA 2a: alcalde fins al 10% recursos ordinaris i 6 M€
 
 ---
 
 ## Tema 13. L'activitat de foment. Convenis i subvencions.
 *Bloc 4 · Contractació, foment, serveis i béns*
 
-Normes: **L38_2003** (Llei 38/2003 general de subvencions), **L40_2015** (Llei 40/2015 de règim jurídic del sector públic).
+Normes: **L38_2003** (Llei 38/2003 general de subvencions); **L40_2015** (Llei 40/2015 de règim jurídic del sector públic).
 
 L'activitat de FOMENT és la que estimula l'activitat dels particulars cap a fins d'interès general sense usar la coacció ni crear serveis públics (al costat de les activitats de policia o limitació i de servei públic). Els seus instruments principals són les SUBVENCIONS (Llei 38/2003, LGS, i RD 887/2006) i els CONVENIS (arts. 47-53 Llei 40/2015). A l'examen cauen els procediments de concessió (concurrència competitiva vs directa), el reintegrament i la durada màxima dels convenis (4 + 4 anys).
 
 ### 1. L'activitat de foment i les seves tècniques
-
 - Mitjans HONORÍFICS: distincions, premis i mencions.
 - Mitjans ECONÒMICS: subvencions i ajuts, beques, premis en metàl·lic, exempcions i bonificacions fiscals, crèdits bonificats.
 - Mitjans JURÍDICS: atorgament de posicions o privilegis jurídics (per exemple, la declaració d'utilitat pública d'una associació).
@@ -961,7 +764,6 @@ L'activitat de FOMENT és la que estimula l'activitat dels particulars cap a fin
 - Les BASES REGULADORES s'aproven per ORDENANÇA GENERAL o específica en l'àmbit local (art. 17.2) i tota convocatòria es publica a la BASE DE DADES NACIONAL DE SUBVENCIONS (BDNS), que dona trasllat al diari oficial.
 
 ### 3. Procediments de concessió
-
 | Procediment | Quan | Com |
 |---|---|---|
 | CONCURRÈNCIA COMPETITIVA (regla general) | Pluralitat de sol·licituds comparades entre si | Convocatòria + comparació segons criteris de valoració de les bases + prelació; òrgan col·legiat que informa; resolució en el termini de la convocatòria (màxim 6 MESOS des de la publicació; silenci DESESTIMATORI) |
@@ -969,7 +771,6 @@ L'activitat de FOMENT és la que estimula l'activitat dels particulars cap a fin
 *Obligacions del beneficiari (art. 14): executar l'activitat, JUSTIFICAR (compte justificatiu, factures), sotmetre's a comprovació, comunicar altres ajuts, estar al corrent d'obligacions tributàries i amb la Seguretat Social.*
 
 ### 4. Reintegrament, infraccions i control
-
 - REINTEGRAMENT (art. 37): escau, entre d'altres, per obtenir la subvenció falsejant condicions, incompliment total o parcial de l'objectiu, incompliment de justificar o de les mesures de difusió; comporta la devolució amb INTERÈS DE DEMORA des del pagament.
 - PRESCRIPCIÓ del dret a reconèixer o liquidar el reintegrament: 4 ANYS.
 - El procediment de reintegrament s'ha de resoldre en 12 MESOS; la competència correspon a l'òrgan concedent.
@@ -986,48 +787,33 @@ Són ACORDS AMB EFECTES JURÍDICS adoptats per les administracions, els organism
 - Tramitació: MEMÒRIA JUSTIFICATIVA prèvia (necessitat, impacte econòmic, caràcter no contractual); extinció per compliment o per causes de resolució (incompliment amb requeriment previ, acord, decisió judicial), i LIQUIDACIÓ de compromisos econòmics.
 - Els convenis amb compromisos econòmics superiors a 600.000 € es trameten al TRIBUNAL DE COMPTES en el termini de 3 mesos des de la subscripció.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Foment**
-  - Tècniques: honorífiques, econòmiques, jurídiques
-  - No coacció: estimula conductes d'interès general
-- **Subvencions (LGS)**
-  - Art. 2: disposició dinerària sense contraprestació directa
-  - Pla estratègic + bases (ordenança) + BDNS
-  - Concurrència competitiva (regla; 6 mesos, silenci negatiu)
-  - Directa: nominatives, per llei, o excepcionals motivades
-- **Reintegrament**
-  - Art. 37 + interès de demora; prescripció 4 anys
-  - Procediment: resoldre en 12 mesos
-- **Convenis (L40/2015)**
-  - Sense objecte contractual (si no, LCSP)
-  - Contingut art. 49; memòria justificativa prèvia
-  - Durada màx 4 anys + pròrroga unànime 4 més
-  - >600.000 €: tramesa al Tribunal de Comptes
+### Punts clau
+- **Foment**: Tècniques: honorífiques, econòmiques, jurídiques; No coacció: estimula conductes d'interès general
+- **Subvencions (LGS)**: Art. 2: disposició dinerària sense contraprestació directa; Pla estratègic + bases (ordenança) + BDNS; Concurrència competitiva (regla; 6 mesos, silenci negatiu); Directa: nominatives, per llei, o excepcionals motivades
+- **Reintegrament**: Art. 37 + interès de demora; prescripció 4 anys; Procediment: resoldre en 12 mesos
+- **Convenis (L40/2015)**: Sense objecte contractual (si no, LCSP); Contingut art. 49; memòria justificativa prèvia; Durada màx 4 anys + pròrroga unànime 4 més; >600.000 €: tramesa al Tribunal de Comptes
 
 ---
 
 ## Tema 14. El servei públic local. Formes de prestació dels serveis públics. La gestió directa i la indirecta.
 *Bloc 4 · Contractació, foment, serveis i béns*
 
-Normes: **LRBRL** (Llei 7/1985 reguladora de les bases del règim local), **ROAS** (Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)), **LCSP** (Llei 9/2017 de contractes del sector públic).
+Normes: **LRBRL** (Llei 7/1985 reguladora de les bases del règim local); **ROAS** (Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)); **LCSP** (Llei 9/2017 de contractes del sector públic).
 
 Els SERVEIS PÚBLICS LOCALS són els que presten les entitats locals en l'àmbit de les seves competències (art. 85.1 LRBRL). El tema n'exigeix les formes de prestació de l'art. 85.2 —GESTIÓ DIRECTA (per la mateixa entitat, organisme autònom, entitat pública empresarial o societat mercantil pública) i GESTIÓ INDIRECTA (avui, essencialment la concessió de serveis de la LCSP)—, la reserva de serveis essencials de l'art. 86.2 i els principis clàssics de continuïtat, igualtat i mutabilitat.
 
 ### 1. Concepte i marc normatiu
-
 - Art. 85.1 LRBRL: són serveis públics locals els que presten les entitats locals en l'àmbit de les seves COMPETÈNCIES.
 - Marc: LRBRL (arts. 85, 85 bis, 85 ter i 86), TRRL, i a Catalunya el DL 2/2003 (arts. 243 i seg.) i el ROAS (Decret 179/1995, arts. 158 i seg.); per a la gestió indirecta, la LCSP.
 - Relació amb els SERVEIS MÍNIMS de l'art. 26 LRBRL (obligatoris per trams de població) i amb les activitats econòmiques de l'art. 86.
 - PRINCIPIS de tot servei públic: CONTINUÏTAT I REGULARITAT, IGUALTAT d'accés dels usuaris, MUTABILITAT (adaptació a l'interès general) i, actualment, qualitat, universalitat i assequibilitat.
 
 ### 2. Iniciativa econòmica i reserva de serveis (art. 86)
-
 - Les entitats locals poden exercir la INICIATIVA PÚBLICA ECONÒMICA (art. 128.2 CE) amb un EXPEDIENT ACREDITATIU de la conveniència i oportunitat que analitzi el mercat i la sostenibilitat financera (art. 86.1 LRBRL).
 - Es declara la RESERVA a favor de les entitats locals de les activitats o serveis ESSENCIALS següents (art. 86.2): ABASTAMENT DOMICILIARI I DEPURACIÓ D'AIGÜES, RECOLLIDA, TRACTAMENT I APROFITAMENT DE RESIDUS i TRANSPORT PÚBLIC DE VIATGERS; l'execució efectiva en règim de monopoli exigeix expedient amb aprovació pel PLE (majoria absoluta) i aprovació de l'òrgan competent de la comunitat autònoma.
 - La MUNICIPALITZACIÓ segueix el procediment del ROAS: memòria, projecte, informació pública i acord plenari.
 
 ### 3. Gestió directa (art. 85.2.A LRBRL)
-
 | Forma | Personalitat | Trets |
 |---|---|---|
 | Per la MATEIXA ENTITAT LOCAL | Sense personalitat diferenciada | Gestió indiferenciada o amb òrgan especial d'administració; règim administratiu ple |
@@ -1045,41 +831,28 @@ L'art. 85.2.B LRBRL remet a les formes previstes per al contracte de gestió de 
 - Contraprestacions dels usuaris: TAXES (gestió directa de recepció obligatòria) o PRESTACIONS PATRIMONIALS DE CARÀCTER PÚBLIC NO TRIBUTARI (tarifes en gestió indirecta o per societats/EPE, art. 20.6 TRLHL, introduït per la LCSP).
 
 ### 5. Formes associatives i supramunicipals
-
 - MANCOMUNITATS de municipis: personalitat pròpia per executar obres i serveis en comú.
 - CONSORCIS (arts. 118 i seg. Llei 40/2015): amb altres administracions o entitats privades sense ànim de lucre; adscripció a l'administració dominant.
 - COMARQUES (a Catalunya) i ÀREES METROPOLITANES: cooperació i prestació supramunicipal (a l'entorn de Cornellà, l'ÀREA METROPOLITANA DE BARCELONA presta el cicle de l'aigua, residus i transport metropolità - Llei 31/2010).
 - DIPUTACIONS: assistència i cooperació als municipis, especialment els de menys de 20.000 habitants (art. 26.2 i 36 LRBRL: coordinació de serveis mínims).
 
-### 🧠 Repàs ràpid · esquema clau
-- **Concepte**
-  - Art. 85.1: serveis en l'àmbit de competències locals
-  - Principis: continuïtat, igualtat, mutabilitat
-  - Sense gestió indirecta si hi ha exercici d'autoritat (85.3)
-- **Reserva (86.2)**
-  - Aigua, residus i transport públic de viatgers
-  - Monopoli: ple (majoria absoluta) + aprovació autonòmica
-- **Gestió directa**
-  - Entitat, OA local, EPEL, societat 100% pública
-  - EPEL/societat: memòria de sostenibilitat (LRSAL)
-- **Gestió indirecta**
-  - LCSP: concessió de serveis (risc operacional) o serveis
-  - ROAS: concessió, gestió interessada, concert, mixta
-  - Tarifes: prestació patrimonial no tributària (art. 20.6 TRLHL)
-- **Associatives**
-  - Mancomunitats, consorcis (L40/2015), comarques, AMB (Llei 31/2010)
+### Punts clau
+- **Concepte**: Art. 85.1: serveis en l'àmbit de competències locals; Principis: continuïtat, igualtat, mutabilitat; Sense gestió indirecta si hi ha exercici d'autoritat (85.3)
+- **Reserva (86.2)**: Aigua, residus i transport públic de viatgers; Monopoli: ple (majoria absoluta) + aprovació autonòmica
+- **Gestió directa**: Entitat, OA local, EPEL, societat 100% pública; EPEL/societat: memòria de sostenibilitat (LRSAL)
+- **Gestió indirecta**: LCSP: concessió de serveis (risc operacional) o serveis; ROAS: concessió, gestió interessada, concert, mixta; Tarifes: prestació patrimonial no tributària (art. 20.6 TRLHL)
+- **Associatives**: Mancomunitats, consorcis (L40/2015), comarques, AMB (Llei 31/2010)
 
 ---
 
 ## Tema 15. Els béns de les Entitats locals. El domini públic. Els béns patrimonials de les Entitats locals.
 *Bloc 4 · Contractació, foment, serveis i béns*
 
-Normes: **L33_2003** (Llei 33/2003 del patrimoni de les administracions públiques), **RD1372_1986** (RD 1372/1986 (Reglament de béns de les entitats locals)), **D336_1988** (Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)), **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)).
+Normes: **L33_2003** (Llei 33/2003 del patrimoni de les administracions públiques); **RD1372_1986** (RD 1372/1986 (Reglament de béns de les entitats locals)); **D336_1988** (Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)); **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)).
 
 Els béns de les entitats locals es classifiquen en DEMANIALS (de domini públic: d'ús públic o de servei públic), COMUNALS i PATRIMONIALS. El règim el fixen l'art. 132 CE, la Llei 33/2003 (LPAP, en els preceptes bàsics), els arts. 79-83 LRBRL i el Reglament de béns (RD 1372/1986); a Catalunya, els arts. 199 i seg. del DL 2/2003 i el Decret 336/1988 (RPEL). Cal dominar la tríada INALIENABLE-IMPRESCRIPTIBLE-INEMBARGABLE, les quatre prerrogatives i els límits d'alienació.
 
 ### 1. Classificació dels béns (arts. 79 LRBRL i 2-8 RBEL)
-
 | Classe | Definició | Exemples |
 |---|---|---|
 | DEMANIALS d'ÚS PÚBLIC | Destinats a l'ús general dels ciutadans | Carrers, places, parcs, camins, fonts |
@@ -1089,14 +862,12 @@ Els béns de les entitats locals es classifiquen en DEMANIALS (de domini públic
 *Regeix una PRESUMPCIÓ patrimonial: els béns són patrimonials si no consta l'afectació (però els immobles es presumeixen demanials si estan destinats a ús o servei públic).*
 
 ### 2. Règim del domini públic
-
 - Art. 132 CE i art. 80 LRBRL: els béns demanials i comunals són INALIENABLES, IMPRESCRIPTIBLES I INEMBARGABLES i no estan subjectes a cap tribut.
 - AFECTACIÓ I DESAFECTACIÓ: l'alteració de la QUALIFICACIÓ JURÍDICA dels béns exigeix EXPEDIENT amb INFORMACIÓ PÚBLICA D'UN MES i acord del PLE per MAJORIA ABSOLUTA (arts. 81 LRBRL, 8 RBEL i 47.2.n LRBRL); hi ha alteració AUTOMÀTICA en aprovar el planejament urbanístic o en supòsits com la cessió obligatòria.
 - ÚS del domini públic: ús COMÚ GENERAL (lliure), COMÚ ESPECIAL (subjecte a LLICÈNCIA: intensitat, perillositat: per exemple, guals i terrasses) i ús PRIVATIU (que limita o exclou altres usos: requereix CONCESSIÓ DEMANIAL, amb durada màxima de 75 ANYS segons l'art. 93 LPAP, atorgada amb licitació).
 - Els COMUNALS s'aprofiten preferentment en règim d'explotació col·lectiva o comunal.
 
 ### 3. Prerrogatives de les entitats locals sobre els seus béns (art. 82 LRBRL i 44 i seg. RBEL)
-
 | Potestat | Contingut | Límit |
 |---|---|---|
 | INVESTIGACIÓ | Esbrinar la situació de béns que es presumeixen locals | Prèvia a les altres |
@@ -1106,7 +877,6 @@ Els béns de les entitats locals es classifiquen en DEMANIALS (de domini públic
 *No s'admeten INTERDICTES (accions possessòries) contra les actuacions de la corporació en matèria de la seva competència i seguint el procediment.*
 
 ### 4. Béns patrimonials: adquisició i alienació
-
 - ADQUISICIÓ: a títol onerós (compravenda, expropiació), gratuït (herència, llegat, donació: sempre A BENEFICI D'INVENTARI), per atribució de llei (cessions urbanístiques), prescripció o ocupació.
 - ALIENACIÓ: només poden alienar-se els béns PATRIMONIALS (els demanials exigeixen desafectació prèvia); la regla general és la SUBHASTA PÚBLICA; la PERMUTA exigeix expedient que n'acrediti la necessitat i que la diferència de valor entre els béns no sigui superior al 40% DEL QUE EL TINGUI MÉS ALT (art. 112.2 RBEL).
 - CONTROL AUTONÒMIC (art. 209 DL 2/2003): l'alienació, gravamen o permuta s'ha de COMUNICAR al departament competent de la Generalitat; si el valor excedeix el 25% DELS RECURSOS ORDINARIS del pressupost, cal AUTORITZACIÓ prèvia.
@@ -1114,42 +884,27 @@ Els béns de les entitats locals es classifiquen en DEMANIALS (de domini públic
 - CESSIONS GRATUÏTES: només a entitats o institucions públiques o sense ànim de lucre, per a fins d'interès públic; si el bé cedit no es destina a l'ús previst en el termini de 5 ANYS o deixa de ser-hi destinat dins dels 30 ANYS següents, REVERSIÓ AUTOMÀTICA al patrimoni local (art. 111 RBEL).
 
 ### 5. Inventari i inscripció
-
 - Les corporacions han de portar un INVENTARI VALORAT de tots els seus béns i drets, aprovat pel PLE, amb RECTIFICACIÓ ANUAL i comprovació a cada renovació de la corporació (arts. 86 TRRL i 17 i seg. RBEL); se'n tramet còpia a l'Estat i a la comunitat autònoma.
 - Els béns immobles i drets reals S'HAN D'INSCRIURE al REGISTRE DE LA PROPIETAT (arts. 85 TRRL i 36 RBEL), INCLOSOS ELS DEMANIALS: l'art. 36 LPAP (bàsic) imposa la inscripció obligatòria.
 - La certificació de l'inventari és títol suficient per a la immatriculació.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Classes**
-  - Demanials: ús públic / servei públic
-  - Comunals: aprofitament veïnal (naturalesa demanial)
-  - Patrimonials: la resta; presumpció si no consta afectació
-- **Domini públic**
-  - Inalienable, imprescriptible, inembargable (art. 132 CE)
-  - Alteració qualificació: expedient + 1 mes + ple majoria ABSOLUTA
-  - Ús: comú general, especial (llicència), privatiu (concessió ≤75 anys)
-- **Prerrogatives**
-  - Investigació, delimitació, recuperació d'ofici, desnonament
-  - Recuperació patrimonials: només 1 any; demanials: sempre
-- **Patrimonials**
-  - Alienació: subhasta (regla general a Catalunya)
-  - >25% recursos ordinaris: autorització de la Generalitat
-  - Donacions: a benefici d'inventari; cessions amb reversió
-- **Inventari**
-  - Aprova el ple; rectificació anual
-  - Immobles: inscripció obligatòria al Registre
+### Punts clau
+- **Classes**: Demanials: ús públic / servei públic; Comunals: aprofitament veïnal (naturalesa demanial); Patrimonials: la resta; presumpció si no consta afectació
+- **Domini públic**: Inalienable, imprescriptible, inembargable (art. 132 CE); Alteració qualificació: expedient + 1 mes + ple majoria ABSOLUTA; Ús: comú general, especial (llicència), privatiu (concessió ≤75 anys)
+- **Prerrogatives**: Investigació, delimitació, recuperació d'ofici, desnonament; Recuperació patrimonials: només 1 any; demanials: sempre
+- **Patrimonials**: Alienació: subhasta (regla general a Catalunya); >25% recursos ordinaris: autorització de la Generalitat; Donacions: a benefici d'inventari; cessions amb reversió
+- **Inventari**: Aprova el ple; rectificació anual; Immobles: inscripció obligatòria al Registre
 
 ---
 
 ## Tema 16. La potestat sancionadora administrativa.
 *Bloc 5 · Sanció, responsabilitat i funció pública*
 
-Normes: **L40_2015** (Llei 40/2015 de règim jurídic del sector públic), **L39_2015** (Llei 39/2015 del procediment administratiu comú), **LRBRL** (Llei 7/1985 reguladora de les bases del règim local).
+Normes: **L40_2015** (Llei 40/2015 de règim jurídic del sector públic); **L39_2015** (Llei 39/2015 del procediment administratiu comú); **LRBRL** (Llei 7/1985 reguladora de les bases del règim local).
 
 La potestat sancionadora permet a l'Administració castigar les conductes tipificades com a infracció, com a manifestació —al costat del dret penal— de l'ius puniendi de l'Estat (art. 25 CE). Els PRINCIPIS MATERIALS són als arts. 25-31 de la Llei 40/2015 i les ESPECIALITATS DE PROCEDIMENT a la Llei 39/2015. Cal memoritzar els terminis de PRESCRIPCIÓ (3 anys/2 anys/6 mesos per a infraccions; 3/2/1 anys per a sancions) i els límits de multa dels arts. 139-141 LRBRL (3.000/1.500/750 €).
 
 ### 1. Principis de la potestat sancionadora (arts. 25-31 Llei 40/2015)
-
 | Principi | Contingut |
 |---|---|
 | LEGALITAT (art. 25) | Només per llei (rang legal) es pot atribuir la potestat i tipificar infraccions i sancions |
@@ -1161,7 +916,6 @@ La potestat sancionadora permet a l'Administració castigar les conductes tipifi
 *La potestat s'exerceix sempre mitjançant el PROCEDIMENT legalment establert: la sanció «de pla» és nul·la.*
 
 ### 2. Prescripció (art. 30 Llei 40/2015)
-
 | Tipus | Infraccions | Sancions |
 |---|---|---|
 | MOLT GREUS | 3 ANYS | 3 ANYS |
@@ -1170,7 +924,6 @@ La potestat sancionadora permet a l'Administració castigar les conductes tipifi
 *Còmput: infraccions, des de la comissió (contínues: des del final de la conducta); sancions, des de l'endemà de la fermesa en via administrativa. La iniciació del procediment amb coneixement de l'interessat interromp la prescripció; es reprèn si el procediment sancionador està paralitzat MÉS D'UN MES per causa no imputable al presumpte responsable.*
 
 ### 3. Especialitats del procediment sancionador (Llei 39/2015)
-
 - SEPARACIÓ entre fase instructora i sancionadora, encomanades a òrgans diferents (art. 63.1).
 - Inici SEMPRE D'OFICI (art. 63): per iniciativa pròpia, ordre superior, petició raonada o DENÚNCIA (el denunciant no és per això interessat; possible reducció per col·laboració en infraccions de competència); possibilitat d'ACTUACIONS PRÈVIES i de MESURES PROVISIONALS.
 - Contingut mínim de l'acord d'iniciació (art. 64): responsables presumptes, fets, possible qualificació i sancions, instructor (amb recusació), òrgan competent i dret a al·legar en el termini establert.
@@ -1189,45 +942,30 @@ Per a l'adequada ordenació de les RELACIONS DE CONVIVÈNCIA d'interès local i 
 | GREU | 1.500 € |
 | LLEU | 750 € |
 *L'art. 140 fixa els criteris de classificació: pertorbació rellevant de la convivència, impediment de l'ús d'un servei o espai públic, deteriorament greu d'equipaments, etc.*
+
 La competència sancionadora local correspon a l'ALCALDE (art. 21.1.n LRBRL), llevat d'atribució expressa a un altre òrgan; és delegable. En matèries sectorials (urbanisme, medi ambient, activitats), regeixen els règims sancionadors de cada llei.
 
 ### 5. Concurrència amb l'ordre penal
-
 - Si els fets poden ser constitutius de DELICTE, l'Administració ho comunica al Ministeri Fiscal i SUSPÈN el procediment sancionador fins que recaigui resolució judicial.
 - La sanció penal EXCLOU la sanció administrativa amb identitat de subjecte, fet i fonament.
 - Els FETS DECLARATS PROVATS per resolucions judicials penals fermes VINCULEN l'Administració en els procediments que tramiti.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Principis (L40/2015)**
-  - Legalitat i tipicitat: reserva de llei; reglament només gradua
-  - Responsabilitat: dol o culpa; també persones jurídiques
-  - Retroactivitat només de la norma favorable
-  - Non bis in idem; preferència penal
-- **Prescripció (art. 30)**
-  - Infraccions: 3 anys / 2 anys / 6 mesos
-  - Sancions: 3 anys / 2 anys / 1 any
-  - Paralització >1 mes: es reprèn el còmput
-- **Procediment**
-  - Separació instructor/òrgan que resol; inici sempre d'ofici
-  - Reduccions de mínim 20% per pagament i reconeixement
-  - Executiva només sense recurs ordinari pendent (art. 90.3)
-  - Sense resolució en termini: CADUCITAT
-- **Local**
-  - Ordenances: convivència i espais públics sense llei sectorial
-  - Multes: 3.000 / 1.500 / 750 € (art. 141 LRBRL)
-  - Sanciona l'alcalde (art. 21.1.n)
+### Punts clau
+- **Principis (L40/2015)**: Legalitat i tipicitat: reserva de llei; reglament només gradua; Responsabilitat: dol o culpa; també persones jurídiques; Retroactivitat només de la norma favorable; Non bis in idem; preferència penal
+- **Prescripció (art. 30)**: Infraccions: 3 anys / 2 anys / 6 mesos; Sancions: 3 anys / 2 anys / 1 any; Paralització >1 mes: es reprèn el còmput
+- **Procediment**: Separació instructor/òrgan que resol; inici sempre d'ofici; Reduccions de mínim 20% per pagament i reconeixement; Executiva només sense recurs ordinari pendent (art. 90.3); Sense resolució en termini: CADUCITAT
+- **Local**: Ordenances: convivència i espais públics sense llei sectorial; Multes: 3.000 / 1.500 / 750 € (art. 141 LRBRL); Sanciona l'alcalde (art. 21.1.n)
 
 ---
 
 ## Tema 17. La responsabilitat de les administracions públiques.
 *Bloc 5 · Sanció, responsabilitat i funció pública*
 
-Normes: **L40_2015** (Llei 40/2015 de règim jurídic del sector públic), **L39_2015** (Llei 39/2015 del procediment administratiu comú), **CE1978** (Constitució espanyola de 1978).
+Normes: **L40_2015** (Llei 40/2015 de règim jurídic del sector públic); **L39_2015** (Llei 39/2015 del procediment administratiu comú); **CE1978** (Constitució espanyola de 1978).
 
 Els particulars tenen dret a ser indemnitzats per tota LESIÓ que pateixin en els seus béns i drets a conseqüència del FUNCIONAMENT NORMAL O ANORMAL dels serveis públics, llevat de força major (art. 106.2 CE). És una responsabilitat DIRECTA I OBJECTIVA regulada als arts. 32-37 de la Llei 40/2015 (requisits) i al procediment de la Llei 39/2015. Dades imprescindibles: prescripció d'1 ANY, resolució en 6 MESOS amb silenci negatiu, dictamen consultiu a partir de 50.000 € i acció de regrés per dol o culpa greu.
 
 ### 1. Fonament i requisits de la lesió
-
 - Fonament: arts. 9.3 (responsabilitat dels poders públics) i 106.2 CE; regulació bàsica: arts. 32-37 Llei 40/2015.
 - DANY efectiu, AVALUABLE econòmicament i INDIVIDUALITZAT en una persona o grup.
 - IMPUTABLE al funcionament NORMAL O ANORMAL dels serveis públics (responsabilitat OBJECTIVA: no cal culpa de l'Administració).
@@ -1236,14 +974,12 @@ Els particulars tenen dret a ser indemnitzats per tota LESIÓ que pateixin en el
 - EXCLUSIONS: FORÇA MAJOR (fet extern, imprevisible i inevitable) i els danys derivats de fets o circumstàncies que no s'haguessin pogut preveure o evitar segons L'ESTAT DELS CONEIXEMENTS de la ciència o de la tècnica (riscos del desenvolupament).
 
 ### 2. La indemnització
-
 - Es calcula segons els criteris de la legislació d'expropiació forçosa, fiscal i altres aplicables, ponderant si escau les valoracions de mercat (art. 34.2).
 - Es computa des del dia que la lesió es va produir efectivament, amb actualització a data de finalització del procediment i INTERESSOS DE DEMORA.
 - Pot substituir-se per una COMPENSACIÓ EN ESPÈCIE o pagaments PERIÒDICS si és més adequat i hi ha acord amb l'interessat.
 - La mera ANUL·LACIÓ d'un acte administratiu NO PRESSUPOSA per si sola dret a indemnització (art. 32.1, segon paràgraf).
 
 ### 3. El procediment de responsabilitat (Llei 39/2015)
-
 | Element | Regla |
 |---|---|
 | Inici | D'ofici o per RECLAMACIÓ de l'interessat; la sol·licitud especifica lesions, relació de causalitat, avaluació econòmica i moment del dany (art. 67.2) |
@@ -1255,50 +991,34 @@ Els particulars tenen dret a ser indemnitzats per tota LESIÓ que pateixin en el
 *En l'àmbit local resol l'ALCALDE (o el ple segons la quantia i el ROM); la jurisdicció competent és sempre la CONTENCIOSA ADMINISTRATIVA, fins i tot si el dany es produeix en relacions de dret privat (art. 35 Llei 40/2015).*
 
 ### 4. Supòsits especials (arts. 32-33 Llei 40/2015)
-
 - ESTAT LEGISLADOR (art. 32.3-32.6): actes legislatius no expropiatoris quan la llei ho prevegi; lleis declarades INCONSTITUCIONALS o contràries al DRET DE LA UE: cal haver obtingut sentència ferma desestimatòria contra l'actuació que va causar el dany i haver al·legat la inconstitucionalitat o la infracció; els danys indemnitzables són els produïts en els 5 ANYS anteriors a la publicació de la sentència.
 - RESPONSABILITAT CONCURRENT de diverses administracions (art. 33): gestió dimanant de fórmules conjuntes: responsabilitat SOLIDÀRIA segons l'instrument; si no, es fixa per competència, interès públic tutelat i intensitat de la intervenció; si no es pot determinar, SOLIDÀRIA.
 - Dret privat (art. 35): l'Administració respon igualment per les lesions causades quan actua en relacions de dret privat, exigible davant el contenciós.
 - CONTRACTISTES: en l'execució de contractes, respon el CONTRACTISTA dels danys derivats de l'execució, llevat que siguin conseqüència d'una ordre de l'Administració o de vicis del projecte (art. 196 LCSP).
 
 ### 5. Responsabilitat de les autoritats i del personal (art. 36)
-
 - Els particulars exigeixen la responsabilitat DIRECTAMENT A L'ADMINISTRACIÓ (mai al funcionari directament per danys en l'exercici del càrrec).
 - ACCIÓ DE REGRÉS: si l'Administració ha indemnitzat, exigeix D'OFICI en via administrativa la responsabilitat a les autoritats i personal per DOL, O CULPA O NEGLIGÈNCIA GREUS, ponderant: el resultat danyós, el grau de culpabilitat, la responsabilitat professional i la relació amb el resultat.
 - El mateix règim s'aplica als danys que autoritats i personal causin en els BÉNS DE LA MATEIXA ADMINISTRACIÓ.
 - Procediment de regrés: instrucció amb audiència; la resolució posa fi a la via administrativa.
 - RESPONSABILITAT PENAL (art. 37): la del personal i la civil derivada de delicte s'exigeix segons la legislació penal; no suspèn els procediments de responsabilitat patrimonial llevat de determinació de fets essencial.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Requisits**
-  - Art. 106.2 CE; objectiva i directa
-  - Dany efectiu, avaluable, individualitzat + nexe + antijuridicitat
-  - Excloses: força major i riscos del desenvolupament
-  - Anul·lació d'acte ≠ indemnització automàtica
-- **Procediment**
-  - Prescripció: 1 any (seqüeles: des de la determinació)
-  - Informe del servei; dictamen CJA/Consell d'Estat ≥50.000 €
-  - Resolució: 6 mesos; silenci negatiu
-  - Simplificat 30 dies si el nexe és inequívoc
-- **Especials**
-  - Lleis inconstitucionals/anti-UE: sentència prèvia + 5 anys
-  - Concurrent: solidària si no es pot determinar
-  - Contractista respon (llevat d'ordre o vici de projecte)
-- **Regrés**
-  - Exigència directa a l'Administració
-  - Regrés d'ofici per dol o culpa/negligència GREUS
+### Punts clau
+- **Requisits**: Art. 106.2 CE; objectiva i directa; Dany efectiu, avaluable, individualitzat + nexe + antijuridicitat; Excloses: força major i riscos del desenvolupament; Anul·lació d'acte ≠ indemnització automàtica
+- **Procediment**: Prescripció: 1 any (seqüeles: des de la determinació); Informe del servei; dictamen CJA/Consell d'Estat ≥50.000 €; Resolució: 6 mesos; silenci negatiu; Simplificat 30 dies si el nexe és inequívoc
+- **Especials**: Lleis inconstitucionals/anti-UE: sentència prèvia + 5 anys; Concurrent: solidària si no es pot determinar; Contractista respon (llevat d'ordre o vici de projecte)
+- **Regrés**: Exigència directa a l'Administració; Regrés d'ofici per dol o culpa/negligència GREUS
 
 ---
 
 ## Tema 18. Règim jurídic del personal al servei de les Administracions Públiques. L'Estatut Bàsic de l'Empleat Públic.
 *Bloc 5 · Sanció, responsabilitat i funció pública*
 
-Normes: **TREBEP** (RDL 5/2015 (TR Estatut bàsic de l'empleat públic)), **CE1978** (Constitució espanyola de 1978).
+Normes: **TREBEP** (RDL 5/2015 (TR Estatut bàsic de l'empleat públic)); **CE1978** (Constitució espanyola de 1978).
 
 El règim jurídic de l'ocupació pública el fixa el TREBEP (RDL 5/2015), dictat a l'empara dels arts. 103.3 i 149.1.18 CE, aplicable a l'administració LOCAL; a Catalunya el complementa el DLeg 1/1997. El tema demana les CLASSES de personal (art. 8), l'accés amb els principis d'IGUALTAT, MÈRIT I CAPACITAT, els GRUPS de classificació (A1-AP), drets i retribucions, les SITUACIONS ADMINISTRATIVES i el règim disciplinari amb els seus terminis de prescripció.
 
 ### 1. Classes de personal (arts. 8-13 TREBEP)
-
 | Classe | Vincle | Notes |
 |---|---|---|
 | FUNCIONARI DE CARRERA | Estatutari, nomenament legal | RESERVAT: exercici de potestats públiques i salvaguarda d'interessos generals (art. 9.2) |
@@ -1309,7 +1029,6 @@ El règim jurídic de l'ocupació pública el fixa el TREBEP (RDL 5/2015), dicta
 *L'OFERTA D'OCUPACIÓ PÚBLICA (art. 70) s'ha d'executar en el termini improrrogable de 3 ANYS.*
 
 ### 2. Accés i pèrdua de la condició
-
 - Principis constitucionals: IGUALTAT (art. 23.2 CE), MÈRIT I CAPACITAT (art. 103.3 CE), més publicitat, transparència i imparcialitat (art. 55 TREBEP); els ÒRGANS DE SELECCIÓ (art. 60) són col·legiats i de composició paritària; NO en poden formar part el personal d'ELECCIÓ O DESIGNACIÓ POLÍTICA, els funcionaris INTERINS ni el personal EVENTUAL, i la pertinença és sempre A TÍTOL INDIVIDUAL (no per representació).
 - Requisits (art. 56): nacionalitat espanyola (o UE per a llocs sense exercici de potestats), capacitat funcional, 16 ANYS i no excedir l'edat de jubilació, no separació per expedient disciplinari ni inhabilitació, titulació.
 - SISTEMES SELECTIUS (art. 61): OPOSICIÓ i CONCURS OPOSICIÓ (regla general); el CONCURS de valoració de mèrits, NOMÉS amb caràcter EXCEPCIONAL i per llei.
@@ -1317,7 +1036,6 @@ El règim jurídic de l'ocupació pública el fixa el TREBEP (RDL 5/2015), dicta
 - PÈRDUA (art. 63): renúncia escrita, pèrdua de la nacionalitat, sanció disciplinària de SEPARACIÓ DEL SERVEI, pena principal o accessòria d'INHABILITACIÓ absoluta o especial, i JUBILACIÓ total (forçosa als 65 anys amb possibilitat de prolongar fins als 70).
 
 ### 3. Grups de classificació (art. 76 i DT 3a) i estructura
-
 | Grup | Titulació exigida |
 |---|---|
 | A1 / A2 | Títol universitari de GRAU (la subdivisió depèn del nivell de responsabilitat i les proves) |
@@ -1328,14 +1046,12 @@ El règim jurídic de l'ocupació pública el fixa el TREBEP (RDL 5/2015), dicta
 *L'ordenació es fa mitjançant les RELACIONS DE LLOCS DE TREBALL (RLT, art. 74) i la PLANTILLA pressupostària; els cossos i escales locals: habilitació nacional, administració general i administració especial.*
 
 ### 4. Drets, jornada i retribucions
-
 - Drets INDIVIDUALS (art. 14): inamovibilitat de la condició, exercici efectiu de les funcions, progressió en la CARRERA PROFESSIONAL, retribucions, formació, negociació col·lectiva (exercits col·lectivament: art. 15, inclou vaga i sindicació).
 - VACANCES: 22 DIES HÀBILS per any complet de servei (art. 50); PERMISOS de l'art. 48: entre d'altres, trasllat de domicili, deures inexcusables, exàmens finals, i 6 DIES l'any per ASSUMPTES PARTICULARS (art. 48.k); permisos per conciliació de l'art. 49 (naixement, adopció, lactància, violència de gènere).
 - RETRIBUCIONS (arts. 21-24): BÀSIQUES: SOU (per subgrup), TRIENNIS (antiguitat: 3 anys) i PAGUES EXTRAORDINÀRIES (DUES l'any, juny i desembre); COMPLEMENTÀRIES: per nivell/carrera, per característiques del lloc (especial dificultat, dedicació, responsabilitat), per RENDIMENT (productivitat, avaluació de l'acompliment) i gratificacions per serveis extraordinaris.
 - AVALUACIÓ DE L'ACOMPLIMENT (art. 20): criteris de transparència, objectivitat, imparcialitat i no-discriminació; condiciona la carrera horitzontal i part de les retribucions.
 
 ### 5. Situacions administratives (arts. 85-91)
-
 - SERVEI ACTIU: exercici normal de funcions.
 - SERVEIS ESPECIALS: càrrecs electes, alts càrrecs, etc.; es computa el temps a tots els efectes i hi ha RESERVA de lloc i destinació.
 - SERVEI EN ALTRES ADMINISTRACIONS: per transferència o per processos de mobilitat.
@@ -1343,31 +1059,322 @@ El règim jurídic de l'ocupació pública el fixa el TREBEP (RDL 5/2015), dicta
 - SUSPENSIÓ DE FUNCIONS: ferma (per sanció o pena: priva de l'exercici i, si excedeix 6 MESOS, de la reserva del lloc) o provisional.
 
 ### 6. Deures i règim disciplinari (títols III i VII)
-
 - DEURES I CODI DE CONDUCTA (arts. 52-54): principis ètics (servei a l'interès general, imparcialitat, abstenció en conflicte d'interessos) i de conducta (tracte, diligència, no acceptar regals); INCOMPATIBILITATS: Llei 53/1984 (segona activitat només amb autorització excepcional).
 - FALTES: MOLT GREUS (art. 95.2: incompliment del deure de fidelitat a la CE, discriminació, abandonament del servei, publicació indeguda de secrets oficials, notòria manca de rendiment, assetjament); les greus i lleus les fixen les lleis de desplegament (a l'àmbit local, també el TRRL).
 - SANCIONS (art. 96): SEPARACIÓ DEL SERVEI (només per faltes MOLT GREUS; per a interins, revocació del nomenament), suspensió de funcions FINS A 6 ANYS, trasllat forçós, DEMÈRIT i apercebiment.
 - PRESCRIPCIÓ (art. 97): faltes: molt greus 3 ANYS, greus 2 ANYS, lleus 6 MESOS; sancions: molt greus 3 ANYS, greus 2 ANYS, lleus 1 ANY.
 - Procediment amb separació instructor/resolutor, mesures provisionals (suspensió provisional màxima de 6 MESOS llevat de paralització imputable) i presumpció d'innocència.
 
-### 🧠 Repàs ràpid · esquema clau
-- **Classes (art. 8)**
-  - Carrera, interí (vacant 3 anys; acumulació 9/18 mesos)
-  - Laboral, eventual (confiança), directiu (art. 13)
-  - Potestats públiques: només funcionaris (art. 9.2)
-  - OOP: executar en 3 anys (art. 70)
-- **Accés**
-  - Igualtat, mèrit, capacitat + publicitat
-  - Oposició o concurs oposició; concurs només per llei
-  - Pèrdua: renúncia, nacionalitat, separació, inhabilitació, jubilació
-- **Grups i retribucions**
-  - A1/A2 grau · B tècnic sup. · C1 batxiller · C2 ESO · AP
-  - Bàsiques: sou, triennis, 2 pagues extres
-  - Complementàries: lloc, carrera, rendiment
-  - Vacances 22 dies hàbils (art. 50)
-- **Disciplinari**
-  - Faltes: 3 anys / 2 anys / 6 mesos · sancions: 3/2/1
-  - Separació del servei: només molt greus
-  - Suspensió de funcions: fins a 6 anys
+### Punts clau
+- **Classes (art. 8)**: Carrera, interí (vacant 3 anys; acumulació 9/18 mesos); Laboral, eventual (confiança), directiu (art. 13); Potestats públiques: només funcionaris (art. 9.2); OOP: executar en 3 anys (art. 70)
+- **Accés**: Igualtat, mèrit, capacitat + publicitat; Oposició o concurs oposició; concurs només per llei; Pèrdua: renúncia, nacionalitat, separació, inhabilitació, jubilació
+- **Grups i retribucions**: A1/A2 grau · B tècnic sup. · C1 batxiller · C2 ESO · AP; Bàsiques: sou, triennis, 2 pagues extres; Complementàries: lloc, carrera, rendiment; Vacances 22 dies hàbils (art. 50)
+- **Disciplinari**: Faltes: 3 anys / 2 anys / 6 mesos · sancions: 3/2/1; Separació del servei: només molt greus; Suspensió de funcions: fins a 6 anys
 
 ---
+
+## Tema 111. Codi tècnic de l'edificació (CTE): Document bàsic HS. Salubritat. Higiene, salut i protecció del medi ambient.
+*Bloc 8 · Específic · CTE (HS, HR, SUA), accessibilitat i ascensors*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+El Document bàsic HS (Salubritat) del CTE desplega l'exigència bàsica de HIGIENE, SALUT I PROTECCIÓ DEL MEDI AMBIENT (art. 13 de la part I del CTE, RD 314/2006): reduir a límits acceptables el risc que els usuaris pateixin molèsties o malalties dins dels edificis i que els edificis deteriorin el medi ambient. Té sis seccions, de HS1 a HS6. A l'examen cauen la llista de seccions, l'àmbit de l'HS3 (habitatges) i les xifres de l'HS4 i l'HS5, que es tornen a estudiar al tema 144 (aigua) i al 147-148 (evacuació).
+
+### 1. Estructura del DB HS
+| Secció | Exigència | Idea clau |
+|---|---|---|
+| HS 1 | Protecció davant la HUMITAT | Limitar la presència d'aigua procedent de precipitacions, del terreny o de condensacions |
+| HS 2 | Recollida i evacuació de RESIDUS | Espais per a la recollida selectiva i l'evacuació dels residus ordinaris |
+| HS 3 | Qualitat de l'AIRE INTERIOR | Ventilació suficient per eliminar contaminants (habitatges) |
+| HS 4 | SUBMINISTRAMENT D'AIGUA | Aigua apta per al consum de manera sostenible, amb estalvi i sense retorns |
+| HS 5 | EVACUACIÓ D'AIGÜES | Evacuació de les aigües residuals i pluvials de manera independent o conjunta |
+| HS 6 | Protecció davant l'exposició al RADÓ | Limitar l'entrada de radó procedent del terreny |
+*L'HS 6 es va incorporar amb la modificació del CTE del RD 732/2019.*
+
+### 2. HS 1: protecció davant la humitat
+- S'aplica als MURS i SÒLS en contacte amb el terreny i als TANCAMENTS en contacte amb l'aire exterior (façanes i cobertes).
+- Per a murs i sòls, el GRAU D'IMPERMEABILITAT mínim depèn de la PRESÈNCIA D'AIGUA al terreny (baixa, mitjana o alta) i del COEFICIENT DE PERMEABILITAT del terreny.
+- Per a façanes, depèn de la ZONA PLUVIOMÈTRICA i del GRAU D'EXPOSICIÓ AL VENT; per a cobertes, es fixen solucions constructives (pendents, impermeabilització, desguassos).
+- El DB defineix solucions constructives segons el grau exigit i condicions dels punts singulars (juntes, trobades, arrencades).
+
+### 3. HS 2 i HS 3: residus i qualitat de l'aire
+- HS 2: els edificis d'habitatges han de disposar d'un ESPAI D'EMMAGATZEMATGE IMMEDIAT a cada habitatge per a les fraccions de residus i, segons el sistema de recollida municipal, d'un MAGATZEM DE CONTENIDORS o d'un ESPAI DE RESERVA.
+- HS 3: s'aplica als HABITATGES i, en tots els edificis, als MAGATZEMS DE RESIDUS, TRASTERS, APARCAMENTS I GARATGES; als locals d'altres usos (oficines, escoles, equipaments) la qualitat de l'aire es regula pel RITE (IT 1.1.4.2).
+- Els habitatges han de tenir un sistema de ventilació GENERAL (híbrid o mecànic) que garanteixi els cabals mínims, amb ADMISSIÓ als locals secs (dormitoris, estar) i EXTRACCIÓ als humits (cuina, banys).
+- Les cuines han de tenir, a més, un sistema d'extracció addicional dels vapors i contaminants de la cocció.
+
+### 4. HS 4: subministrament d'aigua
+| Paràmetre | Valor |
+|---|---|
+| Pressió mínima als punts de consum | 100 kPa en aixetes comunes; 150 kPa en fluxors i escalfadors |
+| Pressió màxima als punts de consum | 500 kPa |
+| Temperatura de l'ACS als punts de consum | Entre 50 °C i 65 °C |
+| Xarxa de retorn d'ACS | Obligatòria si la canonada d'anada fins al punt més allunyat fa 15 m o més |
+*Cal instal·lar dispositius ANTIRETORN per evitar la inversió del sentit del flux i comptadors que permetin la comptabilització dels consums.*
+
+L'aigua subministrada ha de complir la normativa de qualitat d'aigua de consum humà (avui el RD 3/2023) i els materials no l'han d'alterar.
+
+### 5. HS 5: evacuació d'aigües
+- La xarxa pot ser SEPARATIVA (residuals i pluvials per conductes diferents) o MIXTA; si la xarxa pública és separativa, la de l'edifici també ho ha de ser.
+- Els TANCAMENTS HIDRÀULICS (sifons, pericons sifònics) impedeixen el pas de l'aire de la xarxa als locals; la seva altura mínima és de 50 mm (70 mm en usos discontinus) i la màxima de 100 mm.
+- La VENTILACIÓ PRIMÀRIA prolonga les baixants per sobre de la coberta; en edificis alts o amb molts aparells pot caldre ventilació secundària o terciària.
+- Les xarxes horitzontals han de tenir PENDENT suficient i registres als canvis de direcció per permetre'n el manteniment.
+
+### 6. HS 6: protecció davant el radó
+- El RADÓ és un gas radioactiu natural que prové del terreny; el DB fixa un NIVELL DE REFERÈNCIA de 300 Bq/m³ de concentració mitjana anual a l'interior dels locals habitables.
+- S'aplica als edificis situats en els municipis de les ZONES I i II que figuren a l'apèndix del DB, segons el potencial de radó.
+- Solucions: BARRERA DE PROTECCIÓ (membrana sota els locals), ESPAI DE CONTENCIÓ VENTILAT entre el terreny i l'edifici, o DESPRESSURITZACIÓ del terreny.
+- A la ZONA II, que té més potencial, cal combinar la barrera amb un espai de contenció ventilat o amb la despressurització; a la ZONA I, n'hi ha prou amb una de les solucions.
+
+### Punts clau
+- **Estructura**: HS1 humitat · HS2 residus · HS3 aire · HS4 aigua · HS5 evacuació · HS6 radó; Exigència de l'art. 13 de la part I del CTE
+- **HS 3**: Habitatges + magatzems de residus, trasters i aparcaments; Resta d'usos: RITE; Admissió en locals secs, extracció en humits
+- **HS 4**: Pressió mínima 100 kPa (150 fluxors i escalfadors), màxima 500 kPa; ACS entre 50 i 65 °C; Retorn d'ACS si l'anada fa 15 m o més
+- **HS 5 i HS 6**: Tancament hidràulic 50-100 mm (70 en ús discontinu); Radó: 300 Bq/m³; zones I i II; Barrera, espai de contenció ventilat o despressurització
+
+---
+
+## Tema 112. Codi tècnic de l'edificació (CTE): Document bàsic HR. Protecció davant el soroll.
+*Bloc 8 · Específic · CTE (HS, HR, SUA), accessibilitat i ascensors*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+El Document bàsic HR (Protecció davant el soroll) del CTE limita el risc de molèsties o malalties que el SOROLL pot produir als usuaris dels edificis. Fixa valors límit d'AÏLLAMENT ACÚSTIC a soroll aeri i a soroll d'impactes, de TEMPS DE REVERBERACIÓ i condicions per al soroll i les vibracions de les instal·lacions. A l'examen cauen l'àmbit (i les exclusions), la nomenclatura dels índexs i els valors de 50/55 dBA i 65/60 dB.
+
+### 1. Àmbit d'aplicació
+S'aplica als edificis de nova construcció i, en edificis existents, a les rehabilitacions integrals. En queden EXCLOSOS:
+
+- Els RECINTES I EDIFICIS DE PÚBLICA CONCURRÈNCIA destinats a ESPECTACLES (auditoris, sales de música, teatres, cinemes), que són objecte d'un estudi especial.
+- Els recintes i edificis d'ACTIVITATS INDUSTRIALS.
+- Els recintes HABITABLES I PROTEGITS destinats a activitats amb nivells de soroll elevat que requereixen un estudi específic, i les AULES i sales de conferències de volum superior a 350 m³ quant al temps de reverberació.
+- Les obres d'ampliació, modificació, reforma o rehabilitació d'edificis existents, llevat de la rehabilitació integral.
+
+### 2. Recintes i magnituds
+| Concepte | Definició o significat |
+|---|---|
+| Recinte PROTEGIT | Recinte habitable amb exigències acústiques més altes: dormitoris, estances, aules, biblioteques, despatxos, sales d'estar |
+| Recinte HABITABLE | Destinat a l'ús de persones (inclou cuines, banys, passadissos d'habitatge) |
+| Recinte d'INSTAL·LACIONS / d'ACTIVITAT | Conté equips d'instal·lacions o hi té lloc una activitat amb soroll superior al de l'ús residencial |
+| DnT,A | Diferència de nivells estandarditzada ponderada A entre recintes interiors (soroll aeri), en dBA |
+| L'nT,w | Nivell global de pressió de soroll d'impactes estandarditzat, en dB |
+| D2m,nT,Atr | Diferència de nivells estandarditzada ponderada A per a soroll de trànsit, entre l'exterior i l'interior (façanes) |
+| T | Temps de reverberació, en segons |
+*Com més alt és el DnT,A millor és l'aïllament; com més baix és L'nT,w millor és la protecció enfront dels impactes.*
+
+### 3. Valors límit d'aïllament
+| Situació | Soroll aeri | Soroll d'impactes |
+|---|---|---|
+| Recinte protegit i recinte d'una ALTRA unitat d'ús | DnT,A ≥ 50 dBA | L'nT,w ≤ 65 dB |
+| Recinte protegit i recinte d'INSTAL·LACIONS o d'ACTIVITAT | DnT,A ≥ 55 dBA | L'nT,w ≤ 60 dB |
+| Recinte habitable i recinte d'una altra unitat d'ús | DnT,A ≥ 45 dBA | Sense exigència general |
+*Per a les façanes, l'aïllament D2m,nT,Atr exigit depèn de l'índex de soroll dia Ld de la zona; el mínim és de 30 dBA.*
+
+### 4. Temps de reverberació i absorció
+- AULES i SALES DE CONFERÈNCIES buides (sense ocupació ni mobiliari) de volum fins a 350 m³: T ≤ 0,7 s; si s'inclouen les butaques: T ≤ 0,5 s.
+- RESTAURANTS i MENJADORS buits: T ≤ 0,9 s.
+- ZONES COMUNES d'edificis d'ús residencial públic, docent o hospitalari confrontants amb recintes protegits: s'exigeix una àrea d'absorció acústica equivalent mínima (0,2 m² per cada m³ de volum).
+- La reverberació es controla amb materials absorbents (falsos sostres, revestiments) i amb el mobiliari.
+
+### 5. Soroll i vibracions de les instal·lacions
+- Els equips s'han d'instal·lar sobre SISTEMES ANTIVIBRATORIS (bancades, suports elàstics) i les conduccions han de tenir connexions flexibles i passos per elements constructius amb materials elàstics.
+- Els recintes d'instal·lacions han de tenir l'aïllament exigit i els equips han de respectar els nivells d'emissió fixats per la normativa de soroll (a Catalunya, Llei 16/2002 i Decret 176/2009).
+- Cal limitar la velocitat de l'aire als conductes i els nivells de potència acústica dels equips exteriors (per exemple, unitats de climatització en cobertes).
+
+### 6. Justificació i control
+- OPCIÓ SIMPLIFICADA: solucions constructives tabulades per a elements de separació verticals i horitzontals i per a façanes.
+- OPCIÓ GENERAL: mètode de càlcul basat en les normes UNE-EN ISO 12354, que té en compte les transmissions indirectes pels flancs.
+- Mesures IN SITU: es considera que es compleix si els valors mesurats no difereixen dels exigits més d'una tolerància de 3 dBA (soroll aeri), 3 dB (impactes) i 0,1 s (reverberació).
+- La Guia d'aplicació del DB HR i el Catàleg d'elements constructius faciliten la tria de solucions.
+
+### Punts clau
+- **Àmbit**: Obra nova i rehabilitació integral; Exclosos: espectacles, activitats industrials, reformes parcials
+- **Límits**: Protegit vs altra unitat d'ús: 50 dBA i 65 dB; Protegit vs instal·lacions o activitat: 55 dBA i 60 dB; Habitable vs altra unitat d'ús: 45 dBA; Façanes: segons Ld, mínim 30 dBA
+- **Reverberació**: Aules buides ≤ 0,7 s (amb butaques ≤ 0,5 s); Restaurants i menjadors ≤ 0,9 s; Zones comunes: 0,2 m² d'absorció per m³
+- **Control**: Opció simplificada o general (UNE-EN ISO 12354); Toleràncies in situ: 3 dBA, 3 dB, 0,1 s
+
+---
+
+## Tema 113. Codi tècnic de l'edificació (CTE): Document bàsic SUA. Seguretat d'utilització i accessibilitat. Objecte, àmbit d'aplicació, criteris generals i seguretat davant el risc de caigudes.
+*Bloc 8 · Específic · CTE (HS, HR, SUA), accessibilitat i ascensors*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+El Document bàsic SUA (Seguretat d'utilització i accessibilitat) del CTE desplega l'exigència bàsica de l'art. 12 de la part I: reduir a límits acceptables el risc que els usuaris pateixin DANYS IMMEDIATS en l'ús previst de l'edifici, i facilitar l'accés i la utilització NO DISCRIMINATORIA, independent i segura a les persones amb discapacitat. Té nou seccions; el tema se centra en l'objecte, l'àmbit, els criteris generals i la SUA 1 (risc de caigudes), plena de xifres que es pregunten sovint.
+
+### 1. Objecte i seccions
+| Secció | Risc que limita |
+|---|---|
+| SUA 1 | Caigudes |
+| SUA 2 | Impacte o atrapament |
+| SUA 3 | Immobilització en recintes |
+| SUA 4 | Il·luminació inadequada |
+| SUA 5 | Situacions d'alta ocupació |
+| SUA 6 | Ofegament |
+| SUA 7 | Vehicles en moviment |
+| SUA 8 | Acció del llamp |
+| SUA 9 | Accessibilitat |
+*Fins a la reforma de 2010 era el DB SU; l'accessibilitat (SUA 9) s'hi va afegir arran de la normativa estatal de no-discriminació.*
+
+### 2. Àmbit i criteris generals d'aplicació
+- S'aplica als edificis inclosos a l'art. 2 de la part I del CTE: obra nova i intervencions en edificis existents (ampliació, reforma o canvi d'ús), a la part afectada.
+- En les intervencions en edificis existents s'ha d'evitar que la intervenció EMPITJORI les condicions de seguretat i d'accessibilitat prèvies.
+- Quan l'aplicació de les condicions d'accessibilitat no sigui tècnicament o econòmicament viable, o sigui incompatible amb la protecció d'un edifici, es poden aplicar les solucions que permetin el MÀXIM GRAU D'ADEQUACIÓ EFECTIVA (ajustos raonables), justificant-ho al projecte.
+- Els documents de suport (DA DB-SUA) i la Guia d'aplicació aclareixen l'aplicació a edificis existents.
+
+### 3. SUA 1: relliscositat dels sòls
+| Classe | Resistència Rd | Ús típic |
+|---|---|---|
+| 0 | Rd ≤ 15 | Sense exigència (zones d'ús restringit) |
+| 1 | 15 < Rd ≤ 35 | Zones interiors SEQUES amb pendent inferior al 6 % |
+| 2 | 35 < Rd ≤ 45 | Zones interiors HUMIDES (entrades des de l'exterior, banys, cuines, terrasses cobertes) amb pendent inferior al 6 % |
+| 3 | Rd > 45 | Zones EXTERIORS, PISCINES i DUTXES |
+*Les zones interiors amb pendent igual o superior al 6 % i les escales pugen una classe.*
+
+### 4. SUA 1: discontinuïtats i desnivells
+- Les imperfeccions o irregularitats del paviment no poden suposar una diferència de nivell de més de 6 mm.
+- Els desnivells que no excedeixin 5 cm s'han de resoldre amb un pendent que no superi el 25 %.
+- En zones de circulació, el sòl no pot tenir perforacions per on es pugui introduir una esfera de 1,5 cm de diàmetre.
+- Cal BARRERA DE PROTECCIÓ als desnivells superiors a 55 cm (llevat que la disposició constructiva faci molt improbable la caiguda).
+- Altura de les barreres: com a mínim 0,90 m quan la diferència de cota que protegeixen no excedeix 6 m, i 1,10 m en la resta de casos.
+- Les barreres no poden tenir obertures que deixin passar una ESFERA DE 10 cm de diàmetre i, on hi pugui haver infants, no han de ser fàcilment ESCALABLES.
+
+### 5. SUA 1: escales i rampes
+| Element | Condició (ús general) |
+|---|---|
+| Estesa (H) | Mínim 28 cm |
+| Contrapetja (C) | Entre 13 i 17,5 cm |
+| Relació | 54 cm ≤ 2C + H ≤ 70 cm |
+| Trams | Mínim 3 esglaons; altura màxima salvada per tram 3,20 m |
+| Rampes en general | Pendent màxim del 12 % |
+| Rampes d'itinerari accessible | 10 % (tram < 3 m), 8 % (tram < 6 m), 6 % (resta) |
+*L'amplada útil dels trams d'escala depèn de l'ús i del nombre d'ocupants (DB SI per a l'evacuació).*
+
+### 6. Altres seccions d'interès municipal
+- SUA 4: l'ENLLUMENAT D'EMERGÈNCIA ha de proporcionar com a mínim 1 lux a l'eix dels recorreguts d'evacuació i 5 lux als equips de seguretat i quadres de distribució, amb una autonomia mínima d'1 hora.
+- SUA 6: piscines d'ús col·lectiu: profunditat i senyalització de zones de fins a 1,40 m i de més, i pendent del fons limitat.
+- SUA 8: cal instal·lació de protecció contra el llamp quan la FREQÜÈNCIA ESPERADA d'impactes (Ne) és superior al RISC ADMISSIBLE (Na).
+- SUA 9: itinerari accessible, ascensor accessible quan hi ha més de 2 plantes o més de 12 habitatges per sobre de l'entrada, places d'aparcament i seients reservats, serveis higiènics accessibles i senyalització.
+
+### Punts clau
+- **SUA**: Art. 12 part I CTE: danys immediats + accessibilitat; 9 seccions: caigudes, impacte, immobilització, il·luminació, alta ocupació, ofegament, vehicles, llamp, accessibilitat
+- **Relliscositat**: Classe 1: interiors secs; 2: interiors humits; 3: exteriors, piscines i dutxes; Pendent ≥ 6 %: una classe més
+- **Desnivells**: Irregularitats ≤ 6 mm; desnivell ≤ 5 cm amb pendent ≤ 25 %; Barrera si desnivell > 55 cm; Barrera 0,90 m (fins a 6 m de cota) o 1,10 m; esfera de 10 cm
+- **Escales i rampes**: Estesa ≥ 28 cm; contrapetja 13-17,5 cm; 54 ≤ 2C+H ≤ 70; Mínim 3 esglaons; màxim 3,20 m per tram; Rampes ≤ 12 %; accessibles 10/8/6 %
+
+---
+
+## Tema 114. Accessibilitat a Catalunya: normativa tècnica. Llei 13/2014, de 30 d'octubre, d'accessibilitat; Decret 209/2023, de 28 de novembre, pel qual s'aprova el Codi d'accessibilitat de Catalunya, i Ordre TMA/851/2021, de 23 de juliol, per la qual es desenvolupa el document tècnic de condicions bàsiques d'accessibilitat i no discriminació per a l'accés i la utilització dels espais públics urbanitzats. Condicions d'accessibilitat en edificis, espais públics i establiments.
+*Bloc 8 · Específic · CTE (HS, HR, SUA), accessibilitat i ascensors*
+
+Normes: **L13_2014** (Llei 13/2014, del 30 d'octubre, d'accessibilitat); **D209_2023** (Decret 209/2023, de 28 de novembre, Codi d'accessibilitat de Catalunya); **TMA851_2021** (Ordre TMA/851/2021, de 23 de juliol, condicions bàsiques d'accessibilitat dels espais públics urbanitzats); **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+L'accessibilitat a Catalunya es regeix per la LLEI 13/2014, d'accessibilitat, i el seu reglament, el CODI D'ACCESSIBILITAT DE CATALUNYA (Decret 209/2023), que va derogar el Codi de 1995. Per als espais públics urbanitzats hi ha, a més, la normativa bàsica estatal de l'ORDRE TMA/851/2021, i per als edificis, el DB SUA 9 del CTE. El tema demana els conceptes de la llei, l'estructura del Codi, les condicions dels itineraris i l'obligació municipal dels plans d'accessibilitat.
+
+### 1. Marc normatiu
+| Norma | Àmbit |
+|---|---|
+| RDL 1/2013 (Llei general de drets de les persones amb discapacitat) | Marc estatal d'igualtat d'oportunitats i accessibilitat universal |
+| Ordre TMA/851/2021 | Condicions bàsiques d'accessibilitat dels ESPAIS PÚBLICS URBANITZATS (substitueix l'Ordre VIV/561/2010) |
+| CTE DB SUA 9 | Accessibilitat als EDIFICIS |
+| Llei 13/2014, del 30 d'octubre | Llei catalana d'accessibilitat |
+| Decret 209/2023, de 28 de novembre | Codi d'accessibilitat de Catalunya (deroga el Decret 135/1995 i el Decret 97/2002) |
+*Quan concorren normes, s'aplica la més exigent en cada aspecte.*
+
+### 2. Conceptes de la Llei 13/2014
+- ACCESSIBILITAT (art. 3.a): condicions de comprensibilitat i usabilitat perquè tothom pugui fer servir l'entorn amb seguretat, comoditat i la màxima autonomia.
+- DISSENY UNIVERSAL o per a tothom (art. 3.b): dissenyar perquè, SENSE ADAPTACIONS, totes les persones hi puguin accedir.
+- BARRERES (art. 3.c): ARQUITECTÒNIQUES, EN LA COMUNICACIÓ i D'ACTITUD.
+- Espais urbans d'ús públic (art. 6): ESPAIS VIARIS i ESPAIS LLIURES.
+- El planejament, els projectes d'urbanització i els d'obres ordinàries han d'incloure a la memòria un APARTAT JUSTIFICATIU de l'accessibilitat (art. 7.2).
+
+### 3. El Codi d'accessibilitat (Decret 209/2023)
+- Estructura: un article únic que aprova el Codi, amb 11 CAPÍTOLS, 199 ARTICLES i 15 ANNEXOS (territori, edificació, transport, productes, serveis, gestió, targeta d'aparcament, Consell per a la Promoció de l'Accessibilitat, inspecció i sancions, distintiu de qualitat).
+- Objecte (art. 1): accessibilitat universal FÍSICA, SENSORIAL i COGNITIVA.
+- Entrada en vigor: 3 MESOS després de la publicació al DOGC.
+- Ens locals: ordenances, projectes i planejament han de respectar el Codi; l'ens local ha d'ordenar la SUSPENSIÓ D'OBRES si en detecta incompliments (art. 4.2), i el planejament i els projectes d'urbanització no s'aproven si tenen mancances d'accessibilitat (art. 7).
+- Elements NOUS i EXISTENTS (art. 5): les reformes d'elements nous han de complir les condicions d'obra nova.
+
+### 4. Espais públics urbanitzats
+| Element | Condició |
+|---|---|
+| Itinerari de vianants accessible (Ordre TMA/851/2021) | Amplada lliure mínima 1,80 m; altura lliure mínima 2,20 m |
+| Pendents de l'itinerari accessible | Transversal màxim 2 %; longitudinal màxim 6 % |
+| Passos intermedis (Codi, art. 9.5) | Cada 250 m com a màxim en trams llargs |
+| Reurbanització integral (Codi, art. 13.2) | Tram de més de 250 m, més del 50 % de la via o 4 carrers transversals: compliment complet |
+| Reforma puntual (Codi, art. 13.3) | Tram més curt: com a mínim l'apartat 1.3 de l'annex 2a |
+*Les solucions alternatives s'admeten amb un informe tècnic adjunt al projecte quan l'orografia o l'ús ho justifiquen (art. 13.11).*
+
+### 5. Edificis i establiments
+- Els edificis d'ús públic han de disposar d'un ITINERARI ACCESSIBLE que comuniqui l'entrada principal amb la via pública i amb els espais d'ús públic.
+- Cal ASCENSOR ACCESSIBLE (o rampa) quan s'han de salvar més de 2 plantes des d'alguna entrada accessible o quan hi ha més de 12 habitatges en plantes sense entrada accessible (DB SUA 9).
+- Places d'aparcament accessibles i seients reservats per a usuaris de cadira de rodes en espais amb seients fixos, i serveis higiènics accessibles.
+- Senyalització i informació accessible (sistemes de bucle magnètic, senyalització tàctil) als establiments d'ús públic.
+
+### 6. Plans municipals d'accessibilitat
+- Els municipis han d'ELABORAR, APROVAR I EXECUTAR el pla municipal d'accessibilitat i fixar ANUALMENT les actuacions i el pressupost (art. 5.1.b Llei 13/2014).
+- Contingut mínim (art. 42.2): DIAGNOSI, ACTUACIONS, PRIORITATS, CONTROL I MANTENIMENT i termini de REVISIÓ.
+- El Codi (art. 13.1) dona un màxim de 3 ANYS des de la seva entrada en vigor per elaborar o revisar el pla; l'execució té un termini de 8 ANYS als municipis de més de 50.000 habitants, com CORNELLÀ.
+- El pla es pot integrar al pla d'actuació municipal o al pla de mobilitat urbana, i s'ha de publicar a internet (art. 44).
+
+### Punts clau
+- **Normes**: Llei 13/2014 + Codi (Decret 209/2023); Ordre TMA/851/2021 (espais públics) i CTE DB SUA 9 (edificis)
+- **Codi**: 11 capítols, 199 articles, 15 annexos; Vigor 3 mesos després del DOGC; Suspensió d'obres si hi ha incompliments
+- **Espai públic**: Itinerari 1,80 m d'amplada i 2,20 m d'altura; Pendents: transversal 2 %, longitudinal 6 %; Reurbanització integral > 250 m, > 50 % o 4 transversals
+- **Plans**: Diagnosi, actuacions, prioritats, manteniment, revisió; Execució en 8 anys (> 50.000 hab.)
+
+---
+
+## Tema 115. Aparells elevadors: ITC AEM 1 "Ascensors" (RD 355/2024) i requisits de seguretat dels ascensors (RD 203/2016). Conceptes generals, tipus d'elevadors, instal·lació, manteniment i inspeccions.
+*Bloc 8 · Específic · CTE (HS, HR, SUA), accessibilitat i ascensors*
+
+Normes: **RD355_2024** (RD 355/2024, ITC AEM 1 «Ascensors»); **RD203_2016** (RD 203/2016, requisits essencials de seguretat dels ascensors).
+
+Els ASCENSORS són aparells d'elevació amb un règim propi de seguretat industrial: la seva COMERCIALITZACIÓ i els requisits essencials de disseny i fabricació els regula el RD 203/2016 (que transposa la Directiva 2014/33/UE), i la POSADA EN SERVEI, el MANTENIMENT i les INSPECCIONS, la ITC AEM 1 «Ascensors», aprovada pel RD 355/2024 en el marc del Reglament d'aparells d'elevació i manteniment. Per a un tècnic municipal interessen els conceptes, els agents, els tipus d'ascensor i les obligacions del titular dels edificis públics.
+
+### 1. Marc normatiu
+| Norma | Què regula |
+|---|---|
+| Directiva 2014/33/UE i RD 203/2016 | Requisits essencials de SEGURETAT, avaluació de la conformitat, MARCAT CE dels ascensors i dels components de seguretat |
+| RD 355/2024 (ITC AEM 1 «Ascensors») | Instal·lació, posada en servei, MANTENIMENT, INSPECCIONS PERIÒDIQUES i modificacions dels ascensors |
+| CTE DB SUA 9 | Condicions de l'ASCENSOR ACCESSIBLE |
+| Normes UNE-EN 81-20 i 81-50 | Regles de seguretat per a la construcció i la instal·lació (presumpció de conformitat) |
+*La ITC AEM 1 de 2024 substitueix la del RD 88/2013.*
+
+### 2. Concepte i àmbit
+- ASCENSOR (RD 203/2016): aparell d'elevació que serveix NIVELLS DEFINITS, amb un HABITACLE que es desplaça al llarg de GUIES RÍGIDES inclinades MÉS DE 15° respecte de l'horitzontal, destinat al transport de persones, de persones i objectes o només d'objectes si l'habitacle és accessible.
+- Queden fora de la Directiva, entre d'altres, els aparells la VELOCITAT dels quals no supera 0,15 m/s (regulats per la directiva de màquines), els ascensors de les obres de construcció i els funiculars.
+- Els COMPONENTS DE SEGURETAT (annex III) també porten marcat CE: dispositius de BLOQUEIG DE PORTES, PARACAIGUDES, LIMITADORS DE VELOCITAT, AMORTIDORS, dispositius contra el moviment incontrolat de la cabina i vàlvules de ruptura en hidràulics.
+- Abans de comercialitzar-lo, l'INSTAL·LADOR ha de sotmetre l'ascensor a un procediment d'avaluació de la conformitat, posar-hi el MARCAT CE i emetre la DECLARACIÓ UE DE CONFORMITAT.
+
+### 3. Tipus d'ascensors
+| Tipus | Funcionament | Observacions |
+|---|---|---|
+| ELECTROMECÀNIC (tracció) | Cables d'acer i politja motora accionats per un grup tractor, amb CONTRAPÈS | Amb sala de màquines o SENSE SALA DE MÀQUINES (motor dins del recinte); avui amb motors síncrons i variador de freqüència |
+| HIDRÀULIC | Pistó i central hidràulica que impulsa oli | Recorreguts curts; consum més alt; sense contrapès |
+| Plataformes elevadores i salvaescales | Per a persones amb mobilitat reduïda | Velocitat baixa; règim de la directiva de màquines |
+| Muntacàrregues | Només objectes, habitacle no accessible | Règim de màquines si no és accessible |
+*La tria depèn del recorregut, del trànsit, de l'espai disponible i del consum energètic.*
+
+### 4. Agents i obligacions
+- TITULAR o propietari (per exemple, l'Ajuntament en els seus equipaments): ha de CONTRACTAR el MANTENIMENT amb una EMPRESA CONSERVADORA habilitada, impedir-ne l'ús quan no ofereixi garanties de seguretat i encarregar les INSPECCIONS PERIÒDIQUES dins dels terminis.
+- EMPRESA CONSERVADORA: revisa i manté l'ascensor en les condicions de seguretat, atén les avaries i ha de comunicar a l'òrgan competent qualsevol situació de risc greu i immobilitzar l'aparell si cal.
+- INSTAL·LADOR: munta l'ascensor, fa les proves i lliura la documentació per a la posada en servei.
+- ORGANISMES DE CONTROL (a Catalunya, ENTITATS D'INSPECCIÓ I CONTROL): fan les inspeccions inicials i periòdiques i qualifiquen els defectes (lleus, greus o molt greus).
+
+### 5. Instal·lació, manteniment i inspeccions
+- La POSADA EN SERVEI exigeix la inscripció de l'ascensor al registre de l'òrgan competent de la comunitat autònoma, amb la documentació de l'instal·lador i el contracte de manteniment.
+- El MANTENIMENT PREVENTIU és periòdic i obligatori; les revisions i les actuacions s'han de registrar.
+- Les INSPECCIONS PERIÒDIQUES tenen una periodicitat que depèn de l'ús de l'edifici: més freqüent als LLOCS DE PÚBLICA CONCURRÈNCIA i edificis industrials que als edificis d'habitatges.
+- Un defecte MOLT GREU comporta la PARALITZACIÓ immediata de l'ascensor fins a la seva esmena; els GREUS s'han d'esmenar en el termini que fixi l'inspector, amb nova inspecció.
+- Les MODIFICACIONS IMPORTANTS (canvi de velocitat, de càrrega, de recorregut, de maniobra, substitució de components) requereixen tramitació i inspecció abans de tornar a posar-lo en servei.
+
+### 6. Ascensor accessible (DB SUA 9)
+- Ha de tenir una cabina d'1,00 × 1,25 m com a mínim en edificis de fins a 1.000 m² de superfície útil per planta (una porta o dues enfrontades) i d'1,10 × 1,40 m en edificis de superfície superior.
+- Botoneres amb caràcters en alt relleu i braille, indicadors acústics i visuals de planta i comunicació bidireccional amb el servei de rescat.
+- Cal ascensor accessible quan s'han de salvar més de 2 plantes o hi ha més de 12 habitatges per sobre de l'entrada accessible.
+
+### Punts clau
+- **Normes**: RD 203/2016 (Directiva 2014/33/UE): comercialització i marcat CE; RD 355/2024: ITC AEM 1, manteniment i inspeccions; CTE DB SUA 9: ascensor accessible
+- **Concepte**: Habitacle per guies rígides inclinades > 15°; Exclosos: velocitat ≤ 0,15 m/s, ascensors d'obra, funiculars; Components de seguretat amb marcat CE
+- **Agents**: Titular: contracte de manteniment i inspeccions; Empresa conservadora i entitats d'inspecció i control; Defecte molt greu: paralització immediata
+- **Accessible**: Cabina 1,00 × 1,25 m (≤ 1.000 m²/planta) o 1,10 × 1,40 m; Braille, alt relleu, senyals acústics i visuals

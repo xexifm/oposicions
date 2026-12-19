@@ -350,14 +350,16 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   activitats, medi ambient i ordenances de Cornellà).
 - `format` general: el mateix que Mobilitat (20 preguntes, 30 min, 19 punts, mínim 9,5, −25 %;
   temps i penalització són hipòtesis de pràctica).
-- Volum per tema específic: **10 preguntes** (resums pendents). Lots de 5 temes.
+- Volum per tema específic: **resum + 10 preguntes** (a petició d'en Sergi des del lot 111-115). Lots de 5 temes.
+  Els temes 101-110 es van fer primer només amb preguntes: els seus resums es fan en un lot de recuperació.
+  Resums: `tools/check_resums.py cornella 1NN-1NN` i exportació amb `tools/export_resums.py cornella` → `docs/resums-cornella.md`.
 - **Avís de verificació**: la sessió del 19-12-2026 no tenia accés de xarxa a `www.boe.es`,
   `portaljuridic.gencat.cat` ni `www.cornella.cat` (entorn Default; l'entorn «oposicions» sí que en té).
   Les preguntes d'aquesta tanda s'han escrit amb fets normatius consolidats i coneguts, evitant les
   xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
   sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
   BOE perquè no se n'ha pogut confirmar l'identificador.
-- Progrés: temes 101-110 (contractació, ROAS i seguretat i salut: 100 preguntes).
+- Progrés: temes 101-115 (contractació, ROAS, seguretat i salut, CTE HS/HR/SUA, accessibilitat i ascensors: 150 preguntes; resums dels temes 111-115).
 
 ---
 
