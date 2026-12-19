@@ -1366,6 +1366,275 @@ El CONTRACTE DE SUBMINISTRAMENT (art. 16 i arts. 298-307 LCSP) és el que s'util
 
 ---
 
+## Tema 106. El contracte de serveis: règim jurídic, execució, modificació, compliment i resolució.
+*Bloc 6 · Específic · Contractació d'obres, subministraments i serveis*
+
+Normes: **LCSP** (Llei 9/2017 de contractes del sector públic).
+
+El CONTRACTE DE SERVEIS (art. 17 i arts. 308-315 LCSP) és el més freqüent en un departament de manteniment: manteniment d'instal·lacions, neteja, jardineria, redacció de projectes, direcció d'obres o inspeccions. El tema repassa el règim jurídic propi (personal, preu, prestacions a la ciutadania), l'execució amb les PENALITATS, la durada i les pròrrogues, la recepció i la resolució. Moltes regles són generals de la LCSP però s'apliquen sobretot als serveis.
+
+### 1. Concepte i règim jurídic
+- Prestacions de FER que consisteixen en el desenvolupament d'una ACTIVITAT o dirigides a obtenir un RESULTAT diferent d'una obra o un subministrament, incloses les de prestació successiva per preu unitari (art. 17).
+- No poden ser objecte de contracte de serveis els que impliquin EXERCICI DE L'AUTORITAT inherent als poders públics.
+- Si comporten PRESTACIONS DIRECTES A LA CIUTADANIA, abans de contractar cal establir-ne el RÈGIM JURÍDIC i declarar que l'activitat queda ASSUMIDA PER L'ADMINISTRACIÓ COM A PRÒPIA (art. 312).
+- L'expedient ha de justificar la INSUFICIÈNCIA DE MITJANS propis (art. 116.4.f).
+
+### 2. Personal del contractista
+- No es pot instrumentar la CONTRACTACIÓ DE PERSONAL a través del contracte de serveis (art. 308.2).
+- En extingir-se el contracte, EN CAP CAS es pot produir la CONSOLIDACIÓ dels treballadors del contractista com a personal de l'Administració.
+- L'Administració no pot exercir poders de direcció sobre aquests treballadors: les instruccions es donen al contractista a través del RESPONSABLE DEL CONTRACTE (art. 62).
+- SUBROGACIÓ: si un conveni col·lectiu o una norma l'imposa, els plecs han de facilitar la INFORMACIÓ sobre les condicions dels contractes dels treballadors afectats (art. 130).
+
+### 3. Preu, durada i pròrrogues
+| Aspecte | Regla |
+|---|---|
+| Preu (art. 309) | Per UNITATS D'EXECUCIÓ, per UNITATS DE TEMPS o a TANT ALÇAT; es poden incloure variables lligades al rendiment |
+| Durada (art. 29.4) | Serveis de prestació successiva: màxim 5 ANYS incloses les pròrrogues |
+| Pròrroga (art. 29.2) | Obligatòria per a l'empresari si es preavisa amb 2 MESOS d'antelació; mai tàcita |
+| Pròrroga excepcional (art. 29.4) | Fins a 9 MESOS si el nou contracte no s'ha formalitzat i l'anunci es va publicar 3 MESOS abans |
+| Contracte menor (art. 118) | Menys de 15.000 €; durada màxima 1 any sense pròrroga |
+*Els serveis complementaris d'obres o d'altres serveis no poden durar més que el contracte principal.*
+
+### 4. Execució: condicions especials i penalitats
+- Cal fixar com a mínim UNA CONDICIÓ ESPECIAL D'EXECUCIÓ de tipus MEDIAMBIENTAL, SOCIAL o relativa a l'OCUPACIÓ (art. 202).
+- PENALITATS per compliment defectuós (art. 192): proporcionals; cadascuna no superior al 10 % DEL PREU (IVA exclòs) i el total no superior al 50 %.
+- PENALITATS PER DEMORA (art. 193.3): 0,60 € DIARIS PER CADA 1.000 € del preu (IVA exclòs), llevat d'altres de proporcionals al plec; cada vegada que arriben a un múltiple del 5 % del preu es pot acordar la resolució.
+- En els contractes d'elaboració de PROJECTES, el contractista ha d'esmenar els defectes i respon de les desviacions del pressupost d'execució de l'obra (arts. 314-315).
+
+### 5. Recepció, garantia i pagament
+- La conformitat s'expressa amb un ACTE FORMAL I POSITIU de recepció dins del MES següent al lliurament o realització (art. 210.2).
+- Després comença el TERMINI DE GARANTIA, durant el qual l'Administració pot exigir l'esmena dels defectes (art. 311).
+- El pagament s'ha de fer en 30 DIES des de l'aprovació dels documents de conformitat; si no, meriten interessos de demora (art. 198.4).
+- El contractista respon de la qualitat tècnica dels treballs i de les conseqüències que es dedueixin per a l'Administració o per a tercers.
+
+### 6. Resolució
+- Causes específiques (art. 313): desistiment abans d'iniciar la prestació o suspensió de la iniciació per causa imputable a l'òrgan de contractació per més de 4 MESOS; desistiment un cop iniciada o suspensió per més de 8 MESOS; i els contractes complementaris quan es resol el principal.
+- Causes generals (art. 211): incompliment de l'obligació principal, demora, modificacions no obligatòries, impagament de més de 6 mesos, mort o extinció del contractista, mutu acord.
+- La resolució per incompliment culpable comporta la INCAUTACIÓ DE LA GARANTIA i la indemnització dels danys a l'Administració.
+
+### Punts clau
+- **Règim**: Prestacions de fer; mai exercici d'autoritat; Prestacions a la ciutadania: règim jurídic previ (art. 312); Personal: mai consolidació (art. 308.2)
+- **Durada**: Màxim 5 anys amb pròrrogues; Pròrroga obligatòria amb preavís de 2 mesos; Excepcional fins a 9 mesos (anunci 3 mesos abans)
+- **Penalitats**: Defectuós: ≤ 10 % cadascuna, ≤ 50 % total; Demora: 0,60 €/dia per 1.000 €
+- **Final**: Recepció formal en 1 mes; Resolució: suspensió > 4 mesos (inici) o > 8 mesos
+
+---
+
+## Tema 107. El contracte de concessió de serveis: actuacions preparatòries, drets i obligacions del concessionari, prerrogatives i drets de l'Administració, règim econòmic, subcontractació i extinció.
+*Bloc 6 · Específic · Contractació d'obres, subministraments i serveis*
+
+Normes: **LCSP** (Llei 9/2017 de contractes del sector públic).
+
+La CONCESSIÓ DE SERVEIS (arts. 15 i 284-297 LCSP) és la forma de GESTIÓ INDIRECTA dels serveis públics quan es transfereix al contractista el RISC OPERACIONAL: el concessionari s'ho juga amb la demanda o amb l'oferta. Té encaix amb l'art. 85 LRBRL (formes de gestió dels serveis locals, tema 14 del temari general). El tema demana les actuacions preparatòries, els drets i obligacions de les parts, el règim econòmic (tarifes i equilibri), la subcontractació i l'extinció.
+
+### 1. Concepte i risc operacional
+- Contracte pel qual l'Administració encomana la GESTIÓ D'UN SERVEI de la seva titularitat o competència; la contrapartida és el DRET A EXPLOTAR-LO o aquest dret amb un PREU (art. 15.1).
+- El dret d'explotació comporta la transferència del RISC OPERACIONAL, que pot ser de DEMANDA, d'OFERTA o tots dos (arts. 14.4 i 15.2): el concessionari no té garantida la recuperació de les inversions.
+- Si no hi ha transferència real de risc, el contracte és de SERVEIS, encara que es presti a la ciutadania.
+- No es poden concedir els serveis que impliquin EXERCICI D'AUTORITAT inherent als poders públics (art. 284.1).
+
+### 2. Actuacions preparatòries
+- Abans de contractar, cal establir el RÈGIM JURÍDIC DEL SERVEI, declarant que l'activitat queda assumida per l'Administració com a pròpia, i atribuint-li les competències administratives, l'abast de les prestacions i els aspectes econòmics (art. 284.2).
+- Cal un ESTUDI DE VIABILITAT (o economicofinancer) quan el servei inclou obres o inversions rellevants, i un AVANTPROJECTE d'explotació i, si escau, de les obres (art. 285).
+- Els plecs han de fixar les condicions de prestació, les TARIFES màximes i els criteris de revisió, el termini, el cànon si n'hi ha i les obligacions de reversió.
+- Durada màxima (art. 29.6): 40 ANYS si inclou obres i explotació; 25 ANYS si només inclou l'explotació; 10 ANYS per a serveis sanitaris no lligats a obres.
+
+### 3. Drets i obligacions del concessionari
+- Prestar el servei amb la CONTINUÏTAT convinguda i garantir als particulars el dret a utilitzar-lo en les condicions establertes i amb les tarifes aprovades (art. 288).
+- Cuidar el BON ORDRE del servei, amb les facultats de policia que no impliquin exercici d'autoritat, i INDEMNITZAR els danys causats a tercers, llevat que derivin d'una ordre de l'Administració.
+- Percebre les CONTRAPRESTACIONS ECONÒMIQUES previstes (tarifes dels usuaris i, si escau, aportacions de l'Administració) i la seva revisió (art. 289).
+- Les TARIFES dels usuaris són PRESTACIONS PATRIMONIALS DE CARÀCTER PÚBLIC NO TRIBUTARI (art. 289.2 i art. 20.6 TRLHL).
+
+### 4. Prerrogatives de l'Administració i equilibri econòmic
+| Potestat | Contingut |
+|---|---|
+| Modificació (art. 290) | Canviar les característiques del servei i les tarifes per interès públic |
+| Restabliment de l'equilibri (art. 290.4) | Si la modificació, una actuació de l'Administració (factum principis) o la força major alteren l'economia del contracte, cal compensar el concessionari |
+| Segrest o intervenció (art. 293) | Si un incompliment causa una pertorbació GREU i no reparable, l'Administració assumeix temporalment la gestió a càrrec del concessionari |
+| Inspecció i control | Vigilància de la prestació, accés a la documentació i imposició de penalitats |
+*El restabliment de l'equilibri es pot fer modificant les tarifes, el termini (dins de límits) o altres clàusules econòmiques.*
+
+### 5. Subcontractació
+- En la concessió de serveis, la SUBCONTRACTACIÓ només pot recaure sobre PRESTACIONS ACCESSÒRIES (art. 296).
+- S'hi aplica la resta del règim general de l'art. 215: comunicació prèvia, aptitud del subcontractista i responsabilitat del contractista principal davant l'Administració.
+- La gestió del servei, que és el nucli del contracte, no es pot transferir llevat de la CESSIÓ del contracte en les condicions de l'art. 214.
+
+### 6. Extinció i reversió
+- Causes específiques de resolució (art. 294): RESCAT del servei per gestionar-lo directament (cal acreditar que és més eficaç i eficient), SUPRESSIÓ del servei per raons d'interès públic, IMPOSSIBILITAT de l'explotació i el segrest prolongat, entre d'altres.
+- REVERSIÓ (art. 291): en acabar el termini, el servei reverteix a l'Administració i el contractista ha de lliurar les obres i instal·lacions en l'ESTAT DE CONSERVACIÓ I FUNCIONAMENT ADEQUATS; durant un període previ s'adopten les mesures per garantir-ho.
+- En cas de resolució anticipada no imputable al concessionari, l'Administració ha d'abonar les inversions pendents d'amortitzar (responsabilitat patrimonial de l'Administració).
+
+### Punts clau
+- **Concepte**: Dret d'explotació (± preu) amb risc operacional; Sense risc = contracte de serveis; Mai exercici d'autoritat
+- **Preparació**: Règim jurídic del servei previ; Estudi de viabilitat i avantprojecte si escau; Durada: 40/25/10 anys
+- **Economia**: Tarifes = prestació patrimonial no tributària; Equilibri econòmic: modificació, factum principis, força major; Segrest per pertorbació greu
+- **Final**: Subcontractació només de prestacions accessòries; Rescat, supressió, impossibilitat; Reversió en bon estat
+
+---
+
+## Tema 108. El Reglament d'obres, activitats i serveis dels ens locals (ROAS, Decret 179/1995, de 13 de juny). Tipologia d'obres locals i procediment d'aprovació de projectes.
+*Bloc 7 · Específic · Obres locals i seguretat i salut*
+
+Normes: **ROAS** (Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)); **DL2_2003** (DL 2/2003 (TR Llei municipal i de règim local de Catalunya)); **LCSP** (Llei 9/2017 de contractes del sector públic).
+
+El REGLAMENT D'OBRES, ACTIVITATS I SERVEIS dels ens locals (ROAS, Decret 179/1995, de 13 de juny) regula a Catalunya com es classifiquen, es projecten i s'aproven les OBRES LOCALS. Conviu amb la LCSP (contracte d'obres, tema 104) i amb el DL 2/2003. Per al cap d'obres i serveis de manteniment és el tema central de la gestió ordinària: quin document cal per a cada tipus d'obra i quin procediment d'aprovació s'ha de seguir.
+
+### 1. Obres locals i classificació
+- Són OBRES LOCALS les que executen els ens locals per a la prestació dels serveis de la seva competència: nova planta, reforma, reparació, conservació o manteniment (art. 8).
+- Segons el règim jurídic aplicable (arts. 9 i 10): obres D'URBANITZACIÓ, regides per la legislació URBANÍSTICA, i obres ORDINÀRIES, regides per la normativa de RÈGIM LOCAL.
+- Les obres ORDINÀRIES es classifiquen (art. 12) en: a) PRIMER ESTABLIMENT, REFORMA O GRAN REPARACIÓ; b) REPARACIONS MENORS; c) CONSERVACIÓ I MANTENIMENT.
+- Els projectes s'han de referir a OBRES COMPLETES; el FRACCIONAMENT només és possible si les parts són d'utilització independent, amb resolució prèvia, i MAI per eludir la concurrència (arts. 13 i 14).
+
+### 2. Contingut dels projectes
+| Tipus d'obra | Documentació exigida |
+|---|---|
+| Primer establiment, reforma o gran reparació (art. 24) | Memòria (amb compliment de l'ACCESSIBILITAT), plànols, plec de prescripcions tècniques i pressupost |
+| Documents addicionals si escau (art. 25) | Programa de treballs, classificació del contractista, béns a ocupar o expropiar, estudi de seguretat, control de qualitat, impacte ambiental, estudi d'accessibilitat |
+| Reparacions menors (art. 34) | Pressupost; memòria i documentació tècnica si superen l'import fixat |
+| Conservació i manteniment | Documentació tècnica suficient i pressupost |
+*El projecte s'ha de definir de manera que un FACULTATIU DIFERENT DE L'AUTOR en pugui dirigir l'execució (art. 18), i té una duració indefinida, però s'ha de revisar si sobrevenen circumstàncies que n'afecten l'execució (art. 19).*
+
+### 3. Pressupostos (arts. 27 i 28)
+- PRESSUPOST D'EXECUCIÓ MATERIAL (PEM): suma dels amidaments de cada unitat d'obra pel seu preu unitari i de les partides alçades.
+- PRESSUPOST D'EXECUCIÓ PER CONTRACTA: PEM + DESPESES GENERALS (del 13 % al 17 %, segons fixi cada ens) + BENEFICI INDUSTRIAL (6 %) + IVA.
+- Els preus es basen en COSTOS DIRECTES (mà d'obra, materials, maquinària) i INDIRECTES (instal·lacions d'obra, personal tècnic, imprevistos), aquests com a percentatge dels directes.
+- En les obres executades per la mateixa administració, el pressupost és el PEM més el que cobrin els col·laboradors, amb l'IVA com a partida independent.
+
+### 4. Procediment d'aprovació
+- Si el projecte no l'han fet els serveis tècnics propis, aquests n'emeten un INFORME previ; si l'ens no en té, l'emet el CONSELL COMARCAL, la DIPUTACIÓ o la GENERALITAT (art. 36).
+- Obres de primer establiment, reforma o gran reparació (art. 37): APROVACIÓ INICIAL, INFORMACIÓ PÚBLICA d'un mínim de TRENTA DIES (amb notificació individual als afectats) i APROVACIÓ DEFINITIVA en un màxim de SIS MESOS; si no, caducitat.
+- Obres de CONSERVACIÓ I MANTENIMENT, REPARACIONS MENORS i meres instal·lacions complementàries: només cal l'APROVACIÓ DE LA DOCUMENTACIÓ per l'òrgan competent (art. 37.6).
+- Aprova l'òrgan competent per CONTRACTAR, però el PLE si el projecte comporta EXPROPIACIÓ FORÇOSA (art. 38); l'aprovació definitiva es publica al BOP, al DOGC i al tauler.
+- L'aprovació comporta la DECLARACIÓ D'UTILITAT PÚBLICA i la necessitat d'ocupació dels béns (art. 40).
+
+### 5. Avantprojecte i supervisió
+- AVANTPROJECTE (art. 21): per a obres de gran magnitud o complexitat o amb diverses solucions possibles; serveix per triar la solució, però NO té caràcter executiu.
+- SUPERVISIÓ (art. 235 LCSP): preceptiva si el pressupost és igual o superior a 500.000 € (IVA exclòs) o si l'obra afecta l'estabilitat, la seguretat o l'estanquitat.
+- La contractació conjunta de projecte i obra és excepcional (art. 234 LCSP) i requereix un avantprojecte o bases tècniques de l'administració.
+
+### 6. Execució de les obres locals
+- Per CONTRACTE (règim de la LCSP) o per la MATEIXA ADMINISTRACIÓ amb mitjans propis, en els supòsits de l'art. 30 LCSP (quan hi ha mitjans tècnics i materials suficients, quan és més econòmic o en emergència).
+- En l'execució per l'administració es pot comptar amb col·laboradors (empresaris) que no poden superar el percentatge de l'obra fixat per la LCSP.
+- La direcció facultativa recau en tècnics municipals o en professionals contractats com a servei.
+
+### Punts clau
+- **Classes**: Urbanització (urbanística) i ordinàries (règim local); Ordinàries: primer establiment/reforma/gran reparació; reparacions menors; conservació i manteniment; Obra completa; fraccionament restringit
+- **Projecte**: Mínims: memòria, plànols, plec i pressupost (art. 24); Un facultatiu diferent de l'autor l'ha de poder dirigir; Reparacions menors: pressupost
+- **Pressupost**: PEM + despeses generals 13-17 % + benefici 6 % + IVA
+- **Aprovació**: Inicial + 30 dies + definitiva (màx. 6 mesos); Manteniment: només aprovació de la documentació; Ple si hi ha expropiació; declaració d'utilitat pública
+
+---
+
+## Tema 109. La seguretat i salut a les obres de construcció (Reial decret 1627/1997). Normativa d'aplicació. Documentació i tràmits necessaris. Estudi i estudi bàsic de seguretat i salut.
+*Bloc 7 · Específic · Obres locals i seguretat i salut*
+
+Normes: **RD1627_1997** (RD 1627/1997, disposicions mínimes de seguretat i salut a les obres de construcció); **L31_1995** (Llei 31/1995, de prevenció de riscos laborals).
+
+El RD 1627/1997 fixa les disposicions mínimes de SEGURETAT I SALUT a les OBRES DE CONSTRUCCIÓ i desplega, per a aquest sector, la Llei 31/1995 de prevenció de riscos laborals. Determina quin document de seguretat ha d'acompanyar el projecte (ESTUDI o ESTUDI BÀSIC), qui l'elabora i quina documentació cal a l'obra (pla, llibre d'incidències, comunicació d'obertura). Per a un ajuntament promotor d'obres és un tema pràctic i d'examen segur.
+
+### 1. Normativa i agents
+- Normativa: Llei 31/1995 (LPRL), RD 1627/1997 (obres de construcció), RD 171/2004 (coordinació d'activitats), Llei 32/2006 (subcontractació a la construcció) i RD 39/1997 (serveis de prevenció).
+- PROMOTOR: qui decideix, impulsa, programa i finança l'obra (l'Ajuntament en les obres municipals).
+- PROJECTISTA, DIRECCIÓ FACULTATIVA, CONTRACTISTA, SUBCONTRACTISTA i TREBALLADOR AUTÒNOM, amb obligacions pròpies.
+- COORDINADORS en matèria de seguretat i salut en fase de PROJECTE i d'EXECUCIÓ (art. 3), designats pel promotor.
+
+### 2. Estudi o estudi bàsic de seguretat i salut (art. 4)
+| Supòsit que obliga a fer ESTUDI | Llindar |
+|---|---|
+| Pressupost d'execució per contracta | Igual o superior a 450.759,08 € |
+| Durada i treballadors | Més de 30 dies laborables i més de 20 treballadors simultanis en algun moment |
+| Volum de mà d'obra | Suma de dies de treball del total de treballadors superior a 500 |
+| Tipus d'obra | Túnels, galeries, conduccions subterrànies i preses |
+*N'hi ha prou que es compleixi UN supòsit. Si no se'n compleix cap, cal un ESTUDI BÀSIC de seguretat i salut.*
+
+### 3. Contingut i elaboració
+- L'ESTUDI l'elabora el TÈCNIC COMPETENT designat pel PROMOTOR (o el coordinador en fase de projecte) i forma part del PROJECTE (art. 5.1).
+- Contingut (art. 5.2): MEMÒRIA DESCRIPTIVA, PLEC DE CONDICIONS PARTICULARS, PLÀNOLS, AMIDAMENTS i PRESSUPOST.
+- El PRESSUPOST de l'estudi s'incorpora al pressupost general de l'obra com un CAPÍTOL INDEPENDENT (art. 5.4).
+- L'ESTUDI BÀSIC (art. 6) identifica els riscos que es poden evitar i els que no, amb les mesures preventives, i té en compte els treballs posteriors de manteniment.
+- L'Annex II del RD enumera els TREBALLS AMB RISCOS ESPECIALS (risc de sepultament, caiguda d'altura, proximitat de línies elèctriques, excavacions de túnels, immersió, explosius, prefabricats pesants).
+
+### 4. Coordinadors
+- Coordinador en fase de PROJECTE: obligatori quan hi intervenen DIVERSOS PROJECTISTES (art. 3.1).
+- Coordinador en fase d'EXECUCIÓ: obligatori quan hi intervé MÉS D'UNA EMPRESA, o una empresa i TREBALLADORS AUTÒNOMS, o DIVERSOS AUTÒNOMS (art. 3.2).
+- La designació dels coordinadors NO EXIMEIX el promotor de les seves responsabilitats (art. 3.4).
+- Si no cal coordinador, les seves funcions les assumeix la DIRECCIÓ FACULTATIVA.
+
+### 5. Llibre d'incidències (art. 13)
+- Hi ha d'haver un llibre d'incidències a cada centre de treball, per al control i el seguiment del pla de seguretat i salut.
+- El facilita el COL·LEGI PROFESSIONAL del tècnic que va aprovar el pla o, en obres de les ADMINISTRACIONS PÚBLIQUES, l'OFICINA DE SUPERVISIÓ DE PROJECTES o òrgan equivalent.
+- Hi poden fer anotacions la direcció facultativa, els contractistes, subcontractistes i autònoms, els tècnics de les administracions amb competències i els representants dels treballadors.
+- Les anotacions s'han de notificar al contractista afectat i als representants dels treballadors; si es refereixen a l'INCOMPLIMENT D'ADVERTIMENTS anteriors, cal remetre còpia a la INSPECCIÓ DE TREBALL en 24 HORES.
+
+### 6. Comunicació d'obertura i paralització
+- Des del RD 337/2010, l'antic AVÍS PREVI s'ha substituït per la COMUNICACIÓ D'OBERTURA DEL CENTRE DE TREBALL, que fa el CONTRACTISTA abans d'iniciar els treballs i que inclou el PLA DE SEGURETAT I SALUT (art. 19).
+- PARALITZACIÓ (art. 14): davant d'un RISC GREU I IMMINENT, el coordinador o qualsevol integrant de la direcció facultativa pot paralitzar els tajos o tota l'obra i n'ha de donar compte a la Inspecció de Treball, als contractistes i als representants dels treballadors.
+- Les obres han de complir les disposicions mínimes de l'Annex IV (estabilitat, instal·lacions, vies d'evacuació, il·luminació, treballs en altura, maquinària).
+
+### Punts clau
+- **Estudi**: PEC ≥ 450.759,08 €; > 30 dies i > 20 treballadors simultanis; > 500 jornades; túnels, galeries, conduccions subterrànies, preses; Si no: estudi bàsic
+- **Elaboració**: Tècnic designat pel promotor; Memòria, plec, plànols, amidaments, pressupost; Pressupost: capítol independent
+- **Coordinadors**: Projecte: diversos projectistes; Execució: més d'una empresa o autònoms; No eximeix el promotor
+- **A l'obra**: Llibre d'incidències (supervisió de projectes a l'Administració); Còpia a la Inspecció en 24 h; Comunicació d'obertura amb el pla
+
+---
+
+## Tema 110. Coordinació de seguretat i salut. Pla de seguretat i salut en el treball. Aprovació dels plans de seguretat i salut. Coordinació d'activitats empresarials (RD 171/2004).
+*Bloc 7 · Específic · Obres locals i seguretat i salut*
+
+Normes: **RD1627_1997** (RD 1627/1997, disposicions mínimes de seguretat i salut a les obres de construcció); **RD171_2004** (RD 171/2004, coordinació d'activitats empresarials); **L31_1995** (Llei 31/1995, de prevenció de riscos laborals); **L32_2006** (Llei 32/2006, reguladora de la subcontractació en el sector de la construcció).
+
+Un cop adjudicada l'obra, la seguretat es gestiona amb el PLA DE SEGURETAT I SALUT de cada contractista, que el coordinador informa i l'Administració aprova, i amb la COORDINACIÓ D'ACTIVITATS EMPRESARIALS de l'art. 24 de la Llei 31/1995, desplegada pel RD 171/2004. El tema també toca la Llei 32/2006 de subcontractació i els recursos preventius. En el manteniment municipal, la coordinació d'activitats és diària: empreses de manteniment, jardineria o neteja treballant als equipaments.
+
+### 1. El pla de seguretat i salut (art. 7 RD 1627/1997)
+- Cada CONTRACTISTA elabora un pla que ANALITZA, ESTUDIA, DESENVOLUPA I COMPLEMENTA les previsions de l'estudi o l'estudi bàsic segons el seu sistema d'execució.
+- Pot incloure MESURES ALTERNATIVES, amb justificació tècnica, sempre que no disminueixin els nivells de protecció previstos.
+- És l'instrument bàsic d'ordenació de l'activitat preventiva a l'obra i constitueix l'AVALUACIÓ DE RISCOS i la PLANIFICACIÓ de la prevenció del contractista per a aquella obra.
+- S'ha d'actualitzar quan canvia el procés d'execució o hi ha incidències, amb nova aprovació.
+
+### 2. Aprovació del pla
+| Supòsit | Qui l'aprova |
+|---|---|
+| Obra privada amb coordinador | El COORDINADOR durant l'execució, abans de l'inici de l'obra |
+| Obra d'una ADMINISTRACIÓ PÚBLICA | L'ADMINISTRACIÓ que ha adjudicat l'obra, amb l'INFORME del coordinador |
+| Sense coordinador | La DIRECCIÓ FACULTATIVA en fa les funcions |
+*El pla ha d'estar a l'obra a disposició de la direcció facultativa, de la Inspecció de Treball i dels representants dels treballadors.*
+
+### 3. Funcions del coordinador durant l'execució (art. 9)
+- Coordinar l'aplicació dels PRINCIPIS GENERALS DE PREVENCIÓ en la presa de decisions tècniques i d'organització.
+- Vetllar perquè contractistes, subcontractistes i autònoms apliquin els principis de l'acció preventiva.
+- APROVAR (o informar a l'Administració) el pla de seguretat i salut i les seves modificacions.
+- Organitzar la COORDINACIÓ D'ACTIVITATS EMPRESARIALS de l'art. 24 LPRL.
+- Coordinar el control dels mètodes de treball i adoptar les mesures perquè NOMÉS LES PERSONES AUTORITZADES accedeixin a l'obra.
+- Paralitzar els tajos o l'obra en cas de RISC GREU I IMMINENT (art. 14).
+
+### 4. Coordinació d'activitats empresarials (RD 171/2004)
+- Tots els empresaris concurrents en un centre de treball tenen el DEURE DE COOPERAR (art. 4).
+- L'empresari TITULAR del centre ha d'INFORMAR els altres dels RISCOS PROPIS DEL CENTRE, de les MESURES per prevenir-los i de les MESURES D'EMERGÈNCIA (art. 7) i, si hi té treballadors, donar-los INSTRUCCIONS (art. 8).
+- L'empresari PRINCIPAL (contractes de la pròpia activitat al seu centre) ha de VIGILAR el compliment de la normativa per part dels contractistes (art. 10).
+- MITJANS DE COORDINACIÓ (art. 11): intercanvi d'informació, reunions periòdiques, reunions dels comitès de seguretat i salut, instruccions, presència de RECURSOS PREVENTIUS i DESIGNACIÓ D'UNA O MÉS PERSONES ENCARREGADES DE LA COORDINACIÓ.
+- A les OBRES (DA 1a): la informació del titular es compleix amb l'ESTUDI de seguretat i salut i les instruccions, amb les del COORDINADOR durant l'execució; el CONTRACTISTA és l'empresari principal.
+
+### 5. Subcontractació a la construcció (Llei 32/2006)
+- Límit general de TRES NIVELLS de subcontractació després del contractista; el tercer subcontractista ja no pot subcontractar (art. 5).
+- Les empreses contractistes i subcontractistes han d'estar inscrites al REGISTRE D'EMPRESES ACREDITADES (REA) i acreditar formació preventiva del personal i organització preventiva.
+- El contractista ha de portar el LLIBRE DE SUBCONTRACTACIÓ a l'obra, amb les subcontractacions per ordre cronològic.
+- Els treballadors autònoms no poden subcontractar ni contractar treballadors per a l'obra.
+
+### 6. Recursos preventius (art. 32 bis LPRL)
+- La seva PRESÈNCIA a l'obra és necessària quan els riscos es poden veure agreujats per la CONCURRÈNCIA d'operacions, quan es fan ACTIVITATS O PROCESSOS PERILLOSOS o amb RISCOS ESPECIALS (Annex II del RD 1627/1997) i quan ho requereix la INSPECCIÓ DE TREBALL.
+- Poden ser treballadors designats, membres del servei de prevenció propi o aliè, o treballadors amb formació preventiva de nivell bàsic com a mínim.
+- A les obres, la forma de presència es determina al PLA DE SEGURETAT I SALUT de cada contractista.
+- Vigilen el compliment de les activitats preventives i, si detecten deficiències, fan les indicacions necessàries i informen l'empresari.
+
+### Punts clau
+- **Pla**: L'elabora cada contractista a partir de l'estudi; Administració pública: l'aprova l'Administració amb informe del coordinador
+- **Coordinador**: Principis de prevenció, aprovació del pla, coordinació d'activitats; Accés només de persones autoritzades; Paralització per risc greu i imminent
+- **RD 171/2004**: Cooperació; titular informa; principal vigila; Mitjans: informació, reunions, instruccions, recursos preventius, persona coordinadora; Obres: estudi + instruccions del coordinador
+- **Subcontractació**: Màxim 3 nivells; REA i llibre de subcontractació; Recursos preventius: concurrència, riscos especials, Inspecció
+
+---
+
 ## Tema 111. Codi tècnic de l'edificació (CTE): Document bàsic HS. Salubritat. Higiene, salut i protecció del medi ambient.
 *Bloc 8 · Específic · CTE (HS, HR, SUA), accessibilitat i ascensors*
 
