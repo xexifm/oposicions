@@ -9282,6 +9282,806 @@
    "explain": "Dins de l'exigència de SEGURETAT D'UTILITZACIÓ (IT 1.3.4.4), el RITE limita la temperatura de les SUPERFÍCIES CALENTS accessibles (unitats terminals, canonades, elements dels generadors) per EVITAR CREMADES per contacte, mitjançant aïllament o proteccions.",
    "source": "RITE",
    "article": "IT 1.3.4.4 RITE"
+  },
+  {
+   "id": "t143q1",
+   "theme": 143,
+   "block": 12,
+   "q": "Quina instrucció tècnica del RITE regula el manteniment i l'ús de les instal·lacions tèrmiques?",
+   "options": [
+    "La IT 3",
+    "La IT 1",
+    "La IT 2",
+    "La IT 4"
+   ],
+   "correct": 0,
+   "explain": "La part II del RITE s'estructura en IT 1 DISSENY I DIMENSIONAMENT, IT 2 MUNTATGE, IT 3 MANTENIMENT I ÚS i IT 4 INSPECCIÓ.",
+   "source": "RITE",
+   "article": "IT 3 RITE"
+  },
+  {
+   "id": "t143q2",
+   "theme": 143,
+   "block": 12,
+   "q": "La prova de lliure dilatació de la IT 2 del RITE té per objecte verificar que:",
+   "options": [
+    "Les canonades no tenen fuites a una pressió superior a la de treball",
+    "Les xarxes absorbeixen les dilatacions tèrmiques sense deformacions",
+    "Cada unitat terminal rep el cabal d'aigua o d'aire de disseny",
+    "Els generadors assoleixen el rendiment indicat pel fabricant"
+   ],
+   "correct": 1,
+   "explain": "La IT 2 preveu, entre d'altres, la PROVA DE LLIURE DILATACIÓ: amb la instal·lació a la temperatura de funcionament es comprova que les xarxes absorbeixen les DILATACIONS sense deformacions ni danys. La prova d'ESTANQUITAT verifica les fuites i l'AJUSTAMENT I EQUILIBRAT, els cabals.",
+   "source": "RITE",
+   "article": "IT 2.3 RITE"
+  },
+  {
+   "id": "t143q3",
+   "theme": 143,
+   "block": 12,
+   "q": "L'ajustament i l'equilibrat d'una instal·lació tèrmica (IT 2) consisteix a:",
+   "options": [
+    "Netejar l'interior de les canonades abans de la primera posada en marxa",
+    "Comprovar que els materials compleixen la classe de reacció al foc exigida",
+    "Regular la xarxa perquè cada unitat terminal rebi el cabal de disseny",
+    "Mesurar el consum anual de combustible i comparar-lo amb el previst"
+   ],
+   "correct": 2,
+   "explain": "L'AJUSTAMENT I EQUILIBRAT dels sistemes de distribució d'aigua i d'aire (IT 2.4) assegura que cada circuit i cada UNITAT TERMINAL reben el CABAL DE DISSENY, condició necessària per al confort i l'eficiència.",
+   "source": "RITE",
+   "article": "IT 2.4 RITE"
+  },
+  {
+   "id": "t143q4",
+   "theme": 143,
+   "block": 12,
+   "q": "En les instal·lacions tèrmiques de gran potència, el RITE exigeix que el manteniment es faci sota la direcció d'un tècnic titulat a partir de:",
+   "options": [
+    "70 kW en calor o en fred",
+    "400 kW en calor o 200 kW en fred",
+    "1.000 kW en calor o 5.000 kW en fred",
+    "5.000 kW en calor o 1.000 kW en fred"
+   ],
+   "correct": 3,
+   "explain": "La IT 3 exigeix que el manteniment de les instal·lacions de potència tèrmica nominal igual o superior a 5.000 kW en CALOR o a 1.000 kW en FRED es faci sota la DIRECCIÓ D'UN TÈCNIC TITULAT competent; la resta les mantenen empreses mantenidores habilitades.",
+   "source": "RITE",
+   "article": "Art. 26 i IT 3 RITE"
+  },
+  {
+   "id": "t143q5",
+   "theme": 143,
+   "block": 12,
+   "q": "Cada any, l'empresa mantenidora d'una instal·lació tèrmica ha d'emetre:",
+   "options": [
+    "El certificat de manteniment",
+    "El certificat d'instal·lació",
+    "La memòria tècnica de disseny",
+    "L'etiqueta energètica"
+   ],
+   "correct": 0,
+   "explain": "El RITE obliga l'empresa mantenidora a portar el REGISTRE DE LES OPERACIONS de manteniment i a emetre anualment el CERTIFICAT DE MANTENIMENT, que el titular ha de conservar. El certificat d'instal·lació l'emet l'instal·lador en la posada en servei.",
+   "source": "RITE",
+   "article": "Art. 27 RITE"
+  },
+  {
+   "id": "t143q6",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la IT 3.8 del RITE, en un edifici d'ús públic en mode refrigeració, la temperatura de l'aire dels recintes no pot ser inferior a:",
+   "options": [
+    "24 °C",
+    "26 °C",
+    "25 °C",
+    "27 °C"
+   ],
+   "correct": 1,
+   "explain": "La IT 3.8 LIMITA LES TEMPERATURES en edificis i locals d'ús públic: en REFRIGERACIÓ, no inferior a 26 °C; en CALEFACCIÓ, no superior a 21 °C; amb humitat relativa entre el 30 % i el 70 %.",
+   "source": "RITE",
+   "article": "IT 3.8 RITE"
+  },
+  {
+   "id": "t143q7",
+   "theme": 143,
+   "block": 12,
+   "q": "El programa de gestió energètica de la IT 3.4 del RITE inclou, entre d'altres:",
+   "options": [
+    "La substitució obligatòria dels generadors cada cinc anys de funcionament",
+    "La inspecció de la instal·lació elèctrica per un organisme de control",
+    "L'avaluació periòdica del rendiment dels generadors de calor i de fred",
+    "El càlcul de la càrrega de foc de la sala de màquines de la instal·lació"
+   ],
+   "correct": 2,
+   "explain": "El PROGRAMA DE GESTIÓ ENERGÈTICA (IT 3.4) comprèn l'AVALUACIÓ PERIÒDICA del RENDIMENT dels generadors de calor i de fred, l'eficiència de la distribució i del control i el seguiment dels consums d'energia i d'aigua, amb periodicitats segons la potència.",
+   "source": "RITE",
+   "article": "IT 3.4 RITE"
+  },
+  {
+   "id": "t143q8",
+   "theme": 143,
+   "block": 12,
+   "q": "Quan una instal·lació tèrmica completa té una antiguitat superior a 15 anys, la IT 4 del RITE preveu:",
+   "options": [
+    "La seva substitució obligatòria per una instal·lació nova",
+    "La prohibició de fer-la servir en edificis d'ús públic",
+    "La seva baixa automàtica del registre de la comunitat autònoma",
+    "Una inspecció de tota la instal·lació amb avaluació de l'eficiència"
+   ],
+   "correct": 3,
+   "explain": "La IT 4 preveu, a més de les inspeccions periòdiques dels generadors, una INSPECCIÓ DE LA INSTAL·LACIÓ TÈRMICA COMPLETA quan té MÉS DE 15 ANYS d'antiguitat, amb una avaluació de l'eficiència i propostes de millora; no obliga a substituir-la.",
+   "source": "RITE",
+   "article": "IT 4.2.3 RITE"
+  },
+  {
+   "id": "t143q9",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la IT 3.8 del RITE, els establiments d'ús públic han de tenir a la vista del públic:",
+   "options": [
+    "Un indicador de la temperatura i la humitat del local",
+    "El certificat d'instal·lació de la caldera",
+    "El llibre d'incidències de les obres",
+    "La factura elèctrica de l'últim mes"
+   ],
+   "correct": 0,
+   "explain": "La IT 3.8 obliga els edificis i locals d'ús públic afectats per la limitació de temperatures a disposar d'un dispositiu visible que indiqui la TEMPERATURA i la HUMITAT RELATIVA del recinte, per informar els usuaris del compliment.",
+   "source": "RITE",
+   "article": "IT 3.8 RITE"
+  },
+  {
+   "id": "t143q10",
+   "theme": 143,
+   "block": 12,
+   "q": "Abans de fer les proves d'estanquitat d'una xarxa de canonades nova, la IT 2 exigeix:",
+   "options": [
+    "Pintar les canonades exteriors",
+    "Netejar interiorment la xarxa",
+    "Omplir-la d'anticongelant pur",
+    "Desmuntar les vàlvules de seguretat"
+   ],
+   "correct": 1,
+   "explain": "La IT 2.2 exigeix la NETEJA INTERIOR de les xarxes de distribució (eliminant restes de soldadura, brutícia i greixos) abans de fer les proves d'ESTANQUITAT i de RESISTÈNCIA MECÀNICA i d'omplir definitivament la instal·lació.",
+   "source": "RITE",
+   "article": "IT 2.2 RITE"
+  },
+  {
+   "id": "t144q1",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons el DB HS 4, la velocitat de l'aigua en canonades metàl·liques ha d'estar compresa entre:",
+   "options": [
+    "0,10 i 0,50 m/s",
+    "0,50 i 3,50 m/s",
+    "0,50 i 2,00 m/s",
+    "2,00 i 5,00 m/s"
+   ],
+   "correct": 2,
+   "explain": "El DB HS 4 limita la VELOCITAT de càlcul: en canonades METÀL·LIQUES, entre 0,50 i 2,00 m/s; en canonades TERMOPLÀSTIQUES i MULTICAPA, entre 0,50 i 3,50 m/s. Velocitats massa altes provoquen soroll i cops d'ariet; massa baixes, sedimentacions.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 4.2"
+  },
+  {
+   "id": "t144q2",
+   "theme": 144,
+   "block": 12,
+   "q": "En una instal·lació de subministrament d'aigua amb grup de pressió d'accionament regulable:",
+   "options": [
+    "Hi ha un dipòsit auxiliar d'alimentació i un dipòsit de pressió de membrana",
+    "L'aigua s'eleva per gravetat des d'un dipòsit situat a la coberta",
+    "La pressió la regula una vàlvula reductora a l'entrada de l'edifici",
+    "Les bombes porten variador de velocitat que ajusta la pressió a la demanda"
+   ],
+   "correct": 3,
+   "explain": "El DB HS 4 preveu grups de pressió CONVENCIONALS (dipòsit auxiliar d'alimentació, bombes i dipòsit de pressió) i d'ACCIONAMENT REGULABLE (bombes amb VARIADOR DE VELOCITAT que mantenen la pressió constant segons la demanda, amb menys consum).",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 3.2"
+  },
+  {
+   "id": "t144q3",
+   "theme": 144,
+   "block": 12,
+   "q": "Per protegir la xarxa pública d'aigua de possibles retorns de l'aigua de l'edifici, el DB HS 4 exigeix:",
+   "options": [
+    "Dispositius antiretorn",
+    "Vasos d'expansió",
+    "Reductors de pressió",
+    "Comptadors divisionaris"
+   ],
+   "correct": 0,
+   "explain": "El DB HS 4 exigeix DISPOSITIUS ANTIRETORN (després dels comptadors, a la base dels muntants, abans dels equips de tractament i a les connexions amb altres instal·lacions) per evitar la INVERSIÓ DEL SENTIT DEL FLUX i la contaminació de l'aigua de consum.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 2.1.2"
+  },
+  {
+   "id": "t144q4",
+   "theme": 144,
+   "block": 12,
+   "q": "Pel que fa a la posició relativa de les canonades d'aigua freda i d'ACS que discorren en paral·lel, el DB HS 4 estableix que:",
+   "options": [
+    "L'aigua freda ha d'anar per sobre de l'ACS i en contacte",
+    "L'ACS ha d'anar per sobre de l'aigua freda i separada",
+    "Han d'anar dins del mateix aïllament per estalviar espai",
+    "No hi ha cap exigència de separació ni de posició"
+   ],
+   "correct": 1,
+   "explain": "Per evitar que l'aigua freda s'escalfi, el DB HS 4 exigeix que les canonades d'aigua freda vagin SEPARADES de les d'ACS (o de calefacció) i que, quan discorren en un pla vertical, l'ACS vagi SEMPRE PER SOBRE de l'aigua freda.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 5.1.1"
+  },
+  {
+   "id": "t144q5",
+   "theme": 144,
+   "block": 12,
+   "q": "Quina norma fixa avui els criteris tecnicosanitaris de la qualitat de l'aigua de consum humà?",
+   "options": [
+    "El RD 140/2003",
+    "El RD 742/2013",
+    "El RD 3/2023",
+    "El RD 487/2022"
+   ],
+   "correct": 2,
+   "explain": "El RD 3/2023, de criteris tecnicosanitaris de la qualitat de l'aigua de consum, del seu control i subministrament, va substituir el RD 140/2003 i transposa la Directiva (UE) 2020/2184. El RD 742/2013 és de piscines i el RD 487/2022, de legionel·losi.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023"
+  },
+  {
+   "id": "t144q6",
+   "theme": 144,
+   "block": 12,
+   "q": "El cabal de càlcul d'un tram d'una instal·lació d'aigua s'obté:",
+   "options": [
+    "Multiplicant el nombre d'habitatges per una dotació fixa de 200 litres diaris",
+    "Dividint el volum del dipòsit d'acumulació per les hores de consum",
+    "Prenent sempre el cabal de l'aparell de més consum de tot l'edifici",
+    "Sumant els cabals instantanis dels aparells i aplicant un coeficient de simultaneïtat"
+   ],
+   "correct": 3,
+   "explain": "El dimensionament de la xarxa d'aigua parteix dels CABALS INSTANTANIS MÍNIMS de cada aparell (lavabo, dutxa, inodor...) que fixa el DB HS 4; la suma dels aparells servits per un tram es multiplica per un COEFICIENT DE SIMULTANEÏTAT, perquè no funcionen tots alhora.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 4.2"
+  },
+  {
+   "id": "t144q7",
+   "theme": 144,
+   "block": 12,
+   "q": "Si la pressió de la xarxa d'abastament a l'entrada d'un edifici supera la pressió màxima admissible als punts de consum, cal instal·lar:",
+   "options": [
+    "Una vàlvula reductora de pressió",
+    "Un grup de pressió",
+    "Un vas d'expansió obert",
+    "Un descalcificador"
+   ],
+   "correct": 0,
+   "explain": "El DB HS 4 fixa una pressió màxima de 500 kPa als punts de consum: si la xarxa en dona més, cal instal·lar VÀLVULES REDUCTORES DE PRESSIÓ; si la pressió és insuficient (menys de 100 o 150 kPa), cal un GRUP DE PRESSIÓ.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 3.2.1.4"
+  },
+  {
+   "id": "t144q8",
+   "theme": 144,
+   "block": 12,
+   "q": "En una instal·lació d'aigua d'un edifici amb diversos locals de titulars diferents, el consum de cada local es mesura amb:",
+   "options": [
+    "Un comptador general únic",
+    "Comptadors divisionaris",
+    "Un maxímetre",
+    "Un cabalímetre de bombes"
+   ],
+   "correct": 1,
+   "explain": "El DB HS 4 preveu esquemes amb COMPTADOR GENERAL ÚNIC (un sol titular, com un equipament) i amb COMPTADORS DIVISIONARIS, un per a cada unitat de consum, generalment centralitzats en un armari o recinte accessible.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 3.1"
+  },
+  {
+   "id": "t144q9",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons el RD 3/2023, els titulars d'instal·lacions interiors d'edificis prioritaris (sanitaris, educatius, esportius) han de:",
+   "options": [
+    "Instal·lar una depuradora pròpia d'aigua potable",
+    "Contractar el subministrament amb dos gestors diferents",
+    "Fer una avaluació del risc de la instal·lació interior",
+    "Clorar l'aigua de la xarxa amb 2 mg/l de manera contínua"
+   ],
+   "correct": 2,
+   "explain": "El RD 3/2023 introdueix la gestió basada en el RISC: els titulars dels EDIFICIS PRIORITARIS (centres sanitaris, educatius, esportius, residencials, penitenciaris...) han de fer una AVALUACIÓ DEL RISC de la instal·lació interior i adoptar mesures per mantenir la qualitat de l'aigua fins a l'aixeta.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023"
+  },
+  {
+   "id": "t144q10",
+   "theme": 144,
+   "block": 12,
+   "q": "La pressió mínima als punts de consum d'aigua d'un fluxor, segons el DB HS 4, és:",
+   "options": [
+    "100 kPa",
+    "50 kPa",
+    "500 kPa",
+    "150 kPa"
+   ],
+   "correct": 3,
+   "explain": "El DB HS 4 exigeix una pressió mínima de 100 kPa a les AIXETES COMUNES i de 150 kPa als FLUXORS i ESCALFADORS, que necessiten més pressió per funcionar correctament; la màxima és de 500 kPa en qualsevol punt.",
+   "source": "CTE",
+   "article": "DB HS 4, ap. 2.1.3"
+  },
+  {
+   "id": "t145q1",
+   "theme": 145,
+   "block": 12,
+   "q": "La bactèria Legionella prolifera sobretot en aigua a una temperatura compresa entre:",
+   "options": [
+    "20 i 45 °C",
+    "0 i 10 °C",
+    "60 i 70 °C",
+    "70 i 90 °C"
+   ],
+   "correct": 0,
+   "explain": "Legionella MULTIPLICA entre 20 i 45 °C (amb un òptim al voltant de 35-37 °C), sobreviu en estat latent per sota de 20 °C i MOR ràpidament per sobre de 60-70 °C; per això la prevenció es basa a mantenir l'aigua freda per sota de 20 °C i l'ACS per sobre de 50-60 °C.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022"
+  },
+  {
+   "id": "t145q2",
+   "theme": 145,
+   "block": 12,
+   "q": "La legionel·losi es transmet principalment per:",
+   "options": [
+    "Ingesta d'aigua de l'aixeta contaminada",
+    "Inhalació d'aerosols d'aigua contaminada",
+    "Contacte de persona a persona",
+    "Picada d'insectes en zones humides"
+   ],
+   "correct": 1,
+   "explain": "La legionel·losi es contrau per INHALACIÓ D'AEROSOLS (microgotes) d'aigua contaminada que generen dutxes, torres de refrigeració, fonts o spas. No es transmet per BEURE l'aigua ni de PERSONA A PERSONA.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022"
+  },
+  {
+   "id": "t145q3",
+   "theme": 145,
+   "block": 12,
+   "q": "Quina d'aquestes instal·lacions té més probabilitat de proliferació i dispersió de legionel·la segons el RD 487/2022?",
+   "options": [
+    "Un sistema d'aigua freda de consum sense acumulació",
+    "Un sistema d'ACS instantani sense circuit de retorn",
+    "Un sistema d'ACS amb acumulació i circuit de retorn",
+    "Una font d'aigua per beure sense polvorització"
+   ],
+   "correct": 2,
+   "explain": "El RD 487/2022 classifica com a instal·lacions amb MÉS PROBABILITAT de proliferació i dispersió les TORRES DE REFRIGERACIÓ i condensadors evaporatius, els sistemes d'ACS amb ACUMULACIÓ I CIRCUIT DE RETORN, els sistemes d'aigua climatitzada amb agitació i recirculació (spas) i les centrals humidificadores.",
+   "source": "RD487_2022",
+   "article": "Art. 3 RD 487/2022"
+  },
+  {
+   "id": "t145q4",
+   "theme": 145,
+   "block": 12,
+   "q": "Per prevenir la legionel·la, la temperatura de l'ACS als punts terminals i al circuit de retorn ha de ser com a mínim de:",
+   "options": [
+    "35 °C",
+    "40 °C",
+    "70 °C",
+    "50 °C"
+   ],
+   "correct": 3,
+   "explain": "Les mesures preventives exigeixen ACUMULAR l'ACS a una temperatura d'almenys 60 °C i mantenir-la a almenys 50 °C als PUNTS TERMINALS i al RETORN, de manera que en cap punt de la xarxa l'aigua quedi a la franja de proliferació.",
+   "source": "RD487_2022",
+   "article": "Annex RD 487/2022"
+  },
+  {
+   "id": "t145q5",
+   "theme": 145,
+   "block": 12,
+   "q": "En una desinfecció de xoc tèrmic de la xarxa d'ACS, la temperatura de l'aigua a l'acumulador s'eleva fins a:",
+   "options": [
+    "70 °C",
+    "45 °C",
+    "55 °C",
+    "100 °C"
+   ],
+   "correct": 0,
+   "explain": "La DESINFECCIÓ TÈRMICA consisteix a elevar la temperatura de l'aigua de l'acumulador fins a 70 °C i fer-la circular per tota la xarxa, obrint successivament tots els punts terminals perquè l'aigua hi arribi a temperatura suficient durant el temps establert.",
+   "source": "RD487_2022",
+   "article": "Annex RD 487/2022"
+  },
+  {
+   "id": "t145q6",
+   "theme": 145,
+   "block": 12,
+   "q": "Les torres de refrigeració s'han de netejar i desinfectar com a mínim:",
+   "options": [
+    "Una vegada cada dos anys",
+    "Dues vegades l'any",
+    "Una vegada cada cinc anys",
+    "Només quan hi ha un brot"
+   ],
+   "correct": 1,
+   "explain": "Les TORRES DE REFRIGERACIÓ i condensadors evaporatius requereixen NETEJA I DESINFECCIÓ com a mínim DUES VEGADES L'ANY (preferentment a l'inici de la primavera i a la tardor), a més del tractament continu de l'aigua i dels controls analítics periòdics.",
+   "source": "RD487_2022",
+   "article": "Annex RD 487/2022"
+  },
+  {
+   "id": "t145q7",
+   "theme": 145,
+   "block": 12,
+   "q": "Abans de posar en funcionament una torre de refrigeració, el titular ha de:",
+   "options": [
+    "Obtenir una llicència d'obres específica de l'Ajuntament",
+    "Registrar-la a l'Institut Català d'Energia (ICAEN)",
+    "Notificar-la a l'administració sanitària competent",
+    "Comunicar-ho a la Inspecció de Treball i Seguretat Social"
+   ],
+   "correct": 2,
+   "explain": "El RD 487/2022 obliga a NOTIFICAR les torres de refrigeració i els condensadors evaporatius a l'ADMINISTRACIÓ SANITÀRIA abans de la seva posada en funcionament; a Catalunya, el Decret 352/2004 preveu a més el cens municipal d'aquestes instal·lacions.",
+   "source": "RD487_2022",
+   "article": "Art. 5 RD 487/2022"
+  },
+  {
+   "id": "t145q8",
+   "theme": 145,
+   "block": 12,
+   "q": "El Pla Sanitari de Legionel·la (PSL) introduït pel RD 487/2022 es basa en:",
+   "options": [
+    "La desinfecció química diària de tota la xarxa",
+    "La substitució anual de les canonades d'ACS",
+    "L'analítica setmanal de tots els punts terminals",
+    "L'avaluació del risc de cada instal·lació"
+   ],
+   "correct": 3,
+   "explain": "El RD 487/2022 incorpora el PLA SANITARI DE LEGIONEL·LA (PSL), basat en l'AVALUACIÓ DEL RISC de cada instal·lació (identificació de punts crítics, mesures de control i correctores, verificació), a més del Pla de Prevenció i Control de Legionel·la (PPCL) i el registre de manteniment.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022 (PSL)"
+  },
+  {
+   "id": "t145q9",
+   "theme": 145,
+   "block": 12,
+   "q": "La norma autonòmica catalana de prevenció i control de la legionel·losi és:",
+   "options": [
+    "El Decret 352/2004",
+    "El Decret 130/2003",
+    "El Decret 190/2015",
+    "El Decret 30/2015"
+   ],
+   "correct": 0,
+   "explain": "El DECRET 352/2004, de 27 de juliol, estableix a Catalunya les condicions higienicosanitàries per a la prevenció i el control de la legionel·losi, complementant la normativa estatal (avui el RD 487/2022). El Decret 130/2003 és de sanejament, el 190/2015 de contaminació lluminosa i el 30/2015 d'autoprotecció.",
+   "source": "D352_2004",
+   "article": "Decret 352/2004"
+  },
+  {
+   "id": "t145q10",
+   "theme": 145,
+   "block": 12,
+   "q": "Per evitar l'estancament en punts poc utilitzats d'una xarxa d'ACS (per exemple, dutxes de vestidors tancats), cal:",
+   "options": [
+    "Tancar-los definitivament amb clau de pas",
+    "Fer purgues periòdiques obrint aquests punts",
+    "Reduir la temperatura de l'acumulador a 40 °C",
+    "Augmentar la pressió de la xarxa a 600 kPa"
+   ],
+   "correct": 1,
+   "explain": "L'ESTANCAMENT afavoreix la proliferació: cal eliminar trams cecs i fer PURGUES PERIÒDIQUES (obrir dutxes i aixetes poc utilitzades fins que l'aigua surti a la temperatura correcta), a més de mantenir les temperatures i fer les neteges i desinfeccions previstes.",
+   "source": "RD487_2022",
+   "article": "Annex RD 487/2022"
+  },
+  {
+   "id": "t146q1",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons el RD 742/2013, el pH de l'aigua d'una piscina d'ús públic ha d'estar entre:",
+   "options": [
+    "6,0 i 7,0",
+    "8,0 i 9,0",
+    "7,2 i 8,0",
+    "6,5 i 9,5"
+   ],
+   "correct": 2,
+   "explain": "L'annex I del RD 742/2013 fixa el pH de l'aigua del vas entre 7,2 i 8,0. Un pH fora de rang redueix l'eficàcia del desinfectant (el clor és menys eficaç amb pH alt) i provoca irritacions.",
+   "source": "RD742_2013",
+   "article": "Annex I RD 742/2013"
+  },
+  {
+   "id": "t146q2",
+   "theme": 146,
+   "block": 12,
+   "q": "Quan la desinfecció es fa amb clor, el clor lliure residual de l'aigua del vas ha d'estar entre:",
+   "options": [
+    "0,1 i 0,3 mg/l",
+    "2,0 i 5,0 mg/l",
+    "5,0 i 10,0 mg/l",
+    "0,5 i 2,0 mg/l"
+   ],
+   "correct": 3,
+   "explain": "El RD 742/2013 fixa per al CLOR LLIURE RESIDUAL un rang de 0,5 a 2,0 mg/l i limita el CLOR COMBINAT residual a 0,6 mg/l com a màxim, ja que és el responsable de l'olor i de les irritacions.",
+   "source": "RD742_2013",
+   "article": "Annex I RD 742/2013"
+  },
+  {
+   "id": "t146q3",
+   "theme": 146,
+   "block": 12,
+   "q": "El valor màxim de clor combinat residual a l'aigua d'una piscina és:",
+   "options": [
+    "0,6 mg/l",
+    "0,2 mg/l",
+    "2,0 mg/l",
+    "5,0 mg/l"
+   ],
+   "correct": 0,
+   "explain": "El CLOR COMBINAT (cloramines), que es forma per reacció del clor amb la matèria orgànica aportada pels banyistes, no pot superar 0,6 mg/l segons el RD 742/2013; per reduir-lo es renova aigua, es millora la filtració i la ventilació, i es poden fer servir UV.",
+   "source": "RD742_2013",
+   "article": "Annex I RD 742/2013"
+  },
+  {
+   "id": "t146q4",
+   "theme": 146,
+   "block": 12,
+   "q": "En la desinfecció de piscines, l'ozó i la radiació ultraviolada es fan servir com a complement d'un desinfectant residual perquè:",
+   "options": [
+    "Són tòxics per als banyistes en qualsevol concentració",
+    "No deixen efecte desinfectant residual a l'aigua del vas",
+    "Només són eficaços amb aigua a més de 40 °C de temperatura",
+    "Augmenten el pH de l'aigua per sobre de 9"
+   ],
+   "correct": 1,
+   "explain": "L'OZÓ i els ULTRAVIOLATS desinfecten eficaçment l'aigua que passa pel sistema de tractament, però NO DEIXEN RESIDUAL al vas; per això el RD 742/2013 exigeix mantenir un desinfectant amb efecte residual (clor o brom) dins dels rangs fixats.",
+   "source": "RD742_2013",
+   "article": "Art. 7 RD 742/2013"
+  },
+  {
+   "id": "t146q5",
+   "theme": 146,
+   "block": 12,
+   "q": "El control rutinari de la qualitat de l'aigua d'una piscina (pH, desinfectant, transparència, temperatura) el fa:",
+   "options": [
+    "Un laboratori acreditat, mensualment",
+    "L'autoritat sanitària, anualment",
+    "El personal de la piscina, diàriament",
+    "L'empresa constructora, en obrir el vas"
+   ],
+   "correct": 2,
+   "explain": "El RD 742/2013 distingeix el CONTROL INICIAL (abans d'obrir), el CONTROL RUTINARI, que fa DIÀRIAMENT el PERSONAL de la piscina (pH, desinfectant, transparència, temperatura), i el CONTROL PERIÒDIC, mensual, en LABORATORI.",
+   "source": "RD742_2013",
+   "article": "Art. 11 RD 742/2013"
+  },
+  {
+   "id": "t146q6",
+   "theme": 146,
+   "block": 12,
+   "q": "El titular d'una piscina d'ús públic ha d'elaborar i aplicar:",
+   "options": [
+    "Un pla de seguretat i salut",
+    "Un estudi d'impacte acústic",
+    "Un pla d'accessibilitat",
+    "Un protocol d'autocontrol"
+   ],
+   "correct": 3,
+   "explain": "L'art. 13 del RD 742/2013 obliga el titular a disposar d'un PROTOCOL D'AUTOCONTROL que inclogui el tractament de l'aigua, el control de qualitat, el manteniment, la neteja i desinfecció, la seguretat i la prevenció d'accidents, el control de plagues i la gestió de proveïdors, amb el registre dels resultats.",
+   "source": "RD742_2013",
+   "article": "Art. 13 RD 742/2013"
+  },
+  {
+   "id": "t146q7",
+   "theme": 146,
+   "block": 12,
+   "q": "En un vas climatitzat o d'hidromassatge, el límit de Legionella a l'aigua segons el RD 742/2013 és:",
+   "options": [
+    "Inferior a 100 UFC/l",
+    "Absència en 100 ml",
+    "Inferior a 1.000 UFC/l",
+    "Inferior a 10.000 UFC/l"
+   ],
+   "correct": 0,
+   "explain": "El RD 742/2013 fixa per a Legionella spp. en vasos CLIMATITZATS i d'HIDROMASSATGE un valor inferior a 100 UFC/l; per a Escherichia coli i Pseudomonas aeruginosa exigeix ABSÈNCIA en 100 ml.",
+   "source": "RD742_2013",
+   "article": "Annex I RD 742/2013"
+  },
+  {
+   "id": "t146q8",
+   "theme": 146,
+   "block": 12,
+   "q": "En la depuració de l'aigua d'una piscina, el rentat a contracorrent serveix per:",
+   "options": [
+    "Desinfectar l'aigua del vas amb clor",
+    "Netejar el llit filtrant del filtre de sorra",
+    "Reduir la temperatura de l'aigua",
+    "Mesurar el pH de manera automàtica"
+   ],
+   "correct": 1,
+   "explain": "Els FILTRES DE SORRA retenen les partícules en suspensió; periòdicament s'han de netejar fent passar l'aigua en sentit invers (RENTAT A CONTRACORRENT), que expulsa la brutícia al desguàs. Després cal reposar l'aigua perduda amb aigua nova.",
+   "source": "RD742_2013",
+   "article": "Art. 7 RD 742/2013"
+  },
+  {
+   "id": "t146q9",
+   "theme": 146,
+   "block": 12,
+   "q": "Les situacions d'incidència en una piscina, com una contaminació fecal de l'aigua o un ofegament, s'han de comunicar a:",
+   "options": [
+    "La companyia d'assegurances",
+    "L'Institut Català d'Energia",
+    "L'autoritat sanitària competent",
+    "La distribuïdora d'aigua"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14 del RD 742/2013 obliga el titular a comunicar a l'AUTORITAT SANITÀRIA les SITUACIONS D'INCIDÈNCIA (ofegaments, lesions greus, contaminacions de l'aigua, intoxicacions per productes químics) i a adoptar les mesures correctores, que poden incloure el tancament del vas.",
+   "source": "RD742_2013",
+   "article": "Art. 14 RD 742/2013"
+  },
+  {
+   "id": "t146q10",
+   "theme": 146,
+   "block": 12,
+   "q": "L'electròlisi salina com a sistema de tractament d'una piscina consisteix a:",
+   "options": [
+    "Eliminar tota la sal de l'aigua per evitar la corrosió",
+    "Desinfectar amb corrent elèctric sense cap producte",
+    "Substituir la filtració per un camp electromagnètic",
+    "Generar clor in situ a partir de sal dissolta a l'aigua"
+   ],
+   "correct": 3,
+   "explain": "L'ELECTRÒLISI SALINA fa passar l'aigua lleugerament salada per una cel·la on el corrent elèctric GENERA CLOR (hipoclorit) IN SITU, que actua com a desinfectant residual; per tant, s'han de complir igualment els límits de clor lliure i combinat.",
+   "source": "RD742_2013",
+   "article": "Art. 7 RD 742/2013"
+  },
+  {
+   "id": "t147q1",
+   "theme": 147,
+   "block": 13,
+   "q": "En un sistema de clavegueram unitari:",
+   "options": [
+    "Les aigües residuals i pluvials circulen pel mateix conducte",
+    "Les aigües residuals i pluvials circulen per conductes separats",
+    "Només es recullen les aigües pluvials de la via pública",
+    "Les aigües residuals s'infiltren directament al terreny"
+   ],
+   "correct": 0,
+   "explain": "El sistema UNITARI recull aigües RESIDUALS i PLUVIALS en un MATEIX CONDUCTE; és més econòmic, però en episodis de pluja intensa aboca aigua barrejada pels SOBREEIXIDORS (descàrregues de sistemes unitaris, DSU). El SEPARATIU fa servir conductes diferents.",
+   "source": "D130_2003",
+   "article": "Tipologies de xarxa"
+  },
+  {
+   "id": "t147q2",
+   "theme": 147,
+   "block": 13,
+   "q": "La secció ovoide en col·lectors de clavegueram unitari té l'avantatge de:",
+   "options": [
+    "Permetre més cabal amb menys pendent en tots els casos",
+    "Mantenir velocitats suficients amb cabals petits",
+    "Ser la més econòmica de fabricar i de col·locar",
+    "No necessitar pous de registre al llarg del traçat"
+   ],
+   "correct": 1,
+   "explain": "La SECCIÓ OVOIDE té la part inferior més estreta: amb CABALS PETITS (temps sec) l'aigua circula amb més calat i VELOCITAT, cosa que afavoreix l'AUTONETEJA, i la part superior més ampla absorbeix els cabals de pluja. És típica de les xarxes unitàries.",
+   "source": "D130_2003",
+   "article": "Seccions de clavegueram"
+  },
+  {
+   "id": "t147q3",
+   "theme": 147,
+   "block": 13,
+   "q": "En una xarxa de clavegueram, els pous de registre s'han de situar, entre d'altres llocs:",
+   "options": [
+    "Només a l'inici i al final de cada carrer",
+    "Exclusivament a les connexions dels edificis",
+    "En els canvis de direcció, de pendent i de secció",
+    "Només on hi hagi embornals de pluvials"
+   ],
+   "correct": 2,
+   "explain": "Els POUS DE REGISTRE permeten la inspecció i la neteja: s'han de col·locar als CANVIS DE DIRECCIÓ, de PENDENT i de SECCIÓ, a les INCORPORACIONS de col·lectors i a distàncies regulars en trams rectes.",
+   "source": "D130_2003",
+   "article": "Elements de la xarxa"
+  },
+  {
+   "id": "t147q4",
+   "theme": 147,
+   "block": 13,
+   "q": "La tècnica que permet instal·lar un col·lector sota una via fèrria sense obrir rasa és:",
+   "options": [
+    "L'entibació de la rasa",
+    "El reblert compactat",
+    "El llit de formigó",
+    "La hinca o la microtuneladora"
+   ],
+   "correct": 3,
+   "explain": "Les tècniques SENSE RASA, com la HINCA de tubs (empènyer-los amb gats hidràulics des d'un pou d'atac) o la MICROTUNELADORA, permeten creuar vies, carreteres o rius sense interrompre'n l'ús. L'ENTIBACIÓ és el sosteniment de les parets d'una rasa oberta.",
+   "source": "D130_2003",
+   "article": "Sistemes constructius"
+  },
+  {
+   "id": "t147q5",
+   "theme": 147,
+   "block": 13,
+   "q": "La rehabilitació d'un col·lector mitjançant una mànega curada in situ es caracteritza perquè:",
+   "options": [
+    "Es fa des dels pous de registre, sense obrir rasa",
+    "Requereix obrir tot el carrer i substituir el tub",
+    "Només és possible en col·lectors visitables",
+    "Substitueix el col·lector per un de diàmetre més gran"
+   ],
+   "correct": 0,
+   "explain": "La MÀNEGA CURADA IN SITU és una tècnica de REHABILITACIÓ SENSE RASA: s'introdueix una mànega impregnada de resina des d'un POU DE REGISTRE, s'adapta a la paret interior del col·lector i s'endureix (amb aigua calenta, vapor o UV), creant un tub nou dins del vell.",
+   "source": "D130_2003",
+   "article": "Rehabilitació sense rasa"
+  },
+  {
+   "id": "t147q6",
+   "theme": 147,
+   "block": 13,
+   "q": "La inspecció interior d'un col·lector no visitable abans de la recepció o per diagnosticar-ne l'estat es fa amb:",
+   "options": [
+    "Un georadar des de la superfície",
+    "Una càmera de televisió (CCTV)",
+    "Un analitzador de xarxa elèctrica",
+    "Una termografia de la calçada"
+   ],
+   "correct": 1,
+   "explain": "La INSPECCIÓ AMB CÀMERA DE TELEVISIÓ (CCTV), muntada en un robot o en una perxa, permet veure l'interior dels col·lectors no visitables i detectar trencaments, desplaçaments de juntes, arrels o connexions defectuoses, tant en la recepció d'obres com en el manteniment.",
+   "source": "D130_2003",
+   "article": "Inspecció de xarxes"
+  },
+  {
+   "id": "t147q7",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el Decret 130/2003, el sanejament en alta comprèn:",
+   "options": [
+    "La xarxa de clavegueram dels carrers",
+    "Les escomeses dels edificis",
+    "Els col·lectors generals i les depuradores",
+    "Els embornals i reixes de pluvials"
+   ],
+   "correct": 2,
+   "explain": "El Decret 130/2003 (Reglament dels serveis públics de sanejament) distingeix el sanejament EN BAIXA, la XARXA MUNICIPAL de clavegueram (competència municipal), i EN ALTA, els COL·LECTORS GENERALS i les ESTACIONS DEPURADORES (EDAR), de competència supramunicipal i de l'ACA.",
+   "source": "D130_2003",
+   "article": "Decret 130/2003"
+  },
+  {
+   "id": "t147q8",
+   "theme": 147,
+   "block": 13,
+   "q": "El servei de clavegueram és, segons l'art. 26 LRBRL, un servei mínim obligatori:",
+   "options": [
+    "Als de més de 5.000 hab.",
+    "Als de més de 20.000 hab.",
+    "Als de més de 50.000 hab.",
+    "En tots els municipis"
+   ],
+   "correct": 3,
+   "explain": "L'art. 26.1.a LRBRL inclou el CLAVEGUERAM entre els serveis mínims que han de prestar TOTS ELS MUNICIPIS, juntament amb l'enllumenat, el cementiri, la recollida de residus, la neteja viària, l'abastament d'aigua, l'accés als nuclis i la pavimentació.",
+   "source": "LRBRL",
+   "article": "Art. 26.1.a LRBRL"
+  },
+  {
+   "id": "t147q9",
+   "theme": 147,
+   "block": 13,
+   "q": "En el disseny d'una claveguera, cal garantir una velocitat mínima de l'aigua per:",
+   "options": [
+    "Evitar la sedimentació de sòlids (autoneteja)",
+    "Reduir el consum de les bombes elevadores",
+    "Augmentar la capacitat dels embornals",
+    "Evitar l'erosió de les parets del tub"
+   ],
+   "correct": 0,
+   "explain": "Es fixa una VELOCITAT MÍNIMA d'AUTONETEJA (de l'ordre de 0,6 m/s) per evitar que els sòlids SEDIMENTIN i provoquin obstruccions i olors; la VELOCITAT MÀXIMA es limita per evitar l'EROSIÓ de les parets dels conductes.",
+   "source": "D130_2003",
+   "article": "Criteris hidràulics"
+  },
+  {
+   "id": "t147q10",
+   "theme": 147,
+   "block": 13,
+   "q": "Quin material de canonada de clavegueram destaca per la seva gran resistència a la corrosió química en diàmetres petits?",
+   "options": [
+    "L'acer",
+    "El gres",
+    "El fibrociment",
+    "El plom"
+   ],
+   "correct": 1,
+   "explain": "El GRES vitrificat és molt resistent a la CORROSIÓ QUÍMICA i a l'abrasió, i s'utilitza en diàmetres petits; també són habituals el FORMIGÓ (diàmetres grans) i els plàstics (PVC, PEAD, PP). El FIBROCIMENT conté amiant i ja no s'instal·la.",
+   "source": "D130_2003",
+   "article": "Materials de clavegueram"
   }
  ]
 }
