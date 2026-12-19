@@ -11682,6 +11682,806 @@
    "explain": "Les normes urbanístiques del PGM i les ordenances municipals classifiquen les activitats segons la seva INCIDÈNCIA (molèsties, risc, superfície) i en regulen la compatibilitat amb l'habitatge segons la SITUACIÓ (planta baixa, edifici exclusiu, zona industrial).",
    "source": "TRLUC",
    "article": "Compatibilitat d'usos"
+  },
+  {
+   "id": "t158q1",
+   "theme": 158,
+   "block": 14,
+   "q": "La densitat de càrrega de foc ponderada i corregida d'un sector d'incendi d'un establiment industrial s'expressa en:",
+   "options": [
+    "kW/m²",
+    "kg/m³",
+    "MJ/m²",
+    "°C/min"
+   ],
+   "correct": 2,
+   "explain": "La densitat de càrrega de foc ponderada i corregida (Qs) s'expressa en MJ/m² (o Mcal/m²): és l'energia calorífica que alliberarien els combustibles del sector, ponderada per la perillositat i el risc d'activació, dividida per la superfície construïda del sector.",
+   "source": "RD164_2025",
+   "article": "Càrrega de foc"
+  },
+  {
+   "id": "t158q2",
+   "theme": 158,
+   "block": 14,
+   "q": "En la fórmula Qs = (Σ Gi · qi · Ci / A) · Ra, el terme qi representa:",
+   "options": [
+    "La quantitat d'aigua d'extinció necessària",
+    "La superfície ocupada per cada combustible",
+    "El coeficient de risc d'activació del sector",
+    "El poder calorífic de cada combustible"
+   ],
+   "correct": 3,
+   "explain": "Gi és la massa de cada combustible (kg) i qi el seu PODER CALORÍFIC (MJ/kg); el producte dona l'energia alliberada. Ci pondera la perillositat per combustibilitat, A és la superfície del sector i Ra el risc d'activació de l'activitat.",
+   "source": "RD164_2025",
+   "article": "Fórmula de càlcul"
+  },
+  {
+   "id": "t158q3",
+   "theme": 158,
+   "block": 14,
+   "q": "El coeficient de risc d'activació Ra d'una activitat amb risc d'activació alt pren el valor de:",
+   "options": [
+    "3,0",
+    "1,0",
+    "1,5",
+    "2,0"
+   ],
+   "correct": 0,
+   "explain": "El coeficient Ra expressa el risc d'activació inherent a l'activitat: 1,0 si és BAIX, 1,5 si és MITJÀ i 3,0 si és ALT. Multiplica la densitat de càrrega de foc i pot fer canviar de nivell de risc un sector amb poca càrrega però amb una activitat perillosa.",
+   "source": "RD164_2025",
+   "article": "Coeficient Ra"
+  },
+  {
+   "id": "t158q4",
+   "theme": 158,
+   "block": 14,
+   "q": "El coeficient de perillositat per combustibilitat Ci d'un producte de perillositat alta és:",
+   "options": [
+    "1,0",
+    "1,6",
+    "1,3",
+    "3,0"
+   ],
+   "correct": 1,
+   "explain": "El coeficient Ci pondera la perillositat dels combustibles segons la seva combustibilitat (per exemple, el punt d'inflamació dels líquids): 1,0 per a perillositat BAIXA, 1,3 per a MITJANA i 1,6 per a ALTA.",
+   "source": "RD164_2025",
+   "article": "Coeficient Ci"
+  },
+  {
+   "id": "t158q5",
+   "theme": 158,
+   "block": 14,
+   "q": "Per calcular la càrrega de foc d'un magatzem a partir dels valors tabulats del reglament, s'utilitza la càrrega de foc per unitat de:",
+   "options": [
+    "Massa total del personal que treballa al magatzem",
+    "Longitud de façana del magatzem que dona al carrer",
+    "Volum emmagatzemat, amb l'altura d'emmagatzematge",
+    "Potència elèctrica instal·lada a l'enllumenat interior"
+   ],
+   "correct": 2,
+   "explain": "En EMMAGATZEMATGE, Qs = (Σ qvi · Ci · hi · si / A) · Ra, on qvi és la càrrega de foc per m³ del producte emmagatzemat, hi l'ALTURA d'emmagatzematge i si la superfície que ocupa. Per a activitats de producció s'utilitza qsi per unitat de superfície.",
+   "source": "RD164_2025",
+   "article": "Emmagatzematge"
+  },
+  {
+   "id": "t158q6",
+   "theme": 158,
+   "block": 14,
+   "q": "Un sector amb una densitat de càrrega de foc ponderada i corregida de 600 MJ/m² té un nivell de risc intrínsec:",
+   "options": [
+    "Mitjà",
+    "Alt",
+    "Molt alt",
+    "Baix"
+   ],
+   "correct": 3,
+   "explain": "El nivell BAIX arriba fins a 850 MJ/m² (subnivell 1 fins a 425 i subnivell 2 de 425 a 850); el MITJÀ va de 850 a 2.550 MJ/m² i l'ALT supera els 2.550 MJ/m². Amb 600 MJ/m², el sector és de risc baix, subnivell 2.",
+   "source": "RD164_2025",
+   "article": "Nivell de risc intrínsec"
+  },
+  {
+   "id": "t158q7",
+   "theme": 158,
+   "block": 14,
+   "q": "El nivell de risc intrínsec d'un establiment industrial format per diversos sectors s'obté:",
+   "options": [
+    "Fent la mitjana dels Qs dels sectors ponderada per les seves superfícies",
+    "Prenent sempre el Qs del sector més petit de l'establiment industrial",
+    "Sumant els Qs de tots els sectors sense tenir en compte la superfície",
+    "Aplicant directament el nivell del sector on hi ha les oficines"
+   ],
+   "correct": 0,
+   "explain": "El risc intrínsec de l'ESTABLIMENT es calcula com Qe = Σ Qsi · Ai / Σ Ai, és a dir, la mitjana de les densitats de càrrega de foc dels sectors ponderada per les seves superfícies. Cada sector, però, conserva el seu propi nivell per fixar-ne els requisits.",
+   "source": "RD164_2025",
+   "article": "Risc de l'establiment"
+  },
+  {
+   "id": "t158q8",
+   "theme": 158,
+   "block": 14,
+   "q": "En verificar la seguretat contra incendis d'un establiment industrial, la superfície màxima admissible de cada sector depèn de:",
+   "options": [
+    "El nombre de treballadors i el seu horari de torns de feina",
+    "La configuració de l'establiment i el risc intrínsec del sector",
+    "La distància del sector a l'estació de bombers més propera",
+    "El valor cadastral de la nau i la seva antiguitat en anys"
+   ],
+   "correct": 1,
+   "explain": "El reglament fixa la SUPERFÍCIE MÀXIMA de cada sector d'incendi en funció de la CONFIGURACIÓ (A, B, C, D, E) i del NIVELL DE RISC INTRÍNSEC; alguns nivells no són admissibles en determinades configuracions (per exemple, risc alt en configuració A).",
+   "source": "RD164_2025",
+   "article": "Sectorització"
+  },
+  {
+   "id": "t158q9",
+   "theme": 158,
+   "block": 14,
+   "q": "Les zones d'oficines o de botiga integrades en un establiment industrial, quan superen els llindars del reglament, es verifiquen d'acord amb:",
+   "options": [
+    "El RD 656/2017",
+    "El DB HE del CTE",
+    "El DB SI del CTE",
+    "La ITC-BT-34"
+   ],
+   "correct": 2,
+   "explain": "Les zones d'ús NO INDUSTRIAL d'un establiment (administratiu, comercial, pública concurrència) que superen els llindars que fixa el reglament es regeixen pel DB SI (Seguretat en cas d'incendi) del CTE, mentre que les zones industrials segueixen el reglament d'establiments industrials.",
+   "source": "CTE",
+   "article": "DB SI"
+  },
+  {
+   "id": "t158q10",
+   "theme": 158,
+   "block": 14,
+   "q": "Un augment de l'altura d'apilament en un magatzem industrial pot obligar a revisar la seguretat contra incendis perquè:",
+   "options": [
+    "Redueix la superfície útil i, per tant, la càrrega de foc",
+    "Fa innecessaris els ruixadors automàtics del magatzem",
+    "Canvia la configuració de l'establiment de tipus A a tipus E",
+    "Augmenta la càrrega de foc i pot canviar el nivell de risc"
+   ],
+   "correct": 3,
+   "explain": "En emmagatzematge, la càrrega de foc és proporcional al volum i a l'ALTURA d'apilament (hi); un augment pot elevar el nivell de risc intrínsec i fer exigibles noves mesures (sectorització, ruixadors, eliminació de fums). Per això cal comunicar els canvis i revisar el projecte.",
+   "source": "RD164_2025",
+   "article": "Canvis en l'activitat"
+  },
+  {
+   "id": "t159q1",
+   "theme": 159,
+   "block": 15,
+   "q": "La norma catalana de protecció contra la contaminació acústica és:",
+   "options": [
+    "La Llei 16/2002",
+    "La Llei 37/2003",
+    "La Llei 34/2007",
+    "La Llei 6/2001"
+   ],
+   "correct": 0,
+   "explain": "La LLEI 16/2002, de 28 de juny, de protecció contra la contaminació acústica, és la norma catalana, desplegada pel DECRET 176/2009. La Llei 37/2003 és la llei estatal del soroll, la Llei 34/2007 la de qualitat de l'aire i la Llei 6/2001 la d'ordenació ambiental de l'enllumenament.",
+   "source": "L16_2002",
+   "article": "Objecte"
+  },
+  {
+   "id": "t159q2",
+   "theme": 159,
+   "block": 15,
+   "q": "Segons el Decret 176/2009, el període vespre per a l'avaluació del soroll a Catalunya comprèn:",
+   "options": [
+    "De 19 a 23 h",
+    "De 21 a 23 h",
+    "De 20 a 24 h",
+    "De 22 a 7 h"
+   ],
+   "correct": 1,
+   "explain": "A Catalunya, el període DIA va de 7 a 21 h, el VESPRE de 21 a 23 h i la NIT de 23 a 7 h, amb els índexs Ld, Le i Ln. El RD 1367/2007 estatal fixa per defecte el vespre de 19 a 23 h.",
+   "source": "D176_2009",
+   "article": "Períodes d'avaluació"
+  },
+  {
+   "id": "t159q3",
+   "theme": 159,
+   "block": 15,
+   "q": "El mapa de capacitat acústica d'un municipi l'elabora i l'aprova:",
+   "options": [
+    "El Consell Comarcal",
+    "El Govern de l'Estat",
+    "L'Ajuntament",
+    "L'Àrea Metropolitana"
+   ],
+   "correct": 2,
+   "explain": "El MAPA DE CAPACITAT ACÚSTICA, que assigna els objectius de qualitat a cada zona del territori, l'elaboren i l'aproven els AJUNTAMENTS (art. 9 Llei 16/2002); els municipis petits poden delegar-ne la gestió en un ens supramunicipal.",
+   "source": "L16_2002",
+   "article": "Art. 9"
+  },
+  {
+   "id": "t159q4",
+   "theme": 159,
+   "block": 15,
+   "q": "Els valors límit d'immissió (Ld/Le/Ln) d'una zona de sensibilitat acústica A4, de predomini residencial, són:",
+   "options": [
+    "55/55/45 dB(A)",
+    "65/65/55 dB(A)",
+    "70/70/60 dB(A)",
+    "60/60/50 dB(A)"
+   ],
+   "correct": 3,
+   "explain": "La zona A4 (predomini del sòl d'ús RESIDENCIAL) té valors de 60 dB(A) al dia i al vespre i 50 dB(A) a la nit. Els valors 55/55/45 corresponen a la zona A2 (sanitari, docent, cultural), 65/65/55 a la zona B i 70/70/60 a la zona C2 industrial.",
+   "source": "D176_2009",
+   "article": "Zones de sensibilitat"
+  },
+  {
+   "id": "t159q5",
+   "theme": 159,
+   "block": 15,
+   "q": "Quan en un punt del territori hi concorren diversos usos, a efectes de zonificació acústica es classifica:",
+   "options": [
+    "Segons l'ús predominant",
+    "Segons l'ús més sorollós",
+    "Segons l'ús més recent",
+    "En dues zones alhora"
+   ],
+   "correct": 0,
+   "explain": "D'acord amb el Decret 176/2009, cap punt del territori pot pertànyer a DUES ZONES alhora i, si hi concorren diversos usos, es classifica segons l'ÚS PREDOMINANT; a més, el pas entre zones ha de ser progressiu.",
+   "source": "D176_2009",
+   "article": "Art. 10"
+  },
+  {
+   "id": "t159q6",
+   "theme": 159,
+   "block": 15,
+   "q": "El mapa de capacitat acústica s'ha de revisar com a màxim cada:",
+   "options": [
+    "Dos anys",
+    "Deu anys",
+    "Cinc anys",
+    "Vint anys"
+   ],
+   "correct": 1,
+   "explain": "El mapa de capacitat acústica s'ha de revisar com a màxim cada DEU ANYS i sempre que canviïn els usos del sòl o el planejament (Llei 16/2002 i Decret 176/2009). Els mapes ESTRATÈGICS de soroll i els plans d'acció es revisen cada cinc anys.",
+   "source": "L16_2002",
+   "article": "Revisió"
+  },
+  {
+   "id": "t159q7",
+   "theme": 159,
+   "block": 15,
+   "q": "Una zona acústica de règim especial (ZARE) la pot declarar l'Ajuntament quan:",
+   "options": [
+    "Es vol preservar un espai natural amb valors acústics molt baixos i estables",
+    "Una infraestructura de transport té una corba isòfona delimitada pel titular",
+    "Se superen de manera reiterada en 10 dB(A) o més els valors de zona moderada",
+    "El planejament classifica el sòl com a urbanitzable no delimitat de reserva"
+   ],
+   "correct": 2,
+   "explain": "La ZARE es declara on hi ha superacions REITERADES de 10 dB(A) o més dels valors de zona moderada (per exemple, en zones d'oci nocturn); l'Ajuntament hi aprova mesures. Per preservar valors baixos hi ha la ZEPQA, i l'entorn de les infraestructures són zones de soroll.",
+   "source": "D176_2009",
+   "article": "ZARE"
+  },
+  {
+   "id": "t159q8",
+   "theme": 159,
+   "block": 15,
+   "q": "La diferència principal entre el mapa de capacitat acústica i el mapa estratègic de soroll és que:",
+   "options": [
+    "El primer és estatal i el segon el fa cada comunitat de propietaris",
+    "El primer només s'aplica a la nit i el segon només durant el dia",
+    "El primer el fa la policia i el segon l'aprova el jutge de pau",
+    "El primer fixa objectius de qualitat i el segon avalua l'exposició real"
+   ],
+   "correct": 3,
+   "explain": "El MAPA DE CAPACITAT ACÚSTICA assigna OBJECTIUS de qualitat (valors límit) a cada zona; el MAPA ESTRATÈGIC DE SOROLL (Directiva 2002/49/CE) AVALUA l'EXPOSICIÓ real de la població i és la base dels plans d'acció.",
+   "source": "L16_2002",
+   "article": "Mapes"
+  },
+  {
+   "id": "t159q9",
+   "theme": 159,
+   "block": 15,
+   "q": "Cornellà de Llobregat forma part, a efectes de mapa estratègic de soroll, de:",
+   "options": [
+    "L'aglomeració supramunicipal del Baix Llobregat I",
+    "L'aglomeració municipal de la ciutat de Barcelona",
+    "L'aglomeració del Baix Llobregat II amb Gavà i Viladecans",
+    "Cap aglomeració, perquè té menys de 250.000 habitants"
+   ],
+   "correct": 0,
+   "explain": "Cornellà forma part de l'AGLOMERACIÓ SUPRAMUNICIPAL DEL BAIX LLOBREGAT I, amb l'Hospitalet de Llobregat, Esplugues, Sant Feliu, Sant Joan Despí i Sant Just Desvern. El Baix Llobregat II agrupa Viladecans, Gavà i Sant Boi.",
+   "source": "D176_2009",
+   "article": "Aglomeracions"
+  },
+  {
+   "id": "t159q10",
+   "theme": 159,
+   "block": 15,
+   "q": "La norma estatal que desplega la Llei 37/2003 en matèria de zonificació acústica, objectius de qualitat i emissions és:",
+   "options": [
+    "El RD 1513/2005",
+    "El RD 1367/2007",
+    "El RD 102/2011",
+    "El RD 100/2011"
+   ],
+   "correct": 1,
+   "explain": "El RD 1367/2007 desplega la Llei 37/2003 en ZONIFICACIÓ ACÚSTICA, OBJECTIUS DE QUALITAT i EMISSIONS acústiques. El RD 1513/2005 la desplega en avaluació i gestió del soroll ambiental (mapes estratègics); el RD 102/2011 tracta la qualitat de l'aire i el RD 100/2011 el CAPCA.",
+   "source": "RD1367_2007",
+   "article": "Objecte"
+  },
+  {
+   "id": "t160q1",
+   "theme": 160,
+   "block": 15,
+   "q": "El document del projecte d'una activitat que justifica que els seus focus de soroll no superaran els valors límit és:",
+   "options": [
+    "El certificat energètic",
+    "L'estudi geotècnic previ",
+    "L'estudi d'impacte acústic",
+    "El pla d'autoprotecció"
+   ],
+   "correct": 2,
+   "explain": "L'ESTUDI D'IMPACTE ACÚSTIC descriu els focus de soroll i vibracions, els horaris, els receptors més exposats, el càlcul de la propagació i de l'aïllament i les mesures correctores, per justificar el compliment dels valors límit de la Llei 16/2002 i el Decret 176/2009.",
+   "source": "D176_2009",
+   "article": "Estudi d'impacte acústic"
+  },
+  {
+   "id": "t160q2",
+   "theme": 160,
+   "block": 15,
+   "q": "Segons el DB HR del CTE, l'aïllament a soroll aeri entre un recinte protegit i un recinte d'activitat ha de ser com a mínim:",
+   "options": [
+    "DnT,A ≥ 45 dBA",
+    "DnT,A ≥ 50 dBA",
+    "DnT,A ≥ 35 dBA",
+    "DnT,A ≥ 55 dBA"
+   ],
+   "correct": 3,
+   "explain": "El DB HR exigeix DnT,A ≥ 55 dBA entre un recinte PROTEGIT i un recinte d'INSTAL·LACIONS o d'ACTIVITAT, i DnT,A ≥ 50 dBA respecte d'un recinte d'una altra unitat d'ús. Les ordenances poden exigir més aïllament a les activitats musicals.",
+   "source": "CTE",
+   "article": "DB HR"
+  },
+  {
+   "id": "t160q3",
+   "theme": 160,
+   "block": 15,
+   "q": "En un mesurament sonomètric d'una activitat, el soroll de fons es mesura:",
+   "options": [
+    "Amb l'activitat aturada, per corregir-ne el resultat",
+    "Amb l'activitat al màxim, per sumar-lo al resultat",
+    "Només a l'exterior, perquè a l'interior no s'avalua",
+    "Durant la pluja, per simular condicions adverses"
+   ],
+   "correct": 0,
+   "explain": "Es mesura el LAeq,T amb l'activitat en funcionament i el SOROLL DE FONS amb l'activitat ATURADA; segons la diferència entre tots dos es corregeix el resultat per obtenir el nivell atribuïble a l'activitat. Les mesures amb pluja o vent fort es descarten.",
+   "source": "D176_2009",
+   "article": "Mesuraments"
+  },
+  {
+   "id": "t160q4",
+   "theme": 160,
+   "block": 15,
+   "q": "Per avaluar el soroll d'una activitat, el nivell LAeq,T es corregeix amb els termes Kt, Kf i Ki, que corresponen a:",
+   "options": [
+    "La temperatura, la humitat i la pressió atmosfèrica",
+    "Components tonals, de baixa freqüència i impulsius",
+    "La classe del sonòmetre, el calibrador i l'operari",
+    "El torn de treball, la festivitat i l'estació de l'any"
+   ],
+   "correct": 1,
+   "explain": "El nivell d'avaluació és LAr = LAeq,T + Kt + Kf + Ki, amb correccions de 0, 3 o 6 dB per la presència de COMPONENTS TONALS (Kt), de BAIXA FREQÜÈNCIA (Kf) i de soroll IMPULSIU (Ki), que fan el soroll més molest.",
+   "source": "D176_2009",
+   "article": "Nivell d'avaluació"
+  },
+  {
+   "id": "t160q5",
+   "theme": 160,
+   "block": 15,
+   "q": "Els sonòmetres utilitzats en les inspeccions de soroll d'activitats han de ser:",
+   "options": [
+    "Analògics de qualsevol classe, sense calibrar mai",
+    "Aplicacions de telèfon mòbil de lliure descàrrega",
+    "Integradors de classe 1, verificats i amb calibrador",
+    "Integradors de classe 3, sense control metrològic"
+   ],
+   "correct": 2,
+   "explain": "Les mesures oficials es fan amb SONÒMETRES INTEGRADORS de CLASSE 1, sotmesos a verificació metrològica periòdica, i es comproven amb un CALIBRADOR acústic abans i després de cada sessió.",
+   "source": "D176_2009",
+   "article": "Instruments de mesura"
+  },
+  {
+   "id": "t160q6",
+   "theme": 160,
+   "block": 15,
+   "q": "Un limitador-registrador de so instal·lat en un bar musical té per funció:",
+   "options": [
+    "Augmentar el volum quan el local té poca ocupació de clients",
+    "Reproduir música enregistrada sense cap control de nivell",
+    "Mesurar el soroll de la via pública per denunciar els veïns",
+    "Limitar el nivell de l'equip i registrar-ne el funcionament"
+   ],
+   "correct": 3,
+   "explain": "El LIMITADOR-REGISTRADOR limita el nivell d'emissió de l'equip musical al màxim autoritzat (ajustat segons l'aïllament real mesurat) i REGISTRA els nivells, horaris i manipulacions; es PRECINTA i permet la consulta de dades per l'administració.",
+   "source": "D176_2009",
+   "article": "Limitadors"
+  },
+  {
+   "id": "t160q7",
+   "theme": 160,
+   "block": 15,
+   "q": "Els valors límit d'immissió de soroll de les activitats a l'interior dels habitatges veïns:",
+   "options": [
+    "Són més exigents a la nit i als dormitoris",
+    "Són iguals en tots els recintes i horaris",
+    "Només s'apliquen als locals comercials",
+    "Es fixen lliurement per a cada activitat"
+   ],
+   "correct": 0,
+   "explain": "Els valors límit d'immissió a l'INTERIOR dels habitatges per soroll d'activitats són més baixos (més exigents) en el període de NIT i als DORMITORIS que a la resta de peces, d'acord amb el Decret 176/2009.",
+   "source": "D176_2009",
+   "article": "Immissió a l'interior"
+  },
+  {
+   "id": "t160q8",
+   "theme": 160,
+   "block": 15,
+   "q": "Les vibracions que una activitat transmet als recintes veïns s'avaluen amb l'índex:",
+   "options": [
+    "Ld",
+    "Law",
+    "Lden",
+    "DnT,A"
+   ],
+   "correct": 1,
+   "explain": "Les VIBRACIONS transmeses a l'interior dels edificis s'avaluen amb l'índex Law, en dB, i tenen valors límit propis. Ld i Lden són índexs de soroll ambiental i DnT,A és un índex d'aïllament acústic a soroll aeri.",
+   "source": "D176_2009",
+   "article": "Vibracions"
+  },
+  {
+   "id": "t160q9",
+   "theme": 160,
+   "block": 15,
+   "q": "Per reduir la transmissió de vibracions d'una màquina d'una activitat a l'estructura de l'edifici, la mesura adequada és:",
+   "options": [
+    "Fixar-la rígidament al forjat amb cargols d'acer d'alta resistència",
+    "Pintar-la amb pintura ignífuga i senyalitzar-la amb cartells",
+    "Muntar-la sobre suports antivibratoris o una bancada elàstica",
+    "Augmentar-ne la potència perquè funcioni menys hores al dia"
+   ],
+   "correct": 2,
+   "explain": "Els equips amb vibracions s'han d'instal·lar sobre SISTEMES ANTIVIBRATORIS (suports elàstics, bancades d'inèrcia) i les conduccions han de tenir connexions flexibles; una fixació rígida transmet les vibracions a l'estructura.",
+   "source": "CTE",
+   "article": "DB HR"
+  },
+  {
+   "id": "t160q10",
+   "theme": 160,
+   "block": 15,
+   "q": "Si la inspecció municipal constata que una activitat supera els valors límit de soroll, la primera actuació habitual és:",
+   "options": [
+    "Arxivar la denúncia si l'activitat ja té la llicència atorgada",
+    "Demanar als veïns que instal·lin finestres a càrrec seu",
+    "Expropiar el local perquè no s'hi pugui exercir cap activitat",
+    "Ordenar mesures correctores amb un termini per executar-les"
+   ],
+   "correct": 3,
+   "explain": "Si se superen els valors límit, s'ordenen MESURES CORRECTORES amb un termini; si no s'executen o el risc és greu, es poden adoptar mesures com la limitació d'horari, el precinte dels equips o la suspensió de l'activitat, a més del procediment sancionador.",
+   "source": "L16_2002",
+   "article": "Inspecció"
+  },
+  {
+   "id": "t161q1",
+   "theme": 161,
+   "block": 15,
+   "q": "La llei estatal bàsica d'avaluació ambiental de plans, programes i projectes és:",
+   "options": [
+    "La Llei 21/2013",
+    "La Llei 20/2009",
+    "La Llei 26/2007",
+    "La Llei 27/2006"
+   ],
+   "correct": 0,
+   "explain": "La LLEI 21/2013, de 9 de desembre, d'avaluació ambiental, regula l'avaluació ambiental estratègica de plans i programes i l'avaluació d'impacte ambiental de projectes. La Llei 26/2007 és la de responsabilitat mediambiental i la Llei 27/2006 la d'accés a la informació ambiental.",
+   "source": "L21_2013",
+   "article": "Objecte"
+  },
+  {
+   "id": "t161q2",
+   "theme": 161,
+   "block": 15,
+   "q": "Els projectes inclosos a l'annex I de la Llei 21/2013 se sotmeten a:",
+   "options": [
+    "Avaluació d'impacte ambiental simplificada",
+    "Avaluació d'impacte ambiental ordinària",
+    "Avaluació ambiental estratègica simplificada",
+    "Comunicació ambiental municipal sense avaluació"
+   ],
+   "correct": 1,
+   "explain": "Els projectes de l'ANNEX I se sotmeten a AVALUACIÓ D'IMPACTE AMBIENTAL ORDINÀRIA; els de l'ANNEX II i els que poden afectar la Xarxa Natura 2000, a la SIMPLIFICADA. L'avaluació estratègica és per a plans i programes.",
+   "source": "L21_2013",
+   "article": "Annex I"
+  },
+  {
+   "id": "t161q3",
+   "theme": 161,
+   "block": 15,
+   "q": "El pronunciament que posa fi a l'avaluació d'impacte ambiental ordinària d'un projecte és:",
+   "options": [
+    "L'informe d'impacte ambiental",
+    "La declaració ambiental estratègica",
+    "La declaració d'impacte ambiental",
+    "L'informe ambiental estratègic"
+   ],
+   "correct": 2,
+   "explain": "L'EIA ORDINÀRIA acaba amb la DECLARACIÓ D'IMPACTE AMBIENTAL (DIA), informe preceptiu i determinant. L'EIA simplificada acaba amb l'INFORME D'IMPACTE AMBIENTAL; l'EAE ordinària amb la DECLARACIÓ AMBIENTAL ESTRATÈGICA i la simplificada amb l'INFORME AMBIENTAL ESTRATÈGIC.",
+   "source": "L21_2013",
+   "article": "DIA"
+  },
+  {
+   "id": "t161q4",
+   "theme": 161,
+   "block": 15,
+   "q": "En l'avaluació d'impacte ambiental ordinària, l'estudi d'impacte ambiental se sotmet a informació pública durant un termini mínim de:",
+   "options": [
+    "10 dies hàbils",
+    "15 dies naturals",
+    "3 mesos naturals",
+    "30 dies hàbils"
+   ],
+   "correct": 3,
+   "explain": "En l'EIA ordinària, l'estudi d'impacte ambiental i el projecte se sotmeten a INFORMACIÓ PÚBLICA durant un termini no inferior a 30 DIES HÀBILS, amb consultes a les administracions afectades i persones interessades. En l'EAE ordinària el mínim és de 45 dies hàbils.",
+   "source": "L21_2013",
+   "article": "Informació pública"
+  },
+  {
+   "id": "t161q5",
+   "theme": 161,
+   "block": 15,
+   "q": "La declaració d'impacte ambiental perd la seva vigència si el projecte no s'ha començat a executar en el termini de:",
+   "options": [
+    "Quatre anys des de la publicació",
+    "Sis mesos des de la notificació",
+    "Un any des de la sol·licitud inicial",
+    "Deu anys des de l'aprovació del pla"
+   ],
+   "correct": 0,
+   "explain": "La DIA perd vigència i deixa de produir efectes si, un cop publicada, no s'ha començat l'execució del projecte en el termini de QUATRE ANYS, llevat que se n'acordi la pròrroga en els termes de la Llei 21/2013.",
+   "source": "L21_2013",
+   "article": "Vigència de la DIA"
+  },
+  {
+   "id": "t161q6",
+   "theme": 161,
+   "block": 15,
+   "q": "En l'avaluació ambiental, l'òrgan que aprova el pla o autoritza el projecte s'anomena:",
+   "options": [
+    "Òrgan ambiental",
+    "Òrgan substantiu",
+    "Òrgan consultiu",
+    "Òrgan promotor"
+   ],
+   "correct": 1,
+   "explain": "L'ÒRGAN SUBSTANTIU és el que té la competència per aprovar el pla o autoritzar el projecte; l'ÒRGAN AMBIENTAL fa l'anàlisi tècnica i formula el pronunciament ambiental; el PROMOTOR és qui proposa el pla o projecte i elabora els documents.",
+   "source": "L21_2013",
+   "article": "Definicions"
+  },
+  {
+   "id": "t161q7",
+   "theme": 161,
+   "block": 15,
+   "q": "El document d'abast de l'estudi d'impacte ambiental, en el procediment ordinari d'EIA:",
+   "options": [
+    "L'ha d'aprovar sempre el Ple de l'Ajuntament afectat",
+    "Substitueix la declaració d'impacte ambiental final",
+    "El pot sol·licitar el promotor de manera potestativa",
+    "Només es pot demanar un cop acabada la informació pública"
+   ],
+   "correct": 2,
+   "explain": "En l'EIA ordinària, el promotor pot sol·licitar de manera POTESTATIVA a l'òrgan ambiental el DOCUMENT D'ABAST, que fixa l'amplitud i el nivell de detall de l'estudi d'impacte ambiental, amb consulta prèvia a les administracions afectades.",
+   "source": "L21_2013",
+   "article": "Document d'abast"
+  },
+  {
+   "id": "t161q8",
+   "theme": 161,
+   "block": 15,
+   "q": "Del procediment d'avaluació d'impacte ambiental simplificada en pot resultar que:",
+   "options": [
+    "El projecte quedi exempt de qualsevol llicència local",
+    "L'Ajuntament hagi d'aprovar una modificació del PGM",
+    "El promotor hagi de constituir una entitat urbanística",
+    "El projecte s'hagi de sotmetre a l'avaluació ordinària"
+   ],
+   "correct": 3,
+   "explain": "L'INFORME D'IMPACTE AMBIENTAL de la simplificada pot concloure que el projecte NO té efectes significatius (amb les condicions que fixi) o que s'ha de sotmetre a l'AVALUACIÓ ORDINÀRIA perquè pot tenir efectes significatius sobre el medi ambient.",
+   "source": "L21_2013",
+   "article": "Avaluació simplificada"
+  },
+  {
+   "id": "t161q9",
+   "theme": 161,
+   "block": 15,
+   "q": "El planejament urbanístic general, com un POUM o les modificacions del PGM amb efectes significatius, se sotmet a:",
+   "options": [
+    "Avaluació ambiental estratègica integrada en la tramitació",
+    "Avaluació d'impacte ambiental de projectes de l'annex I",
+    "Cap avaluació, perquè els plans no tenen efectes ambientals",
+    "Comunicació prèvia a l'Ajuntament sense intervenció ambiental"
+   ],
+   "correct": 0,
+   "explain": "Els plans i programes, inclòs el planejament urbanístic general i les modificacions amb efectes significatius, se sotmeten a AVALUACIÓ AMBIENTAL ESTRATÈGICA (ordinària o simplificada), integrada en la tramitació del pla.",
+   "source": "L21_2013",
+   "article": "Avaluació estratègica"
+  },
+  {
+   "id": "t161q10",
+   "theme": 161,
+   "block": 15,
+   "q": "Quan una activitat sotmesa a la Llei 20/2009 requereix avaluació d'impacte ambiental, aquesta avaluació:",
+   "options": [
+    "Es fa després d'haver començat a funcionar l'activitat sense títol",
+    "S'integra en el procediment d'intervenció ambiental de l'activitat",
+    "La substitueix el certificat de compatibilitat urbanística municipal",
+    "Es tramita davant el jutjat contenciós administratiu competent"
+   ],
+   "correct": 1,
+   "explain": "L'avaluació d'impacte ambiental s'INTEGRA en el procediment d'intervenció ambiental de la Llei 20/2009; l'òrgan ambiental de la Generalitat emet el pronunciament, que es tracta abans d'atorgar el títol, i les seves condicions s'incorporen al títol de l'activitat.",
+   "source": "L20_2009",
+   "article": "Integració"
+  },
+  {
+   "id": "t162q1",
+   "theme": 162,
+   "block": 15,
+   "q": "La llei estatal bàsica de qualitat de l'aire i protecció de l'atmosfera és:",
+   "options": [
+    "La Llei 16/2002",
+    "La Llei 21/2013",
+    "La Llei 34/2007",
+    "La Llei 22/2011"
+   ],
+   "correct": 2,
+   "explain": "La LLEI 34/2007, de 15 de novembre, de qualitat de l'aire i protecció de l'atmosfera, és la norma bàsica estatal. La Llei 16/2002 és la catalana de contaminació acústica, la Llei 21/2013 la d'avaluació ambiental i la Llei 22/2011 l'anterior llei de residus.",
+   "source": "L34_2007",
+   "article": "Objecte"
+  },
+  {
+   "id": "t162q2",
+   "theme": 162,
+   "block": 15,
+   "q": "El catàleg d'activitats potencialment contaminadores de l'atmosfera (CAPCA) vigent es va actualitzar pel:",
+   "options": [
+    "RD 102/2011",
+    "RD 656/2017",
+    "RD 9/2005",
+    "RD 100/2011"
+   ],
+   "correct": 3,
+   "explain": "El RD 100/2011, de 28 de gener, actualitza el CATÀLEG D'ACTIVITATS POTENCIALMENT CONTAMINADORES DE L'ATMOSFERA (CAPCA) i estableix les disposicions bàsiques per a la seva aplicació. El RD 102/2011 regula la qualitat de l'aire i el RD 9/2005 els sòls contaminats.",
+   "source": "RD100_2011",
+   "article": "CAPCA"
+  },
+  {
+   "id": "t162q3",
+   "theme": 162,
+   "block": 15,
+   "q": "Les instal·lacions on es desenvolupen activitats del CAPCA del grup C estan sotmeses a:",
+   "options": [
+    "Notificació",
+    "Autorització",
+    "Llicència d'obres",
+    "Concessió demanial"
+   ],
+   "correct": 0,
+   "explain": "Segons la Llei 34/2007, les instal·lacions amb activitats dels GRUPS A i B estan sotmeses a AUTORITZACIÓ d'emissions, i les del GRUP C a NOTIFICACIÓ a l'administració competent. A Catalunya, el Decret 139/2018 en regula la integració en els règims de la Llei 20/2009.",
+   "source": "L34_2007",
+   "article": "Règims d'intervenció"
+  },
+  {
+   "id": "t162q4",
+   "theme": 162,
+   "block": 15,
+   "q": "El valor límit anual de diòxid de nitrogen (NO2) per a la protecció de la salut humana és:",
+   "options": [
+    "20 µg/m³",
+    "40 µg/m³",
+    "50 µg/m³",
+    "200 µg/m³"
+   ],
+   "correct": 1,
+   "explain": "El valor límit ANUAL de NO2 és de 40 µg/m³; el valor límit HORARI és de 200 µg/m³, que no es pot superar més de 18 vegades per any civil (RD 102/2011). La nova Directiva (UE) 2024/2881 rebaixa aquests valors per a 2030.",
+   "source": "L34_2007",
+   "article": "Qualitat de l'aire"
+  },
+  {
+   "id": "t162q5",
+   "theme": 162,
+   "block": 15,
+   "q": "El valor límit diari de PM10 (50 µg/m³) no es pot superar més de:",
+   "options": [
+    "18 dies per any civil",
+    "7 dies per any civil",
+    "35 dies per any civil",
+    "90 dies per any civil"
+   ],
+   "correct": 2,
+   "explain": "El valor límit DIARI de PM10 és de 50 µg/m³, que no es pot superar més de 35 DIES per any civil; el valor límit ANUAL és de 40 µg/m³. Les 18 superacions corresponen al valor límit horari de NO2.",
+   "source": "L34_2007",
+   "article": "Qualitat de l'aire"
+  },
+  {
+   "id": "t162q6",
+   "theme": 162,
+   "block": 15,
+   "q": "La normativa catalana que regula els règims d'intervenció ambiental de l'atmosfera de les instal·lacions amb activitats potencialment contaminadores és:",
+   "options": [
+    "El Decret 176/2009",
+    "El Decret 112/2010",
+    "El Decret 30/2015",
+    "El Decret 139/2018"
+   ],
+   "correct": 3,
+   "explain": "El DECRET 139/2018 regula a Catalunya els règims d'intervenció ambiental de l'atmosfera de les instal·lacions que desenvolupen activitats potencialment contaminadores de l'atmosfera, i els controls periòdics corresponents. El Decret 176/2009 és el reglament de soroll.",
+   "source": "D139_2018",
+   "article": "Objecte"
+  },
+  {
+   "id": "t162q7",
+   "theme": 162,
+   "block": 15,
+   "q": "Les emissions d'una activitat que surten per una xemeneia o un conducte es consideren:",
+   "options": [
+    "Focus canalitzats",
+    "Focus difusos",
+    "Focus mòbils",
+    "Focus naturals"
+   ],
+   "correct": 0,
+   "explain": "Els FOCUS CANALITZATS emeten a través de xemeneies o conductes, on es poden mesurar i depurar; els FOCUS DIFUSOS són emissions no canalitzades (emmagatzematges a l'aire lliure, manipulació de pols, evaporació de dissolvents).",
+   "source": "L34_2007",
+   "article": "Focus emissors"
+  },
+  {
+   "id": "t162q8",
+   "theme": 162,
+   "block": 15,
+   "q": "Per poder mesurar les emissions d'una xemeneia d'una activitat, cal que disposi de:",
+   "options": [
+    "Una antena de telefonia mòbil a la part més alta",
+    "Punts de presa de mostres i una plataforma accessible",
+    "Un rètol lluminós amb el nom del titular de l'activitat",
+    "Un comptador d'aigua i un dipòsit de recollida de pluja"
+   ],
+   "correct": 1,
+   "explain": "Les xemeneies han de tenir PUNTS DE PRESA DE MOSTRES i PLATAFORMES accessibles, d'acord amb les normes UNE-EN, per fer els mesuraments de les emissions en els controls periòdics fets per les entitats ambientals de control.",
+   "source": "D139_2018",
+   "article": "Xemeneies"
+  },
+  {
+   "id": "t162q9",
+   "theme": 162,
+   "block": 15,
+   "q": "Les olors d'una activitat es poden quantificar per olfactometria dinàmica, amb el resultat expressat en:",
+   "options": [
+    "dB(A)",
+    "µSv/h",
+    "ouE/m³",
+    "lux"
+   ],
+   "correct": 2,
+   "explain": "L'OLFACTOMETRIA DINÀMICA (norma UNE-EN 13725) determina la concentració d'olor en UNITATS D'OLOR EUROPEES per metre cúbic (ouE/m³). Els dB(A) mesuren soroll, els µSv/h radiació i els lux il·luminació.",
+   "source": "L34_2007",
+   "article": "Olors"
+  },
+  {
+   "id": "t162q10",
+   "theme": 162,
+   "block": 15,
+   "q": "Les ordenances municipals solen exigir, per evitar molèsties de fums de les cuines de restaurants, que:",
+   "options": [
+    "Els fums surtin per la façana a l'altura de la planta baixa del local",
+    "Les campanes extractores no tinguin filtres per no perdre cabal",
+    "Els fums es condueixin al clavegueram per la xarxa de pluvials",
+    "La sortida de fums es faci per conducte fins per sobre de la coberta"
+   ],
+   "correct": 3,
+   "explain": "Les ordenances solen exigir que l'evacuació de fums de les cuines es faci per CONDUCTE fins per SOBRE DE LA COBERTA de l'edifici, amb FILTRES de greixos i, si cal, sistemes de depuració d'olors (carbó actiu, electrofiltres), per evitar molèsties als veïns.",
+   "source": "L34_2007",
+   "article": "Fums de cuines"
   }
  ]
 }

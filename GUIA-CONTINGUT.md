@@ -359,7 +359,7 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
   sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
   BOE perquè no se n'ha pogut confirmar l'identificador.
-- Progrés: temes 101-117, 119, 120 i 122-157 amb resum i 10 preguntes (550 preguntes). PENDENTS per manca d'accés al text oficial: 118 (Llei 3/2010) i 121 (Decret 30/2015), que cal fer en una sessió a l'entorn «oposicions».
+- Progrés: temes 101-117, 119, 120 i 122-162 amb resum i 10 preguntes (600 preguntes). PENDENTS per manca d'accés al text oficial: 118 (Llei 3/2010) i 121 (Decret 30/2015), que cal fer en una sessió a l'entorn «oposicions».
 
 ---
 

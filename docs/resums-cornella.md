@@ -4029,3 +4029,272 @@ Per saber si una activitat es pot implantar en un local o una parcel·la, l'engi
 - **Qualificació**: Zones (aprofitament privat) i sistemes (viari, espais lliures, equipaments); PGM: claus numèriques (22a industrial, 7 equipaments)
 - **Planejament**: POUM o PGM (general); plans parcials, de millora urbana i especials; Naturalesa reglamentària
 - **Usos**: Compatibilitat segons la zona i la incidència; Certificat de compatibilitat urbanística previ; Fora d'ordenació, disconformitat, usos provisionals
+
+---
+
+## Tema 158. Càlcul de la càrrega de foc, determinació del nivell de risc intrínsec i verificació de les condicions de seguretat contra incendis en establiments i activitats.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **RD164_2025** (RD 164/2025, Reglament de seguretat contra incendis en els establiments industrials); **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+El tema és l'aplicació pràctica del reglament de seguretat contra incendis en els establiments industrials (RD 164/2025, tema 119): com es CALCULA LA CÀRREGA DE FOC, com se n'obté el NIVELL DE RISC INTRÍNSEC i com es VERIFIQUEN les condicions de seguretat d'una activitat en un informe tècnic. El reglament manté la metodologia que ja feia servir l'anterior RD 2267/2004: densitat de càrrega de foc ponderada i corregida per sectors i mitjana ponderada per a l'establiment.
+
+### 1. Conceptes bàsics
+- CÀRREGA DE FOC: energia calorífica que alliberarien tots els materials combustibles d'un sector en cremar completament; s'expressa en MJ (o Mcal).
+- DENSITAT DE CÀRREGA DE FOC: càrrega de foc per unitat de superfície construïda del sector, en MJ/m².
+- PODER CALORÍFIC (qi): energia que allibera cada kg de material (MJ/kg); per exemple, la fusta té valors molt inferiors als dels plàstics o els hidrocarburs.
+- SECTOR D'INCENDI: espai tancat per elements resistents al foc durant un temps determinat, on es calcula la càrrega de foc.
+
+### 2. Fórmula de càlcul
+| Terme | Significat |
+|---|---|
+| Qs | Densitat de càrrega de foc ponderada i corregida del sector (MJ/m²) |
+| Gi · qi | Massa (kg) per poder calorífic (MJ/kg) de cada combustible |
+| Ci | Coeficient de PERILLOSITAT per combustibilitat: 1,0 (baixa), 1,3 (mitjana), 1,6 (alta) |
+| Ra | Coeficient de RISC D'ACTIVACIÓ de l'activitat: 1,0 (baix), 1,5 (mitjà), 3,0 (alt) |
+| A | Superfície construïda del sector o àrea d'incendi (m²) |
+*Qs = (Σ Gi · qi · Ci / A) · Ra. Per a activitats de producció i magatzems es poden fer servir valors tabulats per superfície (qsi) o per volum emmagatzemat (qvi) i altura.*
+
+### 3. Mètodes alternatius
+- Activitats de PRODUCCIÓ o transformació: Qs = (Σ qsi · Si · Ci / A) · Ra, amb qsi la densitat de càrrega de foc tabulada per a cada activitat i Si la superfície que ocupa.
+- EMMAGATZEMATGE: Qs = (Σ qvi · Ci · hi · si / A) · Ra, amb qvi la càrrega de foc per m³ del producte, hi l'altura i si la superfície ocupada per l'emmagatzematge.
+- Les taules del reglament donen valors de qsi, qvi i Ra per a moltes activitats (fusteries, tallers de vehicles, magatzems de paper, plàstics...).
+- Quan coexisteixen producció i emmagatzematge en un sector, se sumen les aportacions de cada zona.
+
+### 4. Nivell de risc intrínsec
+| Nivell | Subnivell | Qs (MJ/m²) |
+|---|---|---|
+| BAIX | 1 / 2 | ≤ 425 / 425-850 |
+| MITJÀ | 3 / 4 / 5 | 850-1.275 / 1.275-1.700 / 1.700-2.550 |
+| ALT | 6 / 7 / 8 | 2.550-3.400 / 3.400-6.800 / > 6.800 |
+*El risc de l'ESTABLIMENT és la mitjana dels Qs dels sectors ponderada per les seves superfícies: Qe = Σ Qsi · Ai / Σ Ai.*
+
+### 5. Verificació de les condicions de seguretat
+- Identificar la CONFIGURACIÓ (A, B, C, D o E) i calcular el nivell de risc de cada sector i de l'establiment.
+- Verificar que la SUPERFÍCIE de cada sector no supera la màxima admesa per a la seva configuració i risc, i que el risc és admissible en aquella configuració.
+- Verificar l'ESTABILITAT al foc de l'estructura, la RESISTÈNCIA al foc de les parets i forjats que separen sectors, i la REACCIÓ al foc dels materials.
+- Revisar l'EVACUACIÓ (ocupació, nombre de sortides, longitud de recorreguts, amplades), la ventilació i ELIMINACIÓ DE FUMS i l'accessibilitat per als bombers.
+- Revisar les INSTAL·LACIONS de protecció exigides (detecció, alarma, extintors, BIE, hidrants, ruixadors, enllumenat d'emergència, senyalització) i els seus certificats segons el RIPCI.
+
+### 6. Relació amb altres normes i controls
+- Les zones d'ús no industrial d'un establiment (oficines, botiga, sala d'exposició) es verifiquen amb el DB SI del CTE quan superen els llindars que fixa el reglament.
+- A Catalunya, la Llei 3/2010 de prevenció i seguretat en incendis estableix els informes i les actes de control de prevenció d'incendis per a les activitats de més risc.
+- Els canvis d'activitat, ampliacions o increments d'emmagatzematge poden canviar el nivell de risc i obligar a revisar el projecte i les instal·lacions.
+- En les inspeccions periòdiques es verifica que la càrrega de foc real coincideix amb la declarada (altura d'apilament, productes emmagatzemats).
+
+### Punts clau
+- **Càlcul**: Qs = (Σ Gi · qi · Ci / A) · Ra (MJ/m²); Alternatives: qsi per superfície (producció) i qvi per volum (emmagatzematge)
+- **Coeficients**: Ci: 1,0 / 1,3 / 1,6 segons perillositat; Ra: 1,0 / 1,5 / 3,0 segons risc d'activació
+- **Nivells**: Baix ≤ 850, mitjà ≤ 2.550, alt > 2.550 MJ/m²; 8 subnivells; establiment: mitjana ponderada per superfícies
+- **Verificació**: Configuració i superfície de sector; Estabilitat i resistència al foc, evacuació, fums; Instal·lacions i certificats (RIPCI)
+
+---
+
+## Tema 159. La protecció contra la contaminació acústica (I): Llei 16/2002, de 28 de juny, i Decret 176/2009, de 10 de novembre (Reglament). Mapes de capacitat acústica, zones de protecció acústica especial. Marc estatal (Llei 37/2003 i RD 1367/2007).
+*Bloc 15 · Específic · Soroll, avaluació ambiental, aire, sòls i residus*
+
+Normes: **L16_2002** (Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)); **D176_2009** (Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002); **L37_2003** (Llei 37/2003, del soroll (estatal)); **RD1367_2007** (RD 1367/2007, zonificació acústica, objectius de qualitat i emissions acústiques).
+
+La contaminació acústica a Catalunya es regula per la LLEI 16/2002, de protecció contra la contaminació acústica, i el seu reglament, el DECRET 176/2009, dins el marc estatal de la LLEI 37/2003, del soroll, i el RD 1367/2007, que la desplega en zonificació acústica, objectius de qualitat i emissions. L'instrument municipal central és el MAPA DE CAPACITAT ACÚSTICA, que divideix el territori en zones de sensibilitat i hi assigna valors límit; s'hi afegeixen les zones especials (ZEPQA, ZARE i zones de soroll) i els mapes estratègics i plans d'acció.
+
+### 1. Marc normatiu
+| Norma | Contingut |
+|---|---|
+| Directiva 2002/49/CE | Avaluació i gestió del soroll ambiental: mapes estratègics i plans d'acció |
+| Llei 37/2003, del soroll | Llei bàsica estatal: àrees acústiques, objectius de qualitat, emissors |
+| RD 1367/2007 | Zonificació acústica, objectius de qualitat i emissions acústiques |
+| Llei 16/2002 (Catalunya) | Protecció contra la contaminació acústica: mapes de capacitat, zones especials, activitats |
+| Decret 176/2009 | Reglament de la Llei 16/2002: valors límit, mesures i annexos tècnics |
+*Els ajuntaments poden aprovar ORDENANCES de soroll que concretin i, si escau, endureixin aquests valors.*
+
+### 2. Índexs i períodes
+- Índexs d'immissió: Ld (dia), Le (vespre) i Ln (nit), nivells continus equivalents ponderats A en dB(A); a escala europea també el Lden.
+- A Catalunya (Decret 176/2009): DIA de 7 a 21 h, VESPRE de 21 a 23 h i NIT de 23 a 7 h.
+- En el RD 1367/2007, els períodes per defecte són dia de 7 a 19 h, vespre de 19 a 23 h i nit de 23 a 7 h.
+- Els valors s'avaluen a l'exterior (immissió ambiental) o a l'interior dels recintes (transmissió d'activitats i veïns).
+
+### 3. Mapa de capacitat acústica
+- Instrument que assigna els NIVELLS D'IMMISSIÓ que són OBJECTIUS DE QUALITAT a cada zona del territori (art. 4 i 9 Llei 16/2002); l'elaboren i l'aproven els AJUNTAMENTS.
+- Zones de SENSIBILITAT: A (alta), B (moderada) i C (baixa), amb subzones segons l'ús predominant.
+- Exemples de valors límit d'immissió: A4 predomini residencial 60/60/50 dB(A) (Ld/Le/Ln); C2 predomini industrial 70/70/60 dB(A).
+- Regles: cap punt pot pertànyer a dues zones, es classifica per l'ús PREDOMINANT, el pas entre zones ha de ser progressiu i es revisa com a màxim cada DEU ANYS.
+- El planejament urbanístic ha de tenir en compte les zones de sensibilitat; no es poden concedir llicències d'habitatges, hospitals o escoles si s'incompleixen els objectius, amb les excepcions del reglament.
+
+### 4. Zones especials
+| Zona | Concepte |
+|---|---|
+| ZEPQA | Zona d'especial protecció de la qualitat acústica: àmbits amb valors que cal preservar (en entorn urbà, Ld i Le ≤ 55 i Ln ≤ 45 dB(A)) |
+| ZARE | Zona acústica de règim especial: la declara l'Ajuntament on se superen en 10 dB(A) o més els valors de zona moderada de manera reiterada |
+| Zones de soroll | Entorn de les infraestructures de transport, delimitat per isòfones per l'administració titular |
+*En una ZARE l'Ajuntament aprova un pla de mesures (limitació d'horaris, de noves activitats, de circulació) per reduir el soroll.*
+
+### 5. Mapes estratègics i plans d'acció
+- El MAPA ESTRATÈGIC DE SOROLL avalua l'EXPOSICIÓ REAL de la població al soroll de diverses fonts; és obligatori per a aglomeracions de més de 100.000 habitants i grans infraestructures.
+- Cornellà forma part de l'AGLOMERACIÓ SUPRAMUNICIPAL DEL BAIX LLOBREGAT I, amb l'Hospitalet, Esplugues, Sant Feliu, Sant Joan Despí i Sant Just Desvern.
+- Els mapes i els PLANS D'ACCIÓ es revisen cada CINC ANYS; els plans prioritzen actuacions on se superen els objectius i protegeixen les zones tranquil·les.
+- Diferència clau: el mapa de capacitat fixa OBJECTIUS; el mapa estratègic AVALUA l'exposició.
+
+### Punts clau
+- **Normes**: Llei 16/2002 i Decret 176/2009 (Catalunya); Llei 37/2003 i RD 1367/2007 (Estat)
+- **Índexs**: Ld, Le, Ln en dB(A); Catalunya: dia 7-21, vespre 21-23, nit 23-7
+- **Mapa de capacitat**: Municipal; zones A, B, C; A4 residencial 60/60/50; C2 industrial 70/70/60; Revisió màxima cada 10 anys
+- **Zones i mapes**: ZEPQA (preservar), ZARE (superacions reiterades), zones de soroll; Mapa estratègic i pla d'acció cada 5 anys
+
+---
+
+## Tema 160. La protecció contra la contaminació acústica (II): control del soroll en activitats i establiments. Aïllament acústic, mesuraments sonomètrics, estudis d'impacte acústic i limitadors-registradors de so.
+*Bloc 15 · Específic · Soroll, avaluació ambiental, aire, sòls i residus*
+
+Normes: **L16_2002** (Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)); **D176_2009** (Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002); **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+El CONTROL DEL SOROLL de les activitats és una de les tasques més habituals de l'enginyer municipal: s'exigeix en el projecte de l'activitat (estudi d'impacte acústic), es verifica en el control inicial i s'inspecciona davant de queixes veïnals. Combina els valors límit d'immissió del Decret 176/2009 (a l'exterior i a l'interior dels habitatges), les exigències d'AÏLLAMENT del DB HR del CTE, les tècniques de MESURAMENT amb sonòmetre i els LIMITADORS-REGISTRADORS en activitats amb música.
+
+### 1. Valors límit aplicables a les activitats
+- Les activitats han de respectar els VALORS LÍMIT D'IMMISSIÓ a l'EXTERIOR, fixats per a cada zona de sensibilitat i més exigents que els objectius de qualitat de la zona.
+- També han de respectar els valors límit d'immissió a l'INTERIOR dels habitatges i recintes veïns, amb valors més baixos a la NIT i als DORMITORIS.
+- Es limiten les VIBRACIONS transmeses als recintes veïns, avaluades amb l'índex Law.
+- Les ORDENANCES municipals poden fixar condicions addicionals (horaris de càrrega i descàrrega, música a terrasses, aïllaments mínims per tipus d'activitat).
+
+### 2. Estudi d'impacte acústic
+- S'incorpora al projecte de les activitats amb focus de soroll (instal·lacions, música, maquinària) per justificar que no se superaran els valors límit.
+- Contingut: descripció dels FOCUS i els seus nivells de potència acústica, horaris de funcionament, situació dels RECEPTORS més exposats, càlcul de la propagació i de l'aïllament, i MESURES CORRECTORES.
+- Mesures habituals: aïllaments i trasdossats, sostres flotants, silenciadors, pantalles, ANTIVIBRATORIS, portes acústiques, vestíbuls d'entrada amb doble porta.
+- En el CONTROL INICIAL es fan mesures per verificar l'eficàcia de les mesures previstes.
+
+### 3. Aïllament acústic (DB HR)
+| Situació | Exigència |
+|---|---|
+| Recinte protegit i recinte d'activitat o d'instal·lacions | DnT,A ≥ 55 dBA (soroll aeri) |
+| Recinte protegit i recinte d'activitat (impactes) | L'nT,w ≤ 60 dB |
+| Recinte protegit i altra unitat d'ús | DnT,A ≥ 50 dBA |
+| Façanes | D2m,nT,Atr segons l'índex de soroll dia Ld de la zona (mínim 30 dBA) |
+*Les activitats amb música (bars musicals, discoteques) solen tenir exigències d'aïllament superiors fixades per ordenança, en funció del nivell d'emissió.*
+
+### 4. Mesuraments sonomètrics
+- Instruments: SONÒMETRES INTEGRADORS de classe 1, amb CALIBRADOR acústic que es verifica abans i després de cada sessió de mesura; tots dos amb verificació metrològica periòdica.
+- Es mesura el nivell continu equivalent LAeq,T amb l'activitat en funcionament i el SOROLL DE FONS amb l'activitat aturada, i es corregeix el resultat segons la diferència entre tots dos.
+- Es determina el nivell d'avaluació LAr = LAeq,T + Kt + Kf + Ki, amb correccions per COMPONENTS TONALS (Kt), de BAIXA FREQÜÈNCIA (Kf) i IMPULSIUS (Ki), de 0, 3 o 6 dB.
+- Les mesures a l'interior es fan amb portes i finestres tancades, en el recinte més afectat i en l'horari de més molèstia; es descarten mesures amb pluja o vent fort a l'exterior.
+
+### 5. Limitadors-registradors de so
+- Aparells que LIMITEN el nivell d'emissió de l'equip musical al màxim autoritzat i en REGISTREN el funcionament (nivells, horaris, manipulacions).
+- S'exigeixen, segons l'ordenança, en activitats amb equips de reproducció o amplificació sonora (bars musicals, discoteques, sales de concerts, restaurants musicals).
+- Es PRECINTEN per evitar manipulacions, permeten la consulta de dades per l'administració i sovint transmeten la informació de manera remota.
+- L'ajust del nivell màxim es fa a partir de l'aïllament real mesurat entre l'activitat i l'habitatge veí més exposat.
+
+### 6. Inspecció i mesures
+- Davant de queixes, la inspecció fa mesures a l'habitatge afectat i a l'exterior; si se superen els valors límit, s'ordenen MESURES CORRECTORES amb termini.
+- En casos greus, mesures provisionals com la limitació d'horari, el PRECINTE dels equips o la suspensió de l'activitat.
+- Les infraccions de la Llei 16/2002 es classifiquen en lleus, greus i molt greus, en funció dels dB(A) d'excés i de la reiteració.
+- La col·laboració de la policia local és habitual en les mesures nocturnes i en el soroll de comportaments a la via pública.
+
+### Punts clau
+- **Valors límit**: Immissió exterior per zona i interior als veïns; Més exigents a la nit i als dormitoris; vibracions (Law)
+- **Projecte**: Estudi d'impacte acústic: focus, receptors, càlcul, mesures; DB HR: 55 dBA entre activitat i recinte protegit
+- **Mesures**: Sonòmetre classe 1 i calibrador; Soroll de fons; LAr = LAeq + Kt + Kf + Ki
+- **Limitadors**: Limiten, registren i es precinten; Ajust segons l'aïllament real mesurat
+
+---
+
+## Tema 161. L'avaluació d'impacte ambiental de projectes i l'avaluació ambiental estratègica (Llei 21/2013). Àmbit d'aplicació, procediment ordinari i simplificat, i integració en la tramitació municipal d'activitats.
+*Bloc 15 · Específic · Soroll, avaluació ambiental, aire, sòls i residus*
+
+Normes: **L21_2013** (Llei 21/2013, d'avaluació ambiental); **L20_2009** (Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats).
+
+La LLEI 21/2013, d'avaluació ambiental, és la norma bàsica estatal que regula l'AVALUACIÓ AMBIENTAL ESTRATÈGICA (EAE) dels plans i programes i l'AVALUACIÓ D'IMPACTE AMBIENTAL (EIA) dels projectes, cadascuna amb un procediment ORDINARI i un de SIMPLIFICAT. A Catalunya s'hi afegeix la normativa autonòmica (Llei 6/2009 per a plans i programes) i la integració en la LLEI 20/2009, de prevenció i control ambiental de les activitats. El tema demana els àmbits, les fases, els documents i els terminis principals.
+
+### 1. Conceptes i òrgans
+- AVALUACIÓ AMBIENTAL: procés per analitzar els efectes significatius d'un pla, programa o projecte sobre el medi ambient abans de la seva aprovació o autorització.
+- ÒRGAN SUBSTANTIU: el que aprova el pla o autoritza el projecte. ÒRGAN AMBIENTAL: el que fa l'anàlisi tècnica i formula el pronunciament ambiental.
+- PROMOTOR: qui proposa el pla o projecte; elabora els documents ambientals.
+- Principis: precaució, acció preventiva, qui contamina paga, participació pública i proporcionalitat.
+
+### 2. Àmbit d'aplicació
+| Tipus | Supòsits |
+|---|---|
+| EIA ORDINÀRIA | Projectes de l'ANNEX I (grans instal·lacions industrials, infraestructures, gestió de residus de gran capacitat...) |
+| EIA SIMPLIFICADA | Projectes de l'ANNEX II i projectes que puguin afectar espais de la Xarxa Natura 2000 |
+| EAE ORDINÀRIA | Plans i programes que estableixen el marc de projectes subjectes a EIA o que afecten la Xarxa Natura 2000 |
+| EAE SIMPLIFICADA | Modificacions menors, plans d'àmbit reduït i plans que estableixen el marc d'altres projectes |
+*Del procediment simplificat en pot resultar que el pla o projecte s'hagi de sotmetre a l'ordinari si té efectes significatius.*
+
+### 3. Procediment ordinari d'EIA
+- Sol·licitud potestativa del DOCUMENT D'ABAST de l'estudi d'impacte ambiental, amb consulta a les administracions afectades.
+- El promotor elabora l'ESTUDI D'IMPACTE AMBIENTAL: descripció del projecte, alternatives, inventari ambiental, identificació i valoració d'impactes, mesures preventives i correctores i programa de vigilància.
+- INFORMACIÓ PÚBLICA mínima de 30 DIES HÀBILS i consultes a les administracions afectades i persones interessades.
+- L'òrgan ambiental formula la DECLARACIÓ D'IMPACTE AMBIENTAL (DIA), informe preceptiu i determinant, en un termini de quatre mesos (prorrogable).
+- La DIA perd vigència si el projecte no s'inicia en QUATRE ANYS des de la publicació, amb possibilitat de pròrroga.
+
+### 4. Procediment simplificat i EAE
+- EIA SIMPLIFICADA: el promotor presenta el DOCUMENT AMBIENTAL; després de consultes, l'òrgan ambiental emet l'INFORME D'IMPACTE AMBIENTAL, que conclou si cal o no l'EIA ordinària.
+- EAE ORDINÀRIA: document inicial estratègic, DOCUMENT D'ABAST, ESTUDI AMBIENTAL ESTRATÈGIC, informació pública mínima de 45 DIES HÀBILS i DECLARACIÓ AMBIENTAL ESTRATÈGICA.
+- EAE SIMPLIFICADA: document ambiental estratègic i INFORME AMBIENTAL ESTRATÈGIC.
+- El planejament urbanístic general (PGM, POUM) i moltes modificacions se sotmeten a EAE integrada en la seva tramitació.
+
+### 5. Integració en la tramitació d'activitats
+- Quan una activitat sotmesa a la Llei 20/2009 requereix avaluació d'impacte ambiental, l'avaluació s'INTEGRA en el procediment d'intervenció ambiental de l'activitat.
+- L'òrgan ambiental de la Generalitat emet el pronunciament (DIA o informe d'impacte), que es tracta abans d'atorgar el títol habilitant.
+- L'Ajuntament hi participa amb l'INFORME DE COMPATIBILITAT URBANÍSTICA i els informes sobre aspectes de competència municipal.
+- Les condicions de la DIA s'incorporen al títol de l'activitat i es verifiquen en els controls inicials i periòdics.
+
+### Punts clau
+- **Tipus**: EIA de projectes (annex I ordinària, annex II simplificada); EAE de plans i programes (ordinària o simplificada)
+- **EIA ordinària**: Document d'abast potestatiu; Estudi d'impacte; informació pública mínima 30 dies hàbils; DIA; vigència de 4 anys
+- **Altres**: Simplificada: informe d'impacte ambiental; EAE ordinària: estudi ambiental estratègic, IP 45 dies, declaració ambiental estratègica
+- **Activitats**: Avaluació integrada en la Llei 20/2009; Compatibilitat urbanística municipal; condicions al títol
+
+---
+
+## Tema 162. Contaminació atmosfèrica i qualitat de l'aire (Llei 34/2007 i Decret 139/2018). Activitats potencialment contaminadores de l'atmosfera (CAPCA, RD 100/2011), focus d'emissió, xemeneies, control d'emissions i gestió de molèsties per fums i olors.
+*Bloc 15 · Específic · Soroll, avaluació ambiental, aire, sòls i residus*
+
+Normes: **L34_2007** (Llei 34/2007, de qualitat de l'aire i protecció de l'atmosfera); **D139_2018** (Decret 139/2018, sobre els règims d'intervenció ambiental de l'atmosfera); **RD100_2011** (RD 100/2011, catàleg d'activitats potencialment contaminadores de l'atmosfera (CAPCA)).
+
+La LLEI 34/2007, de qualitat de l'aire i protecció de l'atmosfera, és la norma bàsica estatal; el RD 100/2011 actualitza el CATÀLEG D'ACTIVITATS POTENCIALMENT CONTAMINADORES DE L'ATMOSFERA (CAPCA) i a Catalunya el DECRET 139/2018 regula els règims d'intervenció ambiental de l'atmosfera d'aquestes instal·lacions. El tema inclou els valors de qualitat de l'aire, la classificació de les activitats en grups A, B i C, els focus emissors, les xemeneies, el control d'emissions i les molèsties per fums i olors, molt freqüents en l'àmbit municipal.
+
+### 1. Qualitat de l'aire
+| Contaminant | Valors límit (RD 102/2011) |
+|---|---|
+| NO2 | 40 µg/m³ de mitjana anual; 200 µg/m³ horari, que no es pot superar més de 18 vegades l'any |
+| PM10 | 40 µg/m³ de mitjana anual; 50 µg/m³ diari, que no es pot superar més de 35 dies l'any |
+| PM2,5 | Valor límit anual (25 µg/m³), en revisió a la baixa per la nova directiva europea |
+*La nova Directiva (UE) 2024/2881 rebaixa aquests valors per a 2030. La Xarxa de Vigilància i Previsió de la Contaminació Atmosfèrica (XVPCA) mesura la qualitat de l'aire a Catalunya.*
+
+### 2. Llei 34/2007 i competències
+- Objecte: evitar o reduir la contaminació atmosfèrica i els seus danys; principis de cautela, acció preventiva, correcció a la font i qui contamina paga.
+- Les comunitats autònomes avaluen la qualitat de l'aire, delimiten ZONES i aproven PLANS DE MILLORA quan se superen els valors límit.
+- Les ENTITATS LOCALS poden aprovar ordenances i plans, i restringir el trànsit per complir els objectius de qualitat (art. 16.4), base de les ZBE (tema 170).
+- Cornellà és dins la zona de qualitat de l'aire de l'àrea de Barcelona, declarada zona de protecció especial de l'ambient atmosfèric per NO2 i partícules.
+
+### 3. CAPCA i règims d'intervenció
+| Grup | Règim |
+|---|---|
+| Grup A | Més potencial contaminador: AUTORITZACIÓ d'emissions |
+| Grup B | Potencial mitjà: AUTORITZACIÓ d'emissions |
+| Grup C | Potencial menor: NOTIFICACIÓ a l'administració |
+| Sense grup | Activitats del catàleg per sota dels llindars: sense règim específic |
+*El grup es determina segons el CAPCA (RD 100/2011) i la potència o capacitat de la instal·lació; a Catalunya, el Decret 139/2018 integra aquests règims en els de la Llei 20/2009.*
+
+### 4. Focus emissors i xemeneies
+- FOCUS CANALITZATS (xemeneies, conductes) i FOCUS DIFUSOS (emmagatzematges a l'aire lliure, manipulació de pols, evaporació de dissolvents).
+- Les XEMENEIES han de tenir una ALTURA suficient per a una bona dispersió dels contaminants, calculada amb els mètodes de la normativa (tradicionalment, l'Ordre de 18 d'octubre de 1976), i sobresortir dels edificis propers.
+- Han de disposar de PUNTS DE PRESA DE MOSTRES i plataformes accessibles segons les normes UNE-EN per fer els mesuraments.
+- Es fixen VALORS LÍMIT D'EMISSIÓ (VLE) per contaminant en l'autorització, i sistemes de depuració (filtres, ciclons, rentadors, oxidadors tèrmics).
+
+### 5. Control d'emissions
+- CONTROLS PERIÒDICS de les emissions de les instal·lacions dels grups A, B i C fets per ENTITATS AMBIENTALS DE CONTROL, amb una periodicitat més curta com més alt és el grup.
+- Llibre de registre dels focus, autocontrols i, en grans instal·lacions, sistemes de MESURA EN CONTINU.
+- Els resultats s'han de comunicar a l'administració, que pot imposar mesures correctores o limitar el funcionament.
+- Les infraccions de la Llei 34/2007 es classifiquen en lleus, greus i molt greus.
+
+### 6. Fums i olors en l'àmbit municipal
+- Les queixes més habituals són els FUMS i OLORS de cuines de restaurants, obradors i petites indústries.
+- Les ORDENANCES municipals exigeixen que les sortides de fums de cuines es facin per conducte fins per sobre de la COBERTA, amb filtres de greixos i, si cal, sistemes de depuració d'olors (carbó actiu, ozó, electrofiltres).
+- Les olors es poden quantificar per OLFACTOMETRIA dinàmica (UNE-EN 13725), en unitats d'olor europees per metre cúbic (ouE/m³).
+- Catalunya no té una llei específica d'olors aprovada; s'utilitzen les condicions de l'autorització o llicència i les ordenances.
+
+### Punts clau
+- **Qualitat de l'aire**: NO2: 40 µg/m³ anual, 200 horari (18 superacions); PM10: 40 anual, 50 diari (35 dies); XVPCA a Catalunya
+- **CAPCA**: RD 100/2011; grups A, B (autorització) i C (notificació); Decret 139/2018 a Catalunya
+- **Focus**: Canalitzats i difusos; Xemeneies: altura, presa de mostres, VLE; Controls periòdics per EAC
+- **Molèsties**: Fums de cuines per sobre de coberta i filtres; Olors: olfactometria (ouE/m³); ordenances
