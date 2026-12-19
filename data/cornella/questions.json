@@ -7682,6 +7682,806 @@
    "explain": "L'HE 0 s'aplica als EDIFICIS DE NOVA CONSTRUCCIÓ i a les AMPLIACIONS d'edificis existents, així com als CANVIS D'ÚS i a les reformes de gran abast en els termes del DB. Les obres de simple manteniment o reparació no hi estan subjectes.",
    "source": "CTE",
    "article": "DB HE 0, ap. 1"
+  },
+  {
+   "id": "t133q1",
+   "theme": 133,
+   "block": 11,
+   "q": "El VEEI de l'HE 3 del CTE expressa:",
+   "options": [
+    "La potència d'il·luminació instal·lada per m² i per cada 100 lux",
+    "Els lúmens emesos per cada watt consumit per les làmpades",
+    "El percentatge de llum natural que arriba a cada recinte",
+    "La il·luminància mitjana mantinguda del pla de treball"
+   ],
+   "correct": 0,
+   "explain": "El VALOR D'EFICIÈNCIA ENERGÈTICA DE LA INSTAL·LACIÓ (VEEI) relaciona la POTÈNCIA instal·lada per unitat de SUPERFÍCIE amb la IL·LUMINÀNCIA mitjana, expressat en W/m² per cada 100 lux; l'HE 3 en fixa valors límit segons l'ús de cada zona. Els lm/W mesuren l'eficàcia de la font.",
+   "source": "CTE",
+   "article": "DB HE 3"
+  },
+  {
+   "id": "t133q2",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons l'HE 3, a les zones d'ús esporàdic (lavabos, passadissos, magatzems) cal disposar de:",
+   "options": [
+    "Enllumenat de seguretat permanent",
+    "Detecció de presència o sistema de temporització",
+    "Regulació en funció de la llum natural",
+    "Encesa centralitzada des de consergeria"
+   ],
+   "correct": 1,
+   "explain": "L'HE 3 exigeix sistemes de CONTROL: encesa i apagada per zones, DETECCIÓ DE PRESÈNCIA o TEMPORITZACIÓ a les ZONES D'ÚS ESPORÀDIC, i REGULACIÓ segons la LLUM NATURAL a les zones properes a finestres i lluernes.",
+   "source": "CTE",
+   "article": "DB HE 3, ap. 3.2"
+  },
+  {
+   "id": "t133q3",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons l'HE 4 del CTE, la contribució mínima d'energia renovable per cobrir la demanda d'ACS d'un edifici amb una demanda de 3.000 l/dia és:",
+   "options": [
+    "El 30 %",
+    "El 50 %",
+    "El 60 %",
+    "El 70 %"
+   ],
+   "correct": 2,
+   "explain": "L'HE 4 (versió de 2019) exigeix cobrir amb energia RENOVABLE com a mínim el 60 % de la demanda anual d'ACS quan aquesta supera 100 l/dia, i el 70 % quan supera 5.000 l/dia. Amb 3.000 l/dia correspon el 60 %.",
+   "source": "CTE",
+   "article": "DB HE 4"
+  },
+  {
+   "id": "t133q4",
+   "theme": 133,
+   "block": 11,
+   "q": "L'exigència de l'HE 4 del CTE en la versió de 2019 es caracteritza perquè:",
+   "options": [
+    "Obliga en tots els casos a instal·lar captadors solars tèrmics a la coberta",
+    "Només s'aplica als edificis d'habitatges de més de 20 unitats d'ús",
+    "Exigeix cobrir el 100 % de l'ACS amb energia solar fotovoltaica",
+    "És tecnològicament neutra: admet qualsevol font renovable"
+   ],
+   "correct": 3,
+   "explain": "L'HE 4 de 2019 fixa una contribució mínima d'ENERGIA RENOVABLE per a l'ACS (i la climatització de piscines cobertes) sense imposar una tecnologia: es pot cobrir amb solar tèrmica, bomba de calor amb rendiment suficient, biomassa o recuperació de calor residual. L'HE 4 anterior exigia específicament contribució SOLAR.",
+   "source": "CTE",
+   "article": "DB HE 4"
+  },
+  {
+   "id": "t133q5",
+   "theme": 133,
+   "block": 11,
+   "q": "L'HE 5 del CTE obliga a incorporar generació d'electricitat renovable en els edificis d'ús diferent del residencial privat amb una superfície construïda superior a:",
+   "options": [
+    "3.000 m²",
+    "1.000 m²",
+    "5.000 m²",
+    "10.000 m²"
+   ],
+   "correct": 0,
+   "explain": "L'HE 5 s'aplica als edificis d'ÚS DIFERENT DEL RESIDENCIAL PRIVAT de NOVA CONSTRUCCIÓ, ampliacions o reformes integrals amb SUPERFÍCIE CONSTRUÏDA SUPERIOR A 3.000 m²; la potència mínima es calcula amb P = 0,01 × S (kW).",
+   "source": "CTE",
+   "article": "DB HE 5"
+  },
+  {
+   "id": "t133q6",
+   "theme": 133,
+   "block": 11,
+   "q": "La potència mínima de generació elèctrica renovable exigida per l'HE 5 a un equipament de 6.000 m² construïts és, aproximadament:",
+   "options": [
+    "30 kW",
+    "60 kW",
+    "6 kW",
+    "600 kW"
+   ],
+   "correct": 1,
+   "explain": "L'HE 5 calcula la potència mínima amb P = 0,01 × S, on S és la superfície construïda en m²: 0,01 × 6.000 = 60 kW (dins dels límits que fixa el DB). La solució habitual és la fotovoltaica en coberta.",
+   "source": "CTE",
+   "article": "DB HE 5"
+  },
+  {
+   "id": "t133q7",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons l'HE 6 del CTE, en un edifici nou d'ús residencial privat amb aparcament de més de 10 places cal:",
+   "options": [
+    "Instal·lar una estació de recàrrega per cada 40 places",
+    "Instal·lar estacions de recàrrega a totes les places",
+    "Fer la preinstal·lació per a la recàrrega a totes les places",
+    "No cal cap previsió perquè l'ús és privat"
+   ],
+   "correct": 2,
+   "explain": "L'HE 6 exigeix en els aparcaments de MÉS DE 10 PLACES dels edificis nous d'ÚS RESIDENCIAL PRIVAT la PREINSTAL·LACIÓ (sistema de conducció de cables) a TOTES les places; en altres usos, 1 estació per cada 40 places i preinstal·lació en el 20 %; en edificis de titularitat pública, 1 per cada 20.",
+   "source": "CTE",
+   "article": "DB HE 6"
+  },
+  {
+   "id": "t133q8",
+   "theme": 133,
+   "block": 11,
+   "q": "En un aparcament de 120 places d'un nou equipament de titularitat municipal, el nombre mínim d'estacions de recàrrega segons l'HE 6 és:",
+   "options": [
+    "3",
+    "12",
+    "2",
+    "6"
+   ],
+   "correct": 3,
+   "explain": "L'HE 6 exigeix als edificis de TITULARITAT PÚBLICA una ESTACIÓ DE RECÀRREGA per cada 20 PLACES o fracció: 120 / 20 = 6. Si fos un edifici d'un altre ús no residencial (privat), serien 120 / 40 = 3, més la preinstal·lació en el 20 % de les places.",
+   "source": "CTE",
+   "article": "DB HE 6"
+  },
+  {
+   "id": "t133q9",
+   "theme": 133,
+   "block": 11,
+   "q": "La contribució renovable mínima del 70 % de la demanda d'ACS (HE 4) s'exigeix quan la demanda supera:",
+   "options": [
+    "5.000 l/dia",
+    "1.000 l/dia",
+    "2.000 l/dia",
+    "10.000 l/dia"
+   ],
+   "correct": 0,
+   "explain": "L'HE 4 eleva la contribució renovable mínima del 60 % al 70 % quan la DEMANDA D'ACS supera 5.000 l/dia, cas freqüent en grans equipaments (poliesportius, piscines, residències). La mateixa exigència s'aplica a la climatització de les piscines cobertes.",
+   "source": "CTE",
+   "article": "DB HE 4"
+  },
+  {
+   "id": "t133q10",
+   "theme": 133,
+   "block": 11,
+   "q": "L'HE 3 del CTE NO s'aplica a:",
+   "options": [
+    "Les oficines municipals",
+    "L'interior dels habitatges",
+    "Els centres docents nous",
+    "Els aparcaments d'equipaments"
+   ],
+   "correct": 1,
+   "explain": "L'HE 3 regula l'eficiència de les instal·lacions d'IL·LUMINACIÓ dels edificis nous i de les intervencions en edificis existents, però exclou l'interior dels HABITATGES. A la resta d'usos (administratiu, docent, aparcaments, zones comunes) s'hi apliquen el VEEI, la potència màxima i els sistemes de control.",
+   "source": "CTE",
+   "article": "DB HE 3, ap. 1"
+  },
+  {
+   "id": "t134q1",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons el RD 390/2021, els edificis o parts d'edificis ocupats per una autoritat pública i freqüentats habitualment pel públic han d'exhibir l'etiqueta energètica quan la seva superfície útil total supera:",
+   "options": [
+    "100 m²",
+    "500 m²",
+    "250 m²",
+    "1.000 m²"
+   ],
+   "correct": 2,
+   "explain": "El RD 390/2021 obliga a obtenir el CERTIFICAT i a EXHIBIR l'ETIQUETA d'eficiència energètica en un lloc destacat als edificis o parts ocupats per una AUTORITAT PÚBLICA amb una superfície útil total de MÉS DE 250 m² freqüentats pel públic; per als edificis privats freqüentats pel públic, el llindar és de 500 m².",
+   "source": "RD390_2021",
+   "article": "Art. 13 RD 390/2021"
+  },
+  {
+   "id": "t134q2",
+   "theme": 134,
+   "block": 11,
+   "q": "La validesa d'un certificat d'eficiència energètica amb una qualificació G és, segons el RD 390/2021:",
+   "options": [
+    "10 anys",
+    "2 anys",
+    "15 anys",
+    "5 anys"
+   ],
+   "correct": 3,
+   "explain": "El certificat d'eficiència energètica té una VALIDESA MÀXIMA de 10 ANYS, però el RD 390/2021 la redueix a 5 ANYS quan la QUALIFICACIÓ és G, per incentivar la millora dels edificis menys eficients.",
+   "source": "RD390_2021",
+   "article": "Art. 12 RD 390/2021"
+  },
+  {
+   "id": "t134q3",
+   "theme": 134,
+   "block": 11,
+   "q": "La qualificació d'eficiència energètica d'un edifici (A a G) es basa en:",
+   "options": [
+    "Les emissions de CO₂ i el consum d'energia primària no renovable",
+    "La transmitància de les façanes i la superfície de finestres",
+    "El cost anual de la factura elèctrica i de gas de l'edifici",
+    "L'any de construcció i el nombre de plantes de l'edifici"
+   ],
+   "correct": 0,
+   "explain": "La qualificació energètica, en una escala de la A (més eficient) a la G, es basa en els indicadors d'EMISSIONS DE CO₂ i de CONSUM D'ENERGIA PRIMÀRIA NO RENOVABLE, calculats amb programes reconeguts en condicions normals d'ús.",
+   "source": "RD390_2021",
+   "article": "RD 390/2021"
+  },
+  {
+   "id": "t134q4",
+   "theme": 134,
+   "block": 11,
+   "q": "A Catalunya, el registre i el control dels certificats d'eficiència energètica correspon a:",
+   "options": [
+    "L'Agència de l'Habitatge de Catalunya",
+    "L'Institut Català d'Energia (ICAEN)",
+    "L'Oficina Catalana del Canvi Climàtic",
+    "Els ajuntaments de cada municipi"
+   ],
+   "correct": 1,
+   "explain": "A Catalunya, l'ICAEN gestiona el REGISTRE DE CERTIFICATS D'EFICIÈNCIA ENERGÈTICA i en fa el control i la inspecció, d'acord amb el RD 390/2021, que remet a l'òrgan competent de cada comunitat autònoma.",
+   "source": "RD390_2021",
+   "article": "Art. 5 RD 390/2021"
+  },
+  {
+   "id": "t134q5",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons el RD 56/2016, les grans empreses han de fer una auditoria energètica cada:",
+   "options": [
+    "2 anys",
+    "5 anys",
+    "4 anys",
+    "10 anys"
+   ],
+   "correct": 2,
+   "explain": "El RD 56/2016, que transposa la directiva d'eficiència energètica, obliga les GRANS EMPRESES a fer una AUDITORIA ENERGÈTICA cada 4 ANYS (o a tenir un sistema de gestió energètica certificat). Per als ajuntaments, l'auditoria és una eina de gestió i sovint un requisit per accedir a ajuts.",
+   "source": "RD56_2016",
+   "article": "Art. 3 RD 56/2016"
+  },
+  {
+   "id": "t134q6",
+   "theme": 134,
+   "block": 11,
+   "q": "La norma internacional que estableix els requisits d'un sistema de gestió de l'energia basat en la millora contínua és:",
+   "options": [
+    "La ISO 14001",
+    "La ISO 9001",
+    "La ISO 45001",
+    "La ISO 50001"
+   ],
+   "correct": 3,
+   "explain": "La ISO 50001 defineix un SISTEMA DE GESTIÓ DE L'ENERGIA basat en el cicle planificar-fer-verificar-actuar, amb una línia base, indicadors de rendiment energètic i objectius. La ISO 14001 és de gestió ambiental, la 9001 de qualitat i la 45001 de seguretat i salut en el treball.",
+   "source": "RD56_2016",
+   "article": "ISO 50001"
+  },
+  {
+   "id": "t134q7",
+   "theme": 134,
+   "block": 11,
+   "q": "En una auditoria energètica, el període de retorn simple d'una mesura d'estalvi es calcula com:",
+   "options": [
+    "La inversió dividida per l'estalvi econòmic anual",
+    "L'estalvi anual dividit per la inversió inicial",
+    "La inversió multiplicada per la vida útil de l'equip",
+    "L'energia estalviada dividida pel preu de l'energia"
+   ],
+   "correct": 0,
+   "explain": "El PERÍODE DE RETORN SIMPLE (payback) és la INVERSIÓ dividida per l'ESTALVI ECONÒMIC ANUAL: indica quants anys triga a recuperar-se. És el criteri més habitual per prioritzar mesures, complementat amb el VAN, la TIR o la reducció d'emissions.",
+   "source": "RD56_2016",
+   "article": "Auditoria energètica (UNE-EN 16247)"
+  },
+  {
+   "id": "t134q8",
+   "theme": 134,
+   "block": 11,
+   "q": "En un edifici nou, la certificació d'eficiència energètica s'ha de fer:",
+   "options": [
+    "Només un cop transcorregut un any de funcionament",
+    "En fase de projecte i, després, sobre l'edifici acabat",
+    "Només en el moment de la venda o lloguer de l'edifici",
+    "Només si l'edifici supera els 1.000 m² de superfície"
+   ],
+   "correct": 1,
+   "explain": "El RD 390/2021 preveu per als edificis de nova construcció un CERTIFICAT DE PROJECTE i un CERTIFICAT DE L'EDIFICI ACABAT, que verifica que l'obra executada correspon al projecte. Els edificis existents se certifiquen, entre d'altres casos, quan es venen o es lloguen.",
+   "source": "RD390_2021",
+   "article": "Arts. 7-8 RD 390/2021"
+  },
+  {
+   "id": "t134q9",
+   "theme": 134,
+   "block": 11,
+   "q": "En un pla d'estalvi energètic municipal, la «línia base» és:",
+   "options": [
+    "El consum mínim tècnicament possible de cada equipament municipal",
+    "El pressupost anual disponible per a inversions d'eficiència",
+    "El consum de referència amb què es comparen els estalvis",
+    "La potència contractada total de tots els subministraments"
+   ],
+   "correct": 2,
+   "explain": "La LÍNIA BASE és el CONSUM DE REFERÈNCIA (normalment d'un any concret, corregit per clima i ocupació) que serveix per fixar objectius i per MESURAR I VERIFICAR els estalvis de les mesures aplicades, tant en plans propis com en contractes de serveis energètics.",
+   "source": "RD56_2016",
+   "article": "ISO 50001 (línia base)"
+  },
+  {
+   "id": "t134q10",
+   "theme": 134,
+   "block": 11,
+   "q": "Les normes que defineixen els requisits i la metodologia de les auditories energètiques són:",
+   "options": [
+    "La sèrie UNE-EN 12354",
+    "La sèrie UNE-EN 81",
+    "La norma UNE 23035",
+    "La sèrie UNE-EN 16247"
+   ],
+   "correct": 3,
+   "explain": "La sèrie UNE-EN 16247 (parts 1 a 5) estableix els requisits generals de les AUDITORIES ENERGÈTIQUES i els específics per a edificis, processos i transport, i les competències dels auditors. La 12354 és d'acústica, la 81 d'ascensors i la 23035 de senyalització fotoluminescent.",
+   "source": "RD56_2016",
+   "article": "UNE-EN 16247"
+  },
+  {
+   "id": "t135q1",
+   "theme": 135,
+   "block": 11,
+   "q": "En el càlcul de la petjada de carboni d'un ajuntament, les emissions de les calderes de gas dels equipaments municipals són de l'abast:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "correct": 0,
+   "explain": "L'ABAST 1 recull les emissions DIRECTES de fonts pròpies o controlades (calderes, combustible de la flota); l'ABAST 2, les INDIRECTES de l'ELECTRICITAT comprada; i l'ABAST 3, la resta d'indirectes (residus, serveis contractats, desplaçaments).",
+   "source": "L7_2021",
+   "article": "GHG Protocol (abasts)"
+  },
+  {
+   "id": "t135q2",
+   "theme": 135,
+   "block": 11,
+   "q": "Les emissions associades a l'electricitat que consumeix l'enllumenat públic es comptabilitzen a l'abast:",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 1,
+   "explain": "L'electricitat comprada a la xarxa genera emissions en les centrals, no al municipi: són emissions INDIRECTES d'ABAST 2. Comprar electricitat amb GARANTIA D'ORIGEN renovable o fer autoconsum fotovoltaic les redueix.",
+   "source": "L7_2021",
+   "article": "GHG Protocol (abasts)"
+  },
+  {
+   "id": "t135q3",
+   "theme": 135,
+   "block": 11,
+   "q": "La petjada de carboni s'obté multiplicant les dades d'activitat (kWh, litres, quilòmetres) per:",
+   "options": [
+    "El preu unitari de l'energia",
+    "Les hores de funcionament anuals",
+    "Els factors d'emissió corresponents",
+    "La superfície construïda"
+   ],
+   "correct": 2,
+   "explain": "La PETJADA DE CARBONI es calcula multiplicant les DADES D'ACTIVITAT (consums d'energia, combustibles, residus) pels FACTORS D'EMISSIÓ (kg de CO₂ equivalent per unitat), d'acord amb metodologies com el GHG Protocol o la ISO 14064.",
+   "source": "L7_2021",
+   "article": "ISO 14064 / GHG Protocol"
+  },
+  {
+   "id": "t135q4",
+   "theme": 135,
+   "block": 11,
+   "q": "El registre estatal on les organitzacions poden inscriure el càlcul de la seva petjada de carboni i els seus compromisos de reducció és gestionat per:",
+   "options": [
+    "L'Institut Català d'Energia (ICAEN)",
+    "La Comissió Nacional dels Mercats (CNMC)",
+    "El Ministeri d'Indústria i Turisme",
+    "El Ministeri per a la Transició Ecològica (MITECO)"
+   ],
+   "correct": 3,
+   "explain": "El RD 163/2014 va crear el REGISTRE DE PETJADA DE CARBONI, COMPENSACIÓ I PROJECTES D'ABSORCIÓ de diòxid de carboni, adscrit al MITECO, on organitzacions públiques i privades poden inscriure el càlcul, els plans de reducció i les compensacions.",
+   "source": "L7_2021",
+   "article": "RD 163/2014"
+  },
+  {
+   "id": "t135q5",
+   "theme": 135,
+   "block": 11,
+   "q": "Un cop un municipi s'ha adherit al Pacte d'Alcaldes per al Clima i l'Energia, ha d'aprovar el PAESC en un termini de:",
+   "options": [
+    "Dos anys",
+    "Sis mesos",
+    "Un any",
+    "Quatre anys"
+   ],
+   "correct": 0,
+   "explain": "Els signataris del PACTE D'ALCALDES es comprometen a presentar el PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE I EL CLIMA (PAESC) en un termini de DOS ANYS des de l'adhesió, i a fer-ne el seguiment periòdic amb informes a la plataforma del Pacte.",
+   "source": "L16_2017",
+   "article": "Pacte d'Alcaldes (PAESC)"
+  },
+  {
+   "id": "t135q6",
+   "theme": 135,
+   "block": 11,
+   "q": "Quin d'aquests elements forma part del contingut d'un PAESC?",
+   "options": [
+    "Un pla d'ordenació urbanística municipal amb noves qualificacions",
+    "Una avaluació de riscos i vulnerabilitats davant el canvi climàtic",
+    "Un pla de seguretat i salut per a les obres municipals de l'any",
+    "Un estudi d'avaluació de la mobilitat generada pels equipaments"
+   ],
+   "correct": 1,
+   "explain": "El PAESC inclou un INVENTARI DE REFERÈNCIA D'EMISSIONS (IRE), una AVALUACIÓ DE RISCOS I VULNERABILITATS climàtiques i un conjunt d'ACCIONS de MITIGACIÓ i d'ADAPTACIÓ, amb responsables, calendari, cost i indicadors de seguiment.",
+   "source": "L16_2017",
+   "article": "Pacte d'Alcaldes (PAESC)"
+  },
+  {
+   "id": "t135q7",
+   "theme": 135,
+   "block": 11,
+   "q": "L'inventari de referència d'emissions (IRE) d'un PAESC quantifica:",
+   "options": [
+    "Les emissions de cada empresa industrial amb autorització ambiental",
+    "Les emissions previstes al municipi per a l'any 2050",
+    "Les emissions del municipi en un any base, per sectors d'activitat",
+    "Les emissions dels vehicles que entren a la zona de baixes emissions"
+   ],
+   "correct": 2,
+   "explain": "L'IRE quantifica les EMISSIONS de CO₂ del municipi en un ANY BASE, per sectors (edificis i equipaments municipals, enllumenat, flota, sector domèstic i de serveis, transport, residus), i serveix de referència per fixar els objectius de reducció del PAESC.",
+   "source": "L16_2017",
+   "article": "Pacte d'Alcaldes (IRE)"
+  },
+  {
+   "id": "t135q8",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'Acord de París (2015), l'objectiu és mantenir l'augment de la temperatura mitjana mundial:",
+   "options": [
+    "Per sota de 3 °C respecte dels nivells preindustrials, sense cap objectiu addicional",
+    "Per sota d'1 °C respecte dels nivells de l'any 1990 en tots els països signants",
+    "Estable respecte de la temperatura de l'any 2015, mitjançant la captura de carboni",
+    "Ben per sota de 2 °C respecte dels nivells preindustrials, i si pot ser 1,5 °C"
+   ],
+   "correct": 3,
+   "explain": "L'ACORD DE PARÍS fixa l'objectiu de mantenir l'augment de la temperatura mitjana mundial BEN PER SOTA DE 2 °C respecte dels nivells preindustrials i prosseguir els esforços per limitar-lo a 1,5 °C, i és la referència de les lleis de canvi climàtic estatal i catalana.",
+   "source": "L7_2021",
+   "article": "Acord de París"
+  },
+  {
+   "id": "t135q9",
+   "theme": 135,
+   "block": 11,
+   "q": "La Llei 7/2021, de canvi climàtic i transició energètica, fixa com a objectiu assolir la neutralitat climàtica:",
+   "options": [
+    "Com a molt tard el 2050",
+    "L'any 2030",
+    "L'any 2040",
+    "L'any 2070"
+   ],
+   "correct": 0,
+   "explain": "La Llei 7/2021 estableix l'objectiu que Espanya assoleixi la NEUTRALITAT CLIMÀTICA com a molt tard el 2050, en línia amb l'objectiu europeu, a més d'objectius intermedis per al 2030 de reducció d'emissions, renovables i eficiència energètica.",
+   "source": "L7_2021",
+   "article": "Art. 3 Llei 7/2021"
+  },
+  {
+   "id": "t135q10",
+   "theme": 135,
+   "block": 11,
+   "q": "Les accions d'adaptació al canvi climàtic d'un PAESC tenen per objectiu:",
+   "options": [
+    "Reduir directament les emissions de gasos d'efecte hivernacle",
+    "Reduir la vulnerabilitat del municipi davant els impactes climàtics",
+    "Augmentar la potència elèctrica contractada dels equipaments",
+    "Substituir la flota municipal per vehicles de combustió"
+   ],
+   "correct": 1,
+   "explain": "Les accions d'ADAPTACIÓ (verd urbà, refugis climàtics, gestió de l'aigua, protecció davant inundacions i onades de calor) busquen reduir la VULNERABILITAT davant els IMPACTES del canvi climàtic; les de MITIGACIÓ (eficiència, renovables, mobilitat sostenible) redueixen les EMISSIONS.",
+   "source": "L16_2017",
+   "article": "Pacte d'Alcaldes (adaptació)"
+  },
+  {
+   "id": "t136q1",
+   "theme": 136,
+   "block": 11,
+   "q": "Les condicions estàndard de mesura (STC) en què es defineix la potència pic d'un mòdul fotovoltaic són:",
+   "options": [
+    "800 W/m² d'irradiància, 20 °C de temperatura ambient i vent d'1 m/s",
+    "1.000 W/m² d'irradiància, 45 °C de temperatura de cèl·lula i AM 1,0",
+    "1.000 W/m² d'irradiància, 25 °C de temperatura de cèl·lula i AM 1,5",
+    "500 W/m² d'irradiància, 25 °C de temperatura ambient i AM 2,0"
+   ],
+   "correct": 2,
+   "explain": "La POTÈNCIA PIC (Wp) d'un mòdul es mesura en CONDICIONS ESTÀNDARD (STC): irradiància de 1.000 W/m², TEMPERATURA DE CÈL·LULA de 25 °C i espectre corresponent a una massa d'aire AM 1,5. Les condicions de 800 W/m² i 20 °C ambient corresponen a la temperatura d'operació nominal (NOCT).",
+   "source": "RD244_2019",
+   "article": "Principis fotovoltaics"
+  },
+  {
+   "id": "t136q2",
+   "theme": 136,
+   "block": 11,
+   "q": "Quan es connecten diversos mòduls fotovoltaics en sèrie:",
+   "options": [
+    "Augmenta el corrent del conjunt i la tensió es manté",
+    "Augmenten tant la tensió com el corrent del conjunt",
+    "Es redueix la potència total per pèrdues de connexió",
+    "Augmenta la tensió del conjunt i el corrent es manté"
+   ],
+   "correct": 3,
+   "explain": "En SÈRIE, les TENSIONS se sumen i el CORRENT és el d'un mòdul; en PARAL·LEL, els CORRENTS se sumen i la tensió es manté. Els generadors combinen cadenes (strings) en sèrie connectades en paral·lel per adaptar-se al rang de l'inversor.",
+   "source": "REBT",
+   "article": "Fotovoltaica (configuració)"
+  },
+  {
+   "id": "t136q3",
+   "theme": 136,
+   "block": 11,
+   "q": "La funció principal de l'inversor en una instal·lació fotovoltaica connectada a la xarxa és:",
+   "options": [
+    "Convertir el corrent continu en corrent altern apte per a la xarxa",
+    "Emmagatzemar l'energia excedent per poder-la utilitzar durant la nit",
+    "Protegir els mòduls contra les sobretensions d'origen atmosfèric",
+    "Orientar automàticament els mòduls cap al sol durant el dia"
+   ],
+   "correct": 0,
+   "explain": "L'INVERSOR transforma el CORRENT CONTINU generat pels mòduls en CORRENT ALTERN amb la tensió i la freqüència de la xarxa, i incorpora el seguiment del punt de màxima potència (MPPT) i les proteccions de connexió. L'emmagatzematge el fan les bateries i l'orientació, els seguidors solars.",
+   "source": "REBT",
+   "article": "Fotovoltaica (inversor)"
+  },
+  {
+   "id": "t136q4",
+   "theme": 136,
+   "block": 11,
+   "q": "Segons el RD 244/2019, la compensació simplificada d'excedents d'autoconsum s'aplica a instal·lacions renovables de potència no superior a:",
+   "options": [
+    "15 kW",
+    "100 kW",
+    "50 kW",
+    "500 kW"
+   ],
+   "correct": 1,
+   "explain": "El RD 244/2019 permet als autoconsumidors AMB EXCEDENTS ACOLLITS A COMPENSACIÓ descomptar de la factura el valor de l'energia abocada a la xarxa (COMPENSACIÓ SIMPLIFICADA) si la instal·lació és RENOVABLE i de potència NO SUPERIOR A 100 kW, entre altres requisits.",
+   "source": "RD244_2019",
+   "article": "Art. 4 RD 244/2019"
+  },
+  {
+   "id": "t136q5",
+   "theme": 136,
+   "block": 11,
+   "q": "Les modalitats d'autoconsum del RD 244/2019 són:",
+   "options": [
+    "Individual domèstic, industrial i agrari",
+    "En baixa tensió, mitjana tensió i alta tensió",
+    "Sense excedents i amb excedents",
+    "Aïllat, híbrid i amb emmagatzematge obligatori"
+   ],
+   "correct": 2,
+   "explain": "L'art. 4 del RD 244/2019 distingeix l'AUTOCONSUM SENSE EXCEDENTS (amb dispositiu antiabocament) i l'AUTOCONSUM AMB EXCEDENTS, que pot ser ACOLLIT A COMPENSACIÓ (compensació simplificada a la factura) o NO ACOLLIT (venda de l'energia al mercat). A més, pot ser individual o col·lectiu.",
+   "source": "RD244_2019",
+   "article": "Art. 4 RD 244/2019"
+  },
+  {
+   "id": "t136q6",
+   "theme": 136,
+   "block": 11,
+   "q": "Les instal·lacions d'autoconsum situades en sòl urbanitzat estan exemptes d'obtenir permisos d'accés i connexió quan la seva potència no supera:",
+   "options": [
+    "5 kW",
+    "50 kW",
+    "100 kW",
+    "15 kW"
+   ],
+   "correct": 3,
+   "explain": "La normativa d'autoconsum eximeix dels PERMISOS D'ACCÉS I CONNEXIÓ les instal·lacions de producció de potència NO SUPERIOR A 15 kW situades en SÒL URBANITZAT amb les dotacions de serveis, així com les instal·lacions sense excedents.",
+   "source": "RD244_2019",
+   "article": "RD 244/2019"
+  },
+  {
+   "id": "t136q7",
+   "theme": 136,
+   "block": 11,
+   "q": "Per obtenir la màxima producció anual d'una instal·lació fotovoltaica fixa a Catalunya, l'orientació i la inclinació orientatives són:",
+   "options": [
+    "Orientació sud i una inclinació propera a la latitud del lloc",
+    "Orientació nord i una inclinació de 90° sobre l'horitzontal",
+    "Orientació est i una inclinació nul·la, en posició horitzontal",
+    "Orientació oest i una inclinació de 60° sobre l'horitzontal"
+   ],
+   "correct": 0,
+   "explain": "A l'hemisferi nord, la màxima producció anual d'un camp fix s'obté orientant els mòduls al SUD amb una INCLINACIÓ propera a la LATITUD (uns 30-35° a Catalunya); inclinacions menors afavoreixen la producció d'estiu i majors, la d'hivern.",
+   "source": "RD244_2019",
+   "article": "Fotovoltaica (disseny)"
+  },
+  {
+   "id": "t136q8",
+   "theme": 136,
+   "block": 11,
+   "q": "Quin tipus de cèl·lula fotovoltaica ofereix, en general, el rendiment més elevat entre les tecnologies comercials de silici?",
+   "options": [
+    "Silici policristal·lí",
+    "Silici monocristal·lí",
+    "Silici amorf de capa fina",
+    "Tel·lurur de cadmi"
+   ],
+   "correct": 1,
+   "explain": "Les cèl·lules de SILICI MONOCRISTAL·LÍ tenen el RENDIMENT més alt de les tecnologies comercials habituals; les de silici POLICRISTAL·LÍ, una mica inferior; i les de CAPA FINA (silici amorf, tel·lurur de cadmi), menor rendiment però més flexibilitat i millor comportament amb temperatura.",
+   "source": "RD244_2019",
+   "article": "Fotovoltaica (tecnologies)"
+  },
+  {
+   "id": "t136q9",
+   "theme": 136,
+   "block": 11,
+   "q": "La ITC del REBT aplicable a les instal·lacions generadores de baixa tensió, com una fotovoltaica d'autoconsum, és:",
+   "options": [
+    "La ITC-BT-09",
+    "La ITC-BT-28",
+    "La ITC-BT-40",
+    "La ITC-BT-52"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-40 regula les INSTAL·LACIONS GENERADORES DE BAIXA TENSIÓ (aïllades, assistides o interconnectades amb la xarxa), incloses les fotovoltaiques. La ITC-BT-09 és d'enllumenat exterior, la 28 de pública concurrència i la 52 de recàrrega de vehicles elèctrics.",
+   "source": "REBT",
+   "article": "ITC-BT-40"
+  },
+  {
+   "id": "t136q10",
+   "theme": 136,
+   "block": 11,
+   "q": "En el manteniment d'una planta fotovoltaica, la termografia infraroja s'utilitza per:",
+   "options": [
+    "Mesurar la irradiància solar que arriba a la superfície dels mòduls",
+    "Calcular les hores de sol pic de la ubicació de la instal·lació",
+    "Verificar la capacitat portant de la coberta on s'instal·len els mòduls",
+    "Detectar punts calents en cèl·lules, connexions o díodes defectuosos"
+   ],
+   "correct": 3,
+   "explain": "La TERMOGRAFIA permet detectar PUNTS CALENTS en mòduls (cèl·lules danyades, ombres, brutícia), connexions i quadres, abans que provoquin pèrdues de producció o riscos d'incendi. Es complementa amb la neteja, la revisió de proteccions i el monitoratge de la producció.",
+   "source": "REBT",
+   "article": "Fotovoltaica (manteniment)"
+  },
+  {
+   "id": "t137q1",
+   "theme": 137,
+   "block": 11,
+   "q": "Per escalfar una piscina descoberta durant l'estiu, el tipus de captador solar més adequat i econòmic és:",
+   "options": [
+    "El captador no vidrat",
+    "El captador de tubs de buit",
+    "El captador pla vidrat",
+    "El captador de concentració"
+   ],
+   "correct": 0,
+   "explain": "Els CAPTADORS NO VIDRATS (normalment de plàstic) són els més adequats per a aplicacions de BAIXA TEMPERATURA com l'escalfament de PISCINES DESCOBERTES a l'estiu: tenen bon rendiment quan la temperatura del fluid és propera a l'ambient i són econòmics.",
+   "source": "CTE",
+   "article": "Solar tèrmica (captadors)"
+  },
+  {
+   "id": "t137q2",
+   "theme": 137,
+   "block": 11,
+   "q": "En una instal·lació solar tèrmica de circulació forçada, la bomba del circuit primari s'activa mitjançant:",
+   "options": [
+    "Un rellotge horari que l'engega a les 12 h del migdia cada dia, faci sol o no",
+    "Un control diferencial entre la temperatura del captador i la de l'acumulador",
+    "Un termòstat que la para quan l'acumulador arriba als 20 °C",
+    "Un sensor de pressió que actua quan el circuit perd anticongelant"
+   ],
+   "correct": 1,
+   "explain": "El CONTROL DIFERENCIAL activa la bomba del circuit primari quan la temperatura a la sortida dels CAPTADORS supera la de l'ACUMULADOR en un diferencial fixat, i l'atura quan la diferència és petita, de manera que només es transfereix calor útil.",
+   "source": "RITE",
+   "article": "Solar tèrmica (control)"
+  },
+  {
+   "id": "t137q3",
+   "theme": 137,
+   "block": 11,
+   "q": "En un sistema solar tèrmic per termosifó:",
+   "options": [
+    "El fluid circula impulsat per una bomba controlada per un control diferencial",
+    "Els captadors se situen sempre per sobre del dipòsit per afavorir el retorn del fluid",
+    "El fluid circula per convecció natural i el dipòsit va per sobre dels captadors",
+    "No cal fluid anticongelant perquè l'aigua no circula durant la nit"
+   ],
+   "correct": 2,
+   "explain": "En els sistemes per TERMOSIFÓ el fluid circula per CONVECCIÓ NATURAL (l'aigua calenta, menys densa, puja): el DIPÒSIT ha d'estar per SOBRE dels captadors. Són senzills i adequats per a instal·lacions petites; els equipaments utilitzen CIRCULACIÓ FORÇADA amb bomba.",
+   "source": "RITE",
+   "article": "Solar tèrmica (sistemes)"
+  },
+  {
+   "id": "t137q4",
+   "theme": 137,
+   "block": 11,
+   "q": "El fluid del circuit primari d'una instal·lació solar tèrmica sol incorporar anticongelant per:",
+   "options": [
+    "Augmentar el rendiment del captador en els dies de més radiació d'estiu",
+    "Evitar la proliferació de legionel·la en l'aigua de consum",
+    "Reduir la pressió de treball del vas d'expansió de la instal·lació",
+    "Protegir el circuit de les glaçades a l'hivern"
+   ],
+   "correct": 3,
+   "explain": "En els sistemes INDIRECTES, el circuit primari conté un FLUID CALOPORTADOR (aigua amb ANTICONGELANT, normalment glicol) que evita les GLAÇADES als captadors i a les canonades exteriors. La legionel·la es controla al circuit secundari d'ACS amb temperatures i tractaments tèrmics.",
+   "source": "RITE",
+   "article": "Solar tèrmica (seguretat)"
+  },
+  {
+   "id": "t137q5",
+   "theme": 137,
+   "block": 11,
+   "q": "La fracció solar d'una instal·lació solar tèrmica és:",
+   "options": [
+    "El percentatge de la demanda d'energia cobert per l'energia solar",
+    "La superfície de captadors dividida per la superfície de coberta",
+    "El rendiment instantani del captador al migdia solar",
+    "La relació entre el volum d'acumulació i el consum diari"
+   ],
+   "correct": 0,
+   "explain": "La FRACCIÓ SOLAR és el PERCENTATGE DE LA DEMANDA energètica (per exemple, d'ACS) que cobreix l'energia solar en un període, normalment anual. Es calcula amb mètodes com el f-chart o amb programes de simulació i serveix per justificar la contribució renovable de l'HE 4.",
+   "source": "CTE",
+   "article": "DB HE 4 (contribució solar)"
+  },
+  {
+   "id": "t137q6",
+   "theme": 137,
+   "block": 11,
+   "q": "Per a una instal·lació solar tèrmica d'ACS d'ús uniforme durant tot l'any, la inclinació orientativa dels captadors és:",
+   "options": [
+    "La latitud menys 30°",
+    "Igual a la latitud del lloc",
+    "Sempre de 90°",
+    "Sempre de 0°"
+   ],
+   "correct": 1,
+   "explain": "Per a una demanda UNIFORME tot l'any, la inclinació recomanada és igual a la LATITUD; per afavorir l'HIVERN es fa més inclinada (latitud + 10° aproximadament) i per a l'ESTIU menys (latitud − 10°), sempre amb orientació SUD.",
+   "source": "CTE",
+   "article": "Solar tèrmica (disseny)"
+  },
+  {
+   "id": "t137q7",
+   "theme": 137,
+   "block": 11,
+   "q": "El volum d'acumulació d'una instal·lació solar tèrmica per a ACS s'acostuma a dimensionar, en relació amb la superfície de captació, entre:",
+   "options": [
+    "5 i 20 litres per m² de captador",
+    "300 i 500 litres per m² de captador",
+    "50 i 180 litres per m² de captador",
+    "1.000 i 2.000 litres per m² de captador"
+   ],
+   "correct": 2,
+   "explain": "El criteri habitual de disseny és que el volum d'ACUMULACIÓ solar estigui entre 50 i 180 LITRES PER m² DE CAPTADOR, de manera que l'acumulador pugui emmagatzemar l'energia captada sense sobreescalfar-se ni quedar-se curt.",
+   "source": "RITE",
+   "article": "Solar tèrmica (acumulació)"
+  },
+  {
+   "id": "t137q8",
+   "theme": 137,
+   "block": 11,
+   "q": "Una instal·lació solar tèrmica sobredimensionada respecte de la demanda d'estiu té el risc principal de:",
+   "options": [
+    "Quedar-se sense producció en els mesos d'estiu de més radiació",
+    "Haver de funcionar sempre amb el sistema auxiliar encès",
+    "Requerir una bateria de condensadors per compensar la reactiva",
+    "Patir sobreescalfaments i degradació del fluid quan no hi ha consum"
+   ],
+   "correct": 3,
+   "explain": "Si la superfície de captació és excessiva per a la demanda d'ESTIU, quan el consum baixa la instal·lació pot patir SOBREESCALFAMENTS (vaporització, degradació de l'anticongelant, danys). Cal dimensionar bé i preveure DISSIPADORS, cobertes o buidat automàtic.",
+   "source": "RITE",
+   "article": "Solar tèrmica (sobreescalfament)"
+  },
+  {
+   "id": "t137q9",
+   "theme": 137,
+   "block": 11,
+   "q": "El sistema auxiliar d'una instal·lació solar tèrmica d'ACS (caldera o bomba de calor) serveix per:",
+   "options": [
+    "Garantir la temperatura de servei quan falta aportació solar",
+    "Refrigerar els captadors quan la temperatura supera els 60 °C",
+    "Bombar el fluid anticongelant del circuit primari a la coberta",
+    "Substituir els captadors durant les tasques de manteniment anual"
+   ],
+   "correct": 0,
+   "explain": "El SISTEMA AUXILIAR (caldera, bomba de calor o resistència) complementa l'energia solar per assegurar la TEMPERATURA DE SERVEI de l'ACS quan la radiació no és suficient (nits, dies ennuvolats, hivern), i també per fer els tractaments tèrmics de prevenció de la legionel·la.",
+   "source": "RITE",
+   "article": "Solar tèrmica (auxiliar)"
+  },
+  {
+   "id": "t137q10",
+   "theme": 137,
+   "block": 11,
+   "q": "En un sistema solar tèrmic indirecte, la calor del circuit primari es transfereix a l'aigua de consum mitjançant:",
+   "options": [
+    "Una bomba de calor",
+    "Un intercanviador de calor",
+    "Un vas d'expansió",
+    "Una vàlvula de seguretat"
+   ],
+   "correct": 1,
+   "explain": "En els sistemes INDIRECTES, el fluid del circuit primari i l'aigua de consum no es barregen: la calor es transfereix a través d'un INTERCANVIADOR (serpentí intern a l'acumulador o intercanviador de plaques extern). El vas d'expansió absorbeix les dilatacions i la vàlvula de seguretat limita la pressió.",
+   "source": "RITE",
+   "article": "Solar tèrmica (components)"
   }
  ]
 }

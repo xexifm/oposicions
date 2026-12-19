@@ -2771,3 +2771,249 @@ El Document bàsic HE (Estalvi d'energia) del CTE, en la versió del RD 732/2019
 - **Zones**: Lletra hivern (α-E) + número estiu (1-4); Cornellà: C2
 - **HE 0 i HE 1**: Cep,nren i Cep,tot (kWh/m²·any); K, qsol;jul, n50 i transmitàncies
 - **nZEB**: Compleix l'HE per a edificis nous; Públics de zero emissions des de 2028
+
+---
+
+## Tema 133. CTE: Document bàsic HE (Estalvi d'energia) (II). Eficiència energètica de les instal·lacions d'il·luminació (HE 3), contribució mínima d'energia renovable per a ACS (HE 4), generació mínima d'energia elèctrica renovable (HE 5) i dotació d'infraestructures per a la recàrrega de vehicles elèctrics (HE 6).
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació); **REBT** (RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT)).
+
+La segona part del DB HE del CTE (RD 732/2019) regula l'eficiència de la IL·LUMINACIÓ (HE 3), la contribució RENOVABLE a l'aigua calenta sanitària (HE 4), la GENERACIÓ ELÈCTRICA renovable en edificis grans (HE 5) i la dotació per a la RECÀRREGA de vehicles elèctrics (HE 6). Són exigències que afecten directament els equipaments municipals nous i les grans reformes.
+
+### 1. HE 3: eficiència de la il·luminació
+- S'aplica a les instal·lacions d'il·luminació interior dels edificis nous i de les intervencions que renoven la instal·lació (no a l'interior dels habitatges).
+- VALOR D'EFICIÈNCIA ENERGÈTICA DE LA INSTAL·LACIÓ (VEEI): potència instal·lada per m² i per cada 100 lux (W/m²·100 lx), amb valors límit segons l'ús de la zona.
+- POTÈNCIA MÀXIMA INSTAL·LADA per unitat de superfície (W/m²) segons l'ús de l'edifici.
+- SISTEMES DE CONTROL: encesa i apagada per zones; DETECCIÓ DE PRESÈNCIA o temporització a les zones d'ús esporàdic; REGULACIÓ segons la LLUM NATURAL a les zones properes a les finestres i lluernes.
+- Pla de MANTENIMENT de la instal·lació per conservar els paràmetres lumínics i l'eficiència.
+
+### 2. HE 4: renovables per a l'ACS
+- Els edificis amb una demanda d'ACS superior a 100 l/dia han de cobrir una part mitjançant energia procedent de FONTS RENOVABLES (solar tèrmica, bomba de calor amb rendiment suficient, biomassa, recuperació de calor residual...).
+- Contribució mínima: el 60 % de la demanda anual d'ACS, i el 70 % si la demanda supera 5.000 l/dia; el mateix s'aplica a la climatització de PISCINES COBERTES.
+- La versió de 2019 és tecnològicament neutra: ja no obliga específicament a la solar tèrmica.
+- Cal justificar la contribució amb el càlcul de la demanda i del rendiment del sistema escollit.
+
+### 3. HE 5: generació elèctrica renovable
+- S'aplica als edificis d'ÚS DIFERENT DEL RESIDENCIAL PRIVAT de nova construcció o ampliació amb una superfície construïda superior a 3.000 m², i a les reformes integrals d'aquesta dimensió.
+- Han d'incorporar sistemes de generació d'energia elèctrica renovable per a ús propi o subministrament a la xarxa.
+- Potència mínima: P = 0,01 × S (kW), on S és la superfície construïda (m²), amb els límits que fixa el DB.
+- La solució habitual és la FOTOVOLTAICA en coberta (tema 136).
+
+### 4. HE 6: recàrrega de vehicles elèctrics
+| Supòsit (aparcaments de més de 10 places) | Dotació mínima |
+|---|---|
+| Edificis NOUS d'ús residencial privat | Preinstal·lació (conduccions) per a TOTES les places |
+| Edificis NOUS d'altres usos | 1 estació de recàrrega per cada 40 places (o fracció) i preinstal·lació en el 20 % de les places |
+| Edificis de TITULARITAT PÚBLICA | 1 estació per cada 20 places (o fracció) |
+| Intervencions en aparcaments | Dotacions anàlogues en els supòsits que fixa el DB |
+*Les instal·lacions de recàrrega s'executen segons la ITC-BT-52 del REBT (tema 125).*
+
+### 5. Aplicació als equipaments municipals
+- Un poliesportiu o una piscina municipal nous han de cobrir amb renovables el 60-70 % de l'ACS i de la climatització del vas, i si superen 3.000 m², generar electricitat renovable.
+- Els aparcaments dels equipaments públics han de disposar de punts de recàrrega a raó d'1 per cada 20 places.
+- En rehabilitacions, cal analitzar l'abast de la intervenció per saber quines seccions del DB HE s'apliquen.
+
+### Punts clau
+- **HE 3**: VEEI (W/m² per 100 lux) i potència màxima (W/m²); Control per zones, presència i llum natural
+- **HE 4**: Demanda > 100 l/dia: renovables; 60 % (70 % si > 5.000 l/dia); piscines cobertes igual; Tecnològicament neutra
+- **HE 5**: Ús no residencial privat > 3.000 m²; P = 0,01 × S kW
+- **HE 6**: Residencial: preinstal·lació a totes les places; Altres usos: 1 per 40 + preinstal·lació 20 %; Públics: 1 per 20
+
+---
+
+## Tema 134. Auditoria energètica d'edificis municipals, pla d'estalvi energètic i eines de gestió i control. Certificació d'eficiència energètica.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **RD390_2021** (RD 390/2021, procediment bàsic de certificació de l'eficiència energètica dels edificis); **RD56_2016** (RD 56/2016, auditories energètiques); **L16_2017** (Llei 16/2017, de l'1 d'agost, del canvi climàtic (Catalunya)).
+
+Per gestionar l'energia dels edificis municipals cal saber on es consumeix i quant: és la funció de l'AUDITORIA ENERGÈTICA, que dona lloc a un PLA D'ESTALVI amb mesures prioritzades. La CERTIFICACIÓ D'EFICIÈNCIA ENERGÈTICA (RD 390/2021) qualifica els edificis amb una etiqueta de la A a la G i és obligatòria en els edificis públics freqüentats pel públic. El tema demana les fases de l'auditoria, les eines de gestió i el règim del certificat.
+
+### 1. L'auditoria energètica
+- Procediment sistemàtic per conèixer el PERFIL DE CONSUM d'un edifici o instal·lació, identificar oportunitats d'estalvi i quantificar-ne el cost i el retorn.
+- FASES: recollida de dades (factures, horaris, superfícies, ocupació), INVENTARI d'equips i instal·lacions, MESURES in situ (analitzadors, registradors, termografia), anàlisi de consums i indicadors, i proposta de MILLORES amb inversió, estalvi i PERÍODE DE RETORN.
+- El RD 56/2016 fa obligatòries les auditories cada 4 ANYS a les GRANS EMPRESES; per als ajuntaments són una eina de gestió recomanada i sovint condició per accedir a ajuts.
+- Les normes UNE-EN 16247 defineixen els requisits de les auditories energètiques.
+- L'auditor ha de ser independent i competent; en els edificis municipals sovint les fan els serveis tècnics de la Diputació o empreses contractades com a serveis.
+
+### 2. Pla d'estalvi i gestió energètica
+- Parteix d'una LÍNIA BASE de consum (any de referència) i fixa OBJECTIUS quantificats de reducció.
+- Prioritza les mesures segons l'estalvi, la inversió, el retorn i la reducció d'emissions; distingeix mesures de gestió (sense inversió), de baixa inversió i d'inversió elevada.
+- Requereix un SEGUIMENT continu amb una COMPTABILITAT ENERGÈTICA municipal (inventari de CUPS i equipaments, lectures, indicadors kWh/m² o kWh/usuari).
+- La norma ISO 50001 estableix un SISTEMA DE GESTIÓ DE L'ENERGIA basat en el cicle de millora contínua (planificar, fer, verificar, actuar).
+
+### 3. Certificació d'eficiència energètica (RD 390/2021)
+| Supòsit | Obligació |
+|---|---|
+| Edificis de nova construcció | Certificat del PROJECTE i de l'EDIFICI ACABAT |
+| Venda o lloguer d'edificis o parts | Certificat a disposició del comprador o llogater |
+| Edificis o parts ocupats per una AUTORITAT PÚBLICA de més de 250 m² freqüentats pel públic | Certificat i EXHIBICIÓ de l'etiqueta en lloc visible |
+| Edificis privats de més de 500 m² freqüentats pel públic | Certificat i exhibició de l'etiqueta |
+*El certificat té una VALIDESA de 10 ANYS (5 anys si la qualificació és G).*
+
+### 4. Contingut i qualificació
+- La QUALIFICACIÓ va de la A (més eficient) a la G, segons les EMISSIONS DE CO₂ i el CONSUM D'ENERGIA PRIMÀRIA NO RENOVABLE.
+- El certificat inclou les dades de l'edifici, l'envolupant i les instal·lacions, la qualificació obtinguda i RECOMANACIONS de millora viables.
+- L'emet un TÈCNIC COMPETENT amb programes reconeguts (eina unificada LIDER-CALENER, CE3X, etc.).
+- S'ha d'inscriure al REGISTRE de l'òrgan competent de la comunitat autònoma; a Catalunya, l'ICAEN, que també fa el control dels certificats.
+
+### 5. Eines de control i seguiment
+- Plataformes de MONITORATGE amb dades de comptadors i subcomptadors en temps real.
+- Indicadors normalitzats per comparar equipaments (consum per superfície, per usuari, per hora d'ús, corregits per graus-dia).
+- Informes periòdics i comunicació als usuaris dels equipaments per implicar-los en l'estalvi.
+- Les dades alimenten el PAESC i l'inventari d'emissions (tema 135).
+
+### Punts clau
+- **Auditoria**: Dades, inventari, mesures, anàlisi, millores amb retorn; RD 56/2016: grans empreses cada 4 anys; UNE-EN 16247
+- **Gestió**: Línia base, objectius, prioritats, seguiment; ISO 50001: millora contínua
+- **Certificació**: RD 390/2021; escala A-G (CO₂ i energia primària no renovable); Autoritat pública > 250 m² freqüentat pel públic: exhibir l'etiqueta; Validesa 10 anys (5 si G); registre ICAEN
+
+---
+
+## Tema 135. Emissions de CO₂, transició energètica i acció climàtica local. Càlcul de la petjada de carboni i Plans d'acció per l'energia sostenible i el clima (PAESC).
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)); **L16_2017** (Llei 16/2017, de l'1 d'agost, del canvi climàtic (Catalunya)).
+
+Els ajuntaments són actors clau de la TRANSICIÓ ENERGÈTICA: gestionen edificis, enllumenat, flotes i mobilitat, i poden impulsar les renovables. El PACTE D'ALCALDES PER AL CLIMA I L'ENERGIA és el marc europeu de compromís local, que s'instrumenta amb el PLA D'ACCIÓ PER L'ENERGIA SOSTENIBLE I EL CLIMA (PAESC). El tema demana els conceptes de petjada de carboni, els abasts d'emissions i l'estructura i el seguiment del PAESC, en el marc de la Llei 7/2021 i de la Llei catalana 16/2017.
+
+### 1. Marc normatiu i objectius
+- Acord de París (2015): limitar l'escalfament global ben per sota de 2 °C, i esforçar-se per no superar 1,5 °C.
+- Normativa europea de clima: NEUTRALITAT CLIMÀTICA el 2050 i reducció d'almenys el 55 % de les emissions netes el 2030 respecte de 1990.
+- Llei 7/2021, de canvi climàtic i transició energètica: objectius estatals de reducció d'emissions, d'energies renovables i d'eficiència, i NEUTRALITAT CLIMÀTICA com a molt tard el 2050; obligacions als municipis de més de 50.000 habitants (zones de baixes emissions, plans de mobilitat).
+- Llei 16/2017, del canvi climàtic de Catalunya: objectius de reducció d'emissions i mesures sectorials; els ens locals han de contribuir-hi amb la planificació i la gestió.
+
+### 2. Petjada de carboni
+| Abast | Emissions | Exemples municipals |
+|---|---|---|
+| 1 | DIRECTES de fonts pròpies | Calderes de gas dels equipaments, combustible de la flota |
+| 2 | INDIRECTES per l'energia elèctrica comprada | Electricitat de l'enllumenat i dels edificis |
+| 3 | Altres INDIRECTES | Residus, serveis contractats, desplaçaments, compres |
+*Es calcula multiplicant les dades d'activitat (kWh, litres, km) pels FACTORS D'EMISSIÓ (kg CO₂ eq per unitat), segons metodologies com el GHG Protocol o la ISO 14064.*
+
+El MITECO gestiona el REGISTRE DE PETJADA DE CARBONI, COMPENSACIÓ I PROJECTES D'ABSORCIÓ (RD 163/2014), on les organitzacions, inclosos els ajuntaments, poden inscriure el càlcul i els compromisos de reducció.
+
+### 3. Pacte d'Alcaldes per al Clima i l'Energia
+- Iniciativa europea per la qual els municipis es comprometen voluntàriament a reduir les emissions de CO₂ del seu territori (almenys un 40 % el 2030 en el compromís de 2015, i objectius més ambiciosos per a les noves adhesions), a ADAPTAR-SE al canvi climàtic i a garantir l'accés a una energia segura, sostenible i assequible.
+- Després de l'adhesió, el municipi ha d'elaborar i aprovar el PAESC en un termini de DOS ANYS.
+- A Catalunya, les diputacions i la Generalitat fan de coordinadors territorials i donen suport tècnic als ajuntaments.
+- El seguiment es fa amb informes periòdics a la plataforma del Pacte.
+
+### 4. Contingut del PAESC
+- INVENTARI DE REFERÈNCIA D'EMISSIONS (IRE) del municipi en un any base, per sectors: edificis i equipaments municipals, enllumenat, flota, sector domèstic, serveis, transport, residus.
+- AVALUACIÓ DE RISCOS I VULNERABILITATS davant el canvi climàtic (calor extrema, sequera, inundacions).
+- Accions de MITIGACIÓ (eficiència, renovables, mobilitat sostenible) i d'ADAPTACIÓ (verd urbà, gestió de l'aigua, refugis climàtics), amb responsables, calendari, cost i indicadors.
+- Mesures de lluita contra la POBRESA ENERGÈTICA en les versions més recents.
+
+### 5. Acció climàtica local
+- Edificis municipals: rehabilitació energètica, bombes de calor, autoconsum fotovoltaic.
+- Enllumenat: LED i telegestió (temes 127-128).
+- Mobilitat: zones de baixes emissions, electrificació de la flota i foment de la mobilitat activa (tema 170).
+- Comunitats energètiques i autoconsum col·lectiu, i compra d'electricitat amb garantia d'origen renovable.
+
+### Punts clau
+- **Marc**: París: < 2 °C (1,5 °C); UE: -55 % el 2030 i neutralitat el 2050; Llei 7/2021 i Llei 16/2017
+- **Petjada**: Abast 1 directes, 2 electricitat, 3 altres indirectes; Dades d'activitat × factor d'emissió; Registre del MITECO (RD 163/2014)
+- **PAESC**: Pacte d'Alcaldes: mitigació, adaptació, energia assequible; Aprovació en 2 anys des de l'adhesió; IRE + riscos i vulnerabilitats + accions + seguiment
+
+---
+
+## Tema 136. Instal·lacions solars fotovoltaiques: principis físics, conceptes generals, components d'un sistema fotovoltaic, tipus d'instal·lacions. Càlcul i disseny.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **RD244_2019** (RD 244/2019, autoconsum d'energia elèctrica); **REBT** (RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT)); **CTE** (RD 314/2006, Codi tècnic de l'edificació).
+
+La ENERGIA SOLAR FOTOVOLTAICA transforma directament la radiació solar en electricitat mitjançant l'efecte fotovoltaic. És la tecnologia renovable més present als equipaments municipals (autoconsum en cobertes) i a l'exigència de l'HE 5 del CTE. El tema demana els principis físics, els components, els tipus d'instal·lació (aïllades i connectades, amb el règim d'AUTOCONSUM del RD 244/2019) i els criteris bàsics de càlcul.
+
+### 1. Principis físics
+- EFECTE FOTOVOLTAIC: els fotons alliberen electrons en un material semiconductor (silici) amb una unió P-N, i es genera un corrent continu.
+- Tipus de cèl·lules: SILICI MONOCRISTAL·LÍ (rendiment més alt), POLICRISTAL·LÍ i de CAPA FINA (menor rendiment, més flexibles).
+- La potència dels mòduls s'expressa en WATTS PIC (Wp), mesurats en CONDICIONS ESTÀNDARD (STC): irradiància de 1.000 W/m², temperatura de cèl·lula de 25 °C i massa d'aire AM 1,5.
+- El rendiment disminueix quan augmenta la temperatura de la cèl·lula i amb les ombres parcials.
+
+### 2. Components d'un sistema
+| Component | Funció |
+|---|---|
+| MÒDULS (plaques) | Generen corrent continu; es connecten en SÈRIE (augmenta la tensió) i en PARAL·LEL (augmenta el corrent) |
+| INVERSOR | Converteix el corrent continu en altern sincronitzat amb la xarxa; seguiment del punt de màxima potència |
+| ESTRUCTURA | Fixa els mòduls amb l'orientació i inclinació escollides |
+| PROTECCIONS | Fusibles i seccionadors de CC, proteccions de CA, diferencials, posada a terra |
+| Bateries i regulador | Emmagatzemen energia (instal·lacions aïllades o amb acumulació) |
+| Comptador | Mesura l'energia generada, consumida i, si escau, abocada a la xarxa |
+*Les instal·lacions generadores de baixa tensió s'han d'ajustar a la ITC-BT-40 del REBT.*
+
+### 3. Tipus d'instal·lacions
+- AÏLLADES: sense connexió a la xarxa, amb bateries; per a punts sense subministrament (senyalització, parquímetres, refugis).
+- CONNECTADES A LA XARXA: amb venda total de l'energia o en AUTOCONSUM.
+- AUTOCONSUM (RD 244/2019): SENSE EXCEDENTS (amb dispositiu antiabocament) o AMB EXCEDENTS; aquests, ACOLLITS A COMPENSACIÓ (compensació simplificada a la factura, per a instal·lacions renovables de fins a 100 kW) o NO ACOLLITS (venda al mercat).
+- AUTOCONSUM INDIVIDUAL o COL·LECTIU (diversos consumidors associats a una instal·lació propera, per exemple diversos equipaments o una comunitat energètica).
+
+### 4. Càlcul i disseny
+- Orientació òptima: SUD; inclinació per a la màxima producció anual propera a la LATITUD (uns 30-35° a Catalunya), menys per afavorir l'estiu.
+- La producció anual s'estima amb la potència pic, les HORES DE SOL PIC (HSP) del lloc i el RENDIMENT GLOBAL o performance ratio (pèrdues per temperatura, cablejat, inversor, brutícia).
+- Per a l'autoconsum, es dimensiona segons la CORBA DE CONSUM de l'equipament per maximitzar l'autoconsum directe.
+- Cal estudiar OMBRES, capacitat portant de la coberta, accessos de manteniment i seguretat contra incendis.
+
+### 5. Tramitació i manteniment
+- Les instal·lacions d'autoconsum de fins a 15 kW en sòl urbanitzat estan exemptes dels permisos d'accés i connexió.
+- A Catalunya, les instal·lacions d'autoconsum sobre cobertes s'han simplificat: en general n'hi ha prou amb una COMUNICACIÓ PRÈVIA a l'Ajuntament en lloc de llicència d'obres.
+- Cal el CERTIFICAT D'INSTAL·LACIÓ (REBT) i la inscripció al registre d'autoconsum.
+- Manteniment: neteja dels mòduls, revisió de connexions i proteccions, termografia per detectar punts calents i seguiment de la producció amb monitoratge.
+
+### Punts clau
+- **Física**: Efecte fotovoltaic, unió P-N, corrent continu; Mono > poli > capa fina; STC: 1.000 W/m², 25 °C, AM 1,5
+- **Components**: Mòduls (sèrie = tensió; paral·lel = corrent), inversor, estructura, proteccions, comptador; ITC-BT-40
+- **Autoconsum**: RD 244/2019: sense o amb excedents; Compensació simplificada ≤ 100 kW; Individual o col·lectiu; ≤ 15 kW en sòl urbanitzat: sense permisos d'accés i connexió
+- **Disseny**: Sud; inclinació ≈ latitud; Potència pic × HSP × rendiment global
+
+---
+
+## Tema 137. Instal·lacions solars tèrmiques: principis físics, conceptes generals, components d'un sistema solar tèrmic, tipus d'instal·lacions, normativa d'aplicació, càlcul i disseny.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació); **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+La ENERGIA SOLAR TÈRMICA capta la radiació solar per escalfar un fluid i produir ACS, escalfar piscines o donar suport a la calefacció. Ha estat la tecnologia de referència per a la contribució renovable de l'HE 4 del CTE i és molt adequada per a equipaments amb gran consum d'ACS: vestidors, piscines, residències. El tema demana els components, els tipus de sistemes, els criteris de disseny i les precaucions (sobreescalfament, glaçades, legionel·la).
+
+### 1. Principis i captadors
+| Tipus de captador | Característiques i ús |
+|---|---|
+| Pla vidrat | Absorbidor selectiu dins d'una caixa aïllada amb coberta de vidre; ús general per a ACS |
+| De tubs de buit | Millor rendiment amb temperatures altes o climes freds; més cost |
+| No vidrat (de plàstic) | Baixa temperatura; escalfament de piscines descobertes a l'estiu |
+*El RENDIMENT del captador disminueix quan augmenta la diferència entre la temperatura del fluid i l'ambient, i quan baixa la irradiància.*
+
+La corba de rendiment d'un captador s'expressa amb un rendiment òptic (η0) i uns coeficients de pèrdues tèrmiques (a1, a2) obtinguts en assaigs normalitzats; com més petits són els coeficients, millor es comporta el captador a temperatures altes. Els captadors han d'estar certificats d'acord amb les normes UNE-EN ISO 9806 i UNE-EN 12975.
+
+### 2. Components d'una instal·lació
+- CIRCUIT PRIMARI: captadors i canonades per on circula el FLUID CALOPORTADOR (aigua amb anticongelant), amb bomba, vas d'expansió i elements de seguretat.
+- INTERCANVIADOR de calor (intern al dipòsit o extern de plaques), que transfereix la calor a l'aigua de consum.
+- ACUMULADOR solar, per adaptar la producció a la demanda.
+- SISTEMA AUXILIAR (caldera o bomba de calor) que garanteix la temperatura quan no hi ha prou sol.
+- Sistema de CONTROL DIFERENCIAL de temperatures, que activa la bomba quan el captador és més calent que l'acumulador.
+
+### 3. Tipus de sistemes
+- TERMOSIFÓ: circulació natural per diferència de densitat, amb el dipòsit per sobre dels captadors; instal·lacions petites.
+- CIRCULACIÓ FORÇADA: amb bomba i control; és la solució dels edificis i equipaments.
+- Sistemes DIRECTES (l'aigua de consum passa pels captadors) o INDIRECTES (amb intercanviador; els habituals per protegir de glaçades i incrustacions).
+- Instal·lacions CENTRALITZADES o amb acumulació distribuïda en edificis de diversos usuaris.
+
+### 4. Càlcul i disseny
+- Es parteix de la DEMANDA d'ACS (litres/dia a 60 °C segons l'ús) i de la RADIACIÓ disponible.
+- Orientació SUD; inclinació igual a la LATITUD per a un ús anual uniforme, més inclinada per afavorir l'hivern i menys per a l'estiu.
+- La FRACCIÓ SOLAR (percentatge de la demanda coberta) es calcula amb mètodes com el f-chart o programes de simulació.
+- El volum d'acumulació es relaciona amb la superfície de captació (en general, entre 50 i 180 litres per m² de captador).
+- Cal evitar el SOBREDIMENSIONAMENT, que provoca sobreescalfaments a l'estiu.
+
+### 5. Normativa i precaucions
+- CTE DB HE 4: contribució mínima renovable a l'ACS (tema 133); RITE: disseny, seguretat i manteniment de les instal·lacions tèrmiques.
+- Protecció contra GLAÇADES (anticongelant) i contra SOBREESCALFAMENTS (dissipadors, cobertes, buidat automàtic).
+- Prevenció de la LEGIONEL·LA (RD 487/2022): temperatura d'acumulació i tractaments tèrmics periòdics (tema 145).
+- Manteniment: revisió del fluid (pH i anticongelant), pressió del circuit, estat dels captadors i funcionament del control.
+- Als equipaments municipals és recomanable monitorar l'energia solar aportada (comptador d'energia tèrmica) per detectar avaries que, sense monitoratge, passen desapercebudes perquè el sistema auxiliar cobreix la demanda.
+
+### Punts clau
+- **Captadors**: Pla vidrat (ACS), tubs de buit (alta temperatura), no vidrat (piscines a l'estiu)
+- **Components**: Primari amb anticongelant, intercanviador, acumulador, auxiliar, control diferencial
+- **Sistemes**: Termosifó vs circulació forçada; Directes vs indirectes
+- **Disseny**: Demanda d'ACS + radiació; sud, inclinació ≈ latitud; Fracció solar (f-chart); Acumulació 50-180 l/m²; Evitar sobreescalfaments i glaçades; legionel·la
