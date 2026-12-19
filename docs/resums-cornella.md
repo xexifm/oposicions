@@ -3778,3 +3778,254 @@ La inexactitud, falsedat o omissió de caràcter ESSENCIAL determina la impossib
 - **Art. 69 L39/2015**: Declaració responsable: compleix, disposa de documents, mantindrà; Comunicació: posa en coneixement dades i requisits; Efecte des de la presentació; control posterior; Falsedat essencial: cessament i possible prohibició temporal
 - **Llei 16/2015**: Simplificació; declaració responsable i comunicació prèvia per a baix risc
 - **Llei 18/2020**: Mínima intervenció; llicència només per raó imperiosa; Finestreta Única Empresarial; Catàleg d'activitats; modifica la Llei 20/2009
+
+---
+
+## Tema 153. Control posterior, inspecció tècnica i règim sancionador en matèria d'activitats i establiments. Mesures provisionals, restabliment de la legalitat i col·laboració de les entitats ambientals de control (EAC).
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **L20_2009** (Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats); **L18_2020** (Llei 18/2020, del 28 de desembre, de facilitació de l'activitat econòmica).
+
+Amb la generalització de les comunicacions i declaracions responsables, el pes de la intervenció municipal es desplaça al CONTROL POSTERIOR i a la INSPECCIÓ. El tema demana distingir el control documental i el presencial, el paper de les ENTITATS AMBIENTALS DE CONTROL (EAC), les MESURES PROVISIONALS davant de riscos, el RESTABLIMENT DE LA LEGALITAT (que no és sanció) i el RÈGIM SANCIONADOR de les lleis d'activitats, amb els principis de la Llei 40/2015.
+
+### 1. Control posterior
+- CONTROL DOCUMENTAL: verificació que la declaració responsable o la comunicació és completa i que la documentació tècnica és coherent amb la normativa; si hi ha mancances, REQUERIMENT D'ESMENA.
+- CONTROL PRESENCIAL: visita d'inspecció a l'establiment per constatar que l'activitat i les instal·lacions s'ajusten al declarat.
+- Es fa dins dels terminis que fixen la normativa i l'ordenança municipal, amb criteris de prioritat segons el risc.
+- El resultat pot ser FAVORABLE, FAVORABLE AMB DEFICIÈNCIES a esmenar en un termini, o DESFAVORABLE, amb les mesures corresponents.
+
+### 2. Inspecció i entitats ambientals de control
+- La INSPECCIÓ la poden fer els serveis tècnics municipals, que tenen la condició d'AGENTS DE L'AUTORITAT, i les actes que n'estenen tenen VALOR PROBATORI dels fets constatats (art. 77.5 Llei 39/2015).
+- Les ENTITATS AMBIENTALS DE CONTROL (EAC) són entitats privades acreditades i habilitades per la Generalitat que fan CONTROLS INICIALS i PERIÒDICS d'activitats sotmeses a la Llei 20/2009 i emeten les actes corresponents.
+- Els titulars han de permetre l'accés i facilitar la informació; l'obstrucció de la inspecció és infracció.
+- Plans d'inspecció programats per sectors i actuacions derivades de denúncies o queixes veïnals.
+
+### 3. Mesures provisionals
+- Davant de RISCOS GREUS o imminents per a la seguretat, la salut o el medi ambient, l'administració pot adoptar mesures provisionals, fins i tot abans d'iniciar el procediment en casos d'urgència (art. 56 Llei 39/2015).
+- Exemples: SUSPENSIÓ de l'activitat, PRECINTE d'instal·lacions o de l'establiment, prohibició d'accés, retirada de productes.
+- Han de ser PROPORCIONALS i s'han de confirmar, modificar o aixecar en l'acord d'iniciació del procediment.
+- No tenen caràcter sancionador: busquen evitar el dany.
+
+### 4. Restabliment de la legalitat
+| Situació | Actuació |
+|---|---|
+| Activitat sense títol legalitzable | Requeriment per LEGALITZAR-LA en un termini; si no, cessament |
+| Activitat sense títol no legalitzable | Ordre de CESSAMENT i, si no es compleix, CLAUSURA i precinte |
+| Incompliment de condicions del títol | Ordre d'ESMENA; si no es compleix, suspensió |
+| Incompliment de les ordres | MULTES COERCITIVES reiterades i execució subsidiària |
+*El restabliment de la legalitat és independent del procediment sancionador i compatible amb aquest.*
+
+### 5. Règim sancionador
+- Les lleis d'activitats (Llei 20/2009, Llei 11/2009, Llei 18/2020 i les ordenances) TIPIFIQUEN les infraccions com a LLEUS, GREUS i MOLT GREUS, amb sancions de MULTA i, en els casos greus, clausura temporal o revocació del títol.
+- Principis de la Llei 40/2015: legalitat, tipicitat, responsabilitat, proporcionalitat, prescripció i non bis in idem.
+- Procediment de la Llei 39/2015: separació entre instrucció i resolució, audiència, reduccions per reconeixement i pagament voluntari.
+- Exercir una activitat sense el títol corresponent o en contra de les condicions és una de les infraccions més habituals.
+
+### Punts clau
+- **Control**: Documental i presencial; Favorable, amb deficiències o desfavorable
+- **Inspecció**: Inspectors: agents de l'autoritat; actes amb valor probatori; EAC: controls inicials i periòdics (Llei 20/2009)
+- **Mesures**: Provisionals: suspensió, precinte, clausura (art. 56 L39/2015); Restabliment: legalitzar o cessar; multes coercitives
+- **Sancions**: Lleus, greus, molt greus; multa i clausura; Principis de la Llei 40/2015
+
+---
+
+## Tema 154. Espectacles públics i activitats recreatives a Catalunya (Llei 11/2009 i Decret 112/2010). Llicències, comunicacions, aforaments, horaris i mesures de seguretat.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **L11_2009** (Llei 11/2009, del 6 de juliol, de regulació administrativa dels espectacles públics i les activitats recreatives); **D112_2010** (Decret 112/2010, de 31 d'agost, Reglament d'espectacles públics i activitats recreatives).
+
+La LLEI 11/2009, de regulació administrativa dels espectacles públics i les activitats recreatives, i el seu reglament, el DECRET 112/2010, regulen a Catalunya els establiments oberts al públic (bars musicals, discoteques, restaurants amb espectacle, sales de concerts, cinemes), els espectacles i les activitats recreatives a la via pública. El tema demana els règims d'intervenció (llicència, comunicació, autorització), l'aforament, els horaris, el dret d'admissió i les mesures de seguretat.
+
+### 1. Àmbit i conceptes
+- ESPECTACLES PÚBLICS: activitats d'esbarjo de caràcter cultural, artístic o similar davant del públic (teatre, música, cinema, circ).
+- ACTIVITATS RECREATIVES: activitats en què el públic participa activament o hi acudeix per gaudir de l'oci (ball, jocs, restauració amb activitat musical).
+- Es poden fer en ESTABLIMENTS OBERTS AL PÚBLIC, en ESPAIS OBERTS AL PÚBLIC o en la VIA PÚBLICA.
+- El reglament classifica les activitats (musicals, de restauració, esportives, de jocs) i en fixa els requisits.
+
+### 2. Règims d'intervenció
+| Règim | Supòsits | Administració |
+|---|---|---|
+| LLICÈNCIA municipal | Establiments amb més aforament o risc (llindars del reglament) i estructures no permanents desmuntables | Ajuntament |
+| COMUNICACIÓ PRÈVIA | Establiments i activitats de menor risc i aforament | Ajuntament |
+| AUTORITZACIÓ | Espectacles i activitats de caràcter EXTRAORDINARI i altres supòsits específics | Generalitat (o Ajuntament segons el cas) |
+*Els ajuntaments poden concretar la tramitació per ordenança i, si no tenen mitjans, demanar el suport de la Generalitat.*
+
+### 3. Aforament i condicions tècniques
+- L'AFORAMENT màxim es determina segons les condicions d'evacuació i seguretat (CTE DB SI i normativa sectorial) i ha de constar al títol i ser visible a l'entrada.
+- Condicions de SEGURETAT contra incendis, d'ACCESSIBILITAT, d'aïllament ACÚSTIC i de SALUBRITAT dels establiments.
+- Els establiments amb aforament elevat han de tenir PLA D'AUTOPROTECCIÓ segons la normativa catalana i SERVEIS DE CONTROL D'ACCÉS i vigilància en els supòsits del reglament.
+- Instal·lació de LIMITADORS-REGISTRADORS DE SO quan l'ordenança o la normativa acústica ho exigeix (tema 160).
+
+### 4. Horaris i dret d'admissió
+- HORARIS: els fixa la GENERALITAT per ordre, amb possibilitat que els AJUNTAMENTS els ampliïn o redueixin en supòsits concrets (festes, zones saturades, molèsties).
+- DRET D'ADMISSIÓ: condicions OBJECTIVES, exposades en un RÈTOL VISIBLE a l'entrada i comunicades a l'administració; mai no pot ser DISCRIMINATORI.
+- PROTECCIÓ DE MENORS: limitacions d'accés a determinats establiments i prohibició de venda i consum d'alcohol.
+- Obligació de tenir una ASSEGURANÇA DE RESPONSABILITAT CIVIL i FULLS DE RECLAMACIÓ a disposició del públic.
+
+### 5. Inspecció i sancions
+- Competències d'inspecció dels ajuntaments en el seu àmbit i de la Generalitat, amb col·laboració de la policia local i dels Mossos d'Esquadra.
+- Davant un RISC GREU, MESURES PROVISIONALS immediates: suspensió de l'espectacle, desallotjament, CLAUSURA i PRECINTE.
+- Infraccions LLEUS, GREUS i MOLT GREUS (per exemple, superar l'aforament, incomplir horaris, discriminar en l'admissió), amb multes, clausura i revocació del títol.
+- Responsables: titulars dels establiments i organitzadors de l'activitat; en els espectacles a la via pública, també qui els promou.
+- Les ordenances municipals poden concretar les condicions de les terrasses, la música a l'exterior i els horaris de càrrega i descàrrega.
+
+### Punts clau
+- **Normes**: Llei 11/2009 i Decret 112/2010; Establiments, espais oberts i via pública
+- **Règims**: Llicència municipal (més aforament o risc); Comunicació prèvia (menor risc); Autorització per a extraordinaris
+- **Condicions**: Aforament visible; seguretat, accessibilitat, acústica; Autoprotecció i control d'accés segons aforament
+- **Funcionament**: Horaris de la Generalitat amb ajustos municipals; Dret d'admissió objectiu i no discriminatori; Assegurança i fulls de reclamació
+
+---
+
+## Tema 155. Fires, mercats no sedentaris i actes festius a la via pública. Instal·lacions elèctriques temporals, atraccions de fira i condicions de seguretat.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **D112_2010** (Decret 112/2010, de 31 d'agost, Reglament d'espectacles públics i activitats recreatives); **REBT** (RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT)); **L18_2017** (Llei 18/2017, de l'1 d'agost, de comerç, serveis i fires).
+
+Les FIRES, els MERCATS NO SEDENTARIS (mercats setmanals ambulants) i els ACTES FESTIUS a la via pública (festes majors, revetlles, concerts a l'aire lliure) són activitats temporals que l'Ajuntament autoritza i controla. Hi concorren la normativa de comerç (Llei 18/2017, de comerç, serveis i fires), la d'espectacles (Llei 11/2009 i Decret 112/2010), la d'autoprotecció i la tècnica d'instal·lacions elèctriques temporals (ITC-BT-34) i de seguretat de les atraccions.
+
+### 1. Mercats no sedentaris
+- La VENDA NO SEDENTÀRIA és la que es fa fora d'un establiment comercial permanent, en llocs i dates autoritzats (mercats setmanals, marxants).
+- Requereix AUTORITZACIÓ MUNICIPAL per a cada parada, atorgada amb procediments de concurrència, publicitat i transparència i per un temps limitat.
+- Una ORDENANÇA MUNICIPAL regula l'emplaçament, els dies i horaris, les dimensions de les parades, els productes, les obligacions dels venedors i el règim sancionador.
+- Condicions higienicosanitàries per a la venda d'aliments i gestió dels residus generats al final del mercat.
+
+### 2. Fires i actes festius a la via pública
+- Les fires comercials i els actes festius requereixen AUTORITZACIÓ MUNICIPAL per a l'ocupació de la via pública i, si escau, per a l'activitat recreativa o l'espectacle (Llei 11/2009).
+- Cal determinar l'AFORAMENT de l'espai, els itineraris d'evacuació i l'accés dels vehicles d'emergència.
+- Els actes amb gran concurrència requereixen PLA D'AUTOPROTECCIÓ o pla de seguretat de l'acte, coordinat amb els serveis municipals, la policia i els bombers.
+- Gestió de la neteja, els residus, el soroll (horaris i límits) i la mobilitat durant l'acte.
+
+### 3. Atraccions de fira
+- Les ATRACCIONS (cavallets, muntanyes russes, inflables) han de complir requisits de seguretat de disseny i fabricació i de MUNTATGE.
+- Abans de posar-les en funcionament cal un CERTIFICAT DE MUNTATGE o de correcte funcionament signat per un tècnic competent per a cada emplaçament.
+- Revisions i inspeccions periòdiques de l'atracció, llibre de manteniment i ASSEGURANÇA DE RESPONSABILITAT CIVIL.
+- Senyalització de les condicions d'ús (edat, altura mínima, prohibicions) i personal responsable present durant el funcionament.
+
+### 4. Instal·lacions elèctriques temporals (ITC-BT-34)
+| Aspecte | Requisit |
+|---|---|
+| Origen | Quadre general amb protecció contra sobreintensitats i diferencial |
+| Estands i atraccions | Dispositiu de tall accessible i identificat per a cada unitat |
+| Preses i enllumenat | Diferencials de 30 mA |
+| Cables | Flexibles, resistents i protegits als passos de persones i vehicles |
+| Execució | Instal·lador habilitat i certificat de la instal·lació |
+*L'enginyer municipal sol revisar els certificats elèctrics i de muntatge abans d'autoritzar l'obertura de la fira.*
+
+### 5. Coordinació municipal
+- La tramitació implica diversos serveis: via pública, activitats, mobilitat, policia, protecció civil, salut pública i neteja.
+- És habitual una COMPROVACIÓ prèvia a l'obertura (muntatge, certificats, extintors, evacuació, accessibilitat).
+- Les ordenances de civisme i de via pública regulen l'ús de l'espai, les terrasses i les molèsties.
+- Per a correfocs i actes amb pirotècnia s'apliquen, a més, les normes d'articles pirotècnics i les condicions de seguretat específiques.
+
+### Punts clau
+- **Mercats no sedentaris**: Autorització municipal per parada, en concurrència i per temps limitat; Ordenança municipal: emplaçament, horaris, obligacions, sancions
+- **Actes a la via pública**: Autorització d'ocupació i, si escau, de l'activitat recreativa; Aforament, evacuació, accés d'emergències; Pla d'autoprotecció en grans concurrències
+- **Atraccions**: Certificat de muntatge per tècnic competent a cada emplaçament; Revisions, llibre de manteniment i assegurança
+- **Electricitat**: ITC-BT-34: tall per unitat, diferencials 30 mA, cables flexibles protegits
+
+---
+
+## Tema 156. Emmagatzematge de productes químics (RD 656/2017, APQ) en establiments i activitats. Instruccions tècniques complementàries, cubetes de retenció, distàncies de seguretat i mesures de protecció.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **RD656_2017** (RD 656/2017, Reglament d'emmagatzematge de productes químics (APQ)).
+
+El REGLAMENT D'EMMAGATZEMATGE DE PRODUCTES QUÍMICS (RD 656/2017) i les seves instruccions tècniques complementàries (MIE APQ) estableixen les condicions de seguretat de les instal·lacions on s'emmagatzemen, es carreguen i es descarreguen productes químics perillosos: dipòsits fixos, recipients mòbils i ampolles de gas. Afecta indústries, tallers, magatzems, piscines (productes de tractament) i dependències municipals. El tema demana les ITC, les obligacions documentals i les mesures de protecció.
+
+### 1. Àmbit i classificació
+- S'aplica a l'EMMAGATZEMATGE, la càrrega, la descàrrega i el trasllat de PRODUCTES QUÍMICS PERILLOSOS en qualsevol dels seus estats, d'acord amb la seva classificació de perill.
+- La classificació dels productes segueix el REGLAMENT CLP (CE) 1272/2008 (inflamables, corrosius, tòxics, comburents...), amb la informació de les FITXES DE DADES DE SEGURETAT.
+- Queden exclosos, entre d'altres, els emmagatzematges regulats per normativa específica (combustibles en instal·lacions petrolíferes, explosius, residus) i les quantitats per sota dels llindars de cada ITC.
+- L'emmagatzematge ha de respectar les INCOMPATIBILITATS entre productes (per exemple, àcids i bases, oxidants i inflamables).
+
+### 2. Instruccions tècniques complementàries
+| ITC | Objecte |
+|---|---|
+| MIE APQ-1 | Líquids inflamables i combustibles |
+| MIE APQ-2 | Òxid d'etilè |
+| MIE APQ-3 | Clor |
+| MIE APQ-4 | Amoníac anhidre |
+| MIE APQ-5 | Gasos en recipients a pressió mòbils (ampolles) |
+| MIE APQ-6 | Líquids corrosius |
+| MIE APQ-7 | Líquids tòxics |
+| MIE APQ-8 | Fertilitzants a base de nitrat amònic |
+| MIE APQ-9 | Peròxids orgànics |
+| MIE APQ-10 | Emmagatzematge en recipients mòbils |
+*Cada ITC fixa les quantitats a partir de les quals s'aplica, les distàncies, les proteccions i la documentació.*
+
+### 3. Mesures de protecció
+- CUBETES DE RETENCIÓ: recullen els vessaments dels dipòsits o recipients; la seva capacitat es relaciona amb la del recipient més gran i amb el volum total emmagatzemat, segons la ITC.
+- DISTÀNCIES DE SEGURETAT entre dipòsits i fins a límits de propietat, edificis i vies, que es poden reduir amb mesures de protecció addicionals.
+- VENTILACIÓ dels locals, instal·lacions elèctriques adequades a les atmosferes explosives quan escau, i SENYALITZACIÓ de perill.
+- PROTECCIÓ CONTRA INCENDIS (extintors, hidrants, ruixadors, escuma) segons la ITC i el reglament d'establiments industrials.
+- Equips de protecció individual, dutxes i rentaulls d'emergència i pla d'emergència interior.
+
+### 4. Documentació i tràmits
+- Segons la quantitat i el tipus de producte, cal un PROJECTE signat per tècnic competent o una documentació tècnica més simple; per sota de certs llindars n'hi ha prou amb complir les condicions generals.
+- L'instal·lació la fa una empresa habilitada, que emet el CERTIFICAT; la posada en servei es comunica a l'òrgan competent de la comunitat autònoma.
+- REVISIONS PERIÒDIQUES del titular i INSPECCIONS PERIÒDIQUES per organismes de control, amb la periodicitat de cada ITC.
+- A l'àmbit municipal, l'emmagatzematge s'integra en el títol de l'activitat (llicència o comunicació ambiental) i en el control de prevenció d'incendis.
+
+### 5. Exemples en l'àmbit municipal
+- PISCINES: hipoclorit sòdic i àcids per al pH (corrosius, APQ-6), separats i amb cubeta, ventilació i senyalització.
+- Tallers de manteniment: pintures, dissolvents i combustibles (APQ-1 i APQ-10), en armaris de seguretat.
+- Ampolles de gasos per a soldadura (APQ-5), subjectes, separades i lluny de fonts de calor.
+- Jardineria: productes fitosanitaris, amb la normativa específica d'emmagatzematge i ús.
+
+### Punts clau
+- **Àmbit**: RD 656/2017; productes perillosos segons CLP (CE) 1272/2008; Incompatibilitats entre productes
+- **ITC**: APQ-1 inflamables; APQ-5 ampolles; APQ-6 corrosius; APQ-7 tòxics; APQ-10 recipients mòbils; APQ-2 òxid d'etilè; APQ-3 clor; APQ-4 amoníac; APQ-8 nitrat amònic; APQ-9 peròxids
+- **Protecció**: Cubetes de retenció, distàncies, ventilació, senyalització; Protecció contra incendis i rentaulls
+- **Tràmits**: Projecte o documentació tècnica segons quantitat; Certificat de l'instal·lador; revisions i inspeccions periòdiques
+
+---
+
+## Tema 157. Règim urbanístic del sòl i planejament municipal (PGM/POUM). Qualificació urbanística i compatibilitat d'usos industrials, comercials i de serveis.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **TRLUC** (DL 1/2010, text refós de la Llei d'urbanisme de Catalunya).
+
+Per saber si una activitat es pot implantar en un local o una parcel·la, l'enginyer d'activitats ha de conèixer el RÈGIM URBANÍSTIC DEL SÒL: la CLASSIFICACIÓ (urbà, urbanitzable, no urbanitzable), la QUALIFICACIÓ (zones i sistemes) i els USOS admesos pel planejament. A Catalunya la norma és el text refós de la Llei d'urbanisme (TRLUC, DL 1/2010); a Cornellà, com a la resta de l'àrea metropolitana, el planejament general és el PLA GENERAL METROPOLITÀ (PGM) de 1976 i les seves modificacions, mentre l'AMB redacta el nou planejament metropolità.
+
+### 1. Classificació del sòl (TRLUC)
+| Classe | Concepte |
+|---|---|
+| SÒL URBÀ | Sòl ja transformat o integrat a la trama urbana; CONSOLIDAT (amb la condició de solar) o NO CONSOLIDAT (pendent d'actuacions de transformació) |
+| SÒL URBANITZABLE | Sòl que el planejament destina a ser transformat; DELIMITAT (amb sectors) o NO DELIMITAT |
+| SÒL NO URBANITZABLE | Sòl preservat de la urbanització pels seus valors o per raons d'ordenació; usos molt restringits |
+*La classificació la fa el planejament general (a Catalunya, el POUM; a l'àrea metropolitana, el PGM).*
+
+### 2. Qualificació: zones i sistemes
+- Les ZONES són els sòls d'APROFITAMENT PRIVAT, amb paràmetres d'edificació i d'usos (residencial, industrial, terciari...).
+- Els SISTEMES són els sòls destinats a usos d'interès públic: VIARI, ESPAIS LLIURES, EQUIPAMENTS COMUNITARIS, serveis tècnics.
+- En el PGM, la qualificació s'expressa amb CLAUS numèriques: per exemple, la zona industrial (22a) o el sistema d'equipaments comunitaris (7).
+- La qualificació determina els USOS ADMESOS, l'edificabilitat, l'altura, l'ocupació i les condicions de parcel·la.
+
+### 3. Instruments de planejament
+| Instrument | Funció |
+|---|---|
+| Pla d'ordenació urbanística municipal (POUM) / PGM | Planejament GENERAL: classificació, qualificació i estructura del territori |
+| Pla parcial urbanístic | Desenvolupa sectors de sòl urbanitzable |
+| Pla de millora urbana | Actuacions en sòl urbà (reforma, renovació, completar la urbanització) |
+| Pla especial urbanístic | Finalitats específiques: protecció del patrimoni, equipaments, infraestructures, usos |
+| Modificació puntual | Canvis concrets del planejament vigent |
+*Els plans tenen naturalesa reglamentària i vinculen administració i particulars.*
+
+### 4. Compatibilitat d'usos
+- Cada zona admet uns usos i en prohibeix d'altres; per a les activitats industrials i de serveis, el planejament en regula la compatibilitat amb l'habitatge segons la seva incidència (molèsties, risc, superfície).
+- Les NORMES URBANÍSTIQUES del PGM i les ordenances municipals defineixen les categories d'activitats i les situacions on s'admeten (planta baixa, edifici exclusiu, zona industrial).
+- El CERTIFICAT DE COMPATIBILITAT URBANÍSTICA o l'informe urbanístic acredita que l'activitat és compatible amb el planejament a l'emplaçament previst i és previ a la llicència o comunicació ambiental.
+- En els sistemes d'equipaments s'admeten els usos públics o d'interès públic que determini el planejament.
+
+### 5. Situacions especials
+- FORA D'ORDENACIÓ: construccions i usos que el nou planejament fa incompatibles (per exemple, afectats per un vial); només s'hi admeten obres de conservació i les que preveu la llei.
+- DISCONFORMITAT: construccions que no s'ajusten als nous paràmetres però no queden fora d'ordenació; admeten més obres.
+- USOS I OBRES PROVISIONALS: es poden autoritzar en sòls on no s'ha d'executar encara el planejament, sense dret a indemnització quan s'ordena el cessament.
+- Les activitats en sòl NO URBANITZABLE requereixen procediments específics i són molt limitades.
+
+### Punts clau
+- **Classificació**: Urbà (consolidat / no consolidat); Urbanitzable (delimitat / no delimitat); No urbanitzable
+- **Qualificació**: Zones (aprofitament privat) i sistemes (viari, espais lliures, equipaments); PGM: claus numèriques (22a industrial, 7 equipaments)
+- **Planejament**: POUM o PGM (general); plans parcials, de millora urbana i especials; Naturalesa reglamentària
+- **Usos**: Compatibilitat segons la zona i la incidència; Certificat de compatibilitat urbanística previ; Fora d'ordenació, disconformitat, usos provisionals
