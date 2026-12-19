@@ -3532,3 +3532,249 @@ La XARXA DE CLAVEGUERAM recull i transporta les aigües residuals i pluvials fin
 - **Elements**: Col·lectors, pous de registre, embornals, escomeses; Sobreeixidors, bombaments, dipòsits de retenció
 - **Materials**: Formigó, PVC/PEAD/PP, gres, fosa; Secció circular, ovoide, marc
 - **Construcció i competències**: Rasa amb entibació; hinca i microtuneladora; rehabilitació sense rasa; Municipi: baixa; ACA i ens supramunicipals: alta; AMB a l'àrea metropolitana
+
+---
+
+## Tema 148. Anàlisi i dimensionament d'una xarxa d'evacuació d'aigües residuals i de pluja. Control d'abocaments a la xarxa de clavegueram (Reglament Metropolità d'Abocament d'Aigües Residuals (RMAAR) de l'AMB i el Decret 130/2003).
+*Bloc 13 · Específic · Sanejament i serveis en sòl públic*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació); **RMAAR** (Reglament metropolità d'abocament d'aigües residuals (AMB)); **D130_2003** (Decret 130/2003, de 13 de maig, Reglament dels serveis públics de sanejament).
+
+Dimensionar una xarxa d'evacuació vol dir estimar els CABALS d'aigües residuals i de pluja i triar les seccions i els pendents que els transporten en làmina lliure amb velocitats adequades. A l'interior dels edificis s'aplica el DB HS 5 del CTE; a la xarxa urbana, els mètodes hidrològics i hidràulics clàssics. El tema inclou el CONTROL DELS ABOCAMENTS a la xarxa: el Decret 130/2003 (Reglament dels serveis públics de sanejament) i, a l'àrea metropolitana, el Reglament metropolità d'abocament d'aigües residuals (RMAAR) de l'AMB.
+
+### 1. Cabals d'aigües residuals
+- Es calculen a partir de la POBLACIÓ servida i d'una DOTACIÓ (litres per habitant i dia), amb un coeficient de retorn a la xarxa, més els cabals industrials i d'equipaments.
+- El CABAL PUNTA s'obté multiplicant el mitjà per un COEFICIENT PUNTA, que és més gran com més petita és la població servida.
+- El CABAL MÍNIM també és determinant: ha d'assegurar l'autoneteja dels conductes.
+- En edificis (DB HS 5) es fan servir les UNITATS DE DESGUÀS (UD) assignades a cada aparell segons el seu ús privat o públic, que determinen els diàmetres de derivacions, baixants i col·lectors.
+
+### 2. Cabals de pluja
+- MÈTODE RACIONAL per a conques urbanes petites: Q = C · I · A / 3,6 (Q en m³/s, I en mm/h, A en km²), on C és el COEFICIENT D'ESCOLAMENT, que depèn de la impermeabilitat de la superfície.
+- La INTENSITAT de pluja s'obté de les corbes INTENSITAT-DURADA-FREQÜÈNCIA (IDF) per a una durada igual al TEMPS DE CONCENTRACIÓ de la conca i un PERÍODE DE RETORN fixat (en xarxes urbanes, habitualment 10 anys o més segons la importància).
+- En conques més grans o complexes es fan servir models hidrològics i hidràulics (simulació dinàmica).
+- En edificis, el DB HS 5 dimensiona les canals i baixants de pluvials segons la superfície en projecció horitzontal i la intensitat pluviomètrica de la zona.
+
+### 3. Dimensionament hidràulic
+- Funcionament en LÀMINA LLIURE, amb un grau d'ompliment màxim que garanteixi la ventilació i un marge de seguretat.
+- Fórmula de MANNING: V = (1/n) · Rh^(2/3) · J^(1/2), on n és el coeficient de rugositat del material, Rh el radi hidràulic i J el pendent.
+- Comprovació de VELOCITATS: mínima d'autoneteja i màxima per evitar l'erosió.
+- Verificació de les sobrecàrregues en episodis de pluja intensa i del funcionament d'embornals i sobreeixidors.
+
+### 4. Control d'abocaments (Decret 130/2003)
+- Els abocaments d'aigües residuals no domèstiques als SISTEMES PÚBLICS DE SANEJAMENT requereixen, segons els casos, PERMÍS D'ABOCAMENT o declaració, i han de complir els VALORS LÍMIT d'emissió fixats.
+- Hi ha SUBSTÀNCIES PROHIBIDES (inflamables, tòxiques, corrosives, que puguin obstruir o danyar la xarxa o el procés de depuració) i substàncies LIMITADES.
+- Les activitats han de disposar d'una ARQUETA DE REGISTRE per a la PRESA DE MOSTRES i, si cal, d'instal·lacions de PRETRACTAMENT (separadors de greixos i d'hidrocarburs, neutralització).
+- L'ens gestor fa el control i la inspecció dels abocaments i pot imposar mesures correctores i sancions.
+
+### 5. El RMAAR de l'AMB
+- A l'àrea metropolitana de Barcelona, l'AMB, competent en el cicle de l'aigua (Llei 31/2010), regula els abocaments al sistema de sanejament amb el REGLAMENT METROPOLITÀ D'ABOCAMENT D'AIGÜES RESIDUALS (RMAAR).
+- Estableix els abocaments prohibits i limitats, els VALORS LÍMIT, l'obligació de disposar d'AUTORITZACIÓ D'ABOCAMENT per a determinades activitats, els requisits de les arquetes de control i els pretractaments.
+- Preveu la INSPECCIÓ i el CONTROL dels abocaments, les mesures cautelars (com la suspensió de l'abocament) i el règim sancionador.
+- En la tramitació de llicències d'activitats a Cornellà, l'enginyer d'activitats ha de verificar la connexió a la xarxa i el compliment de les condicions d'abocament.
+
+### Punts clau
+- **Residuals**: Població × dotació × retorn + industrials; Coeficient punta; cabal mínim d'autoneteja; Edificis: unitats de desguàs (DB HS 5)
+- **Pluvials**: Racional: Q = C·I·A/3,6; Corbes IDF, temps de concentració, període de retorn
+- **Hidràulica**: Làmina lliure; Manning V = (1/n)·Rh^(2/3)·J^(1/2); Velocitats mínima i màxima
+- **Abocaments**: Decret 130/2003: permís, valors límit, substàncies prohibides; Arqueta de presa de mostres; pretractaments; AMB: RMAAR (Llei 31/2010)
+
+---
+
+## Tema 149. Dipòsits anti-DSU: concepte, funcionament i aplicació a la xarxa de sanejament urbana.
+*Bloc 13 · Específic · Sanejament i serveis en sòl públic*
+
+Normes: **D130_2003** (Decret 130/2003, de 13 de maig, Reglament dels serveis públics de sanejament).
+
+Les DESCÀRREGUES DE SISTEMES UNITARIS (DSU) són els abocaments d'aigua residual barrejada amb pluja que es produeixen pels SOBREEIXIDORS de les xarxes unitàries quan plou: el primer rentat de la xarxa i dels carrers arrossega una gran càrrega contaminant cap a rius i platges. Els DIPÒSITS ANTI-DSU (o de retenció) emmagatzemen aquest volum durant l'episodi de pluja i el retornen a la depuradora quan la xarxa té capacitat. També serveixen per laminar els cabals i reduir inundacions.
+
+### 1. El problema de les DSU
+- En una xarxa UNITÀRIA, en temps sec tota l'aigua va a la depuradora; amb pluja, el cabal supera la capacitat dels col·lectors i de l'EDAR i l'excés s'aboca pels SOBREEIXIDORS al medi receptor.
+- El PRIMER RENTAT (first flush) de la pluja arrossega els sediments acumulats a la xarxa i la brutícia de la via pública, amb concentracions contaminants molt altes.
+- Impactes: contaminació de rius i platges, tancament de zones de bany, mortaldat de peixos i flotants visibles.
+- La normativa d'aigües (Reglament del domini públic hidràulic, modificat el 2012) i la directiva europea de tractament d'aigües residuals urbanes exigeixen reduir aquestes descàrregues.
+
+### 2. Concepte i funcionament del dipòsit
+| Fase | Funcionament |
+|---|---|
+| Temps sec | El dipòsit està buit; l'aigua residual continua cap a la depuradora |
+| Inici de la pluja | L'aigua barrejada entra al dipòsit i s'emmagatzema el primer rentat, el més contaminat |
+| Dipòsit ple | L'excés s'aboca pel sobreeixidor, ja més diluït, o continua pel col·lector |
+| Després de la pluja | Es buida de manera controlada (per gravetat o bombament) cap a la depuradora |
+| Neteja | Sistemes automàtics eliminen els sediments del fons |
+*L'objectiu és captar la major part de la càrrega contaminant amb un volum raonable.*
+
+### 3. Tipologies
+- EN LÍNIA: el dipòsit està intercalat al col·lector i tota l'aigua hi passa; més senzill hidràulicament.
+- FORA DE LÍNIA (en derivació): l'aigua hi entra només quan el cabal supera un llindar, mitjançant un sobreeixidor lateral o una derivació; facilita el manteniment.
+- Segons la funció: dipòsits ANTI-DSU (control de la contaminació) i dipòsits de LAMINACIÓ o anti-inundació (reduir el cabal punta aigües avall); sovint combinen les dues funcions.
+- Poden ser SOTERRATS (sota parcs, places o equipaments) o a cel obert, i de formigó armat in situ o prefabricats.
+
+### 4. Elements i equips
+- Obra de presa i SOBREEIXIDOR d'entrada, amb COMPORTES de regulació.
+- Cambra d'emmagatzematge amb fons amb pendents i canals per facilitar la neteja.
+- Sistemes de BUIDAT (per gravetat o amb BOMBES) i de NETEJA (volcadors de neteja, bombes de ruixat, agitadors).
+- INSTRUMENTACIÓ (sensors de nivell, cabalímetres, qualitat) i TELECONTROL per operar-lo en coordinació amb la xarxa i la depuradora.
+- VENTILACIÓ i, si cal, DESODORITZACIÓ, i accessos per al manteniment amb condicions de seguretat per treballs en espais confinats.
+
+### 5. Gestió i manteniment
+- Operació coordinada amb la depuradora: el buidat s'ha de fer quan l'EDAR té capacitat, per no traslladar el problema.
+- Neteja després de cada episodi i manteniment preventiu dels equips electromecànics.
+- Seguiment dels volums retinguts i de les descàrregues per avaluar l'eficàcia (indicadors de reducció de DSU).
+- A l'àrea metropolitana de Barcelona, els dipòsits de retenció formen part de la xarxa de sanejament gestionada en coordinació entre els municipis i l'AMB.
+- Complements: xarxes separatives, sistemes urbans de drenatge sostenible (SUDS) que infiltren i retenen la pluja a l'origen.
+
+### Punts clau
+- **DSU**: Abocaments pels sobreeixidors de xarxes unitàries en temps de pluja; Primer rentat molt contaminant
+- **Dipòsit**: Emmagatzema el primer rentat i el retorna a l'EDAR després de la pluja; Funcions: anti-DSU i laminació
+- **Tipus**: En línia o fora de línia (derivació); Soterrats o a cel obert
+- **Equips**: Comportes, bombes de buidat, sistemes de neteja; Sensors i telecontrol; ventilació; espais confinats; SUDS com a complement
+
+---
+
+## Tema 150. Sistemes constructius per a l'execució de les canalitzacions d'aigua, electricitat, gas, telèfon i fibra òptica. Galeries de serveis en sòl públic.
+*Bloc 13 · Específic · Sanejament i serveis en sòl públic*
+
+Normes: **REBT** (RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT)); **RD919_2006** (RD 919/2006, Reglament tècnic de distribució i utilització de combustibles gasosos); **ORDDPCORN** (Ordenança sobre obres, instal·lacions i serveis en domini públic de Cornellà de Llobregat).
+
+Sota les voreres i calçades hi conviuen les xarxes d'AIGUA, ELECTRICITAT, GAS, TELECOMUNICACIONS i FIBRA ÒPTICA, a més del clavegueram. Les obres de canalització són de les més freqüents a la via pública i les regula cada reglament tècnic (REBT, gas, aigua, telecomunicacions) i, a nivell local, l'ordenança d'obres en domini públic (tema 172). El tema demana els sistemes constructius de cada servei, les distàncies i la protecció, i el concepte de GALERIA DE SERVEIS.
+
+### 1. Criteris generals de les canalitzacions
+- Execució en RASA amb llit de recolzament, col·locació de tubs o cables, PROTECCIÓ mecànica, CINTA DE SENYALITZACIÓ per sobre i reblert compactat amb reposició del paviment.
+- Respecte de les DISTÀNCIES mínimes entre serveis (horitzontals i verticals) i de les profunditats mínimes de cada reglament.
+- Ordre habitual a la secció del carrer: serveis superficials (telecomunicacions, enllumenat, baixa tensió) sota les voreres i serveis de més diàmetre o més profunds (clavegueram, aigua en artèries) sota la calçada.
+- L'AIGUA POTABLE ha d'anar per sobre del clavegueram i separada per evitar contaminacions.
+- Coordinació entre companyies i Ajuntament per evitar obrir el mateix carrer repetidament.
+
+### 2. Electricitat i enllumenat
+- Les línies SUBTERRÀNIES de baixa tensió (ITC-BT-07) es col·loquen normalment en TUBS dins de rasa, amb una profunditat mínima de 0,60 m sota voreres i de 0,80 m sota calçades.
+- Els tubs solen ser de polietilè corrugat de doble paret, embeguts en formigó als creuaments de calçada, amb ARQUETES de registre.
+- Les xarxes de mitjana tensió de la distribuïdora segueixen la normativa d'alta tensió i les especificacions de la companyia.
+- L'enllumenat públic comparteix sovint rasa amb altres serveis municipals, amb els seus propis tubs i arquetes (ITC-BT-09).
+
+### 3. Gas, aigua i telecomunicacions
+| Servei | Sistema constructiu habitual |
+|---|---|
+| Gas natural | Canonades de polietilè soterrades amb banda de senyalització; distàncies a altres serveis i a les edificacions segons la normativa de distribució (ITC-ICG 01) |
+| Aigua potable | Fosa dúctil o polietilè; per sobre del clavegueram; vàlvules i hidrants en pericons |
+| Telecomunicacions i fibra òptica | Canalitzacions amb tubs (sovint multitubs) i arquetes o cambres de registre; també MICRORASA de poca amplada per a fibra |
+| Clavegueram | Col·lectors per gravetat amb pous de registre (tema 147) |
+*Cada companyia té especificacions tècniques pròpies que s'han d'integrar en els projectes d'urbanització.*
+
+### 4. Galeries de serveis
+- Són conductes o galeries VISITABLES sota la via pública que allotgen diversos serveis (electricitat, telecomunicacions, aigua, de vegades calor i fred de xarxes urbanes).
+- AVANTATGES: permeten fer el manteniment, les ampliacions i les noves connexions SENSE OBRIR EL CARRER, i ordenen el subsòl.
+- INCONVENIENTS: cost inicial elevat, necessitat de VENTILACIÓ, drenatge, il·luminació, control d'accessos i seguretat (espais confinats), i incompatibilitats (el GAS normalment no s'hi admet per risc d'explosió).
+- Són habituals en grans desenvolupaments urbanístics i àrees de nova centralitat.
+
+### 5. Execució i control municipal
+- Les obres de les companyies a la via pública requereixen LLICÈNCIA o autorització municipal i compleixen l'ordenança d'obres en domini públic (garanties, terminis, reposició dels paviments).
+- Cal un PLA DE SENYALITZACIÓ de l'obra i mantenir els itineraris de vianants accessibles.
+- La reposició dels paviments s'ha de fer amb els mateixos materials i qualitats, i l'Ajuntament en fa la recepció.
+- Inventari georeferenciat dels serveis i consulta prèvia a les companyies abans d'excavar per evitar danys.
+
+### Punts clau
+- **Criteris**: Rasa, protecció, cinta de senyalització, reblert i reposició; Distàncies entre serveis; Aigua potable per sobre del clavegueram
+- **Electricitat**: ITC-BT-07: 0,60 m sota vorera i 0,80 m sota calçada; Tubs corrugats, arquetes, formigonat als creuaments
+- **Altres serveis**: Gas en polietilè (ITC-ICG 01); Aigua en fosa dúctil o PE; Telecomunicacions en tubs; microrasa per a fibra
+- **Galeries**: Visitables; manteniment sense obrir el carrer; Cost, ventilació, seguretat; gas exclòs
+
+---
+
+## Tema 151. Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats. Comunicació ambiental, llicència ambiental i autorització ambiental: àmbit d'aplicació i competències municipals.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **L20_2009** (Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats).
+
+La LLEI 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats (LPCAA) és la norma central de l'enginyer d'activitats: classifica les activitats segons la seva incidència ambiental en tres règims —AUTORITZACIÓ AMBIENTAL, LLICÈNCIA AMBIENTAL i COMUNICACIÓ AMBIENTAL— i en distribueix la competència entre la Generalitat i els ajuntaments. Ha estat modificada diverses vegades, especialment per la Llei 18/2020 de facilitació de l'activitat econòmica.
+
+### 1. Objecte i principis
+- Objecte: assolir una ALTA PROTECCIÓ DEL MEDI AMBIENT en conjunt mitjançant la prevenció i el control integrats de la contaminació de les activitats.
+- Principis: PREVENCIÓ i CAUTELA, millors TÈCNIQUES DISPONIBLES, reducció en origen de la contaminació, eficiència en l'ús de l'energia i dels recursos, gestió dels residus i SIMPLIFICACIÓ administrativa.
+- Les activitats es classifiquen en els ANNEXOS de la llei segons la seva incidència ambiental.
+- Integra en un sol procediment els diversos permisos ambientals (aigua, atmosfera, residus, soroll) i, si escau, l'avaluació d'impacte ambiental.
+
+### 2. Els tres règims d'intervenció
+| Règim | Activitats | Òrgan competent |
+|---|---|---|
+| AUTORITZACIÓ AMBIENTAL | Annex I: activitats de MÉS incidència (moltes subjectes a la directiva d'emissions industrials) | GENERALITAT (departament competent en medi ambient, amb la Ponència ambiental) |
+| LLICÈNCIA AMBIENTAL | Annex II: incidència MODERADA | AJUNTAMENT, amb els informes preceptius que preveu la llei |
+| COMUNICACIÓ AMBIENTAL | Annex III: incidència BAIXA | AJUNTAMENT |
+*Les activitats no incloses en cap annex se sotmeten al règim que estableixin les ordenances municipals o la legislació de facilitació de l'activitat econòmica.*
+
+### 3. Tràmits previs i coordinació
+- CONSULTA PRÈVIA potestativa a l'administració competent sobre els requisits i la documentació necessària.
+- CERTIFICAT DE COMPATIBILITAT URBANÍSTICA: l'Ajuntament acredita que l'activitat és compatible amb el planejament al lloc previst; és necessari per sol·licitar l'autorització o la llicència ambiental.
+- Les OFICINES DE GESTIÓ AMBIENTAL UNIFICADA (OGAU) de la Generalitat coordinen la tramitació de l'autorització ambiental i dels informes autonòmics.
+- Si l'activitat requereix AVALUACIÓ D'IMPACTE AMBIENTAL, s'integra en el procediment (tema 161).
+
+### 4. Llicència ambiental (competència municipal)
+- Sol·licitud amb PROJECTE BÀSIC i documentació ambiental signats per tècnic competent.
+- INFORMACIÓ PÚBLICA i informes dels serveis tècnics municipals i, en els casos que preveu la llei, de l'administració ambiental de la Generalitat (per exemple, en matèria d'atmosfera, aigües o incendis).
+- La resolució fixa les CONDICIONS de funcionament i els VALORS LÍMIT d'emissió aplicables.
+- Abans d'iniciar l'activitat, cal el CONTROL INICIAL, normalment acreditat per una ENTITAT AMBIENTAL DE CONTROL (EAC) o pels serveis tècnics, i després els CONTROLS PERIÒDICS.
+
+### 5. Comunicació ambiental
+- S'aplica a les activitats de l'annex III: es presenta a l'Ajuntament amb la documentació tècnica (projecte o memòria i certificat tècnic de compliment) i habilita per iniciar l'activitat.
+- L'Ajuntament pot fer COMPROVACIONS i, si detecta incompliments, ordenar-ne l'esmena o el cessament.
+- Les ordenances municipals poden concretar la documentació i els controls periòdics.
+- Molts petits tallers, comerços amb maquinària o activitats de serveis amb incidència baixa són comunicació ambiental.
+
+### 6. Revisió, canvis i transmissió
+- Els CANVIS SUBSTANCIALS de l'activitat requereixen una nova autorització o llicència; els no substancials, una comunicació.
+- Les autoritzacions i llicències es poden REVISAR d'ofici quan canvien les millors tècniques disponibles o la contaminació és superior a la prevista.
+- La TRANSMISSIÓ de l'activitat s'ha de comunicar a l'administració competent, i el nou titular se subroga en els drets i obligacions.
+- Règim sancionador propi i potestat de suspendre o clausurar les activitats sense títol (tema 153).
+
+### Punts clau
+- **Règims**: Annex I: autorització ambiental (Generalitat); Annex II: llicència ambiental (Ajuntament); Annex III: comunicació ambiental (Ajuntament)
+- **Tràmits**: Consulta prèvia; certificat de compatibilitat urbanística; OGAU; integració de l'avaluació d'impacte ambiental
+- **Llicència**: Projecte, informació pública, informes; Control inicial (EAC) abans d'iniciar; controls periòdics
+- **Canvis**: Substancials: nou títol; no substancials: comunicació; Transmissió comunicada; revisió d'ofici
+
+---
+
+## Tema 152. Llei 16/2015 de simplificació de l'activitat administrativa i Llei 18/2020 de facilitació de l'activitat econòmica a Catalunya. Règims de comunicació prèvia i declaració responsable.
+*Bloc 14 · Específic · Intervenció administrativa en les activitats*
+
+Normes: **L16_2015** (Llei 16/2015, del 21 de juliol, de simplificació de l'activitat administrativa); **L18_2020** (Llei 18/2020, del 28 de desembre, de facilitació de l'activitat econòmica); **L39_2015** (Llei 39/2015 del procediment administratiu comú).
+
+La tendència normativa és substituir les llicències prèvies per DECLARACIONS RESPONSABLES i COMUNICACIONS PRÈVIES, que permeten començar l'activitat de seguida amb un control administratiu posterior. A Catalunya ho van impulsar la Llei 16/2015, de simplificació de l'activitat administrativa, i, sobretot, la Llei 18/2020, de facilitació de l'activitat econòmica, que creen règims més àgils i la FINESTRETA ÚNICA EMPRESARIAL. La base comuna és l'art. 69 de la Llei 39/2015.
+
+### 1. Conceptes de la Llei 39/2015 (art. 69)
+| Figura | Contingut |
+|---|---|
+| DECLARACIÓ RESPONSABLE | Document en què l'interessat manifesta, sota la seva responsabilitat, que COMPLEIX els requisits, que DISPOSA de la documentació que ho acredita i que es COMPROMET a mantenir-ne el compliment |
+| COMUNICACIÓ | Document en què l'interessat posa en coneixement de l'administració les seves dades i els altres requisits per a l'exercici d'un dret o l'inici d'una activitat |
+*Ambdues permeten, amb caràcter general, l'exercici del dret o l'inici de l'activitat des del dia de la seva presentació, sens perjudici de les facultats de comprovació, control i inspecció.*
+
+La inexactitud, falsedat o omissió de caràcter ESSENCIAL determina la impossibilitat de continuar l'activitat des que es constata, sens perjudici de les responsabilitats, i la resolució pot obligar a restituir la situació i impedir presentar un nou procediment amb el mateix objecte durant un temps (art. 69.4).
+
+### 2. Llei 16/2015: simplificació
+- Va reformar els règims d'intervenció de les activitats amb l'objectiu de reduir càrregues administratives i substituir llicències per declaracions responsables i comunicacions en les activitats de baix risc.
+- Va introduir annexos amb les activitats sotmeses a DECLARACIÓ RESPONSABLE i a COMUNICACIÓ PRÈVIA, amb la documentació tècnica exigible.
+- Va impulsar la tramitació electrònica i la interoperabilitat entre administracions.
+- Molts dels seus preceptes sobre activitats van ser substituïts o integrats per la Llei 18/2020.
+
+### 3. Llei 18/2020: facilitació de l'activitat econòmica
+- Objecte: facilitar l'inici i l'exercici de les activitats econòmiques amb PRINCIPIS de mínima intervenció, proporcionalitat, confiança, cooperació entre administracions i tramitació digital.
+- Estableix que la LLICÈNCIA només s'exigeix quan està justificada per una RAÓ IMPERIOSA D'INTERÈS GENERAL i és proporcionada; la resta d'activitats es poden iniciar amb DECLARACIÓ RESPONSABLE o COMUNICACIÓ.
+- Crea la FINESTRETA ÚNICA EMPRESARIAL (FUE) com a punt únic de tramitació per a les empreses.
+- Preveu un CATÀLEG d'activitats amb el règim aplicable i la documentació, que els ajuntaments poden adaptar per ordenança dins dels marges de la llei.
+- Modifica la Llei 20/2009 i altres lleis sectorials per coordinar els règims ambientals i de facilitació.
+
+### 4. Documentació i efectes
+- La declaració responsable o comunicació va acompanyada, segons el cas, de PROJECTE o MEMÒRIA TÈCNICA i d'un CERTIFICAT TÈCNIC que acrediti que l'establiment compleix la normativa.
+- L'activitat es pot iniciar des de la presentació si la documentació és completa.
+- L'Ajuntament ha de fer el CONTROL POSTERIOR dins dels terminis que fixa la normativa (tema 153).
+- Les dades declarades s'han d'actualitzar si canvien les condicions de l'activitat.
+
+### 5. Paper de l'enginyer d'activitats
+- Assessorar en la determinació del règim aplicable (llicència, comunicació ambiental, declaració responsable, comunicació prèvia) i la compatibilitat urbanística.
+- Revisar la DOCUMENTACIÓ TÈCNICA presentada i requerir-ne l'esmena si és incompleta.
+- Planificar i fer les INSPECCIONS de control posterior i proposar les mesures en cas d'incompliment.
+- Aplicar l'ORDENANÇA MUNICIPAL D'ACTIVITATS (tema 171) en coherència amb la Llei 18/2020.
+
+### Punts clau
+- **Art. 69 L39/2015**: Declaració responsable: compleix, disposa de documents, mantindrà; Comunicació: posa en coneixement dades i requisits; Efecte des de la presentació; control posterior; Falsedat essencial: cessament i possible prohibició temporal
+- **Llei 16/2015**: Simplificació; declaració responsable i comunicació prèvia per a baix risc
+- **Llei 18/2020**: Mínima intervenció; llicència només per raó imperiosa; Finestreta Única Empresarial; Catàleg d'activitats; modifica la Llei 20/2009
