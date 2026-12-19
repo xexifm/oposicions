@@ -357,7 +357,7 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
   sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
   BOE perquè no se n'ha pogut confirmar l'identificador.
-- Progrés: temes 101-105 (contractació: 50 preguntes).
+- Progrés: temes 101-110 (contractació, ROAS i seguretat i salut: 100 preguntes).
 
 ---
 
