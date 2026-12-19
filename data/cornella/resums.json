@@ -5141,6 +5141,628 @@
      ]
     }
    ]
+  },
+  "123": {
+   "intro": "La seguretat elèctrica de les persones i dels béns es basa en quatre ITC del REBT: la POSADA A TERRA (ITC-BT-18), la protecció contra CONTACTES DIRECTES I INDIRECTES (ITC-BT-24), contra SOBREINTENSITATS (ITC-BT-22) i contra SOBRETENSIONS (ITC-BT-23). Són la base dels informes tècnics sobre instal·lacions de locals i equipaments i de moltes preguntes numèriques: 24/50 V, 30 mA, 1,45 Iz, categories I a IV.",
+   "sections": [
+    {
+     "h": "1. Posada a terra (ITC-BT-18)",
+     "list": [
+      "Parts: PRESA DE TERRA (elèctrodes enterrats), CONDUCTOR DE TERRA, BORN PRINCIPAL DE TERRA, CONDUCTORS DE PROTECCIÓ i CONDUCTORS D'EQUIPOTENCIALITAT.",
+      "La resistència de terra ha de ser tal que cap massa no pugui donar tensions de contacte superiors a 24 V en locals o emplaçaments CONDUCTORS (humits) i a 50 V en la resta.",
+      "Conductor de terra no protegit contra la corrosió: secció mínima de 25 mm² en coure o 50 mm² en ferro.",
+      "La resistència de terra s'ha de mesurar com a mínim ANUALMENT, en l'època en què el terreny és més sec."
+     ]
+    },
+    {
+     "h": "2. Conductors de protecció",
+     "table": {
+      "headers": [
+       "Secció de fase S (mm²)",
+       "Secció mínima del conductor de protecció"
+      ],
+      "rows": [
+       [
+        "S ≤ 16",
+        "Igual a S"
+       ],
+       [
+        "16 < S ≤ 35",
+        "16 mm²"
+       ],
+       [
+        "S > 35",
+        "S/2"
+       ]
+      ],
+      "cap": "Color groc-verd, reservat exclusivament per al conductor de protecció (ITC-BT-19)."
+     }
+    },
+    {
+     "h": "3. Contactes directes i indirectes (ITC-BT-24)",
+     "list": [
+      "CONTACTE DIRECTE: amb parts actives. Protecció per AÏLLAMENT de les parts actives, BARRERES o ENVOLVENTS (grau IP XXB o IP2X; IP4X a les superfícies superiors accessibles), obstacles o allunyament.",
+      "Com a protecció COMPLEMENTÀRIA es fan servir dispositius DIFERENCIALS d'alta sensibilitat, de 30 mA com a màxim.",
+      "CONTACTE INDIRECTE: amb masses posades accidentalment en tensió. Protecció per TALL AUTOMÀTIC de l'alimentació coordinat amb l'esquema de connexió a terra.",
+      "En l'esquema TT (el de la xarxa pública de distribució en baixa tensió) cal complir Ra × Ia ≤ U, on U és 50 V (24 V en locals humits).",
+      "Altres mesures: aparells de CLASSE II (doble aïllament), separació elèctrica de circuits i MBTS."
+     ]
+    },
+    {
+     "h": "4. Esquemes de connexió a terra (ITC-BT-08)",
+     "table": {
+      "headers": [
+       "Esquema",
+       "Característiques"
+      ],
+      "rows": [
+       [
+        "TT",
+        "Neutre de la xarxa a terra i masses a una terra independent; protecció amb diferencials"
+       ],
+       [
+        "TN (TN-C, TN-S, TN-C-S)",
+        "Masses connectades al neutre posat a terra (conductor PEN o separat)"
+       ],
+       [
+        "IT",
+        "Neutre aïllat o connectat per impedància; un primer defecte no obliga a tallar (quiròfans)"
+       ]
+      ],
+      "cap": "La primera lletra indica la situació del neutre respecte de terra; la segona, la de les masses."
+     }
+    },
+    {
+     "h": "5. Sobreintensitats (ITC-BT-22)",
+     "list": [
+      "Sobreintensitats per SOBRECÀRREGA i per CURTCIRCUIT; protecció amb INTERRUPTORS AUTOMÀTICS (magnetotèrmics) o FUSIBLES.",
+      "Condicions de protecció davant sobrecàrregues: Ib ≤ In ≤ Iz i I2 ≤ 1,45 Iz (Ib corrent d'ús, In corrent nominal del dispositiu, Iz corrent admissible del cable, I2 corrent que assegura l'actuació).",
+      "El PODER DE TALL del dispositiu ha de ser igual o superior al corrent de curtcircuit màxim previsible en el punt d'instal·lació.",
+      "Cada circuit ha d'estar protegit a l'origen; s'ha de garantir la selectivitat entre proteccions."
+     ]
+    },
+    {
+     "h": "6. Sobretensions (ITC-BT-23)",
+     "table": {
+      "headers": [
+       "Categoria",
+       "Tensió suportada (230/400 V)",
+       "Equips"
+      ],
+      "rows": [
+       [
+        "I",
+        "1,5 kV",
+        "Equips molt sensibles (electrònica protegida)"
+       ],
+       [
+        "II",
+        "2,5 kV",
+        "Electrodomèstics i eines portàtils"
+       ],
+       [
+        "III",
+        "4 kV",
+        "Equips de la instal·lació fixa (quadres, interruptors)"
+       ],
+       [
+        "IV",
+        "6 kV",
+        "Origen de la instal·lació (comptadors, proteccions principals)"
+       ]
+      ],
+      "cap": "En situació CONTROLADA (línies aèries o risc de llamp) cal instal·lar dispositius de protecció contra sobretensions (DPS)."
+     }
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Terra",
+     "p": [
+      "Presa de terra, conductor de terra, born, protecció, equipotencialitat",
+      "Tensió de contacte ≤ 24 V (humits) o 50 V",
+      "Mesura anual en època seca"
+     ]
+    },
+    {
+     "h": "Protecció",
+     "p": [
+      "Directes: aïllament, envolvents IP2X; diferencial 30 mA complementari",
+      "Indirectes: tall automàtic; TT: Ra × Ia ≤ U",
+      "Esquemes TT, TN, IT"
+     ]
+    },
+    {
+     "h": "Sobreintensitats",
+     "p": [
+      "Ib ≤ In ≤ Iz; I2 ≤ 1,45 Iz",
+      "Poder de tall ≥ curtcircuit previsible"
+     ]
+    },
+    {
+     "h": "Sobretensions",
+     "p": [
+      "Categories I-IV: 1,5 / 2,5 / 4 / 6 kV",
+      "DPS en situació controlada"
+     ]
+    }
+   ]
+  },
+  "124": {
+   "intro": "Aquest tema segueix el camí de l'energia des de la xarxa de la distribuïdora fins als receptors: la PREVISIÓ DE CÀRREGUES (ITC-BT-10), l'ESCOMESA (ITC-BT-11), les INSTAL·LACIONS D'ENLLAÇ (ITC-BT-12 a 17), les prescripcions generals de les INSTAL·LACIONS INTERIORS (ITC-BT-19) i les dels LOCALS DE PÚBLICA CONCURRÈNCIA (ITC-BT-28), molt rellevants per a les llicències d'activitats. Inclou els criteris de dimensionament per caiguda de tensió i l'esquema unifilar.",
+   "sections": [
+    {
+     "h": "1. Previsió de càrregues (ITC-BT-10)",
+     "table": {
+      "headers": [
+       "Cas",
+       "Previsió"
+      ],
+      "rows": [
+       [
+        "Habitatge, electrificació BÀSICA",
+        "5.750 W a 230 V"
+       ],
+       [
+        "Habitatge, electrificació ELEVADA",
+        "9.200 W"
+       ],
+       [
+        "Locals comercials i oficines",
+        "100 W/m², mínim 3.450 W per local"
+       ],
+       [
+        "Garatges amb ventilació natural",
+        "10 W/m²"
+       ],
+       [
+        "Garatges amb ventilació forçada",
+        "20 W/m²"
+       ]
+      ],
+      "cap": "En edificis d'habitatges s'aplica un coeficient de simultaneïtat segons el nombre d'habitatges, i s'hi sumen els serveis generals, els locals i el garatge."
+     }
+    },
+    {
+     "h": "2. Escomesa i instal·lacions d'enllaç (ITC-BT-11 a 17)",
+     "list": [
+      "ESCOMESA: part de la xarxa de distribució que alimenta la CAIXA GENERAL DE PROTECCIÓ (CGP); és propietat de la distribuïdora.",
+      "INSTAL·LACIONS D'ENLLAÇ: CGP, LÍNIA GENERAL D'ALIMENTACIÓ (LGA), CENTRALITZACIÓ DE COMPTADORS (o caixa de protecció i mesura, CPM, per a un sol usuari), DERIVACIÓ INDIVIDUAL (DI) i DISPOSITIUS GENERALS DE COMANDAMENT I PROTECCIÓ (DGCP).",
+      "Els comptadors s'han de centralitzar en un LOCAL quan n'hi ha més de 16; si no, n'hi ha prou amb un armari.",
+      "La DERIVACIÓ INDIVIDUAL té una secció mínima de 6 mm² en coure.",
+      "Els DGCP inclouen l'INTERRUPTOR GENERAL AUTOMÀTIC (IGA) de tall omnipolar, els INTERRUPTORS DIFERENCIALS i els PETITS INTERRUPTORS AUTOMÀTICS (PIA) de cada circuit; en habitatges, entre 1,4 i 2 m d'altura."
+     ]
+    },
+    {
+     "h": "3. Caigudes de tensió màximes",
+     "table": {
+      "headers": [
+       "Tram",
+       "Caiguda màxima"
+      ],
+      "rows": [
+       [
+        "LGA amb comptadors totalment centralitzats",
+        "0,5 %"
+       ],
+       [
+        "LGA amb centralització parcial",
+        "1 %"
+       ],
+       [
+        "DI amb comptadors totalment centralitzats",
+        "1 %"
+       ],
+       [
+        "DI amb centralització parcial",
+        "0,5 %"
+       ],
+       [
+        "DI per a un sol usuari sense LGA",
+        "1,5 %"
+       ],
+       [
+        "Instal·lació interior d'habitatges",
+        "3 %"
+       ],
+       [
+        "Instal·lació interior d'altres usos",
+        "3 % enllumenat i 5 % altres usos"
+       ]
+      ],
+      "cap": "La suma de caigudes de la LGA i la DI està coordinada perquè no superi l'1,5 % fins al quadre de l'usuari."
+     }
+    },
+    {
+     "h": "4. Instal·lacions interiors (ITC-BT-19)",
+     "list": [
+      "Colors dels conductors: FASE marró, negre o gris; NEUTRE blau; PROTECCIÓ groc-verd.",
+      "RESISTÈNCIA D'AÏLLAMENT mínima de 0,5 MΩ en instal·lacions de tensió fins a 500 V, mesurada amb 500 V en corrent continu.",
+      "Les seccions es calculen per INTENSITAT ADMISSIBLE (tenint en compte el mètode d'instal·lació i els factors de correcció) i per CAIGUDA DE TENSIÓ, i es verifiquen davant el curtcircuit.",
+      "L'ESQUEMA UNIFILAR representa la instal·lació amb una sola línia per circuit: proteccions, seccions, longituds, potències i caigudes de tensió."
+     ]
+    },
+    {
+     "h": "5. Locals de pública concurrència (ITC-BT-28)",
+     "list": [
+      "Àmbit: locals d'ESPECTACLES i activitats recreatives, de REUNIÓ, treball i usos sanitaris, i en general locals amb una ocupació prevista de MÉS DE 50 PERSONES.",
+      "Requereixen PROJECTE i INSPECCIÓ INICIAL i periòdica (ITC-BT-04 i 05).",
+      "SUBMINISTRAMENTS COMPLEMENTARIS segons l'activitat: de SOCORS (com a mínim el 15 % de la potència contractada) o de RESERVA (com a mínim el 25 %).",
+      "ENLLUMENAT D'EMERGÈNCIA amb autonomia mínima d'1 hora: enllumenat d'EVACUACIÓ d'1 lux als recorreguts, ANTIPÀNIC de 0,5 lux i 5 lux als punts amb equips de seguretat i quadres.",
+      "Cap circuit d'enllumenat no pot alimentar més d'UN TERÇ de les làmpades d'un local amb més d'un circuit, i els cables han de ser no propagadors de l'incendi i amb baixa emissió de fums i gasos (lliures d'halògens)."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Previsió",
+     "p": [
+      "Habitatge 5.750 W (bàsica) o 9.200 W (elevada)",
+      "Comercial/oficines 100 W/m², mínim 3.450 W",
+      "Garatge 10 (natural) o 20 W/m² (forçada)"
+     ]
+    },
+    {
+     "h": "Enllaç",
+     "p": [
+      "Escomesa (distribuïdora) → CGP → LGA → comptadors → DI → DGCP",
+      "Comptadors en local si > 16",
+      "DI ≥ 6 mm² Cu"
+     ]
+    },
+    {
+     "h": "Caigudes",
+     "p": [
+      "LGA 0,5 / 1 %; DI 1 / 0,5 / 1,5 %",
+      "Interior: habitatge 3 %; altres 3 % enllumenat i 5 % força"
+     ]
+    },
+    {
+     "h": "Pública concurrència",
+     "p": [
+      "> 50 persones",
+      "Socors ≥ 15 %; reserva ≥ 25 %",
+      "Emergència 1 h; evacuació 1 lux; antipànic 0,5 lux",
+      "Màxim 1/3 de làmpades per circuit"
+     ]
+    }
+   ]
+  },
+  "125": {
+   "intro": "La ITC-BT-52 del REBT, afegida pel RD 1053/2014, regula les INFRAESTRUCTURES PER A LA RECÀRREGA DE VEHICLES ELÈCTRICS: esquemes d'instal·lació, modes de càrrega i proteccions. Per a un ajuntament és un tema d'actualitat: punts de recàrrega a la via pública, als aparcaments municipals i per a la flota pròpia, en el marc de la Llei 7/2021 (canvi climàtic) i del CTE DB HE 6 (tema 133).",
+   "sections": [
+    {
+     "h": "1. Marc normatiu",
+     "list": [
+      "ITC-BT-52 del REBT: requisits tècnics de les instal·lacions de recàrrega.",
+      "CTE DB HE 6: dotació mínima d'infraestructures de recàrrega als edificis nous i a les intervencions en aparcaments.",
+      "Llei 7/2021, de canvi climàtic i transició energètica (art. 15): obligacions d'instal·lar punts de recàrrega en aparcaments d'edificis no residencials i a les estacions de servei.",
+      "La prestació del servei de recàrrega és una ACTIVITAT LLIURE, que pot fer qualsevol consumidor o empresa (no cal ser «gestor de càrrega»)."
+     ]
+    },
+    {
+     "h": "2. Esquemes d'instal·lació (ITC-BT-52)",
+     "table": {
+      "headers": [
+       "Esquema",
+       "Descripció"
+      ],
+      "rows": [
+       [
+        "1",
+        "Esquema col·lectiu amb un comptador principal comú de l'edifici"
+       ],
+       [
+        "2",
+        "Esquema individual amb un comptador comú per a l'habitatge i l'estació de recàrrega"
+       ],
+       [
+        "3",
+        "Esquema individual amb un comptador per a cada estació de recàrrega"
+       ],
+       [
+        "4",
+        "Esquema amb circuit o circuits addicionals per a la recàrrega"
+       ]
+      ],
+      "cap": "La tria depèn de si l'aparcament és col·lectiu o individual i de com es vol mesurar el consum de la recàrrega."
+     }
+    },
+    {
+     "h": "3. Modes de càrrega",
+     "table": {
+      "headers": [
+       "Mode",
+       "Característiques"
+      ],
+      "rows": [
+       [
+        "Mode 1",
+        "Presa domèstica sense comunicació; ús molt limitat"
+       ],
+       [
+        "Mode 2",
+        "Presa domèstica amb dispositiu de control al cable"
+       ],
+       [
+        "Mode 3",
+        "Equip específic (SAVE) amb control i comunicació amb el vehicle; corrent altern"
+       ],
+       [
+        "Mode 4",
+        "Càrrega en corrent continu amb carregador extern (càrrega ràpida)"
+       ]
+      ],
+      "cap": "A les estacions de recàrrega situades a la VIA PÚBLICA i en espais d'ús públic s'han de fer servir el mode 3 o el mode 4."
+     }
+    },
+    {
+     "h": "4. Proteccions i requisits",
+     "list": [
+      "Cada punt de connexió ha d'estar protegit individualment per un DIFERENCIAL de 30 mA com a màxim, de classe A com a mínim (o classe B si hi pot haver corrents continus de defecte).",
+      "Cada punt de connexió ha de tenir protecció contra sobreintensitats i, quan escaigui, contra sobretensions.",
+      "Les instal·lacions de recàrrega de més de 50 kW requereixen PROJECTE; la resta, memòria tècnica de disseny (ITC-BT-04).",
+      "La previsió de càrregues de l'edifici ha d'incorporar la potència destinada a la recàrrega, amb sistemes de gestió de la càrrega per no sobredimensionar la connexió."
+     ]
+    },
+    {
+     "h": "5. Recàrrega a la via pública",
+     "list": [
+      "Planificació: localització segons demanda (zones residencials sense garatge, nodes de mobilitat, equipaments), potència disponible a la xarxa i accessibilitat.",
+      "Ocupació del domini públic: autorització o concessió municipal, o contracte (concessió de serveis) per a la instal·lació i l'explotació per un operador.",
+      "Elements: escomesa i quadre de protecció i mesura, canalitzacions soterrades, estació de recàrrega en mode 3 o 4, senyalització vertical i horitzontal de les places reservades.",
+      "Gestió: sistemes d'identificació i pagament, telegestió, manteniment i regulació del temps d'estacionament per evitar ocupacions indegudes."
+     ]
+    },
+    {
+     "h": "6. Aparcaments municipals i flota",
+     "list": [
+      "Als aparcaments municipals i equipaments, la dotació mínima es fixa pel CTE HE 6 i per la Llei 7/2021 en els aparcaments existents d'ús no residencial.",
+      "Per a la FLOTA MUNICIPAL, cal dimensionar la potència segons els patrons d'ús (recàrrega nocturna lenta) i preveure gestió intel·ligent de la càrrega.",
+      "La combinació amb instal·lacions FOTOVOLTAIQUES d'autoconsum (tema 136) redueix el cost i les emissions.",
+      "La seguretat contra incendis dels aparcaments amb recàrrega s'ha de considerar en el disseny (ubicació, accessos, tall d'emergència)."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Normes",
+     "p": [
+      "ITC-BT-52 (RD 1053/2014)",
+      "CTE HE 6 i Llei 7/2021 (art. 15)",
+      "Recàrrega: activitat lliure"
+     ]
+    },
+    {
+     "h": "Esquemes",
+     "p": [
+      "1 col·lectiu; 2 i 3 individuals; 4 circuit addicional"
+     ]
+    },
+    {
+     "h": "Modes",
+     "p": [
+      "1 i 2 preses domèstiques; 3 SAVE amb comunicació; 4 corrent continu",
+      "Via pública: mode 3 o 4"
+     ]
+    },
+    {
+     "h": "Proteccions",
+     "p": [
+      "Diferencial ≤ 30 mA per punt (classe A o B)",
+      "Projecte > 50 kW"
+     ]
+    }
+   ]
+  },
+  "126": {
+   "intro": "Alguns locals tenen condicions ambientals que augmenten el risc elèctric: humitat, aigua, pols, agents corrosius o el caràcter temporal de la instal·lació. El REBT hi dedica ITC específiques: la ITC-BT-30 (locals humits, mullats, amb risc de corrosió, polsegosos i a temperatures extremes), la ITC-BT-31 (piscines i fonts) i la ITC-BT-34 (fires i estands). Són freqüents en equipaments municipals: piscines, fonts ornamentals, vestidors, magatzems i actes a la via pública.",
+   "sections": [
+    {
+     "h": "1. Locals humits i mullats (ITC-BT-30)",
+     "list": [
+      "LOCALS HUMITS: on la humitat de l'aire es manifesta en condensació al sostre i a les parets, florescències salines o fongs, sense que hi hagi aigua que escorri.",
+      "LOCALS MULLATS: on els sòls, sostres i parets estan o poden estar impregnats d'aigua, com instal·lacions a la intempèrie, rentatges o vestidors amb dutxes.",
+      "Grau de protecció mínim dels materials: IPX1 en locals humits i IPX4 en locals mullats.",
+      "En locals mullats, les canalitzacions han de ser estanques i els aparells de comandament i protecció s'han de situar preferentment fora del local o amb envolvent de protecció adequada.",
+      "Cal protecció diferencial i atenció especial a les connexions equipotencials."
+     ]
+    },
+    {
+     "h": "2. Altres locals de la ITC-BT-30",
+     "list": [
+      "Locals amb RISC DE CORROSIÓ: materials resistents als agents corrosius presents (per exemple, depuradores o magatzems de productes químics).",
+      "Locals POLSEGOSOS sense risc d'incendi o explosió: envolvents amb grau de protecció IP5X com a mínim.",
+      "Locals a TEMPERATURA ELEVADA o MOLT BAIXA: materials adequats a la temperatura ambient.",
+      "Locals amb BATERIES d'acumuladors: ventilació, materials resistents i protecció contra els contactes."
+     ]
+    },
+    {
+     "h": "3. Piscines: volums (ITC-BT-31)",
+     "table": {
+      "headers": [
+       "Volum",
+       "Abast",
+       "Requisits principals"
+      ],
+      "rows": [
+       [
+        "0",
+        "Interior del vas i dels seus orificis",
+        "Només MBTS de fins a 12 V en altern; materials IPX8"
+       ],
+       [
+        "1",
+        "Fins a 2 m de la vora del vas i fins a 2,5 m d'altura",
+        "MBTS o equips específics; IPX4 (IPX5 si es netegen amb dolls d'aigua)"
+       ],
+       [
+        "2",
+        "1,5 m més enllà del volum 1",
+        "Preses protegides per diferencial de 30 mA o MBTS; IPX2 en interior"
+       ]
+      ],
+      "cap": "Cal una connexió EQUIPOTENCIAL SUPLEMENTÀRIA que uneixi els elements conductors dels volums 0, 1 i 2."
+     }
+    },
+    {
+     "h": "4. Fonts (ITC-BT-31)",
+     "list": [
+      "En les FONTS ornamentals es defineixen els volums 0 i 1; no hi ha volum 2.",
+      "Els equips del volum 0 han de ser accessibles només amb eines i protegits per MBTS o per diferencial de 30 mA, segons els casos.",
+      "Les bombes i els projectors subaquàtics han de tenir el grau de protecció IPX8 i estar dissenyats per a aquest ús.",
+      "Les fonts amb accés del públic a l'aigua tenen requisits addicionals de protecció."
+     ]
+    },
+    {
+     "h": "5. Fires i estands (ITC-BT-34)",
+     "list": [
+      "S'aplica a les instal·lacions TEMPORALS de fires, exposicions, estands i atraccions, que es munten i desmunten amb freqüència.",
+      "Cada estand o unitat ha de tenir un DISPOSITIU DE TALL accessible i identificat i la seva pròpia protecció contra sobreintensitats.",
+      "Els circuits de preses de corrent i d'enllumenat han d'estar protegits per DIFERENCIALS de 30 mA, i hi ha d'haver un diferencial a l'origen de la instal·lació temporal.",
+      "Els cables han de ser flexibles i resistents (aïllament de goma o equivalent), protegits contra danys mecànics als passos de persones i vehicles.",
+      "Els aparells d'enllumenat i els rètols lluminosos s'han de situar fora de l'abast del públic o protegits, i allunyats de materials combustibles."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "ITC-BT-30",
+     "p": [
+      "Humits IPX1; mullats IPX4; polsegosos IP5X",
+      "Corrosió: materials resistents"
+     ]
+    },
+    {
+     "h": "Piscines",
+     "p": [
+      "Volum 0: MBTS ≤ 12 V, IPX8",
+      "Volum 1: 2 m de la vora i 2,5 m d'altura, IPX4",
+      "Volum 2: 1,5 m més; preses amb diferencial 30 mA",
+      "Equipotencialitat suplementària"
+     ]
+    },
+    {
+     "h": "Fonts",
+     "p": [
+      "Volums 0 i 1; sense volum 2"
+     ]
+    },
+    {
+     "h": "Fires",
+     "p": [
+      "Tall per estand",
+      "Diferencials 30 mA en preses i enllumenat",
+      "Cables flexibles protegits"
+     ]
+    }
+   ]
+  },
+  "127": {
+   "intro": "L'ENLLUMENAT PÚBLIC és un servei mínim obligatori de tots els municipis (art. 26 LRBRL) i un dels grans consums elèctrics municipals. Tècnicament el regulen la ITC-BT-09 del REBT (instal·lacions d'enllumenat exterior) i el REGLAMENT D'EFICIÈNCIA ENERGÈTICA EN INSTAL·LACIONS D'ENLLUMENAT EXTERIOR (REEEIE, RD 1890/2008) amb les seves ITC-EA. El tema demana els elements de la instal·lació, els quadres de protecció, mesura i control, les proteccions específiques i els criteris d'eficiència.",
+   "sections": [
+    {
+     "h": "1. Elements bàsics d'una instal·lació",
+     "list": [
+      "QUADRE DE PROTECCIÓ, MESURA I CONTROL: rep l'alimentació de la distribuïdora i conté el comptador, les proteccions generals, els diferencials, els contactors i el sistema d'encesa (rellotge astronòmic o telegestió).",
+      "LÍNIES D'ALIMENTACIÓ: generalment SUBTERRÀNIES, en tub, amb arquetes de registre; també aèries o grapades a façana.",
+      "SUPORTS: columnes, bàculs o braços murals, amb portella de registre i caixa de connexió i protecció.",
+      "LLUMINÀRIES amb el seu equip (avui gairebé sempre LED amb driver) i sistema de regulació.",
+      "Presa de TERRA dels suports metàl·lics i de les lluminàries de classe I."
+     ]
+    },
+    {
+     "h": "2. Prescripcions de la ITC-BT-09",
+     "table": {
+      "headers": [
+       "Aspecte",
+       "Requisit"
+      ],
+      "rows": [
+       [
+        "Caiguda de tensió màxima",
+        "3 % entre l'origen i el punt més allunyat"
+       ],
+       [
+        "Factor de potència de cada punt de llum",
+        "Igual o superior a 0,90"
+       ],
+       [
+        "Cables de xarxes subterrànies",
+        "Tensió assignada 0,6/1 kV; secció mínima 6 mm²"
+       ],
+       [
+        "Protecció diferencial",
+        "Sensibilitat màxima de 300 mA, amb una resistència de terra que limiti la tensió de contacte"
+       ],
+       [
+        "Posada a terra",
+        "Elèctrode com a mínim cada 5 suports i sempre al primer i a l'últim de cada línia"
+       ]
+      ],
+      "cap": "Cada punt de llum ha d'estar protegit individualment contra sobreintensitats (habitualment amb fusibles a la caixa del suport)."
+     }
+    },
+    {
+     "h": "3. Dimensionament bàsic",
+     "list": [
+      "Es parteix de la CLASSE D'ENLLUMENAT de la via (segons el trànsit de vehicles i vianants), que fixa la LUMINÀNCIA o la IL·LUMINÀNCIA mitjana i les UNIFORMITATS exigides (ITC-EA-02).",
+      "Es tria la lluminària i la seva fotometria, l'altura de muntatge, la interdistància i la disposició (unilateral, a portell, bilateral, central).",
+      "Es verifica amb programari de càlcul lumínic i es calcula l'eficiència energètica de la instal·lació.",
+      "Les línies es dimensionen per intensitat admissible i per caiguda de tensió (3 %)."
+     ]
+    },
+    {
+     "h": "4. Eficiència energètica (REEEIE, RD 1890/2008)",
+     "list": [
+      "ITC-EA-01: EFICIÈNCIA ENERGÈTICA (il·luminància per unitat de potència) i QUALIFICACIÓ ENERGÈTICA de la instal·lació en una escala de la A a la G, segons l'índex d'eficiència; s'ha d'informar amb una ETIQUETA.",
+      "ITC-EA-02: NIVELLS D'IL·LUMINACIÓ segons la classe de via; ITC-EA-03: RESPLENDOR LLUMINÓS NOCTURN i llum intrusa, amb límits del flux cap a l'hemisferi superior.",
+      "ITC-EA-04: components; ITC-EA-05: documentació; ITC-EA-06: MANTENIMENT de l'eficiència; ITC-EA-07: mesures.",
+      "Cal disposar de sistemes d'ACCIONAMENT (rellotges astronòmics o cèl·lules) i de REGULACIÓ DEL NIVELL lluminós per reduir el flux en hores de poca activitat."
+     ]
+    },
+    {
+     "h": "5. Verificacions i inspeccions",
+     "list": [
+      "Les instal·lacions d'enllumenat exterior de més de 5 kW requereixen PROJECTE i INSPECCIÓ INICIAL per un organisme de control (ITC-BT-04 i 05).",
+      "El REEEIE preveu, per a les instal·lacions de més de 5 kW, inspecció inicial i INSPECCIONS PERIÒDIQUES cada 5 ANYS; les de fins a 5 kW es verifiquen per l'instal·lador.",
+      "El MANTENIMENT ha de conservar l'eficiència: neteja de lluminàries, substitució programada, revisió de proteccions i de la resistència de terra.",
+      "La TELEGESTIÓ (tema 128) facilita l'inventari, el control del consum i la detecció d'avaries."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Elements",
+     "p": [
+      "Quadre de protecció, mesura i control",
+      "Línies (generalment soterrades), suports, lluminàries, terra"
+     ]
+    },
+    {
+     "h": "ITC-BT-09",
+     "p": [
+      "Caiguda de tensió ≤ 3 %",
+      "Factor de potència ≥ 0,90",
+      "Cables 0,6/1 kV, ≥ 6 mm²",
+      "Diferencial ≤ 300 mA; terra cada 5 suports i al primer i últim"
+     ]
+    },
+    {
+     "h": "REEEIE",
+     "p": [
+      "Qualificació A-G i etiqueta",
+      "EA-02 nivells; EA-03 resplendor; EA-06 manteniment",
+      "Regulació del flux"
+     ]
+    },
+    {
+     "h": "Inspeccions",
+     "p": [
+      "> 5 kW: projecte, inspecció inicial i cada 5 anys"
+     ]
+    }
+   ]
   }
  },
  "_meta": {
