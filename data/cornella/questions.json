@@ -5282,6 +5282,806 @@
    "explain": "El DB SUA 9 exigeix ASCENSOR ACCESSIBLE o RAMPA accessible en els edificis d'ús residencial habitatge quan cal salvar MÉS DE 2 PLANTES des d'alguna entrada principal accessible o quan hi ha MÉS DE 12 HABITATGES en plantes sense entrada accessible.",
    "source": "CTE",
    "article": "DB SUA 9.1.1.2"
+  },
+  {
+   "id": "t116q1",
+   "theme": 116,
+   "block": 9,
+   "q": "Quina secció del DB SI del CTE regula l'evacuació d'ocupants?",
+   "options": [
+    "SI 1",
+    "SI 4",
+    "SI 3",
+    "SI 6"
+   ],
+   "correct": 2,
+   "explain": "El DB SI té sis seccions: SI 1 propagació INTERIOR, SI 2 propagació EXTERIOR, SI 3 EVACUACIÓ D'OCUPANTS, SI 4 INSTAL·LACIONS de protecció, SI 5 INTERVENCIÓ DELS BOMBERS i SI 6 RESISTÈNCIA AL FOC DE L'ESTRUCTURA.",
+   "source": "CTE",
+   "article": "DB SI"
+  },
+  {
+   "id": "t116q2",
+   "theme": 116,
+   "block": 9,
+   "q": "Un magatzem industrial de nova construcció, pel que fa a la seguretat contra incendis, es regeix per:",
+   "options": [
+    "El DB SI del CTE, com qualsevol altre edifici de nova construcció",
+    "El DB SUA del CTE, en la secció dedicada a les situacions d'alta ocupació",
+    "Exclusivament l'ordenança municipal de prevenció d'incendis aplicable",
+    "El Reglament de seguretat contra incendis en els establiments industrials"
+   ],
+   "correct": 3,
+   "explain": "L'àmbit del DB SI exclou els establiments i zones d'ÚS INDUSTRIAL, que es regeixen pel REGLAMENT DE SEGURETAT CONTRA INCENDIS EN ELS ESTABLIMENTS INDUSTRIALS (avui el RD 164/2025). Les instal·lacions de protecció que s'hi exigeixen es fan i mantenen segons el RIPCI.",
+   "source": "CTE",
+   "article": "DB SI (àmbit)"
+  },
+  {
+   "id": "t116q3",
+   "theme": 116,
+   "block": 9,
+   "q": "Amb caràcter general, la superfície construïda màxima d'un sector d'incendi segons el DB SI 1 és de:",
+   "options": [
+    "2.500 m²",
+    "1.000 m²",
+    "4.000 m²",
+    "10.000 m²"
+   ],
+   "correct": 0,
+   "explain": "La regla general de la SI 1 és que cada SECTOR D'INCENDI no superi 2.500 m² construïts, amb excepcions i condicions específiques per a certs usos (docent, comercial, pública concurrència, aparcament) i la possibilitat de duplicar la superfície amb ruixadors automàtics quan no són obligatoris.",
+   "source": "CTE",
+   "article": "DB SI 1, taula 1.1"
+  },
+  {
+   "id": "t116q4",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI 1, un aparcament ha de constituir un sector d'incendi diferenciat quan la seva superfície construïda és superior a:",
+   "options": [
+    "50 m²",
+    "100 m²",
+    "500 m²",
+    "2.500 m²"
+   ],
+   "correct": 1,
+   "explain": "La SI 1 exigeix que tot APARCAMENT de MÉS DE 100 m² constitueixi un SECTOR D'INCENDI DIFERENCIAT de la resta de l'edifici, amb comunicació a través de vestíbuls d'independència. És una de les regles de compartimentació més habituals als edificis d'habitatges i equipaments.",
+   "source": "CTE",
+   "article": "DB SI 1, taula 1.1"
+  },
+  {
+   "id": "t116q5",
+   "theme": 116,
+   "block": 9,
+   "q": "En la classificació europea de reacció al foc, l'indicador «s1» es refereix a:",
+   "options": [
+    "La caiguda de gotes inflamades",
+    "Un material incombustible",
+    "Una producció de fum baixa",
+    "Un material per a sòls"
+   ],
+   "correct": 2,
+   "explain": "Les classes de REACCIÓ AL FOC (A1, A2, B, C, D, E, F) es completen amb indicadors de producció de FUM (s1 baixa, s2 mitjana, s3 alta) i de GOTES o partícules inflamades (d0 cap, d1, d2). El subíndex FL indica productes per a SÒLS (per exemple, CFL-s1).",
+   "source": "CTE",
+   "article": "DB SI 1.4"
+  },
+  {
+   "id": "t116q6",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI 1, una sala de calderes amb una potència útil de 400 kW és un local de risc especial:",
+   "options": [
+    "Baix",
+    "Alt",
+    "No és local de risc especial",
+    "Mitjà"
+   ],
+   "correct": 3,
+   "explain": "La taula 2.1 de la SI 1 classifica les SALES DE CALDERES segons la POTÈNCIA ÚTIL: de 70 a 200 kW, risc BAIX; de 200 a 600 kW, risc MITJÀ; de més de 600 kW, risc ALT. Cada nivell comporta condicions de compartimentació, vestíbul i recorreguts d'evacuació més exigents.",
+   "source": "CTE",
+   "article": "DB SI 1, taula 2.1"
+  },
+  {
+   "id": "t116q7",
+   "theme": 116,
+   "block": 9,
+   "q": "Per limitar el risc de propagació vertical d'un incendi per la façana entre dos sectors (DB SI 2), aquesta ha de ser almenys EI 60 en una franja de:",
+   "options": [
+    "1 m d'altura",
+    "0,50 m d'altura",
+    "2 m d'altura",
+    "3 m d'altura"
+   ],
+   "correct": 0,
+   "explain": "La SI 2 exigeix que la façana sigui almenys EI 60 en una FRANJA D'1 m d'ALTURA entre dos sectors d'incendi (o que hi hagi elements sortints equivalents). Per a la propagació per coberta, es demana REI 60 en una franja d'1 m d'amplada a la trobada amb la paret compartimentadora.",
+   "source": "CTE",
+   "article": "DB SI 2.1"
+  },
+  {
+   "id": "t116q8",
+   "theme": 116,
+   "block": 9,
+   "q": "Per calcular l'ocupació d'una planta d'oficines (ús administratiu), el DB SI 3 assigna una densitat de:",
+   "options": [
+    "2 m² per persona",
+    "10 m² per persona",
+    "20 m² per persona",
+    "40 m² per persona"
+   ],
+   "correct": 1,
+   "explain": "La taula 2.1 de la SI 3 fixa les DENSITATS D'OCUPACIÓ: per exemple, RESIDENCIAL HABITATGE 20 m²/persona, ADMINISTRATIU 10 m²/persona, AULES docents 1,5 m²/persona i zones amb SEIENTS definits, 1 persona per seient. L'ocupació determina el nombre de sortides i l'amplada dels elements d'evacuació.",
+   "source": "CTE",
+   "article": "DB SI 3, taula 2.1"
+  },
+  {
+   "id": "t116q9",
+   "theme": 116,
+   "block": 9,
+   "q": "En una planta que disposa de més d'una sortida, la longitud dels recorreguts d'evacuació fins a alguna sortida de planta no pot excedir, amb caràcter general, de:",
+   "options": [
+    "25 m, ampliable un 50 % si hi ha ruixadors automàtics",
+    "75 m, sense possibilitat d'ampliació en cap supòsit",
+    "50 m, ampliable un 25 % si hi ha ruixadors automàtics",
+    "100 m, ampliable un 10 % si hi ha detecció automàtica"
+   ],
+   "correct": 2,
+   "explain": "Segons la SI 3, amb UNA SOLA SORTIDA l'ocupació no pot excedir de 100 persones i els recorreguts no poden superar 25 m (en general); amb MÉS D'UNA SORTIDA, els recorreguts fins a alguna sortida de planta no poden excedir de 50 m. Si l'edifici té RUIXADORS AUTOMÀTICS, les longituds es poden incrementar un 25 %.",
+   "source": "CTE",
+   "article": "DB SI 3, taula 3.1"
+  },
+  {
+   "id": "t116q10",
+   "theme": 116,
+   "block": 9,
+   "q": "L'amplada mínima d'un passadís d'evacuació, segons el dimensionament del DB SI 3, ha de complir:",
+   "options": [
+    "A ≥ P/100 ≥ 0,80 m",
+    "A ≥ P/160 ≥ 1,20 m",
+    "A ≥ P/300 ≥ 0,90 m",
+    "A ≥ P/200 ≥ 1,00 m"
+   ],
+   "correct": 3,
+   "explain": "La taula 4.1 de la SI 3 dimensiona els PASSADISSOS i RAMPES amb A ≥ P/200 ≥ 1,00 m, i les PORTES i passos amb A ≥ P/200 ≥ 0,80 m (amb fulles entre 0,60 i 1,23 m), on P és el nombre de persones assignades a l'element.",
+   "source": "CTE",
+   "article": "DB SI 3, taula 4.1"
+  },
+  {
+   "id": "t117q1",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons el DB SI 4, els extintors portàtils d'eficàcia 21A-113B s'han de situar, amb caràcter general, de manera que des de tot origen d'evacuació hi hagi un recorregut màxim fins a un extintor de:",
+   "options": [
+    "15 m",
+    "10 m",
+    "25 m",
+    "50 m"
+   ],
+   "correct": 0,
+   "explain": "La taula 1.1 de la SI 4 exigeix EXTINTORS PORTÀTILS d'eficàcia 21A-113B a 15 m de recorregut en cada planta, des de tot origen d'evacuació, i a les zones de risc especial. És una dotació comuna a tots els usos.",
+   "source": "CTE",
+   "article": "DB SI 4, taula 1.1"
+  },
+  {
+   "id": "t117q2",
+   "theme": 117,
+   "block": 9,
+   "q": "El DB SI 4 exigeix columna seca en els edificis la altura d'evacuació dels quals excedeix:",
+   "options": [
+    "15 m",
+    "24 m",
+    "28 m",
+    "50 m"
+   ],
+   "correct": 1,
+   "explain": "La COLUMNA SECA és obligatòria, amb caràcter general, quan l'ALTURA D'EVACUACIÓ excedeix 24 m: és una canonada buida que els bombers connecten a la presa de façana per portar aigua a cada planta. L'ASCENSOR D'EMERGÈNCIA s'exigeix a partir de 28 m.",
+   "source": "CTE",
+   "article": "DB SI 4, taula 1.1"
+  },
+  {
+   "id": "t117q3",
+   "theme": 117,
+   "block": 9,
+   "q": "Un senyal de mitjà manual de protecció contra incendis que s'ha d'observar a una distància de 15 m ha de tenir una mida de:",
+   "options": [
+    "210 × 210 mm",
+    "594 × 594 mm",
+    "420 × 420 mm",
+    "297 × 297 mm"
+   ],
+   "correct": 2,
+   "explain": "La SI 4 fixa la mida dels SENYALS segons la distància d'observació: 210 × 210 mm fins a 10 m; 420 × 420 mm entre 10 i 20 m; 594 × 594 mm entre 20 i 30 m. Han de ser visibles també si falla l'enllumenat normal (fotoluminescents segons UNE 23035).",
+   "source": "CTE",
+   "article": "DB SI 4.2"
+  },
+  {
+   "id": "t117q4",
+   "theme": 117,
+   "block": 9,
+   "q": "Els vials d'aproximació dels vehicles dels bombers als espais de maniobra (DB SI 5) han de tenir una amplada lliure i una altura lliure mínimes de:",
+   "options": [
+    "3,0 m d'amplada i 4,0 m d'altura",
+    "5,0 m d'amplada i 5,0 m d'altura",
+    "2,5 m d'amplada i 3,5 m d'altura",
+    "3,5 m d'amplada i 4,5 m d'altura"
+   ],
+   "correct": 3,
+   "explain": "La SI 5 exigeix als VIALS D'APROXIMACIÓ una amplada lliure de 3,5 m, una altura lliure o gàlib de 4,5 m i una capacitat portant de 20 kN/m². L'ESPAI DE MANIOBRA, exigible quan l'altura d'evacuació supera 9 m, ha de tenir 5 m d'amplada lliure.",
+   "source": "CTE",
+   "article": "DB SI 5.1"
+  },
+  {
+   "id": "t117q5",
+   "theme": 117,
+   "block": 9,
+   "q": "L'espai de maniobra per als bombers (DB SI 5) s'exigeix als edificis amb una altura d'evacuació descendent superior a:",
+   "options": [
+    "9 m",
+    "15 m",
+    "24 m",
+    "28 m"
+   ],
+   "correct": 0,
+   "explain": "La SI 5 exigeix un ESPAI DE MANIOBRA al llarg de les façanes accessibles quan l'ALTURA D'EVACUACIÓ descendent és MAJOR DE 9 m: amplada lliure de 5 m, pendent màxim del 10 % i distància màxima de 30 m fins als accessos a l'edifici, entre altres condicions.",
+   "source": "CTE",
+   "article": "DB SI 5.1.2"
+  },
+  {
+   "id": "t117q6",
+   "theme": 117,
+   "block": 9,
+   "q": "Els buits de les façanes accessibles per als bombers (DB SI 5) han de tenir, entre altres condicions:",
+   "options": [
+    "Un ampit no inferior a 1,50 m i una separació entre eixos no superior a 10 m",
+    "Un ampit no superior a 1,20 m i una separació entre eixos no superior a 25 m",
+    "Vidres de seguretat laminats i reixes que s'obrin des de l'interior",
+    "Una superfície mínima de 2 m² i baranes desmuntables a cada planta"
+   ],
+   "correct": 1,
+   "explain": "La SI 5 demana que les FAÇANES ACCESSIBLES tinguin buits a cada planta amb l'altura de l'AMPIT respecte del terra no superior a 1,20 m, dimensions mínimes de 0,80 m (horitzontal) i 1,20 m (vertical), i una distància màxima entre els eixos de dos buits consecutius de 25 m; no hi pot haver elements que impedeixin l'accés.",
+   "source": "CTE",
+   "article": "DB SI 5.2"
+  },
+  {
+   "id": "t117q7",
+   "theme": 117,
+   "block": 9,
+   "q": "La resistència al foc exigida a l'estructura d'un edifici d'habitatges amb una altura d'evacuació de 20 m, segons el DB SI 6, és:",
+   "options": [
+    "R 60",
+    "R 120",
+    "R 90",
+    "R 30"
+   ],
+   "correct": 2,
+   "explain": "La taula 3.1 de la SI 6 fixa, per a usos com l'habitatge o l'administratiu, R 60 si l'altura d'evacuació no supera 15 m, R 90 si no supera 28 m i R 120 per sobre de 28 m; les plantes SOTA RASANT, R 120. Amb 20 m d'altura correspon R 90.",
+   "source": "CTE",
+   "article": "DB SI 6, taula 3.1"
+  },
+  {
+   "id": "t117q8",
+   "theme": 117,
+   "block": 9,
+   "q": "L'estructura d'un aparcament situat sota un edifici d'un altre ús ha de tenir una resistència al foc de:",
+   "options": [
+    "R 60",
+    "R 90",
+    "R 180",
+    "R 120"
+   ],
+   "correct": 3,
+   "explain": "La SI 6 exigeix R 90 a l'estructura d'un APARCAMENT en edifici d'ús exclusiu i R 120 a l'aparcament situat SOTA UN ÚS DIFERENT, perquè una fallada estructural de l'aparcament afectaria la resta de l'edifici.",
+   "source": "CTE",
+   "article": "DB SI 6, taula 3.1"
+  },
+  {
+   "id": "t117q9",
+   "theme": 117,
+   "block": 9,
+   "q": "L'annex SI B del DB SI s'utilitza per determinar:",
+   "options": [
+    "El temps equivalent d'exposició al foc",
+    "La resistència dels elements d'acer",
+    "La reacció al foc dels revestiments",
+    "La càrrega de foc dels establiments industrials"
+   ],
+   "correct": 0,
+   "explain": "Els annexos del DB SI per verificar l'estructura són: SI B, TEMPS EQUIVALENT D'EXPOSICIÓ AL FOC; SI C, FORMIGÓ armat i pretensat; SI D, ACER; SI E, FUSTA; SI F, elements de FÀBRICA. La càrrega de foc dels establiments industrials es calcula segons el seu reglament específic.",
+   "source": "CTE",
+   "article": "DB SI, annex B"
+  },
+  {
+   "id": "t117q10",
+   "theme": 117,
+   "block": 9,
+   "q": "En el disseny d'un element de formigó armat davant del foc, el paràmetre principal per garantir la resistència és:",
+   "options": [
+    "L'aplicació d'una pintura intumescent sobre el formigó",
+    "La distància mínima equivalent a l'eix de les armadures",
+    "El contingut d'aire ocluït del formigó en estat fresc",
+    "La resistència característica a compressió del ciment"
+   ],
+   "correct": 1,
+   "explain": "Segons l'annex SI C, la resistència al foc dels elements de FORMIGÓ ARMAT depèn sobretot de les dimensions de la secció i de la DISTÀNCIA MÍNIMA EQUIVALENT A L'EIX de les armadures (recobriment), que protegeix l'acer de les altes temperatures. Les pintures intumescents són típiques de les estructures d'ACER.",
+   "source": "CTE",
+   "article": "DB SI, annex C"
+  },
+  {
+   "id": "t119q1",
+   "theme": 119,
+   "block": 9,
+   "q": "El Reglament de seguretat contra incendis en els establiments industrials aprovat pel RD 164/2025 substitueix el que va aprovar:",
+   "options": [
+    "El RD 513/2017",
+    "El RD 314/2006",
+    "El RD 2267/2004",
+    "El RD 1942/1993"
+   ],
+   "correct": 2,
+   "explain": "El RD 164/2025 aprova el nou REGLAMENT DE SEGURETAT CONTRA INCENDIS EN ELS ESTABLIMENTS INDUSTRIALS, que substitueix el RD 2267/2004, i modifica alhora el DB SI del CTE i el RIPCI (RD 513/2017). El RD 1942/1993 era l'antic reglament d'instal·lacions de protecció contra incendis.",
+   "source": "RD164_2025",
+   "article": "RD 164/2025"
+  },
+  {
+   "id": "t119q2",
+   "theme": 119,
+   "block": 9,
+   "q": "Un establiment industrial que ocupa totalment un edifici adossat a un altre edifici té la configuració de tipus:",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ],
+   "correct": 3,
+   "explain": "Configuracions del reglament d'establiments industrials: A, ocupa PARCIALMENT un edifici amb altres establiments; B, ocupa TOTALMENT un edifici ADOSSAT o a menys de 3 m d'un altre; C, ocupa totalment un edifici SEPARAT més de 3 m; D i E, ESPAIS OBERTS (parcialment coberts o sense cobrir).",
+   "source": "RD164_2025",
+   "article": "Configuració (annex I)"
+  },
+  {
+   "id": "t119q3",
+   "theme": 119,
+   "block": 9,
+   "q": "La configuració de tipus C correspon a un establiment que:",
+   "options": [
+    "Ocupa totalment un edifici separat més de 3 m dels edificis d'altres establiments",
+    "Ocupa parcialment un edifici on hi ha establiments d'altres usos o titulars",
+    "Ocupa un espai obert sense cobrir o amb una coberta de superfície limitada",
+    "Ocupa totalment un edifici adossat a un altre edifici d'ús no industrial"
+   ],
+   "correct": 0,
+   "explain": "La CONFIGURACIÓ C és la d'un establiment que ocupa TOTALMENT un edifici, o diversos, SEPARATS MÉS DE 3 m de l'edifici més proper d'altres establiments. És la més favorable dels edificis tancats, perquè la separació limita la propagació a tercers.",
+   "source": "RD164_2025",
+   "article": "Configuració (annex I)"
+  },
+  {
+   "id": "t119q4",
+   "theme": 119,
+   "block": 9,
+   "q": "El nivell de risc intrínsec d'un sector d'incendi d'un establiment industrial es determina a partir de:",
+   "options": [
+    "El nombre de treballadors per torn i la superfície útil del sector",
+    "La densitat de càrrega de foc ponderada i corregida (Qs), en MJ/m²",
+    "La potència elèctrica instal·lada i el nombre de màquines del sector",
+    "La distància fins al parc de bombers i l'amplada dels vials d'accés"
+   ],
+   "correct": 1,
+   "explain": "El NIVELL DE RISC INTRÍNSEC s'avalua a partir de la DENSITAT DE CÀRREGA DE FOC, PONDERADA I CORREGIDA (Qs), expressada en MJ/m², que té en compte la massa i el poder calorífic dels materials, el COEFICIENT DE PERILLOSITAT (Ci) i el COEFICIENT DE RISC D'ACTIVACIÓ (Ra).",
+   "source": "RD164_2025",
+   "article": "Risc intrínsec (annex I)"
+  },
+  {
+   "id": "t119q5",
+   "theme": 119,
+   "block": 9,
+   "q": "Els nivells de risc intrínsec dels establiments industrials s'agrupen en:",
+   "options": [
+    "Lleu, greu i molt greu, amb 6 subnivells",
+    "A, B, C, D i E, sense subnivells",
+    "Baix, mitjà i alt, amb 8 subnivells",
+    "Classe I, II i III, amb 3 subnivells"
+   ],
+   "correct": 2,
+   "explain": "El reglament classifica el RISC INTRÍNSEC en tres nivells, BAIX, MITJÀ i ALT, subdividits en 8 subnivells (1 i 2 baix; 3, 4 i 5 mitjà; 6, 7 i 8 alt). Les lletres A-E designen la CONFIGURACIÓ de l'establiment, no el risc.",
+   "source": "RD164_2025",
+   "article": "Risc intrínsec (annex I)"
+  },
+  {
+   "id": "t119q6",
+   "theme": 119,
+   "block": 9,
+   "q": "En el càlcul de la càrrega de foc d'un establiment industrial, el coeficient Ra expressa:",
+   "options": [
+    "La resistència al foc de l'estructura",
+    "La relació entre àrea i alçada del sector",
+    "El rendiment dels sistemes d'extinció",
+    "El risc d'activació inherent a l'activitat"
+   ],
+   "correct": 3,
+   "explain": "En la fórmula de la càrrega de foc ponderada i corregida, Ci és el COEFICIENT DE PERILLOSITAT dels combustibles (segons la seva combustibilitat) i Ra el COEFICIENT DE RISC D'ACTIVACIÓ, que depèn del perill que l'activitat iniciï un incendi (baix, mitjà o alt).",
+   "source": "RD164_2025",
+   "article": "Risc intrínsec (annex I)"
+  },
+  {
+   "id": "t119q7",
+   "theme": 119,
+   "block": 9,
+   "q": "La superfície màxima admissible d'un sector d'incendi d'un establiment industrial depèn de:",
+   "options": [
+    "La configuració de l'establiment i el seu nivell de risc intrínsec",
+    "El nombre de plantes de l'edifici i l'ús de les parcel·les veïnes",
+    "La potència contractada i el nombre de vehicles de l'establiment",
+    "La qualificació urbanística del sòl i l'edificabilitat de la parcel·la"
+   ],
+   "correct": 0,
+   "explain": "Els requisits constructius del reglament (entre ells, la SUPERFÍCIE MÀXIMA DE CADA SECTOR, l'estabilitat al foc de l'estructura i la resistència dels elements delimitadors) es fixen en funció de la CONFIGURACIÓ (A-E) i del NIVELL DE RISC INTRÍNSEC; algunes combinacions no estan permeses.",
+   "source": "RD164_2025",
+   "article": "Requisits constructius (annex II)"
+  },
+  {
+   "id": "t119q8",
+   "theme": 119,
+   "block": 9,
+   "q": "Les instal·lacions de protecció contra incendis exigides als establiments industrials s'han d'executar i mantenir d'acord amb:",
+   "options": [
+    "El DB SI del CTE",
+    "El RD 513/2017 (RIPCI)",
+    "El REBT (RD 842/2002)",
+    "El RITE (RD 1027/2007)"
+   ],
+   "correct": 1,
+   "explain": "El reglament d'establiments industrials determina QUINES instal·lacions calen (detecció, alarma, hidrants, extintors, BIE, ruixadors...), però el seu disseny, execució, posada en funcionament i manteniment es regeixen pel REGLAMENT D'INSTAL·LACIONS DE PROTECCIÓ CONTRA INCENDIS (RD 513/2017).",
+   "source": "RD513_2017",
+   "article": "RD 164/2025 i RD 513/2017"
+  },
+  {
+   "id": "t119q9",
+   "theme": 119,
+   "block": 9,
+   "q": "L'àmbit del reglament de seguretat contra incendis en els establiments industrials inclou, entre d'altres:",
+   "options": [
+    "Les oficines i els comerços minoristes",
+    "Els hotels i els establiments turístics",
+    "Els magatzems industrials i els tallers de reparació",
+    "Les escoles i els centres de formació"
+   ],
+   "correct": 2,
+   "explain": "El reglament s'aplica a les ACTIVITATS INDUSTRIALS, els MAGATZEMS INDUSTRIALS, els TALLERS DE REPARACIÓ i els estacionaments de vehicles de transport, entre d'altres. Els usos administratiu, comercial, residencial públic o docent es regeixen pel DB SI del CTE.",
+   "source": "RD164_2025",
+   "article": "Àmbit d'aplicació"
+  },
+  {
+   "id": "t119q10",
+   "theme": 119,
+   "block": 9,
+   "q": "La configuració que, pel seu risc de propagació a tercers, és la més desfavorable dels establiments en edificis tancats és:",
+   "options": [
+    "La B",
+    "La C",
+    "La E",
+    "La A"
+   ],
+   "correct": 3,
+   "explain": "La CONFIGURACIÓ A (l'establiment ocupa una part d'un edifici on hi ha altres establiments) és la més desfavorable, perquè un incendi pot afectar directament tercers; per això limita molt les superfícies de sector i no admet nivells de risc alts. La C, amb separació de més de 3 m, és la més favorable dels edificis tancats.",
+   "source": "RD164_2025",
+   "article": "Configuració (annex I)"
+  },
+  {
+   "id": "t120q1",
+   "theme": 120,
+   "block": 9,
+   "q": "Les empreses instal·ladores i mantenidores d'instal·lacions de protecció contra incendis s'habiliten, segons el RD 513/2017, mitjançant:",
+   "options": [
+    "Una declaració responsable davant l'òrgan competent de la comunitat autònoma",
+    "Una autorització prèvia del Ministeri d'Indústria amb vigència de cinc anys",
+    "La inscripció al col·legi professional d'enginyers industrials de la província",
+    "Un certificat de l'ajuntament on tenen el domicili social de l'activitat"
+   ],
+   "correct": 0,
+   "explain": "El RIPCI exigeix que les EMPRESES INSTAL·LADORES i MANTENIDORES presentin una DECLARACIÓ RESPONSABLE davant l'òrgan competent de la COMUNITAT AUTÒNOMA, acreditant mitjans tècnics, personal qualificat, assegurança de responsabilitat civil i un sistema de gestió de la qualitat.",
+   "source": "RD513_2017",
+   "article": "Arts. 11-20 RD 513/2017"
+  },
+  {
+   "id": "t120q2",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons el RIPCI, els extintors d'incendis s'han de substituir com a màxim:",
+   "options": [
+    "Als 10 anys de la data de fabricació",
+    "Als 20 anys de la data de fabricació",
+    "Als 5 anys de la data d'instal·lació",
+    "Quan ho decideixi el titular, sense límit"
+   ],
+   "correct": 1,
+   "explain": "L'annex II del RD 513/2017 limita la VIDA ÚTIL dels EXTINTORS a 20 ANYS des de la data de fabricació, moment en què s'han de substituir. Cada 5 anys s'han de sotmetre al RETIMBRAT (prova de nivell) per part d'una empresa mantenidora.",
+   "source": "RD513_2017",
+   "article": "Annex II RD 513/2017"
+  },
+  {
+   "id": "t120q3",
+   "theme": 120,
+   "block": 9,
+   "q": "El retimbrat o prova de nivell dels extintors s'ha de fer cada:",
+   "options": [
+    "1 any",
+    "3 anys",
+    "5 anys",
+    "10 anys"
+   ],
+   "correct": 2,
+   "explain": "El programa de manteniment de l'annex II del RIPCI preveu, per als EXTINTORS, revisions trimestrals pel titular o el mantenidor, una revisió anual per l'empresa mantenidora i el RETIMBRAT (prova de pressió) cada 5 ANYS, fins a la substitució als 20 anys.",
+   "source": "RD513_2017",
+   "article": "Annex II RD 513/2017"
+  },
+  {
+   "id": "t120q4",
+   "theme": 120,
+   "block": 9,
+   "q": "Les instal·lacions de protecció contra incendis no sotmeses a una reglamentació específica d'inspeccions han de ser inspeccionades per un organisme de control, com a mínim, cada:",
+   "options": [
+    "2 anys",
+    "5 anys",
+    "15 anys",
+    "10 anys"
+   ],
+   "correct": 3,
+   "explain": "El RD 513/2017 obliga els titulars d'instal·lacions de protecció contra incendis que no estiguin sotmeses a una reglamentació específica d'inspecció (com la dels establiments industrials) a sol·licitar com a mínim cada 10 ANYS una INSPECCIÓ a un ORGANISME DE CONTROL acreditat.",
+   "source": "RD513_2017",
+   "article": "Art. 22 RD 513/2017"
+  },
+  {
+   "id": "t120q5",
+   "theme": 120,
+   "block": 9,
+   "q": "Una boca d'incendi equipada (BIE) de 25 mm es caracteritza per:",
+   "options": [
+    "Una mànega semirígida, que pot utilitzar qualsevol persona sense formació específica",
+    "Una mànega plana, que només pot utilitzar el personal format o els bombers",
+    "Una connexió per a vehicles de bombers situada a la façana de l'edifici",
+    "Un ruixador automàtic que actua quan la temperatura supera els 68 °C"
+   ],
+   "correct": 0,
+   "explain": "Les BIE de 25 mm tenen MÀNEGA SEMIRÍGIDA, que es pot fer servir sense desplegar-la completament i per persones sense formació específica; les de 45 mm tenen MÀNEGA PLANA, de més cabal, pensada per a personal format. La connexió de façana per als bombers és la COLUMNA SECA.",
+   "source": "RD513_2017",
+   "article": "Annex I RD 513/2017"
+  },
+  {
+   "id": "t120q6",
+   "theme": 120,
+   "block": 9,
+   "q": "La revisió anual de les instal·lacions de protecció contra incendis prevista a l'annex II del RIPCI l'ha de fer:",
+   "options": [
+    "El personal del titular sense qualificació",
+    "Una empresa mantenidora habilitada",
+    "Un organisme de control acreditat",
+    "El servei municipal de bombers"
+   ],
+   "correct": 1,
+   "explain": "L'annex II del RD 513/2017 distingeix les operacions TRIMESTRALS i SEMESTRALS, que pot fer el personal del TITULAR o de l'empresa mantenidora, de les ANUALS i QUINQUENNALS, que ha de fer una EMPRESA MANTENIDORA HABILITADA. Les INSPECCIONS periòdiques, en canvi, són dels organismes de control.",
+   "source": "RD513_2017",
+   "article": "Annex II RD 513/2017"
+  },
+  {
+   "id": "t120q7",
+   "theme": 120,
+   "block": 9,
+   "q": "Els equips i sistemes de protecció contra incendis per als quals hi ha una norma harmonitzada han de dur:",
+   "options": [
+    "Una etiqueta energètica",
+    "Un visat col·legial",
+    "El marcat CE",
+    "Una llicència municipal"
+   ],
+   "correct": 2,
+   "explain": "El RIPCI exigeix que els productes de protecció contra incendis compleixin el Reglament de productes de construcció: si hi ha NORMA HARMONITZADA, han de dur el MARCAT CE; si no n'hi ha, han d'acreditar la conformitat amb una marca de qualitat o una certificació d'un organisme acreditat.",
+   "source": "RD513_2017",
+   "article": "Art. 5 RD 513/2017"
+  },
+  {
+   "id": "t120q8",
+   "theme": 120,
+   "block": 9,
+   "q": "Quina d'aquestes funcions correspon al RIPCI i no al DB SI del CTE?",
+   "options": [
+    "Determinar quines instal·lacions calen segons l'ús de l'edifici",
+    "Fixar la superfície màxima dels sectors d'incendi de l'edifici",
+    "Fixar la resistència al foc de l'estructura de l'edifici",
+    "Fixar el programa de manteniment de les instal·lacions de protecció"
+   ],
+   "correct": 3,
+   "explain": "El DB SI (i el reglament industrial) determinen QUINES INSTAL·LACIONS calen segons l'ús, la superfície i l'altura, i les condicions de compartimentació i estructura; el RIPCI regula COM s'han de dissenyar, instal·lar, posar en funcionament i MANTENIR aquestes instal·lacions.",
+   "source": "RD513_2017",
+   "article": "Art. 1 RD 513/2017"
+  },
+  {
+   "id": "t120q9",
+   "theme": 120,
+   "block": 9,
+   "q": "Les mànegues de les boques d'incendi equipades s'han de sotmetre a una prova de pressió cada:",
+   "options": [
+    "5 anys",
+    "Any",
+    "3 anys",
+    "10 anys"
+   ],
+   "correct": 0,
+   "explain": "El programa de manteniment del RIPCI preveu per a les BIE revisions trimestrals i anuals i, cada 5 ANYS, la PROVA DE PRESSIÓ de la mànega per part d'una empresa mantenidora habilitada, per verificar que manté l'estanquitat i la resistència.",
+   "source": "RD513_2017",
+   "article": "Annex II RD 513/2017"
+  },
+  {
+   "id": "t120q10",
+   "theme": 120,
+   "block": 9,
+   "q": "En acabar una instal·lació de protecció contra incendis, l'empresa instal·ladora ha de:",
+   "options": [
+    "Sol·licitar la inspecció periòdica decennal a un organisme de control",
+    "Emetre el certificat de la instal·lació i lliurar-lo al titular",
+    "Assumir el manteniment de la instal·lació durant els primers 5 anys",
+    "Obtenir la llicència d'activitat de l'establiment en nom del titular"
+   ],
+   "correct": 1,
+   "explain": "El RIPCI obliga l'EMPRESA INSTAL·LADORA a emetre el CERTIFICAT DE LA INSTAL·LACIÓ, que el titular ha de presentar, amb el projecte o la documentació tècnica, davant l'òrgan competent per a la POSADA EN SERVEI quan és exigible. El manteniment el contracta el titular amb una empresa mantenidora.",
+   "source": "RD513_2017",
+   "article": "Art. 19 RD 513/2017"
+  },
+  {
+   "id": "t122q1",
+   "theme": 122,
+   "block": 10,
+   "q": "El REBT s'aplica a les instal·lacions elèctriques amb una tensió nominal en corrent altern de fins a:",
+   "options": [
+    "500 V",
+    "400 V",
+    "1.000 V",
+    "1.500 V"
+   ],
+   "correct": 2,
+   "explain": "El REBT (RD 842/2002) s'aplica a les instal·lacions que distribueixen o consumeixen energia elèctrica amb tensions nominals de fins a 1.000 V en CORRENT ALTERN i 1.500 V en CORRENT CONTINU. Per sobre s'aplica la reglamentació d'alta tensió.",
+   "source": "REBT",
+   "article": "Art. 2 REBT"
+  },
+  {
+   "id": "t122q2",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, una instal·lació elèctrica d'un local de pública concurrència requereix projecte:",
+   "options": [
+    "Si supera 10 kW",
+    "Si supera 50 kW",
+    "Si supera 100 kW",
+    "Sense límit de potència"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-04 exigeix PROJECTE signat per tècnic titulat competent a les instal·lacions dels LOCALS DE PÚBLICA CONCURRÈNCIA SENSE LÍMIT DE POTÈNCIA, igual que als locals amb risc d'incendi o explosió. La resta d'instal·lacions sense projecte es documenten amb una memòria tècnica de disseny.",
+   "source": "REBT",
+   "article": "ITC-BT-04"
+  },
+  {
+   "id": "t122q3",
+   "theme": 122,
+   "block": 10,
+   "q": "Una instal·lació d'enllumenat exterior requereix projecte (ITC-BT-04) quan la seva potència és superior a:",
+   "options": [
+    "5 kW",
+    "10 kW",
+    "20 kW",
+    "50 kW"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-04 fixa en 5 kW el llindar a partir del qual les instal·lacions d'ENLLUMENAT EXTERIOR (i les de piscines i fonts) requereixen PROJECTE; per a les indústries en general el llindar és de 20 kW i per als locals humits o polsegosos, de 10 kW.",
+   "source": "REBT",
+   "article": "ITC-BT-04"
+  },
+  {
+   "id": "t122q4",
+   "theme": 122,
+   "block": 10,
+   "q": "Les instal·lacions elèctriques que no requereixen projecte es documenten, segons la ITC-BT-04, amb:",
+   "options": [
+    "Un estudi bàsic de seguretat signat pel promotor",
+    "Una memòria tècnica de disseny redactada per l'instal·lador",
+    "Un informe de l'organisme de control acreditat",
+    "Una declaració responsable de l'empresa distribuïdora"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-04 distingeix entre les instal·lacions que necessiten PROJECTE (signat per tècnic titulat competent) i la resta, que es documenten amb una MEMÒRIA TÈCNICA DE DISSENY (MTD) redactada per l'INSTAL·LADOR habilitat, amb les dades bàsiques, el càlcul i l'esquema unifilar.",
+   "source": "REBT",
+   "article": "ITC-BT-04"
+  },
+  {
+   "id": "t122q5",
+   "theme": 122,
+   "block": 10,
+   "q": "Un cop executada la instal·lació elèctrica i fetes les verificacions, l'empresa instal·ladora ha d'emetre:",
+   "options": [
+    "L'acta d'inspecció inicial, que presenta a l'organisme de control",
+    "La llicència de primera ocupació, que tramita davant l'Ajuntament",
+    "El certificat d'instal·lació, que lliura al titular amb un manual d'instruccions",
+    "El contracte d'accés, que signa directament amb la distribuïdora"
+   ],
+   "correct": 2,
+   "explain": "Segons la ITC-BT-04, l'empresa instal·ladora emet el CERTIFICAT D'INSTAL·LACIÓ (conegut com a butlletí), amb el projecte o la MTD, i el lliura al titular juntament amb un MANUAL D'INSTRUCCIONS; aquest certificat es diligencia davant l'òrgan competent i permet contractar el subministrament.",
+   "source": "REBT",
+   "article": "ITC-BT-04"
+  },
+  {
+   "id": "t122q6",
+   "theme": 122,
+   "block": 10,
+   "q": "Quina d'aquestes verificacions prèvies a la posada en servei ha de fer l'instal·lador segons la ITC-BT-05?",
+   "options": [
+    "La mesura de la càrrega de foc de l'establiment",
+    "La prova de pressió de la xarxa de canonades",
+    "La mesura del nivell d'il·luminació d'emergència",
+    "La mesura de la resistència d'aïllament de la instal·lació"
+   ],
+   "correct": 3,
+   "explain": "Les VERIFICACIONS PRÈVIES de la ITC-BT-05 inclouen la continuïtat dels conductors de protecció, la RESISTÈNCIA DE POSADA A TERRA, la RESISTÈNCIA D'AÏLLAMENT, el funcionament dels DIFERENCIALS i la protecció davant els contactes indirectes, a més de la inspecció visual.",
+   "source": "REBT",
+   "article": "ITC-BT-05"
+  },
+  {
+   "id": "t122q7",
+   "theme": 122,
+   "block": 10,
+   "q": "Les instal·lacions de locals de pública concurrència han de passar inspecció periòdica d'un organisme de control cada:",
+   "options": [
+    "5 anys",
+    "2 anys",
+    "10 anys",
+    "15 anys"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-05 sotmet a INSPECCIÓ INICIAL i a INSPECCIÓ PERIÒDICA CADA 5 ANYS, entre d'altres, les instal·lacions industrials amb projecte de més de 100 kW, els LOCALS DE PÚBLICA CONCURRÈNCIA, els locals amb risc d'incendi o explosió, els locals mullats de més de 25 kW, les piscines de més de 10 kW i l'enllumenat exterior de més de 5 kW.",
+   "source": "REBT",
+   "article": "ITC-BT-05"
+  },
+  {
+   "id": "t122q8",
+   "theme": 122,
+   "block": 10,
+   "q": "Les instal·lacions elèctriques comunes d'edificis d'habitatges de potència superior a 100 kW s'han d'inspeccionar periòdicament cada:",
+   "options": [
+    "5 anys",
+    "10 anys",
+    "3 anys",
+    "20 anys"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-05 preveu una INSPECCIÓ PERIÒDICA CADA 10 ANYS per a les instal·lacions comunes dels edificis d'habitatges de potència total instal·lada superior a 100 kW, mentre que la majoria d'instal·lacions sotmeses a inspecció inicial (pública concurrència, industrials...) es revisen cada 5 anys.",
+   "source": "REBT",
+   "article": "ITC-BT-05"
+  },
+  {
+   "id": "t122q9",
+   "theme": 122,
+   "block": 10,
+   "q": "Si en una inspecció periòdica es detecta un defecte molt greu, segons la ITC-BT-05:",
+   "options": [
+    "La qualificació és condicionada i hi ha 6 mesos per esmenar-lo",
+    "La qualificació és favorable si el titular presenta un pla d'esmena",
+    "La qualificació és negativa i cal desconnectar la part afectada fins a l'esmena",
+    "Es repeteix la inspecció al cap d'un any sense altres conseqüències"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-05 qualifica la inspecció com a FAVORABLE (sense defectes greus ni molt greus), CONDICIONADA (amb defectes greus o lleus reiterats; termini d'esmena de com a màxim 6 MESOS) o NEGATIVA (algun defecte MOLT GREU, que obliga a desconnectar o interrompre el subministrament de la part afectada fins a la seva esmena).",
+   "source": "REBT",
+   "article": "ITC-BT-05"
+  },
+  {
+   "id": "t122q10",
+   "theme": 122,
+   "block": 10,
+   "q": "Una indústria sense característiques especials necessita projecte elèctric (ITC-BT-04) quan la seva potència és superior a:",
+   "options": [
+    "5 kW",
+    "50 kW",
+    "100 kW",
+    "20 kW"
+   ],
+   "correct": 3,
+   "explain": "Segons la ITC-BT-04, les INDÚSTRIES EN GENERAL necessiten PROJECTE a partir de 20 kW; si són locals HUMITS, POLSEGOSOS o amb RISC DE CORROSIÓ, a partir de 10 kW; i les que estan en locals amb RISC D'INCENDI O EXPLOSIÓ, sempre. Per sota, n'hi ha prou amb la memòria tècnica de disseny.",
+   "source": "REBT",
+   "article": "ITC-BT-04"
   }
  ]
 }
