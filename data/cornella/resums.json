@@ -3277,6 +3277,690 @@
      ]
     }
    ]
+  },
+  "101": {
+   "intro": "La Llei 9/2017, de contractes del sector públic (LCSP), és la norma que regeix tots els contractes que un tècnic municipal impulsa: obres, subministraments i serveis. El tema demana distingir bé els TIPUS DE CONTRACTE (arts. 12-18), saber quan un contracte és MIXT i conèixer les dues tramitacions excepcionals: la URGENT (art. 119), que escurça terminis, i la d'EMERGÈNCIA (art. 120), que permet actuar sense expedient davant d'una catàstrofe o un greu perill. El tema 12 del temari general en dona el marc (procediments, garanties, prerrogatives).",
+   "sections": [
+    {
+     "h": "1. Tipologia de contractes administratius",
+     "table": {
+      "headers": [
+       "Contracte",
+       "Objecte (LCSP)"
+      ],
+      "rows": [
+       [
+        "OBRES (art. 13)",
+        "Execució d'una OBRA: resultat de treballs de construcció o d'enginyeria civil que compleix per si mateix una funció econòmica o tècnica sobre un BÉ IMMOBLE; ha de ser una obra COMPLETA"
+       ],
+       [
+        "CONCESSIÓ D'OBRES (art. 14)",
+        "Obra + dret a explotar-la, amb transferència del RISC OPERACIONAL"
+       ],
+       [
+        "CONCESSIÓ DE SERVEIS (art. 15)",
+        "Gestió d'un servei, amb dret a explotar-lo i RISC OPERACIONAL"
+       ],
+       [
+        "SUBMINISTRAMENT (art. 16)",
+        "Adquisició, arrendament financer o arrendament de BÉNS MOBLES"
+       ],
+       [
+        "SERVEIS (art. 17)",
+        "Prestacions de FER: activitat o resultat diferent d'una obra o un subministrament"
+       ]
+      ],
+      "cap": "Els contractes d'adquisició o arrendament d'immobles són PRIVATS i es regeixen per la legislació patrimonial."
+     }
+    },
+    {
+     "h": "2. Fronteres entre tipus",
+     "list": [
+      "El SUBMINISTRAMENT inclou el lliurament SUCCESSIU de béns per PREU UNITARI sense quantitat total definida (art. 16.3.a), l'adquisició d'equips informàtics i de telecomunicacions (art. 16.3.b) i la FABRICACIÓ de béns segons característiques fixades per l'Administració, encara que aquesta aporti materials (art. 16.3.c).",
+      "El PROGRAMARI DESENVOLUPAT A MIDA és un contracte de SERVEIS (art. 16.3.b).",
+      "NO poden ser objecte del contracte de serveis els que impliquin EXERCICI DE L'AUTORITAT inherent als poders públics (art. 17).",
+      "Els contractes de manteniment periòdic d'instal·lacions i edificis solen ser SERVEIS; si hi ha treballs de construcció que donen lloc a una obra, són OBRES (de reparació o de conservació, art. 232)."
+     ]
+    },
+    {
+     "h": "3. Contractes mixtos (art. 18)",
+     "list": [
+      "Contenen prestacions de diversos tipus; s'adjudiquen i es regeixen segons la PRESTACIÓ PRINCIPAL.",
+      "Si combinen SERVEIS i SUBMINISTRAMENTS, la principal és la que té el VALOR ESTIMAT MÉS ALT.",
+      "Si inclouen obres, serveis o subministraments amb concessions, hi ha regles específiques que miren el caràcter principal i la separabilitat de les prestacions.",
+      "Només es pot fer un contracte mixt quan les prestacions estan directament vinculades i són complementàries (art. 34.2)."
+     ]
+    },
+    {
+     "h": "4. Tramitació urgent (art. 119)",
+     "list": [
+      "Escau quan la celebració del contracte respon a una NECESSITAT INAJORNABLE o cal ACCELERAR l'adjudicació per RAONS D'INTERÈS PÚBLIC.",
+      "L'expedient ha d'incloure la DECLARACIÓ D'URGÈNCIA de l'ÒRGAN DE CONTRACTACIÓ, degudament motivada.",
+      "Té PREFERÈNCIA per al despatx pels diferents òrgans, que disposen de terminis curts per emetre informes.",
+      "Els terminis de LICITACIÓ, ADJUDICACIÓ I FORMALITZACIÓ es REDUEIXEN A LA MEITAT, amb excepcions (per exemple, el termini d'espera per al recurs especial).",
+      "L'inici de l'EXECUCIÓ no pot excedir UN MES des de la FORMALITZACIÓ."
+     ]
+    },
+    {
+     "h": "5. Tramitació d'emergència (art. 120)",
+     "list": [
+      "Supòsits: l'Administració ha d'actuar de manera IMMEDIATA a causa d'ESDEVENIMENTS CATASTRÒFICS, de situacions que suposin GREU PERILL o de necessitats que afectin la DEFENSA NACIONAL.",
+      "L'òrgan de contractació, SENSE OBLIGACIÓ DE TRAMITAR EXPEDIENT, pot ordenar l'execució o contractar lliurement el seu objecte, sense subjectar-se als requisits formals de la llei, FINS I TOT el de l'EXISTÈNCIA DE CRÈDIT suficient (cal tramitar després la modificació pressupostària).",
+      "L'execució ha de començar en un termini NO SUPERIOR A UN MES des de l'acord; si no, cal tramitar un PROCEDIMENT ORDINARI.",
+      "Executades les actuacions, s'observa el que disposa la llei per al compliment, la recepció i la liquidació; les prestacions que no tinguin caràcter d'emergència es contracten pel procediment ordinari.",
+      "Exemple municipal: la caiguda d'un mur o l'esfondrament d'un col·lector que posa en perill la via pública."
+     ]
+    },
+    {
+     "h": "6. Urgència i emergència comparades",
+     "table": {
+      "headers": [
+       "Aspecte",
+       "URGÈNCIA (art. 119)",
+       "EMERGÈNCIA (art. 120)"
+      ],
+      "rows": [
+       [
+        "Causa",
+        "Necessitat inajornable o interès públic a accelerar",
+        "Catàstrofe, greu perill o defensa nacional"
+       ],
+       [
+        "Expedient",
+        "Sí: procediment ordinari amb preferència",
+        "No cal: execució directa"
+       ],
+       [
+        "Terminis",
+        "Reduïts a la meitat",
+        "No hi ha licitació"
+       ],
+       [
+        "Inici de l'execució",
+        "Màxim 1 mes des de la formalització",
+        "Màxim 1 mes des de l'acord"
+       ]
+      ],
+      "cap": "La urgència manté la concurrència; l'emergència és excepcional i s'ha d'interpretar restrictivament."
+     }
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Tipus",
+     "p": [
+      "Obres (immoble, obra completa), concessions (risc operacional), subministrament (béns mobles), serveis (prestacions de fer)",
+      "Programari a mida = serveis; fabricació a mida = subministrament"
+     ]
+    },
+    {
+     "h": "Mixtos",
+     "p": [
+      "Règim de la prestació principal",
+      "Serveis + subministraments: la de més valor estimat"
+     ]
+    },
+    {
+     "h": "Urgència",
+     "p": [
+      "Declaració motivada de l'òrgan de contractació",
+      "Terminis a la meitat; execució en 1 mes des de la formalització"
+     ]
+    },
+    {
+     "h": "Emergència",
+     "p": [
+      "Catàstrofe, greu perill, defensa nacional",
+      "Sense expedient i fins i tot sense crèdit",
+      "Execució en 1 mes des de l'acord; si no, procediment ordinari"
+     ]
+    }
+   ]
+  },
+  "102": {
+   "intro": "Tot contracte comença amb un EXPEDIENT DE CONTRACTACIÓ (arts. 116-117 LCSP) que justifica la necessitat, fixa les regles i acredita que hi ha crèdit. El tècnic municipal hi aporta la MEMÒRIA JUSTIFICATIVA i el PLEC DE PRESCRIPCIONS TÈCNIQUES, mentre que el PLEC DE CLÀUSULES ADMINISTRATIVES PARTICULARS el redacten els serveis de contractació. A l'examen es pregunta el contingut de l'informe justificatiu, el moment d'aprovació dels plecs i la prohibició de citar marques.",
+   "sections": [
+    {
+     "h": "1. Iniciació de l'expedient",
+     "list": [
+      "L'expedient l'inicia l'ÒRGAN DE CONTRACTACIÓ motivant la NECESSITAT del contracte en els termes de l'art. 28 LCSP, i es publica al PERFIL DEL CONTRACTANT (art. 116.1).",
+      "Art. 28: les entitats no poden subscriure contractes que no siguin NECESSARIS per complir les seves finalitats; la naturalesa i l'extensió de les necessitats i la IDONEÏTAT de l'objecte s'han de determinar amb precisió.",
+      "S'hi incorporen el PCAP, el PPT, el CERTIFICAT D'EXISTÈNCIA DE CRÈDIT (o document equivalent) i la FISCALITZACIÓ PRÈVIA DE LA INTERVENCIÓ (art. 116.3).",
+      "La divisió en LOTS és la regla general (art. 99.3): si no es divideix, cal justificar-ho."
+     ]
+    },
+    {
+     "h": "2. La memòria o informe justificatiu (art. 116.4)",
+     "table": {
+      "headers": [
+       "Contingut",
+       "Observació"
+      ],
+      "rows": [
+       [
+        "Elecció del PROCEDIMENT d'adjudicació",
+        "Obert, simplificat, restringit, negociat..."
+       ],
+       [
+        "CLASSIFICACIÓ exigida i criteris de SOLVÈNCIA",
+        "Econòmica i financera, tècnica o professional"
+       ],
+       [
+        "CRITERIS D'ADJUDICACIÓ i condicions especials d'execució",
+        "Vinculats a l'objecte"
+       ],
+       [
+        "VALOR ESTIMAT",
+        "Amb indicació de tots els conceptes que l'integren (costos laborals inclosos)"
+       ],
+       [
+        "NECESSITAT de l'Administració",
+        "Relació entre l'objecte i la necessitat"
+       ],
+       [
+        "INSUFICIÈNCIA DE MITJANS",
+        "Només en els contractes de SERVEIS"
+       ],
+       [
+        "Decisió de NO DIVIDIR en lots",
+        "Si escau"
+       ]
+      ],
+      "cap": "La memòria justificativa es publica al perfil del contractant (art. 63.3)."
+     }
+    },
+    {
+     "h": "3. Aprovació de l'expedient (art. 117)",
+     "list": [
+      "Completat l'expedient, l'òrgan de contractació dicta RESOLUCIÓ MOTIVADA que l'APROVA i disposa l'OBERTURA DEL PROCEDIMENT D'ADJUDICACIÓ.",
+      "Aquesta resolució implica també l'APROVACIÓ DE LA DESPESA, llevat que la normativa pressupostària ho atribueixi a un altre òrgan.",
+      "TRAMITACIÓ ANTICIPADA (art. 117.2): els expedients es poden ULTIMAR fins a l'ADJUDICACIÓ I FORMALITZACIÓ encara que l'execució comenci l'exercici següent, sotmesos a la condició suspensiva d'existència de crèdit.",
+      "El PRESSUPOST BASE DE LICITACIÓ (art. 100) és el límit màxim de despesa, IVA inclòs; el VALOR ESTIMAT (art. 101) és l'import total sense IVA, amb pròrrogues i modificacions previstes."
+     ]
+    },
+    {
+     "h": "4. Plec de clàusules administratives particulars (art. 122)",
+     "list": [
+      "S'aproven PRÈVIAMENT a l'autorització de la despesa o CONJUNTAMENT, i SEMPRE ABANS DE LA LICITACIÓ (o de l'adjudicació si no n'hi ha).",
+      "Contenen els criteris de SOLVÈNCIA i d'ADJUDICACIÓ, les consideracions SOCIALS, LABORALS I AMBIENTALS, els PACTES I CONDICIONS que defineixen els drets i obligacions de les parts, i l'obligació de complir les condicions salarials del conveni aplicable.",
+      "Només es poden MODIFICAR després per ERROR MATERIAL, DE FET O ARITMÈTIC; qualsevol altra modificació comporta la RETROACCIÓ D'ACTUACIONS.",
+      "Hi ha també els plecs de clàusules administratives GENERALS (art. 121), que pot aprovar cada administració per a contractes de naturalesa anàloga."
+     ]
+    },
+    {
+     "h": "5. Plec de prescripcions tècniques (arts. 124-126)",
+     "list": [
+      "Defineix les QUALITATS i les característiques tècniques de la prestació; l'aprova l'òrgan de contractació abans de l'autorització de la despesa o conjuntament, i sempre abans de la licitació (art. 124).",
+      "Les prescripcions s'han de definir per referència a normes tècniques o en termes de RENDIMENT o d'EXIGÈNCIES FUNCIONALS, incloent-hi criteris d'accessibilitat universal i de sostenibilitat (art. 126).",
+      "Prohibició (art. 126.6): no es pot fer referència a una FABRICACIÓ, PROCEDÈNCIA, MARCA, PATENT o TIPUS determinats, llevat que ho justifiqui l'objecte o no es pugui descriure amb prou precisió; en aquest cas, cal afegir «O EQUIVALENT».",
+      "Es poden exigir ETIQUETES (ecològiques, socials) en les condicions de l'art. 127."
+     ]
+    },
+    {
+     "h": "6. PCAP i PPT: qui fa què",
+     "table": {
+      "headers": [
+       "Document",
+       "Contingut",
+       "Autor habitual"
+      ],
+      "rows": [
+       [
+        "Memòria justificativa",
+        "Necessitat, procediment, solvència, criteris, valor estimat",
+        "Servei promotor (tècnic municipal)"
+       ],
+       [
+        "PPT",
+        "Qualitats, característiques tècniques, controls",
+        "Servei tècnic"
+       ],
+       [
+        "PCAP",
+        "Règim jurídic i econòmic, criteris, penalitats",
+        "Servei de contractació"
+       ],
+       [
+        "Certificat de crèdit i fiscalització",
+        "Existència de crèdit i legalitat de la despesa",
+        "Intervenció"
+       ]
+      ],
+      "cap": "Els dos plecs tenen caràcter contractual: són la «llei del contracte»."
+     }
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Expedient",
+     "p": [
+      "L'inicia l'òrgan de contractació motivant la necessitat (art. 28)",
+      "Certificat de crèdit + fiscalització prèvia",
+      "Lots: regla general; justificar-ne la no divisió"
+     ]
+    },
+    {
+     "h": "Informe justificatiu",
+     "p": [
+      "Procediment, solvència, criteris, valor estimat, necessitat",
+      "Serveis: insuficiència de mitjans"
+     ]
+    },
+    {
+     "h": "Aprovació",
+     "p": [
+      "Resolució motivada: obre el procediment i aprova la despesa",
+      "Tramitació anticipada fins a la formalització"
+     ]
+    },
+    {
+     "h": "Plecs",
+     "p": [
+      "PCAP i PPT abans de la licitació",
+      "PCAP: només errors materials; si no, retroacció",
+      "Marca o patent: només amb «o equivalent»"
+     ]
+    }
+   ]
+  },
+  "103": {
+   "intro": "La SELECCIÓ DEL CONTRACTISTA és el conjunt d'actes que van de l'anunci de licitació a l'adjudicació. La LCSP prioritza la MILLOR RELACIÓ QUALITAT-PREU i obliga a fixar als plecs els criteris i la seva ponderació. El tema complementa el tema 12 del temari general (procediments i llindars) amb el detall dels CRITERIS D'ADJUDICACIÓ (arts. 145-149), la seqüència fins a l'adjudicació (arts. 150-158) i les GARANTIES (arts. 106-111).",
+   "sections": [
+    {
+     "h": "1. Procediments i terminis de presentació",
+     "table": {
+      "headers": [
+       "Procediment",
+       "Termini mínim de proposicions"
+      ],
+      "rows": [
+       [
+        "Obert no SARA (art. 156.6)",
+        "15 dies (subministraments i serveis) o 26 dies (obres i concessions) des de l'anunci al perfil"
+       ],
+       [
+        "Obert SARA (art. 156.2)",
+        "35 dies des de la tramesa de l'anunci al DOUE (reduïble)"
+       ],
+       [
+        "Obert simplificat (art. 159.3)",
+        "15 dies (20 en obres)"
+       ],
+       [
+        "Simplificat abreujat o sumari (art. 159.6)",
+        "10 dies hàbils (5 per a béns corrents disponibles al mercat)"
+       ],
+       [
+        "Restringit (art. 160 i seg.)",
+        "Selecció prèvia de com a mínim 5 candidats"
+       ],
+       [
+        "Negociat (arts. 166-171)",
+        "Supòsits taxats; amb publicitat o sense"
+       ]
+      ],
+      "cap": "Llindars del simplificat: obres fins a 2.000.000 € i serveis i subministraments fins al llindar SARA; sumari: obres < 80.000 € i serveis i subministraments < 60.000 €."
+     }
+    },
+    {
+     "h": "2. Criteris d'adjudicació (arts. 145-146)",
+     "list": [
+      "Regla general: PLURALITAT DE CRITERIS basats en la MILLOR RELACIÓ QUALITAT-PREU, amb criteris econòmics i qualitatius (mediambientals, socials, d'innovació) VINCULATS A L'OBJECTE (art. 145).",
+      "Si s'usa UN SOL CRITERI, ha d'estar relacionat amb els COSTOS: el PREU o un criteri de RENDIBILITAT com el COST DEL CICLE DE VIDA (art. 146.1).",
+      "En serveis de l'annex IV i en serveis de caràcter INTEL·LECTUAL, els criteris de QUALITAT han de representar com a mínim el 51 % de la puntuació (art. 145.4).",
+      "Els criteris de JUDICI DE VALOR s'avaluen ABANS que els automàtics, en sobres separats (art. 146.2.b).",
+      "Si els de judici de valor pesen MÉS que els automàtics, els valora un COMITÈ D'EXPERTS d'almenys TRES membres o un organisme tècnic especialitzat (art. 146.2.a)."
+     ]
+    },
+    {
+     "h": "3. Ofertes anormalment baixes (art. 149)",
+     "list": [
+      "Els plecs han de fixar els paràmetres objectius per identificar-les (amb un sol criteri, el preu, s'apliquen els paràmetres reglamentaris).",
+      "Abans de rebutjar una oferta, cal requerir el licitador perquè la JUSTIFIQUI (estalvi del mètode, solucions tècniques, condicions favorables) amb AUDIÈNCIA.",
+      "Es rebutgen les ofertes que no respectin les obligacions mediambientals, socials o laborals, inclosos els convenis col·lectius.",
+      "Si s'accepta una oferta anormal, cal establir mecanismes de seguiment de l'execució i es pot exigir una garantia complementària."
+     ]
+    },
+    {
+     "h": "4. De la classificació a l'adjudicació",
+     "list": [
+      "La mesa CLASSIFICA les ofertes per ordre decreixent (art. 150.1).",
+      "Es requereix el MILLOR LICITADOR perquè en 10 DIES HÀBILS presenti la documentació i la GARANTIA DEFINITIVA; si no ho fa, s'entén que RETIRA l'oferta, se li exigeix un 3 % DEL PRESSUPOST BASE (IVA exclòs) com a PENALITAT i es passa al següent (art. 150.2).",
+      "L'òrgan de contractació ADJUDICA dins dels 5 DIES HÀBILS següents a la recepció de la documentació (art. 150.3); l'adjudicació es motiva, es notifica i es publica al perfil en 15 dies (art. 151).",
+      "Terminis màxims per adjudicar (art. 158): 15 DIES des de l'obertura si l'únic criteri és el PREU; 2 MESOS amb PLURALITAT de criteris. Si no s'adjudica, els licitadors poden retirar l'oferta."
+     ]
+    },
+    {
+     "h": "5. Garanties (arts. 106-111)",
+     "table": {
+      "headers": [
+       "Garantia",
+       "Import i règim"
+      ],
+      "rows": [
+       [
+        "PROVISIONAL (art. 106)",
+        "Excepcional i motivada; màxim 3 % del pressupost base (IVA exclòs); es retorna després de l'adjudicació"
+       ],
+       [
+        "DEFINITIVA (art. 107)",
+        "5 % del preu final ofert (IVA exclòs); complementària fins a un 5 % més (total 10 %)"
+       ],
+       [
+        "Formes (art. 108)",
+        "Efectiu o valors de deute públic, AVAL o ASSEGURANÇA DE CAUCIÓ; si el plec ho preveu, retenció en el preu"
+       ],
+       [
+        "Reposició (art. 109)",
+        "En 15 dies si es fan efectives penalitats o es modifica el preu; si no, causa de resolució"
+       ],
+       [
+        "Devolució (art. 111)",
+        "Vençut el termini de garantia i complert el contracte sense responsabilitats pendents"
+       ]
+      ],
+      "cap": "La garantia respon de les penalitats, de la correcta execució, de les despeses i dels danys, i s'incauta en cas de resolució per incompliment culpable (art. 110)."
+     }
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Terminis",
+     "p": [
+      "Obert no SARA: 15 dies (serveis/subm.) o 26 (obres)",
+      "Simplificat: 15 (20 obres); sumari: 10 dies hàbils"
+     ]
+    },
+    {
+     "h": "Criteris",
+     "p": [
+      "Millor relació qualitat-preu; un sol criteri = costos",
+      "Serveis intel·lectuals: qualitat ≥ 51 %",
+      "Judici de valor primer; comitè ≥ 3 si pesa més"
+     ]
+    },
+    {
+     "h": "Adjudicació",
+     "p": [
+      "10 dies hàbils per a la documentació; si no, 3 % de penalitat",
+      "Adjudicar en 5 dies hàbils",
+      "Màxim 15 dies (preu) o 2 mesos (pluralitat)"
+     ]
+    },
+    {
+     "h": "Garanties",
+     "p": [
+      "Provisional ≤ 3 %; definitiva 5 % (+5 %)",
+      "Efectiu, aval o assegurança de caució",
+      "Reposició en 15 dies"
+     ]
+    }
+   ]
+  },
+  "104": {
+   "intro": "El CONTRACTE D'OBRES és el que més gestiona un cap d'obres i serveis de manteniment. La LCSP (arts. 231-246) en regula el cicle complet: PROJECTE (elaboració, supervisió, aprovació i replanteig), EXECUCIÓ sota la DIRECCIÓ FACULTATIVA amb CERTIFICACIONS mensuals, MODIFICACIONS, RECEPCIÓ, termini de GARANTIA i LIQUIDACIÓ. A l'àmbit local, el ROAS (tema 108) completa el contingut i l'aprovació dels projectes. A l'examen es pregunten les xifres: 500.000 €, 1 mes, 10 %, 3 mesos, 1 any, 15 anys.",
+   "sections": [
+    {
+     "h": "1. Actuacions preparatòries",
+     "list": [
+      "L'adjudicació requereix la prèvia ELABORACIÓ, SUPERVISIÓ, APROVACIÓ i REPLANTEIG del PROJECTE (art. 231.1); si el projecte el redacta un tercer, aquest contracte és de SERVEIS.",
+      "Classificació de les obres (art. 232): a) PRIMER ESTABLIMENT (creen un bé immoble), reforma, restauració, rehabilitació o gran reparació; b) REPARACIÓ simple; c) CONSERVACIÓ I MANTENIMENT; d) DEMOLICIÓ.",
+      "ESTUDIS PREVIS i AVANTPROJECTE: serveixen per definir i comparar solucions en obres complexes; no tenen caràcter executiu.",
+      "La contractació CONJUNTA de projecte i obra és excepcional (art. 234): motius tècnics que vinculen l'empresari als estudis o obres de dimensió excepcional o dificultat tècnica singular."
+     ]
+    },
+    {
+     "h": "2. Contingut del projecte (art. 233)",
+     "table": {
+      "headers": [
+       "Document",
+       "Funció"
+      ],
+      "rows": [
+       [
+        "Memòria",
+        "Antecedents, necessitats i justificació de la solució adoptada"
+       ],
+       [
+        "Plànols",
+        "De conjunt i de detall, per definir l'obra"
+       ],
+       [
+        "Plec de prescripcions tècniques particulars",
+        "Execució, materials, control i amidament"
+       ],
+       [
+        "Pressupost",
+        "Preus unitaris i descompostos, amidaments i detall"
+       ],
+       [
+        "Programa de desenvolupament dels treballs",
+        "Previsió de temps i cost (indicatiu)"
+       ],
+       [
+        "Referències per al replanteig",
+        "Bases topogràfiques de l'obra"
+       ],
+       [
+        "Estudi de seguretat i salut (o bàsic)",
+        "Exigit pel RD 1627/1997"
+       ],
+       [
+        "Estudi geotècnic",
+        "Llevat que sigui incompatible amb la naturalesa de l'obra"
+       ]
+      ],
+      "cap": "En obres de primer establiment, reforma o gran reparació de menys de 500.000 € (IVA exclòs) i en les altres classes, es poden simplificar, refondre o suprimir documents si la resta basta per definir, valorar i executar l'obra (art. 233.2)."
+     }
+    },
+    {
+     "h": "3. Supervisió, aprovació i replanteig",
+     "list": [
+      "INFORME DE SUPERVISIÓ (art. 235): preceptiu si el pressupost és IGUAL O SUPERIOR A 500.000 € (IVA exclòs) i també, sigui quin sigui l'import, si l'obra afecta l'ESTABILITAT, la SEGURETAT o l'ESTANQUITAT.",
+      "APROVACIÓ: correspon a l'òrgan de contractació (a l'àmbit local, amb el procediment del ROAS).",
+      "REPLANTEIG (art. 236): verificar la realitat geomètrica de l'obra i la DISPONIBILITAT DELS TERRENYS abans de licitar.",
+      "ACTA DE COMPROVACIÓ DEL REPLANTEIG (art. 237): dins del termini del contracte, que no pot ser superior a UN MES des de la FORMALITZACIÓ; marca l'inici de l'execució."
+     ]
+    },
+    {
+     "h": "4. Execució, certificacions i modificacions",
+     "list": [
+      "L'obra s'executa a RISC I VENTURA del contractista, d'acord amb el projecte i les instruccions del DIRECTOR FACULTATIU (art. 238).",
+      "Abonaments a compte mitjançant CERTIFICACIONS MENSUALS de l'obra executada (art. 240); el pagament s'ha de fer en 30 dies des de l'aprovació de la certificació (art. 198.4).",
+      "Les modificacions es regeixen pels arts. 203-207 i 242; si cal fixar preus nous, es fan PREUS CONTRADICTORIS amb audiència del contractista.",
+      "NO és modificació l'EXCÉS D'AMIDAMENTS que en global no suposi un increment de despesa superior al 10 % del preu inicial (art. 242.4): es recull a la certificació final."
+     ]
+    },
+    {
+     "h": "5. Recepció, garantia i liquidació (arts. 243-244)",
+     "table": {
+      "headers": [
+       "Fase",
+       "Termini o regla"
+      ],
+      "rows": [
+       [
+        "Recepció",
+        "Dins del MES següent a l'acabament de l'obra, amb acta"
+       ],
+       [
+        "Certificació final",
+        "Aprovada en 3 MESOS des de la recepció"
+       ],
+       [
+        "Termini de garantia",
+        "No inferior a 1 ANY, llevat de casos especials"
+       ],
+       [
+        "Informe del director facultatiu",
+        "Dins dels 15 dies anteriors al final del termini de garantia"
+       ],
+       [
+        "Liquidació i pagament del saldo",
+        "Pagament en 60 dies si l'informe és favorable"
+       ],
+       [
+        "Vicis ocults (ruïna)",
+        "Responsabilitat del contractista durant 15 ANYS des de la recepció"
+       ]
+      ],
+      "cap": "Si l'obra no es troba en estat de ser rebuda, es donen instruccions al contractista i un termini per esmenar els defectes."
+     }
+    },
+    {
+     "h": "6. Resolució del contracte d'obres",
+     "list": [
+      "Causes específiques (art. 245): demora en la comprovació del replanteig, suspensió de la iniciació de les obres per un termini superior a 4 MESOS i suspensió per un termini superior a 8 MESOS o desistiment.",
+      "La resolució dona dret al contractista a indemnitzacions taxades a l'art. 246 i obliga a fer la comprovació, l'amidament i la liquidació de l'obra executada.",
+      "També s'apliquen les causes generals de l'art. 211 (incompliment, demora, impagament, modificacions no obligatòries de més del 20 %)."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Projecte",
+     "p": [
+      "Elaboració, supervisió, aprovació i replanteig",
+      "Classes: primer establiment, reparació, conservació, demolició",
+      "Simplificació < 500.000 € IVA exclòs"
+     ]
+    },
+    {
+     "h": "Supervisió i replanteig",
+     "p": [
+      "Supervisió ≥ 500.000 € o si afecta estabilitat, seguretat o estanquitat",
+      "Comprovació del replanteig ≤ 1 mes des de la formalització"
+     ]
+    },
+    {
+     "h": "Execució",
+     "p": [
+      "Risc i ventura; certificacions mensuals",
+      "Excés d'amidaments ≤ 10 %: no és modificació"
+     ]
+    },
+    {
+     "h": "Final",
+     "p": [
+      "Recepció en 1 mes; certificació final en 3 mesos",
+      "Garantia ≥ 1 any; liquidació en 60 dies",
+      "Vicis ocults: 15 anys"
+     ]
+    }
+   ]
+  },
+  "105": {
+   "intro": "El CONTRACTE DE SUBMINISTRAMENT (art. 16 i arts. 298-307 LCSP) és el que s'utilitza per adquirir o llogar béns mobles: vehicles i maquinària, material elèctric i d'enllumenat, mobiliari urbà, energia, equips informàtics. El tema repassa el concepte i les seves modalitats, l'execució (lliurament, risc, pagament), la MODIFICACIÓ (arts. 203-207) i les causes de RESOLUCIÓ pròpies, a més de la racionalització tècnica amb ACORDS MARC.",
+   "sections": [
+    {
+     "h": "1. Concepte i modalitats",
+     "list": [
+      "Objecte (art. 16.1): ADQUISICIÓ, ARRENDAMENT FINANCER o ARRENDAMENT, amb opció de compra o sense, de PRODUCTES O BÉNS MOBLES.",
+      "SUBMINISTRAMENT SUCCESSIU per PREU UNITARI sense quantitat total definida (art. 16.3.a): habitual per al material de manteniment.",
+      "Adquisició i arrendament d'EQUIPS i sistemes de telecomunicacions o de tractament de la informació (art. 16.3.b); el programari A MIDA és, en canvi, contracte de SERVEIS.",
+      "FABRICACIÓ de béns segons CARACTERÍSTIQUES PECULIARS fixades per l'entitat, encara que aquesta aporti materials (art. 16.3.c).",
+      "Subministrament d'ENERGIA: és subministrament, però sotmès a les particularitats del mercat elèctric i de gas (tema 129)."
+     ]
+    },
+    {
+     "h": "2. Execució: lliurament i risc",
+     "list": [
+      "El contractista ha de LLIURAR els béns en el temps i el lloc fixats al contracte, d'acord amb les prescripcions tècniques (art. 300.1).",
+      "RISC I VENTURA: no té dret a indemnització per PÈRDUES, AVARIES o perjudicis abans del lliurament, llevat que l'Administració hagi incorregut en MORA EN REBRE'LS (art. 300.2).",
+      "Un cop rebuts de conformitat, l'Administració n'assumeix la custòdia i la responsabilitat (art. 300.3).",
+      "En els contractes de FABRICACIÓ, l'Administració pot INSPECCIONAR i ser informada del procés i fer anàlisis i assaigs dels materials (art. 304).",
+      "Recepció: acte formal i positiu de conformitat dins del mes següent al lliurament (art. 210.2); durant el termini de GARANTIA l'Administració pot reclamar la reposició o la reparació dels béns defectuosos (art. 305)."
+     ]
+    },
+    {
+     "h": "3. Pagament",
+     "list": [
+      "El contractista té dret al preu dels béns lliurats i rebuts; el pagament s'ha de fer en 30 dies des de l'aprovació dels documents de conformitat (art. 198.4).",
+      "Es poden fer ABONAMENTS A COMPTE per operacions preparatòries, amb garantia (art. 301).",
+      "PAGAMENT EN BÉNS (art. 302): quan raons tècniques o econòmiques ho aconsellin, una part del preu es pot pagar amb béns de la mateixa classe (per exemple, lliurar vehicles vells), sense superar el 50 % DEL PREU TOTAL.",
+      "Revisió de preus: només en els supòsits de l'art. 103 (contractes de llarga durada amb fórmules tipus o índexs)."
+     ]
+    },
+    {
+     "h": "4. Modificació del contracte",
+     "table": {
+      "headers": [
+       "Tipus",
+       "Límit i règim"
+      ],
+      "rows": [
+       [
+        "Prevista al PCAP (art. 204)",
+        "Fins al 20 % del preu inicial; clàusula clara, precisa i inequívoca"
+       ],
+       [
+        "No prevista (art. 205)",
+        "Només per prestacions addicionals, circumstàncies imprevisibles o canvis no substancials; límit del 50 % en els dos primers casos"
+       ],
+       [
+        "Obligatorietat (art. 206)",
+        "Obligatòria per al contractista si no supera el 20 % del preu inicial (IVA exclòs)"
+       ],
+       [
+        "Publicitat (art. 207)",
+        "Anunci de la modificació al perfil del contractant"
+       ]
+      ],
+      "cap": "Si una modificació no obligatòria supera el 20 % i el contractista no l'accepta, és causa de resolució (art. 211.1.g)."
+     }
+    },
+    {
+     "h": "5. Compliment i resolució",
+     "list": [
+      "Causes específiques de resolució (art. 306): el DESISTIMENT abans d'iniciar el subministrament o la SUSPENSIÓ de la iniciació per causa imputable a l'entitat contractant per un termini SUPERIOR A 4 MESOS, i el desistiment un cop iniciat o la suspensió per un termini SUPERIOR A 8 MESOS.",
+      "En aquests casos el contractista té dret a una indemnització calculada sobre el preu dels subministraments no realitzats.",
+      "Causes generals (art. 211): incompliment, demora, impagament de més de 6 mesos, modificacions no obligatòries, mort o extinció del contractista, mutu acord.",
+      "Durada màxima dels subministraments de prestació successiva: 5 ANYS incloses les pròrrogues (art. 29.4)."
+     ]
+    },
+    {
+     "h": "6. Racionalització: acords marc i centrals",
+     "list": [
+      "ACORD MARC (arts. 219-222): fixa les condicions dels contractes que s'adjudicaran durant un període; durada màxima de 4 ANYS llevat de casos excepcionals.",
+      "Els CONTRACTES BASATS s'adjudiquen amb les condicions de l'acord marc, directament o amb una nova licitació entre les empreses seleccionades.",
+      "SISTEMES DINÀMICS D'ADQUISICIÓ (art. 223) per a béns d'ús corrent i CENTRALS DE CONTRACTACIÓ (arts. 227-228): els ajuntaments poden adherir-se a centrals de contractació, com la de l'Associació Catalana de Municipis, per a energia, vehicles o material.",
+      "Aquestes tècniques redueixen càrregues administratives i milloren el preu per economia d'escala."
+     ]
+    }
+   ],
+   "keypoints": [
+    {
+     "h": "Concepte",
+     "p": [
+      "Béns mobles: adquisició, arrendament financer o arrendament",
+      "Successiu per preu unitari; fabricació a mida",
+      "Programari a mida = serveis"
+     ]
+    },
+    {
+     "h": "Execució",
+     "p": [
+      "Risc fins al lliurament, llevat de mora de l'Administració",
+      "Inspecció de la fabricació (art. 304)",
+      "Pagament en béns ≤ 50 %"
+     ]
+    },
+    {
+     "h": "Modificació",
+     "p": [
+      "Prevista: fins al 20 %",
+      "No prevista: límit 50 %; obligatòria fins al 20 %"
+     ]
+    },
+    {
+     "h": "Resolució i acords marc",
+     "p": [
+      "Suspensió > 4 mesos (inici) o > 8 mesos",
+      "Durada màxima 5 anys amb pròrrogues",
+      "Acord marc: 4 anys"
+     ]
+    }
+   ]
   }
  },
  "_meta": {
