@@ -3273,3 +3273,262 @@ L'exigència de SEGURETAT del RITE (IT 1.3) vol garantir que les instal·lacions
 - **Sales de màquines**: Obligatòria si > 70 kW; Risc alt si > 600 kW; Porta cap a l'exterior, ventilació, interruptor general fora; no magatzem
 - **Evacuació**: Xemeneies per sobre de coberta; façana només en supòsits taxats; Materials resistents als condensats
 - **Xarxes**: Vas d'expansió i vàlvula de seguretat; Desconnector a l'omplert; Temperatura de superfícies limitada; torres: legionel·la
+
+---
+
+## Tema 143. RITE (IV). Muntatge (IT 2): proves, ajustament i equilibrat i eficiència energètica. Manteniment i ús (IT 3): programa de manteniment preventiu, gestió energètica, instruccions i limitació de temperatures. Inspecció (IT 4).
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+La part II del RITE es completa amb el MUNTATGE (IT 2), que fixa les proves de les instal·lacions abans de la posada en servei; el MANTENIMENT I ÚS (IT 3), que obliga a tenir un programa de manteniment preventiu i de gestió energètica i limita les temperatures en edificis d'ús públic; i la INSPECCIÓ (IT 4), que regula les inspeccions periòdiques d'eficiència energètica. És el dia a dia del manteniment de les instal·lacions tèrmiques dels equipaments.
+
+### 1. IT 2: proves de muntatge
+- NETEJA interior de les xarxes de canonades abans de les proves.
+- PROVES D'ESTANQUITAT i de RESISTÈNCIA MECÀNICA de les xarxes de canonades (proves hidrostàtiques a una pressió superior a la de treball) i d'estanquitat dels conductes d'aire.
+- Prova de LLIURE DILATACIÓ, per verificar que les xarxes absorbeixen les dilatacions sense deformacions.
+- AJUSTAMENT I EQUILIBRAT dels sistemes de distribució d'aigua i d'aire perquè cada unitat terminal rebi el cabal de disseny.
+- Comprovació de l'EFICIÈNCIA ENERGÈTICA: rendiments dels generadors, funcionament del control i dels elements de recuperació.
+
+### 2. IT 3: manteniment preventiu
+- El titular ha de fer mantenir la instal·lació per una EMPRESA MANTENIDORA habilitada, que segueix el PROGRAMA DE MANTENIMENT PREVENTIU de la IT 3.3, amb operacions i periodicitats segons la potència (més freqüents en les de més de 70 kW).
+- En instal·lacions de gran potència (a partir de 5.000 kW en calor o 1.000 kW en fred), el manteniment s'ha de fer sota la direcció d'un TÈCNIC TITULAT competent.
+- Operacions típiques: neteja de filtres i bateries, revisió de cremadors i anàlisi de combustió, comprovació de vasos d'expansió i vàlvules, revisió de bombes i ventiladors, control de fuites de refrigerant, verificació del control.
+- L'empresa mantenidora ha de portar el REGISTRE de les operacions i emetre anualment el CERTIFICAT DE MANTENIMENT, que el titular ha de conservar.
+
+### 3. IT 3: gestió energètica i instruccions
+- PROGRAMA DE GESTIÓ ENERGÈTICA (IT 3.4): avaluació periòdica del RENDIMENT dels generadors de calor i de fred, de l'eficiència dels sistemes de distribució i del control, amb periodicitats segons la potència.
+- Seguiment dels CONSUMS d'energia i d'aigua i comparació amb períodes anteriors.
+- INSTRUCCIONS de seguretat, de maneig i de programació, que han d'estar a la vista a la sala de màquines.
+- PROGRAMA DE FUNCIONAMENT adaptat als horaris d'ús de l'edifici per evitar consums innecessaris.
+
+### 4. IT 3.8: limitació de temperatures
+| Mode | Límit en recintes d'ús públic |
+|---|---|
+| Calefacció | Temperatura de l'aire no superior a 21 °C |
+| Refrigeració | Temperatura de l'aire no inferior a 26 °C |
+| Humitat relativa | Entre el 30 % i el 70 % |
+*S'aplica als edificis i locals d'ús administratiu, comercial, de pública concurrència i estacions de transport; els recintes amb justificació (hospitals, llars d'infants...) en poden quedar exempts.*
+
+Els establiments han de tenir visible un rètol o pantalla amb la temperatura i la humitat del local, i els edificis amb accés des del carrer, sistemes que evitin que les portes quedin obertes de manera permanent.
+
+### 5. IT 4: inspecció
+- Les INSPECCIONS PERIÒDIQUES D'EFICIÈNCIA ENERGÈTICA comproven els generadors de calor i de fred, amb periodicitats que depenen de la potència i del combustible.
+- Quan la instal·lació completa té MÉS DE 15 ANYS d'antiguitat, s'ha de fer una inspecció de tota la instal·lació tèrmica, amb una avaluació de l'eficiència i propostes de millora.
+- Les inspeccions les fan organismes o agents autoritzats per la comunitat autònoma, que poden ser els mateixos tècnics independents habilitats.
+- El resultat es comunica al titular i, si hi ha defectes, s'han d'esmenar en el termini fixat.
+
+### Punts clau
+- **IT 2**: Neteja, estanquitat i resistència, lliure dilatació; Ajustament i equilibrat; comprovació de l'eficiència
+- **IT 3**: Empresa mantenidora i programa preventiu; Direcció tècnica en instal·lacions ≥ 5.000 kW calor o 1.000 kW fred; Registre d'operacions i certificat anual; Programa de gestió energètica
+- **IT 3.8**: Ús públic: calefacció ≤ 21 °C, refrigeració ≥ 26 °C; Humitat 30-70 %
+- **IT 4**: Inspeccions periòdiques d'eficiència; Inspecció completa si la instal·lació té més de 15 anys
+
+---
+
+## Tema 144. Instal·lacions d'aigua freda de consum humà i d'aigua calenta sanitària (ACS). Càlcul i disseny. Tipus d'instal·lacions. Normativa d'aplicació (CTE DB HS4).
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació); **RD3_2023** (RD 3/2023, criteris tecnicosanitaris de la qualitat de l'aigua de consum); **RD487_2022** (RD 487/2022, requisits sanitaris per a la prevenció i el control de la legionel·losi).
+
+Les instal·lacions d'AIGUA FREDA DE CONSUM HUMÀ i d'AIGUA CALENTA SANITÀRIA dels edificis es regulen pel DB HS 4 del CTE, pel RITE (producció d'ACS) i per la normativa sanitària: el RD 3/2023, de criteris tecnicosanitaris de la qualitat de l'aigua de consum, i el RD 487/2022 de prevenció de la legionel·losi. El tema demana els elements de la instal·lació, els tipus d'esquema i els criteris de càlcul (cabals, pressions, velocitats, simultaneïtat).
+
+### 1. Elements de la instal·lació (DB HS 4)
+- ESCOMESA i CLAU DE PAS a la via pública, propietat del gestor del servei d'aigua.
+- INSTAL·LACIÓ GENERAL: clau de tall general, filtre, ARMARI o ARQUETA del COMPTADOR GENERAL, tub d'alimentació, i si cal, GRUP DE PRESSIÓ i sistemes de tractament.
+- MUNTANTS i DERIVACIONS a cada local o habitatge, amb COMPTADORS DIVISIONARIS si n'hi ha.
+- Instal·lacions PARTICULARS fins als aparells, amb claus de tall i DISPOSITIUS ANTIRETORN per evitar la contaminació de la xarxa.
+
+### 2. Esquemes d'instal·lació
+| Esquema | Descripció |
+|---|---|
+| Comptador general únic | Un sol comptador per a tot l'edifici; típic d'equipaments d'un sol titular |
+| Comptadors divisionaris | Un comptador per a cada unitat de consum, centralitzats en un armari o recinte |
+| Amb grup de pressió convencional | Dipòsit auxiliar d'alimentació, bombes i dipòsit de pressió |
+| Amb grup d'accionament regulable | Bombes amb variador de velocitat que ajusten la pressió a la demanda |
+*Quan la pressió de la xarxa és excessiva, s'instal·len vàlvules reductores de pressió.*
+
+### 3. Paràmetres de disseny
+| Paràmetre | Valor (DB HS 4) |
+|---|---|
+| Pressió mínima als punts de consum | 100 kPa (aixetes) i 150 kPa (fluxors i escalfadors) |
+| Pressió màxima als punts de consum | 500 kPa |
+| Velocitat en canonades metàl·liques | Entre 0,50 i 2,00 m/s |
+| Velocitat en canonades termoplàstiques i multicapa | Entre 0,50 i 3,50 m/s |
+| Temperatura de l'ACS als punts de consum | Entre 50 °C i 65 °C |
+*El cabal de càlcul de cada tram s'obté sumant els cabals instantanis mínims dels aparells i aplicant un coeficient de simultaneïtat.*
+
+### 4. Aigua calenta sanitària
+- La producció pot ser INSTANTÀNIA o amb ACUMULACIÓ, individual o centralitzada; en equipaments (vestidors, piscines) sol ser centralitzada amb acumulació i contribució renovable (HE 4).
+- Cal una XARXA DE RETORN quan la canonada d'anada fins al punt de consum més allunyat fa 15 m o més.
+- Les canonades d'ACS s'han d'AÏLLAR segons el RITE; les d'aigua freda s'han de protegir de l'escalfament i de les condensacions.
+- Les canonades d'aigua freda han d'anar separades de les d'ACS (amb l'ACS per sobre) i de les instal·lacions elèctriques, a les distàncies que fixa el DB.
+
+### 5. Qualitat de l'aigua i manteniment
+- El RD 3/2023 fixa els criteris de QUALITAT de l'aigua de consum i els controls; els titulars d'edificis prioritaris (centres sanitaris, educatius, esportius) han de fer una avaluació del risc de la instal·lació interior.
+- Els materials en contacte amb l'aigua no l'han d'alterar ni transmetre-hi substàncies.
+- Els dipòsits i les instal·lacions s'han de netejar i desinfectar periòdicament, amb registre de les operacions.
+- La PREVENCIÓ DE LA LEGIONEL·LA (temperatures, purgues, tractaments) és una part essencial del manteniment de l'ACS (tema 145).
+
+### Punts clau
+- **Elements**: Escomesa, instal·lació general amb comptador, muntants, derivacions, particulars; Antiretorn per protegir la xarxa
+- **Disseny**: Pressió 100/150 kPa mínima i 500 kPa màxima; Velocitat: metàl·liques 0,5-2 m/s; plàstiques 0,5-3,5 m/s; Cabal: suma d'aparells × simultaneïtat
+- **ACS**: 50-65 °C als punts de consum; Retorn si l'anada ≥ 15 m; Aigua freda separada i per sota de l'ACS
+- **Qualitat**: RD 3/2023: qualitat i avaluació del risc; Legionel·la: RD 487/2022
+
+---
+
+## Tema 145. Legionel·la: prevenció i control. Instal·lacions afectades en equipaments municipals. Normativa d'aplicació (RD 487/2022, RD 614/2024 i Decret 352/2004) i protocols d'actuació: Pla de Prevenció i Control de Legionel·la (PPCL) i Pla Sanitari de Legionel·la (PSL).
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RD487_2022** (RD 487/2022, requisits sanitaris per a la prevenció i el control de la legionel·losi); **D352_2004** (Decret 352/2004, de 27 de juliol, condicions higienicosanitàries per a la prevenció de la legionel·losi).
+
+La LEGIONEL·LOSI és una pneumònia causada per la bactèria Legionella, que prolifera en aigües entre 20 i 45 °C i es transmet per inhalació d'AEROSOLS. Els equipaments municipals (vestidors, piscines, fonts ornamentals, torres de refrigeració, reg per aspersió) són instal·lacions de risc. La normativa és el RD 487/2022 (modificat pel RD 614/2024) i, a Catalunya, el Decret 352/2004. El tema demana la classificació de les instal·lacions, les mesures preventives i els plans d'actuació (PPCL i PSL).
+
+### 1. La bactèria i el risc
+- Legionella viu en ambients aquàtics; MULTIPLICA entre 20 i 45 °C (òptim al voltant de 35-37 °C), sobreviu per sota de 20 °C i MOR ràpidament per sobre de 60-70 °C.
+- Afavoreixen la proliferació l'ESTANCAMENT, la presència de BIOFILM, sediments i corrosió, i els nutrients.
+- La infecció es produeix per INHALACIÓ D'AEROSOLS contaminats (dutxes, torres, fonts, spas), no per beure aigua ni de persona a persona.
+- Les persones grans, fumadores o immunodeprimides tenen més risc.
+
+### 2. Classificació de les instal·lacions
+| Grup | Exemples |
+|---|---|
+| Més probabilitat de proliferació i dispersió | TORRES DE REFRIGERACIÓ i condensadors evaporatius; sistemes d'ACS amb ACUMULACIÓ i circuit de RETORN; sistemes d'aigua climatitzada amb agitació i recirculació (spas, jacuzzis); centrals humidificadores industrials |
+| Menys probabilitat | Sistemes d'aigua freda de consum i ACS sense retorn; humectadors; fonts ornamentals; sistemes de reg per aspersió en medi urbà; sistemes de polvorització |
+| Instal·lacions de teràpia respiratòria | Equips de teràpia respiratòria reutilitzables en centres sanitaris |
+*El RD 487/2022 enumera les instal·lacions afectades i fixa per a cada tipus les mesures de manteniment i control.*
+
+### 3. Mesures preventives a l'ACS i l'aigua freda
+- ACS: temperatura d'ACUMULACIÓ d'almenys 60 °C i d'almenys 50 °C als punts terminals i al retorn.
+- AIGUA FREDA: mantenir-la per sota de 20 °C, aïllant-la de fonts de calor.
+- Evitar l'ESTANCAMENT: eliminar trams cecs, fer PURGUES periòdiques dels punts poc utilitzats i de les acumulacions.
+- NETEJA I DESINFECCIÓ periòdica (com a mínim anual) de dipòsits i xarxes; desinfecció de xoc TÈRMICA (elevar l'acumulador a 70 °C i fer circular aigua calenta per tots els punts) o QUÍMICA (clor).
+- Revisió i neteja de dutxes, aixetes i difusors; controls de temperatura i analítiques segons el programa.
+
+### 4. Torres de refrigeració i altres
+- Les TORRES i condensadors evaporatius s'han de NOTIFICAR a l'administració sanitària abans de la posada en funcionament (a Catalunya, també censades als ajuntaments segons el Decret 352/2004).
+- Requereixen separadors de gotes d'alta eficiència, tractament continu de l'aigua (biocides), neteja i desinfecció com a mínim dues vegades l'any (inici de la temporada i tardor) i controls analítics periòdics de Legionella.
+- Fonts ornamentals i reg per aspersió: neteja dels dipòsits i difusors, evitar l'estancament i, si escau, desinfecció.
+- Les empreses que fan tractaments amb biocides han d'estar inscrites al registre oficial (ROESB) i el personal ha de tenir la formació exigida.
+
+### 5. Plans: PPCL i PSL
+- El titular de la instal·lació és responsable del compliment i ha de disposar d'un PLA DE PREVENCIÓ I CONTROL DE LEGIONEL·LA (PPCL) amb la descripció de la instal·lació, el programa de manteniment i neteja, el tractament de l'aigua, els controls i el registre.
+- El RD 487/2022 introdueix el PLA SANITARI DE LEGIONEL·LA (PSL), basat en l'AVALUACIÓ DEL RISC de cada instal·lació, amb punts crítics, mesures correctores i verificació.
+- S'ha de portar un REGISTRE de manteniment amb totes les operacions, resultats analítics i incidències, a disposició de l'autoritat sanitària.
+- Davant d'un resultat positiu o d'un brot, cal aplicar les mesures correctores (desinfecció, revisió) i col·laborar amb l'autoritat sanitària.
+
+### Punts clau
+- **Bactèria**: Prolifera entre 20 i 45 °C; mor > 60-70 °C; Transmissió per aerosols; Estancament i biofilm
+- **Instal·lacions**: Més risc: torres, ACS amb acumulació i retorn, spas; Menys risc: aigua freda, ACS sense retorn, fonts, reg
+- **Mesures**: ACS ≥ 60 °C acumulació i ≥ 50 °C als punts; Aigua freda < 20 °C; Purgues; neteja i desinfecció anual; xoc tèrmic a 70 °C; Torres: notificació i neteja dues vegades l'any
+- **Plans**: RD 487/2022 (modificat pel RD 614/2024) i Decret 352/2004; PPCL i PSL basat en l'avaluació del risc; Registre de manteniment
+
+---
+
+## Tema 146. Criteris tecnicosanitaris en el manteniment de piscines. Sistemes de desinfecció. Tractament d'aigües, depuració, protocols d'autocontrol i manteniment, i normativa d'aplicació (RD 742/2013).
+*Bloc 12 · Específic · Gas, RITE, aigua, legionel·la i piscines*
+
+Normes: **RD742_2013** (RD 742/2013, criteris tecnicosanitaris de les piscines).
+
+Les PISCINES municipals són equipaments amb gran ús i riscos sanitaris i de seguretat. El RD 742/2013 estableix els CRITERIS TECNICOSANITARIS de les piscines: qualitat de l'aigua i de l'aire, tractament, controls (autocontrol) i informació al públic, i Catalunya hi afegeix la seva normativa sanitària. Per al cap de manteniment és clau conèixer els paràmetres, els sistemes de desinfecció i depuració i el protocol d'autocontrol.
+
+### 1. Àmbit i classificació
+- S'aplica a les piscines d'ÚS PÚBLIC (municipals, de clubs, d'hotels oberts al públic) i, parcialment, a les d'ús privat comunitari; les unifamiliars en queden excloses en la major part.
+- Distingeix piscines CLIMATITZADES (cobertes) i NO CLIMATITZADES, i vasos de diferents usos (polivalent, d'ensenyament, de xipolleig infantil, d'hidromassatge).
+- El TITULAR és responsable del compliment, de l'autocontrol i de la comunicació d'incidències a l'autoritat sanitària.
+- Les dades de les piscines i els controls es comuniquen al sistema d'informació nacional de piscines (SILOE).
+
+### 2. Paràmetres de qualitat de l'aigua
+| Paràmetre | Valor |
+|---|---|
+| pH | Entre 7,2 i 8,0 |
+| Clor lliure residual (si es desinfecta amb clor) | Entre 0,5 i 2,0 mg/l |
+| Clor combinat residual | No superior a 0,6 mg/l |
+| Àcid isocianúric (si s'usa clor estabilitzat) | No superior a 75 mg/l |
+| Terbolesa | No superior a 5 UNF |
+| Escherichia coli i Pseudomonas aeruginosa | Absència en 100 ml |
+| Legionella (vasos climatitzats i d'hidromassatge) | Inferior a 100 UFC/l |
+*Els valors fora de rang obliguen a corregir i, segons el paràmetre, a tancar el vas fins que es restableixi la qualitat.*
+
+### 3. Tractament de l'aigua
+- RECIRCULACIÓ contínua de l'aigua del vas cap a la depuradora per SKIMMERS o canal de desbordament i per la presa de fons, amb retorn per impulsors.
+- FILTRACIÓ, normalment amb filtres de SORRA (o vidre), amb rentats a contracorrent periòdics; sovint precedida de coagulació o floculació.
+- DESINFECCIÓ amb un desinfectant amb efecte residual (clor en forma d'hipoclorit, electròlisi salina que genera clor in situ, o brom en vasos calents), sovint complementada amb ULTRAVIOLETA o OZÓ, que no deixen residual.
+- Control del pH (dosificació d'àcid o base) i aportació d'AIGUA NOVA per renovar i compensar pèrdues.
+- Els productes químics s'han d'emmagatzemar separats i en condicions de seguretat (APQ, tema 156).
+
+### 4. Qualitat de l'aire i altres requisits
+- En piscines cobertes, es controlen la TEMPERATURA i la HUMITAT de l'aire i el CO₂ (amb un límit respecte de l'aire exterior), mitjançant deshumectadores i ventilació.
+- La temperatura de l'aire s'ha de mantenir per sobre de la de l'aigua per evitar condensacions i malestar.
+- Requisits de vestidors i serveis, dutxes, socorrisme i farmaciola d'acord amb la normativa autonòmica.
+- Informació al públic en lloc visible: resultats dels últims controls, aforament, normes d'ús i situació de les instal·lacions.
+
+### 5. Autocontrol
+- El titular ha d'elaborar i aplicar un PROTOCOL D'AUTOCONTROL que inclogui el tractament de l'aigua, el control de la qualitat, el manteniment, la neteja i desinfecció, la seguretat i el control de plagues, i la gestió de proveïdors.
+- CONTROL INICIAL abans d'obrir el vas, CONTROL RUTINARI diari (pH, desinfectant, transparència, temperatura) fet pel personal de la piscina diverses vegades al dia, i CONTROL PERIÒDIC mensual en laboratori.
+- Els resultats s'anoten en un REGISTRE i les SITUACIONS D'INCIDÈNCIA (ofegaments, contaminació fecal, intoxicacions) s'han de comunicar a l'autoritat sanitària.
+- La legionel·la dels vasos climatitzats, l'hidromassatge i l'ACS dels vestidors es controla segons el RD 487/2022 (tema 145).
+
+### Punts clau
+- **Àmbit**: RD 742/2013; piscines d'ús públic i comunitàries; Titular responsable; SILOE
+- **Paràmetres**: pH 7,2-8,0; Clor lliure 0,5-2,0 mg/l; combinat ≤ 0,6; Isocianúric ≤ 75 mg/l; terbolesa ≤ 5 UNF; E. coli i Pseudomonas: absència; Legionella < 100 UFC/l
+- **Tractament**: Recirculació, filtració (sorra), desinfecció amb residual; UV i ozó com a complements
+- **Autocontrol**: Protocol; controls inicial, rutinari (diari) i periòdic (mensual); Registre i comunicació d'incidències
+
+---
+
+## Tema 147. Les xarxes de clavegueram: tipologies i sistemes constructius per a la recollida de les aigües pluvials i residuals.
+*Bloc 13 · Específic · Sanejament i serveis en sòl públic*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació); **D130_2003** (Decret 130/2003, de 13 de maig, Reglament dels serveis públics de sanejament).
+
+La XARXA DE CLAVEGUERAM recull i transporta les aigües residuals i pluvials fins a la depuradora o el medi receptor. El clavegueram és un servei mínim obligatori de tots els municipis (art. 26 LRBRL); a Catalunya, el Decret 130/2003 (Reglament dels serveis públics de sanejament) distingeix el sanejament EN BAIXA (xarxa municipal) i EN ALTA (col·lectors i depuradores), i a l'àrea de Cornellà hi intervé l'AMB. El tema demana les tipologies de xarxa, els materials i seccions i els sistemes constructius.
+
+### 1. Tipologies de xarxa
+| Sistema | Característiques | Avantatges i inconvenients |
+|---|---|---|
+| UNITARI | Un sol conducte per a residuals i pluvials | Més econòmic; però en pluja aboca barreja pels sobreeixidors (DSU) i sobrecarrega la depuradora |
+| SEPARATIU | Conductes diferents per a residuals i pluvials | Millor per al medi i la depuració; més cost i risc de connexions creuades |
+| Pseudoseparatiu o mixt | Combinacions per zones | Habitual en ciutats amb nuclis antics unitaris i extensions noves separatives |
+*La majoria de nuclis urbans consolidats tenen xarxa unitària; els nous desenvolupaments tendeixen al separatiu.*
+
+### 2. Elements de la xarxa
+- CLAVEGUERES i COL·LECTORS (primaris, secundaris), amb pendent per funcionar en làmina lliure.
+- POUS DE REGISTRE en els canvis de direcció, pendent i secció, a les incorporacions i a distàncies regulars per permetre la inspecció i la neteja.
+- EMBORNALS i REIXES per a la captació de l'aigua de pluja de la via pública.
+- ESCOMESES o connexions dels edificis, amb pericó registrable.
+- Elements especials: SOBREEIXIDORS, estacions de BOMBAMENT, DIPÒSITS DE RETENCIÓ (anti-DSU, tema 149), sifons i vàlvules antiretorn.
+
+### 3. Materials i seccions
+| Material | Ús habitual |
+|---|---|
+| Formigó (en massa o armat) | Col·lectors de diàmetre mitjà i gran; peces prefabricades |
+| PVC i polietilè (PEAD, PP) | Diàmetres petits i mitjans; lleugers, estancs i resistents a la corrosió |
+| Gres | Molt resistent a la corrosió química; diàmetres petits |
+| Fosa dúctil | Trams a pressió o amb exigències mecàniques |
+*Seccions: CIRCULAR (la més habitual), OVOIDE (bona velocitat amb cabals petits en xarxes unitàries), de MARC o rectangular, i galeries visitables.*
+
+### 4. Criteris hidràulics bàsics
+- Funcionament en LÀMINA LLIURE amb un grau d'ompliment limitat per garantir la ventilació.
+- VELOCITAT mínima d'AUTONETEJA per evitar sedimentacions (al voltant de 0,6 m/s) i velocitat màxima per evitar l'erosió.
+- PENDENTS adequats a la topografia; si no n'hi ha prou, estacions de bombament.
+- Dimensionament de les pluvials amb el cabal de pluja de càlcul (període de retorn) i de les residuals amb les dotacions de població (tema 148).
+
+### 5. Sistemes constructius
+- EXCAVACIÓ EN RASA oberta amb ENTIBACIÓ quan la profunditat o el terreny ho exigeixen, llit de recolzament, col·locació dels tubs, reblert compactat i reposició del paviment.
+- Tècniques SENSE RASA: HINCA de tubs i MICROTUNELADORA per creuar vies, vies fèrries o rius sense obrir el carrer.
+- REHABILITACIÓ sense rasa: mànegues CURADES IN SITU, encamisats, robots per a reparacions puntuals.
+- Inspecció prèvia i de recepció amb CÀMERA DE TELEVISIÓ (CCTV) i proves d'estanquitat.
+
+### 6. Marc competencial
+- El MUNICIPI presta el servei de CLAVEGUERAM (sanejament en baixa) com a servei mínim (art. 26 LRBRL).
+- El Decret 130/2003 regula els sistemes públics de sanejament a Catalunya: el sanejament EN ALTA (col·lectors generals i EDAR) correspon als ens supramunicipals i a l'Agència Catalana de l'Aigua.
+- A l'àrea metropolitana de Barcelona, l'AMB té competències en el cicle de l'aigua i regula els abocaments amb el Reglament metropolità d'abocament d'aigües residuals (tema 148).
+- Els ajuntaments regulen les connexions i el manteniment de la xarxa municipal amb ordenances pròpies.
+
+### Punts clau
+- **Tipologies**: Unitari (barreja; DSU) vs separatiu (residuals i pluvials per separat); Mixt per zones
+- **Elements**: Col·lectors, pous de registre, embornals, escomeses; Sobreeixidors, bombaments, dipòsits de retenció
+- **Materials**: Formigó, PVC/PEAD/PP, gres, fosa; Secció circular, ovoide, marc
+- **Construcció i competències**: Rasa amb entibació; hinca i microtuneladora; rehabilitació sense rasa; Municipi: baixa; ACA i ens supramunicipals: alta; AMB a l'àrea metropolitana
