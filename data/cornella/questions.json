@@ -4482,6 +4482,806 @@
    "explain": "L'art. 9 del RD 1627/1997 atribueix al COORDINADOR durant l'execució: coordinar l'aplicació dels principis generals de prevenció; vetllar perquè contractistes, subcontractistes i autònoms els apliquin; APROVAR el pla de seguretat i salut; organitzar la coordinació d'activitats empresarials; coordinar el control dels mètodes de treball i ADOPTAR LES MESURES PERQUÈ NOMÉS LES PERSONES AUTORITZADES PUGUIN ACCEDIR A L'OBRA. Certificacions i recepció són funcions de la direcció facultativa i de l'òrgan de contractació.",
    "source": "RD1627_1997",
    "article": "Art. 9 RD 1627/1997"
+  },
+  {
+   "id": "t111q1",
+   "theme": 111,
+   "block": 8,
+   "q": "Quantes seccions té el Document bàsic HS (Salubritat) del CTE?",
+   "options": [
+    "Sis, de HS 1 a HS 6",
+    "Cinc, de HS 1 a HS 5",
+    "Quatre, de HS 1 a HS 4",
+    "Nou, de HS 1 a HS 9"
+   ],
+   "correct": 0,
+   "explain": "El DB HS té SIS seccions: HS 1 protecció davant la HUMITAT, HS 2 recollida i evacuació de RESIDUS, HS 3 qualitat de l'AIRE INTERIOR, HS 4 SUBMINISTRAMENT D'AIGUA, HS 5 EVACUACIÓ D'AIGÜES i HS 6 protecció davant l'exposició al RADÓ (afegida pel RD 732/2019). Nou seccions en té el DB SUA.",
+   "source": "CTE",
+   "article": "DB HS (art. 13 part I CTE)"
+  },
+  {
+   "id": "t111q2",
+   "theme": 111,
+   "block": 8,
+   "q": "La secció HS 6 del CTE limita el risc derivat de:",
+   "options": [
+    "La proliferació de legionel·la a l'ACS",
+    "L'exposició al radó procedent del terreny",
+    "Les condensacions intersticials a façana",
+    "Els contaminants generats a les cuines"
+   ],
+   "correct": 1,
+   "explain": "L'HS 6, incorporada pel RD 732/2019, tracta la protecció davant l'exposició al RADÓ, gas radioactiu natural que prové del terreny. Fixa un nivell de referència de 300 Bq/m³ i s'aplica als municipis de les zones I i II de l'apèndix del DB.",
+   "source": "CTE",
+   "article": "DB HS 6"
+  },
+  {
+   "id": "t111q3",
+   "theme": 111,
+   "block": 8,
+   "q": "El nivell de referència de concentració mitjana anual de radó a l'interior dels locals habitables fixat al DB HS 6 és de:",
+   "options": [
+    "100 Bq/m³",
+    "600 Bq/m³",
+    "300 Bq/m³",
+    "1.000 Bq/m³"
+   ],
+   "correct": 2,
+   "explain": "L'HS 6 fixa un NIVELL DE REFERÈNCIA de 300 Bq/m³ de concentració mitjana anual de radó als locals habitables. Per assolir-lo, cal disposar una barrera de protecció, un espai de contenció ventilat o la despressurització del terreny segons la zona (I o II) del municipi.",
+   "source": "CTE",
+   "article": "DB HS 6"
+  },
+  {
+   "id": "t111q4",
+   "theme": 111,
+   "block": 8,
+   "q": "La secció HS 3 (qualitat de l'aire interior) del CTE s'aplica als habitatges i, en tots els edificis, a:",
+   "options": [
+    "Les oficines, les escoles i els equipaments d'ús públic de més de 500 m²",
+    "Els locals de pública concurrència amb una ocupació superior a 100 persones",
+    "Les sales de calderes i els recintes d'instal·lacions tèrmiques de l'edifici",
+    "Els magatzems de residus, els trasters, els aparcaments i els garatges"
+   ],
+   "correct": 3,
+   "explain": "L'HS 3 s'aplica als HABITATGES i, en tots els edificis, als MAGATZEMS DE RESIDUS, TRASTERS, APARCAMENTS I GARATGES. Als locals d'altres usos (oficines, escoles, equipaments) la qualitat de l'aire interior es regula pel RITE (IT 1.1.4.2).",
+   "source": "CTE",
+   "article": "DB HS 3"
+  },
+  {
+   "id": "t111q5",
+   "theme": 111,
+   "block": 8,
+   "q": "En el sistema de ventilació general d'un habitatge (DB HS 3), l'aire:",
+   "options": [
+    "S'admet pels locals secs i s'extreu pels locals humits",
+    "S'admet pels locals humits i s'extreu pels secs",
+    "S'admet i s'extreu sempre pel mateix local",
+    "S'admet per la cuina i s'extreu pels dormitoris"
+   ],
+   "correct": 0,
+   "explain": "El DB HS 3 organitza la ventilació de l'habitatge de manera que l'aire circuli dels locals SECS (dormitoris, estar, menjador), on hi ha les obertures d'ADMISSIÓ, cap als locals HUMITS (cuina, banys), on hi ha les d'EXTRACCIÓ. La cuina té, a més, una extracció addicional per a la cocció.",
+   "source": "CTE",
+   "article": "DB HS 3"
+  },
+  {
+   "id": "t111q6",
+   "theme": 111,
+   "block": 8,
+   "q": "Segons el DB HS 4, la pressió mínima als punts de consum ha de ser de:",
+   "options": [
+    "50 kPa en aixetes comunes i 100 kPa en fluxors i escalfadors",
+    "100 kPa en aixetes comunes i 150 kPa en fluxors i escalfadors",
+    "150 kPa en aixetes comunes i 250 kPa en fluxors i escalfadors",
+    "200 kPa en tots els punts de consum, sense distinció d'aparells"
+   ],
+   "correct": 1,
+   "explain": "L'HS 4 exigeix als punts de consum una PRESSIÓ MÍNIMA de 100 kPa per a les aixetes comunes i de 150 kPa per a FLUXORS i ESCALFADORS, i una PRESSIÓ MÀXIMA de 500 kPa. Si la pressió de la xarxa és excessiva, cal reductor de pressió; si és insuficient, grup de pressió.",
+   "source": "CTE",
+   "article": "DB HS 4"
+  },
+  {
+   "id": "t111q7",
+   "theme": 111,
+   "block": 8,
+   "q": "La temperatura de l'aigua calenta sanitària als punts de consum, segons el DB HS 4, s'ha de mantenir:",
+   "options": [
+    "Entre 35 °C i 45 °C",
+    "Entre 40 °C i 50 °C",
+    "Entre 50 °C i 65 °C",
+    "Per sobre de 70 °C"
+   ],
+   "correct": 2,
+   "explain": "El DB HS 4 fixa que la temperatura de l'ACS als punts de consum ha d'estar ENTRE 50 °C I 65 °C. És coherent amb la prevenció de la legionel·losi (RD 487/2022), que exigeix temperatures elevades a la producció i a la distribució.",
+   "source": "CTE",
+   "article": "DB HS 4"
+  },
+  {
+   "id": "t111q8",
+   "theme": 111,
+   "block": 8,
+   "q": "En una instal·lació d'aigua calenta sanitària, la xarxa de retorn és obligatòria (DB HS 4) quan la longitud de la canonada d'anada fins al punt de consum més allunyat és:",
+   "options": [
+    "Igual o superior a 5 m",
+    "Igual o superior a 25 m",
+    "Igual o superior a 50 m",
+    "Igual o superior a 15 m"
+   ],
+   "correct": 3,
+   "explain": "El DB HS 4 obliga a disposar una XARXA DE RETORN de l'ACS quan la longitud de la canonada d'anada al punt de consum més allunyat és IGUAL O SUPERIOR A 15 m. Així s'evita esperar l'aigua calenta i es manté la temperatura a tota la xarxa.",
+   "source": "CTE",
+   "article": "DB HS 4"
+  },
+  {
+   "id": "t111q9",
+   "theme": 111,
+   "block": 8,
+   "q": "L'altura del tancament hidràulic dels sifons i pericons sifònics, segons el DB HS 5, ha d'estar:",
+   "options": [
+    "Entre 50 mm i 100 mm, amb un mínim de 70 mm en usos discontinus",
+    "Entre 20 mm i 50 mm, amb un mínim de 30 mm en usos discontinus",
+    "Entre 100 mm i 150 mm, sense distingir si l'ús és continu o no",
+    "Per sobre de 150 mm en tots els aparells sanitaris de l'edifici"
+   ],
+   "correct": 0,
+   "explain": "Els TANCAMENTS HIDRÀULICS impedeixen el pas de l'aire de la xarxa d'evacuació als locals. El DB HS 5 fixa una altura mínima de 50 mm per a usos continus i de 70 mm per a usos discontinus, i una altura màxima de 100 mm.",
+   "source": "CTE",
+   "article": "DB HS 5"
+  },
+  {
+   "id": "t111q10",
+   "theme": 111,
+   "block": 8,
+   "q": "Segons el DB HS 1, el grau d'impermeabilitat mínim exigit a les façanes depèn de:",
+   "options": [
+    "La superfície de façana i l'orientació solar",
+    "La zona pluviomètrica i el grau d'exposició al vent",
+    "El nombre de plantes i l'ús de l'edifici",
+    "El tipus de fusteria i el factor solar del vidre"
+   ],
+   "correct": 1,
+   "explain": "L'HS 1 determina el GRAU D'IMPERMEABILITAT de les FAÇANES en funció de la ZONA PLUVIOMÈTRICA i del GRAU D'EXPOSICIÓ AL VENT (que depèn de l'altura de coronació, la zona eòlica i l'entorn). Per a murs i sòls en contacte amb el terreny depèn de la presència d'aigua i del coeficient de permeabilitat del terreny.",
+   "source": "CTE",
+   "article": "DB HS 1"
+  },
+  {
+   "id": "t112q1",
+   "theme": 112,
+   "block": 8,
+   "q": "Quin d'aquests edificis queda exclòs de l'àmbit d'aplicació del DB HR del CTE?",
+   "options": [
+    "Un edifici plurifamiliar d'habitatges de nova construcció",
+    "Una escola de primària de nova construcció a Cornellà",
+    "Un auditori o sala de música, objecte d'un estudi especial",
+    "Un hotel resultant de la rehabilitació integral d'un edifici"
+   ],
+   "correct": 2,
+   "explain": "El DB HR exclou, entre d'altres, els recintes i edificis de PÚBLICA CONCURRÈNCIA destinats a ESPECTACLES (auditoris, sales de música, teatres, cinemes), que requereixen un ESTUDI ESPECIAL; també els d'activitats industrials i les reformes parcials. Sí que s'aplica a l'obra nova i a la REHABILITACIÓ INTEGRAL.",
+   "source": "CTE",
+   "article": "DB HR (àmbit)"
+  },
+  {
+   "id": "t112q2",
+   "theme": 112,
+   "block": 8,
+   "q": "En el DB HR, un «recinte protegit» és:",
+   "options": [
+    "Un recinte d'instal·lacions aïllat acústicament per no transmetre soroll a la resta",
+    "Qualsevol recinte de l'edifici que tingui com a mínim una façana a la via pública",
+    "Un recinte d'activitat amb un nivell de soroll superior al de l'ús residencial",
+    "Un recinte habitable amb exigències acústiques més altes, com dormitoris, estances o aules"
+   ],
+   "correct": 3,
+   "explain": "El RECINTE PROTEGIT és un recinte HABITABLE amb característiques acústiques més restrictives: DORMITORIS, ESTANCES, AULES, BIBLIOTEQUES, DESPATXOS. Els recintes d'INSTAL·LACIONS i d'ACTIVITAT són, al contrari, focus de soroll respecte dels quals s'exigeix més aïllament.",
+   "source": "CTE",
+   "article": "DB HR (terminologia)"
+  },
+  {
+   "id": "t112q3",
+   "theme": 112,
+   "block": 8,
+   "q": "L'aïllament acústic a soroll aeri entre un recinte protegit i un recinte d'una altra unitat d'ús ha de ser, com a mínim:",
+   "options": [
+    "DnT,A ≥ 50 dBA",
+    "DnT,A ≥ 45 dBA",
+    "DnT,A ≥ 55 dBA",
+    "DnT,A ≥ 60 dBA"
+   ],
+   "correct": 0,
+   "explain": "Valors del DB HR: entre un recinte PROTEGIT i un recinte d'una ALTRA UNITAT D'ÚS, DnT,A ≥ 50 dBA; si el recinte confrontant és d'INSTAL·LACIONS o d'ACTIVITAT, DnT,A ≥ 55 dBA; entre un recinte HABITABLE i una altra unitat d'ús, DnT,A ≥ 45 dBA.",
+   "source": "CTE",
+   "article": "DB HR 2.1.1"
+  },
+  {
+   "id": "t112q4",
+   "theme": 112,
+   "block": 8,
+   "q": "Quan un recinte protegit confronta amb un recinte d'instal·lacions o d'activitat, l'aïllament a soroll aeri exigit pel DB HR és:",
+   "options": [
+    "DnT,A ≥ 50 dBA",
+    "DnT,A ≥ 55 dBA",
+    "DnT,A ≥ 45 dBA",
+    "DnT,A ≥ 65 dBA"
+   ],
+   "correct": 1,
+   "explain": "El DB HR exigeix més aïllament davant dels recintes d'INSTAL·LACIONS (sales de màquines, ascensors) o d'ACTIVITAT (locals comercials, bars): DnT,A ≥ 55 dBA, enfront dels 50 dBA exigits respecte d'una altra unitat d'ús. Per a soroll d'impactes, L'nT,w ≤ 60 dB.",
+   "source": "CTE",
+   "article": "DB HR 2.1.1"
+  },
+  {
+   "id": "t112q5",
+   "theme": 112,
+   "block": 8,
+   "q": "El nivell global de pressió de soroll d'impactes L'nT,w en un recinte protegit, procedent d'una altra unitat d'ús, no pot superar:",
+   "options": [
+    "55 dB",
+    "75 dB",
+    "65 dB",
+    "50 dB"
+   ],
+   "correct": 2,
+   "explain": "Per al SOROLL D'IMPACTES, el DB HR limita L'nT,w a 65 dB en un recinte protegit respecte dels recintes d'una ALTRA UNITAT D'ÚS i a 60 dB respecte dels recintes d'INSTAL·LACIONS o d'ACTIVITAT. A diferència del DnT,A, com MÉS BAIX sigui L'nT,w millor.",
+   "source": "CTE",
+   "article": "DB HR 2.1.2"
+  },
+  {
+   "id": "t112q6",
+   "theme": 112,
+   "block": 8,
+   "q": "L'índex D2m,nT,Atr que fa servir el DB HR mesura:",
+   "options": [
+    "L'aïllament entre dos recintes interiors de la mateixa planta",
+    "El soroll d'impactes que es transmet pels forjats entre plantes",
+    "El temps que triga el so a disminuir 60 dB dins d'un recinte",
+    "L'aïllament de la façana enfront del soroll de trànsit exterior"
+   ],
+   "correct": 3,
+   "explain": "El D2m,nT,Atr és la diferència de nivells estandarditzada, ponderada A, per a SOROLL DE TRÀNSIT entre l'EXTERIOR (a 2 m de la façana) i l'interior. L'aïllament de façana exigit depèn de l'índex de soroll dia Ld de la zona, amb un mínim de 30 dBA. El temps de disminució de 60 dB és el TEMPS DE REVERBERACIÓ.",
+   "source": "CTE",
+   "article": "DB HR 2.1.1"
+  },
+  {
+   "id": "t112q7",
+   "theme": 112,
+   "block": 8,
+   "q": "El temps de reverberació d'una aula buida (sense ocupació ni mobiliari) de volum inferior a 350 m³ no pot superar, segons el DB HR:",
+   "options": [
+    "0,7 s",
+    "0,5 s",
+    "0,9 s",
+    "1,2 s"
+   ],
+   "correct": 0,
+   "explain": "El DB HR limita el TEMPS DE REVERBERACIÓ: aules i sales de conferències BUIDES de fins a 350 m³, T ≤ 0,7 s (amb les butaques incloses, T ≤ 0,5 s); restaurants i menjadors buits, T ≤ 0,9 s. Les aules de més de 350 m³ requereixen estudi específic.",
+   "source": "CTE",
+   "article": "DB HR 2.2"
+  },
+  {
+   "id": "t112q8",
+   "theme": 112,
+   "block": 8,
+   "q": "El temps de reverberació d'un restaurant o menjador buit no pot ser superior a:",
+   "options": [
+    "0,7 s",
+    "0,9 s",
+    "0,5 s",
+    "1,5 s"
+   ],
+   "correct": 1,
+   "explain": "Per a RESTAURANTS I MENJADORS buits, el DB HR fixa T ≤ 0,9 s; per a aules i sales de conferències buides, 0,7 s. A les zones comunes confrontants amb recintes protegits d'ús residencial públic, docent i hospitalari s'exigeix una àrea d'absorció de 0,2 m² per m³.",
+   "source": "CTE",
+   "article": "DB HR 2.2"
+  },
+  {
+   "id": "t112q9",
+   "theme": 112,
+   "block": 8,
+   "q": "En les mesures in situ, es considera que es compleix l'aïllament acústic a soroll aeri exigit pel DB HR si el valor mesurat no és inferior a l'exigit en més de:",
+   "options": [
+    "1 dBA",
+    "5 dBA",
+    "3 dBA",
+    "10 dBA"
+   ],
+   "correct": 2,
+   "explain": "El DB HR admet en la verificació in situ una TOLERÀNCIA de 3 dBA en aïllament a soroll aeri, de 3 dB en soroll d'impactes i de 0,1 s en temps de reverberació. Les mesures es fan segons les normes UNE-EN ISO de la sèrie 16283 o les aplicables.",
+   "source": "CTE",
+   "article": "DB HR 5.3"
+  },
+  {
+   "id": "t112q10",
+   "theme": 112,
+   "block": 8,
+   "q": "L'opció general de càlcul del DB HR es basa en les normes:",
+   "options": [
+    "UNE-EN 81-20, que regulen la seguretat dels ascensors",
+    "UNE-EN 12464, que regulen la il·luminació dels llocs de treball",
+    "UNE 100030, que regulen la prevenció de la legionel·la",
+    "UNE-EN ISO 12354, que consideren les transmissions pels flancs"
+   ],
+   "correct": 3,
+   "explain": "El DB HR ofereix una OPCIÓ SIMPLIFICADA (solucions tabulades) i una OPCIÓ GENERAL, basada en el model de les normes UNE-EN ISO 12354, que calcula l'aïllament tenint en compte la transmissió DIRECTA i les transmissions INDIRECTES pels flancs (elements adjacents).",
+   "source": "CTE",
+   "article": "DB HR 3.1"
+  },
+  {
+   "id": "t113q1",
+   "theme": 113,
+   "block": 8,
+   "q": "Quina secció del DB SUA tracta l'accessibilitat?",
+   "options": [
+    "SUA 9",
+    "SUA 1",
+    "SUA 5",
+    "SUA 7"
+   ],
+   "correct": 0,
+   "explain": "El DB SUA té nou seccions: SUA 1 caigudes, SUA 2 impacte o atrapament, SUA 3 immobilització, SUA 4 il·luminació inadequada, SUA 5 alta ocupació, SUA 6 ofegament, SUA 7 vehicles en moviment, SUA 8 acció del llamp i SUA 9 ACCESSIBILITAT.",
+   "source": "CTE",
+   "article": "DB SUA"
+  },
+  {
+   "id": "t113q2",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, la classe de relliscositat exigida en zones interiors humides (banys, cuines, entrades des de l'exterior) amb pendent inferior al 6 % és:",
+   "options": [
+    "Classe 1",
+    "Classe 2",
+    "Classe 3",
+    "Classe 0"
+   ],
+   "correct": 1,
+   "explain": "La SUA 1 assigna CLASSE 1 a les zones interiors SEQUES amb pendent inferior al 6 %, CLASSE 2 a les zones interiors HUMIDES amb pendent inferior al 6 %, i CLASSE 3 a les zones EXTERIORS, PISCINES i DUTXES. Amb pendents iguals o superiors al 6 % i a les escales s'exigeix una classe més.",
+   "source": "CTE",
+   "article": "DB SUA 1.1"
+  },
+  {
+   "id": "t113q3",
+   "theme": 113,
+   "block": 8,
+   "q": "La classe 3 de relliscositat (Rd > 45) s'exigeix, entre d'altres, a:",
+   "options": [
+    "Els passadissos interiors secs dels edificis",
+    "Les oficines i les aules amb paviment continu",
+    "Les zones exteriors, les piscines i les dutxes",
+    "Els vestíbuls interiors sense accés des de l'exterior"
+   ],
+   "correct": 2,
+   "explain": "La CLASSE 3, la més exigent (resistència al lliscament Rd > 45), es demana a les ZONES EXTERIORS, a les PISCINES i a les DUTXES, on l'aigua i la intempèrie augmenten el risc de relliscar. Les zones interiors seques tenen classe 1.",
+   "source": "CTE",
+   "article": "DB SUA 1.1"
+  },
+  {
+   "id": "t113q4",
+   "theme": 113,
+   "block": 8,
+   "q": "Els desnivells que no excedeixin 5 cm en zones de circulació s'han de resoldre, segons el DB SUA 1, amb un pendent que no superi:",
+   "options": [
+    "El 6 %",
+    "El 12 %",
+    "El 50 %",
+    "El 25 %"
+   ],
+   "correct": 3,
+   "explain": "La SUA 1 limita les DISCONTINUÏTATS dels paviments: les irregularitats no poden suposar diferències de nivell de més de 6 mm, i els desnivells de fins a 5 cm s'han de resoldre amb un PENDENT NO SUPERIOR AL 25 %. A més, el sòl no pot tenir perforacions per on passi una esfera de 1,5 cm.",
+   "source": "CTE",
+   "article": "DB SUA 1.2"
+  },
+  {
+   "id": "t113q5",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, cal disposar una barrera de protecció als desnivells, buits i obertures amb una diferència de cota superior a:",
+   "options": [
+    "55 cm",
+    "30 cm",
+    "90 cm",
+    "1,10 m"
+   ],
+   "correct": 0,
+   "explain": "La SUA 1 obliga a protegir amb BARRERES els desnivells amb una diferència de cota de més de 55 cm, llevat que la disposició constructiva faci molt improbable la caiguda o la barrera sigui incompatible amb l'ús. Els 0,90 m i 1,10 m són les altures de la barrera, no el desnivell que l'exigeix.",
+   "source": "CTE",
+   "article": "DB SUA 1.3"
+  },
+  {
+   "id": "t113q6",
+   "theme": 113,
+   "block": 8,
+   "q": "Una barrera de protecció que protegeix una diferència de cota de 9 m ha de tenir una altura mínima de:",
+   "options": [
+    "0,90 m",
+    "1,10 m",
+    "1,00 m",
+    "1,20 m"
+   ],
+   "correct": 1,
+   "explain": "Segons la SUA 1, les barreres han de tenir com a mínim 0,90 m d'altura quan la diferència de cota que protegeixen NO EXCEDEIX 6 m, i 1,10 m en la resta de casos (com aquest, de 9 m). A més, no poden tenir obertures que deixin passar una esfera de 10 cm.",
+   "source": "CTE",
+   "article": "DB SUA 1.3.2"
+  },
+  {
+   "id": "t113q7",
+   "theme": 113,
+   "block": 8,
+   "q": "En les escales d'ús general, segons el DB SUA 1, la contrapetja ha de mesurar:",
+   "options": [
+    "Entre 15 cm i 20 cm",
+    "Entre 10 cm i 15 cm",
+    "Entre 13 cm i 17,5 cm",
+    "Entre 17,5 cm i 18,5 cm"
+   ],
+   "correct": 2,
+   "explain": "Les escales d'ÚS GENERAL han de tenir una ESTESA mínima de 28 cm i una CONTRAPETJA entre 13 i 17,5 cm, i complir la relació 54 cm ≤ 2C + H ≤ 70 cm. Cada tram ha de tenir com a mínim 3 esglaons i no pot salvar més de 3,20 m d'altura.",
+   "source": "CTE",
+   "article": "DB SUA 1.4.2"
+  },
+  {
+   "id": "t113q8",
+   "theme": 113,
+   "block": 8,
+   "q": "La relació que han de complir la contrapetja (C) i l'estesa (H) d'una escala d'ús general és:",
+   "options": [
+    "60 cm ≤ 2C + H ≤ 64 cm",
+    "50 cm ≤ C + H ≤ 60 cm",
+    "45 cm ≤ 2H + C ≤ 65 cm",
+    "54 cm ≤ 2C + H ≤ 70 cm"
+   ],
+   "correct": 3,
+   "explain": "La SUA 1 exigeix en les escales d'ús general que es compleixi 54 cm ≤ 2C + H ≤ 70 cm (fórmula de Blondel adaptada), amb estesa mínima de 28 cm i contrapetja entre 13 i 17,5 cm. La relació garanteix una petjada còmoda i regular.",
+   "source": "CTE",
+   "article": "DB SUA 1.4.2"
+  },
+  {
+   "id": "t113q9",
+   "theme": 113,
+   "block": 8,
+   "q": "El pendent màxim d'una rampa d'un itinerari accessible amb una longitud de tram inferior a 3 m és:",
+   "options": [
+    "El 10 %",
+    "El 6 %",
+    "El 8 %",
+    "El 12 %"
+   ],
+   "correct": 0,
+   "explain": "La SUA 1 limita les RAMPES en general al 12 %, però les que pertanyen a un ITINERARI ACCESSIBLE tenen pendents més baixos: 10 % en trams de menys de 3 m, 8 % en trams de menys de 6 m i 6 % en la resta.",
+   "source": "CTE",
+   "article": "DB SUA 1.4.3"
+  },
+  {
+   "id": "t113q10",
+   "theme": 113,
+   "block": 8,
+   "q": "L'enllumenat d'emergència dels recorreguts d'evacuació, segons el DB SUA 4, ha de proporcionar a l'eix central com a mínim:",
+   "options": [
+    "5 lux, amb una autonomia de 30 minuts",
+    "1 lux, amb una autonomia d'1 hora",
+    "10 lux, amb una autonomia de 2 hores",
+    "0,5 lux, amb una autonomia d'1 hora"
+   ],
+   "correct": 1,
+   "explain": "La SUA 4 exigeix que l'ENLLUMENAT D'EMERGÈNCIA doni com a mínim 1 LUX a l'eix central dels recorreguts d'evacuació i 5 LUX als punts on hi ha equips de seguretat, instal·lacions de protecció contra incendis i quadres de distribució, amb una AUTONOMIA MÍNIMA D'1 HORA.",
+   "source": "CTE",
+   "article": "DB SUA 4.2"
+  },
+  {
+   "id": "t114q1",
+   "theme": 114,
+   "block": 8,
+   "q": "El Codi d'accessibilitat de Catalunya vigent va ser aprovat per:",
+   "options": [
+    "El Decret 135/1995, de 24 de març",
+    "La Llei 13/2014, del 30 d'octubre",
+    "El Decret 209/2023, de 28 de novembre",
+    "L'Ordre TMA/851/2021, de 23 de juliol"
+   ],
+   "correct": 2,
+   "explain": "El nou CODI D'ACCESSIBILITAT DE CATALUNYA el va aprovar el DECRET 209/2023, com a reglament de la LLEI 13/2014; va derogar el Codi anterior (Decret 135/1995) i el Decret 97/2002 sobre la targeta d'aparcament. L'Ordre TMA/851/2021 és la norma bàsica ESTATAL d'espais públics urbanitzats.",
+   "source": "D209_2023",
+   "article": "Decret 209/2023"
+  },
+  {
+   "id": "t114q2",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 3.c de la Llei 13/2014, les barreres que impedeixen o limiten l'accessibilitat poden ser:",
+   "options": [
+    "Urbanístiques, de transport i d'edificació",
+    "Físiques, econòmiques i socials",
+    "Permanents, temporals i circumstancials",
+    "Arquitectòniques, en la comunicació i d'actitud"
+   ],
+   "correct": 3,
+   "explain": "La LLEI 13/2014 (art. 3.c) distingeix tres tipus de BARRERES: ARQUITECTÒNIQUES (en el territori i l'edificació), EN LA COMUNICACIÓ (que impedeixen rebre o expressar missatges) i D'ACTITUD (prejudicis i comportaments). L'objectiu és el DISSENY UNIVERSAL, sense necessitat d'adaptacions.",
+   "source": "L13_2014",
+   "article": "Art. 3.c Llei 13/2014"
+  },
+  {
+   "id": "t114q3",
+   "theme": 114,
+   "block": 8,
+   "q": "El «disseny universal» o per a tothom es defineix a la Llei 13/2014 com:",
+   "options": [
+    "Dissenyar perquè totes les persones hi puguin accedir sense necessitat d'adaptacions",
+    "Adaptar a posteriori els elements existents a les necessitats de cada usuari",
+    "Reservar espais específics per a les persones amb mobilitat reduïda",
+    "Aplicar les solucions constructives tipificades a l'annex del Codi"
+   ],
+   "correct": 0,
+   "explain": "L'art. 3.b de la Llei 13/2014 defineix el DISSENY UNIVERSAL com l'activitat per la qual es conceben o projecten entorns, processos, béns, productes, serveis i eines de manera que TOTES LES PERSONES els puguin utilitzar, en la mesura més àmplia possible, SENSE NECESSITAT D'ADAPTACIONS ni de dissenys especialitzats.",
+   "source": "L13_2014",
+   "article": "Art. 3.b Llei 13/2014"
+  },
+  {
+   "id": "t114q4",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'Ordre TMA/851/2021, l'itinerari de vianants accessible ha de tenir una amplada lliure de pas mínima de:",
+   "options": [
+    "1,50 m",
+    "1,80 m",
+    "1,20 m",
+    "2,00 m"
+   ],
+   "correct": 1,
+   "explain": "L'Ordre TMA/851/2021 exigeix a l'ITINERARI DE VIANANTS ACCESSIBLE una AMPLADA LLIURE mínima d'1,80 m i una ALTURA LLIURE mínima de 2,20 m, amb un pendent TRANSVERSAL màxim del 2 % i un LONGITUDINAL màxim del 6 %.",
+   "source": "TMA851_2021",
+   "article": "Art. 5 Ordre TMA/851/2021"
+  },
+  {
+   "id": "t114q5",
+   "theme": 114,
+   "block": 8,
+   "q": "El pendent longitudinal màxim d'un itinerari de vianants accessible, segons l'Ordre TMA/851/2021, és:",
+   "options": [
+    "El 2 %",
+    "El 8 %",
+    "El 6 %",
+    "El 10 %"
+   ],
+   "correct": 2,
+   "explain": "L'itinerari de vianants accessible ha de tenir un PENDENT LONGITUDINAL màxim del 6 % i un PENDENT TRANSVERSAL màxim del 2 %. Si la topografia obliga a pendents superiors, s'han de resoldre amb rampes o elements que compleixin les condicions de l'Ordre.",
+   "source": "TMA851_2021",
+   "article": "Art. 5 Ordre TMA/851/2021"
+  },
+  {
+   "id": "t114q6",
+   "theme": 114,
+   "block": 8,
+   "q": "Si un ens local detecta que unes obres incompleixen el Codi d'accessibilitat, segons l'art. 4.2 del Decret 209/2023 ha de:",
+   "options": [
+    "Imposar una multa sense cap altra mesura",
+    "Comunicar-ho al Síndic de Greuges",
+    "Esperar la recepció per exigir-ne l'esmena",
+    "Ordenar la suspensió de les obres"
+   ],
+   "correct": 3,
+   "explain": "L'art. 4.2 del Codi d'accessibilitat obliga l'ens local a ORDENAR LA SUSPENSIÓ DE LES OBRES quan detecti incompliments. A més, el planejament i els projectes d'urbanització no es poden aprovar si tenen mancances d'accessibilitat (art. 7), i les reformes d'elements nous han de complir les condicions d'obra nova (art. 5).",
+   "source": "D209_2023",
+   "article": "Art. 4.2 Decret 209/2023"
+  },
+  {
+   "id": "t114q7",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 13.2 del Codi d'accessibilitat, es considera reurbanització integral d'una via l'actuació que afecta:",
+   "options": [
+    "Un tram de més de 250 m, més del 50 % de la via o 4 o més carrers transversals",
+    "Un tram de més de 100 m, més del 25 % de la via o 2 o més carrers transversals",
+    "Qualsevol actuació de substitució del paviment, sigui quina sigui la seva longitud",
+    "Només les vies amb un pressupost d'obres superior als 500.000 € sense IVA"
+   ],
+   "correct": 0,
+   "explain": "El Codi distingeix la REURBANITZACIÓ INTEGRAL (art. 13.2: tota una via o un tram de MÉS DE 250 m, de MÉS DEL 50 % de la via o amb 4 O MÉS CARRERS TRANSVERSALS), que ha de complir totes les condicions de l'art. 14, i la REFORMA PUNTUAL (art. 13.3), que ha de complir com a mínim l'apartat 1.3 de l'annex 2a.",
+   "source": "D209_2023",
+   "article": "Art. 13.2 Decret 209/2023"
+  },
+  {
+   "id": "t114q8",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons la Llei 13/2014, el pla municipal d'accessibilitat:",
+   "options": [
+    "L'elabora i aprova la Generalitat per a cada comarca, amb informe dels municipis",
+    "L'han d'elaborar, aprovar i executar els municipis, amb actuacions i pressupost anuals",
+    "És voluntari i només és exigible als municipis de més de 100.000 habitants",
+    "L'aprova el Consell per a la Promoció de l'Accessibilitat a proposta de l'alcalde"
+   ],
+   "correct": 1,
+   "explain": "L'art. 5.1.b de la Llei 13/2014 obliga els MUNICIPIS a ELABORAR, APROVAR I EXECUTAR el pla municipal d'accessibilitat i les seves revisions, i a fixar ANUALMENT les actuacions i el PRESSUPOST. El contingut mínim (art. 42.2) és diagnosi, actuacions, prioritats, control i manteniment i termini de revisió.",
+   "source": "L13_2014",
+   "article": "Art. 5.1.b Llei 13/2014"
+  },
+  {
+   "id": "t114q9",
+   "theme": 114,
+   "block": 8,
+   "q": "En un municipi de més de 50.000 habitants com Cornellà, el termini per executar el pla municipal d'accessibilitat és de:",
+   "options": [
+    "12 anys",
+    "15 anys",
+    "8 anys",
+    "4 anys"
+   ],
+   "correct": 2,
+   "explain": "Els terminis d'EXECUCIÓ dels plans d'accessibilitat són de 8 ANYS als municipis de MÉS DE 50.000 HABITANTS, 12 anys entre 20.000 i 50.000 i 15 anys per sota de 20.000. A més, el Codi (art. 13.1) dona 3 anys des de la seva entrada en vigor per elaborar o revisar el pla.",
+   "source": "L13_2014",
+   "article": "DA 1a Llei 13/2014"
+  },
+  {
+   "id": "t114q10",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 7.2 de la Llei 13/2014, els projectes d'urbanització i d'obres ordinàries han d'incloure a la memòria:",
+   "options": [
+    "Un estudi de mobilitat generada signat per un tècnic competent",
+    "Un certificat de l'entitat representativa de les persones amb discapacitat",
+    "Una declaració responsable del contractista sobre l'accessibilitat",
+    "Un apartat justificatiu del compliment de les condicions d'accessibilitat"
+   ],
+   "correct": 3,
+   "explain": "L'art. 7.2 de la Llei 13/2014 obliga que el planejament urbanístic, els projectes d'urbanització i els d'obres ordinàries incloguin a la memòria un APARTAT JUSTIFICATIU de l'accessibilitat. El ROAS també preveu que la memòria del projecte justifiqui el compliment de la normativa d'accessibilitat.",
+   "source": "L13_2014",
+   "article": "Art. 7.2 Llei 13/2014"
+  },
+  {
+   "id": "t115q1",
+   "theme": 115,
+   "block": 8,
+   "q": "El RD 203/2016 regula, en matèria d'ascensors:",
+   "options": [
+    "Els requisits essencials de seguretat i la comercialització, amb marcat CE",
+    "El manteniment i les inspeccions periòdiques dels ascensors en servei",
+    "Les dimensions de la cabina de l'ascensor accessible als edificis",
+    "La inscripció dels ascensors al registre de la comunitat autònoma"
+   ],
+   "correct": 0,
+   "explain": "El RD 203/2016 transposa la DIRECTIVA 2014/33/UE: fixa els REQUISITS ESSENCIALS DE SEGURETAT, els procediments d'avaluació de la conformitat i el MARCAT CE dels ascensors i dels seus components de seguretat. El MANTENIMENT i les INSPECCIONS són objecte de la ITC AEM 1 (RD 355/2024); les dimensions de la cabina accessible, del CTE DB SUA 9.",
+   "source": "RD203_2016",
+   "article": "RD 203/2016"
+  },
+  {
+   "id": "t115q2",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons el RD 203/2016, un ascensor és un aparell que serveix nivells definits amb un habitacle que es desplaça per guies rígides inclinades respecte de l'horitzontal:",
+   "options": [
+    "Més de 45°",
+    "Més de 15°",
+    "Més de 30°",
+    "Més de 5°"
+   ],
+   "correct": 1,
+   "explain": "La definició d'ASCENSOR del RD 203/2016 (i de la Directiva 2014/33/UE) exigeix que l'habitacle es desplaci al llarg de GUIES RÍGIDES inclinades MÉS DE 15° respecte de l'horitzontal (o que segueixi un recorregut fix en l'espai encara que no tingui guies rígides).",
+   "source": "RD203_2016",
+   "article": "Art. 2 RD 203/2016"
+  },
+  {
+   "id": "t115q3",
+   "theme": 115,
+   "block": 8,
+   "q": "Queden exclosos de l'àmbit del RD 203/2016 els aparells d'elevació la velocitat dels quals no supera:",
+   "options": [
+    "0,50 m/s",
+    "1,00 m/s",
+    "0,15 m/s",
+    "0,05 m/s"
+   ],
+   "correct": 2,
+   "explain": "La Directiva 2014/33/UE i el RD 203/2016 exclouen els aparells d'elevació amb una VELOCITAT NO SUPERIOR A 0,15 m/s (com moltes plataformes elevadores i salvaescales), que es regeixen per la normativa de MÀQUINES. També n'exclouen els ascensors d'obra i els funiculars, entre d'altres.",
+   "source": "RD203_2016",
+   "article": "Art. 1 RD 203/2016"
+  },
+  {
+   "id": "t115q4",
+   "theme": 115,
+   "block": 8,
+   "q": "Quin d'aquests elements és un component de seguretat dels ascensors que ha de portar marcat CE?",
+   "options": [
+    "La botonera de cabina",
+    "El quadre de maniobra",
+    "La il·luminació de cabina",
+    "El limitador de velocitat"
+   ],
+   "correct": 3,
+   "explain": "L'annex III del RD 203/2016 llista els COMPONENTS DE SEGURETAT: dispositius de BLOQUEIG DE PORTES, PARACAIGUDES, LIMITADORS DE VELOCITAT, AMORTIDORS, dispositius contra el moviment incontrolat de la cabina, vàlvules de ruptura dels hidràulics, entre d'altres. Han de tenir marcat CE i declaració UE de conformitat.",
+   "source": "RD203_2016",
+   "article": "Annex III RD 203/2016"
+  },
+  {
+   "id": "t115q5",
+   "theme": 115,
+   "block": 8,
+   "q": "Abans de comercialitzar un ascensor, segons el RD 203/2016, qui hi ha de posar el marcat CE i emetre la declaració UE de conformitat és:",
+   "options": [
+    "L'instal·lador",
+    "El titular",
+    "L'organisme de control",
+    "L'empresa conservadora"
+   ],
+   "correct": 0,
+   "explain": "El RD 203/2016 fa responsable l'INSTAL·LADOR de sotmetre l'ascensor a un procediment d'AVALUACIÓ DE LA CONFORMITAT (amb la intervenció d'un organisme notificat quan escaigui), col·locar-hi el MARCAT CE i redactar la DECLARACIÓ UE DE CONFORMITAT. El titular contracta el manteniment i les inspeccions.",
+   "source": "RD203_2016",
+   "article": "Art. 7 RD 203/2016"
+  },
+  {
+   "id": "t115q6",
+   "theme": 115,
+   "block": 8,
+   "q": "La característica pròpia dels ascensors hidràulics enfront dels electromecànics és que:",
+   "options": [
+    "Es mouen amb cables i politja motora, amb un contrapès de compensació",
+    "Es mouen amb un pistó accionat per una central d'oli, sense contrapès",
+    "No necessiten cap tipus de manteniment preventiu periòdic",
+    "Només es poden instal·lar en edificis de més de deu plantes"
+   ],
+   "correct": 1,
+   "explain": "L'ascensor HIDRÀULIC s'impulsa mitjançant un PISTÓ i una CENTRAL HIDRÀULICA d'oli, no té contrapès i és adequat per a recorreguts curts. L'ELECTROMECÀNIC (de tracció) funciona amb CABLES, POLITJA MOTORA i CONTRAPÈS, i avui sovint és sense sala de màquines i amb variador de freqüència.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1 (tipus)"
+  },
+  {
+   "id": "t115q7",
+   "theme": 115,
+   "block": 8,
+   "q": "El titular d'un ascensor instal·lat en un equipament municipal està obligat, segons la ITC AEM 1, a:",
+   "options": [
+    "Fer personalment les revisions mensuals de seguretat",
+    "Obtenir el marcat CE de l'ascensor un cop instal·lat",
+    "Contractar el manteniment amb una empresa conservadora habilitada",
+    "Inspeccionar-lo cada any amb tècnics municipals propis"
+   ],
+   "correct": 2,
+   "explain": "El TITULAR (propietari) ha de CONTRACTAR EL MANTENIMENT amb una EMPRESA CONSERVADORA habilitada, impedir-ne l'ús si no ofereix garanties de seguretat i encarregar les INSPECCIONS PERIÒDIQUES a un organisme de control (a Catalunya, entitats d'inspecció i control). El marcat CE és responsabilitat de l'instal·lador.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1"
+  },
+  {
+   "id": "t115q8",
+   "theme": 115,
+   "block": 8,
+   "q": "Si en una inspecció periòdica es detecta un defecte molt greu en un ascensor:",
+   "options": [
+    "Es pot continuar utilitzant fins a la propera inspecció",
+    "N'hi ha prou amb anotar-ho al llibre de manteniment",
+    "S'ha d'esmenar en el termini màxim de sis mesos",
+    "Cal paralitzar-lo immediatament fins que s'esmeni el defecte"
+   ],
+   "correct": 3,
+   "explain": "Les inspeccions classifiquen els defectes en LLEUS, GREUS i MOLT GREUS. Un defecte MOLT GREU, que comporta un risc imminent, obliga a la PARALITZACIÓ IMMEDIATA de l'ascensor fins que s'esmeni; els GREUS s'han d'esmenar en el termini que fixi l'inspector i requereixen una nova inspecció.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1 (inspeccions)"
+  },
+  {
+   "id": "t115q9",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons el DB SUA 9, la cabina d'un ascensor accessible en un edifici de fins a 1.000 m² de superfície útil per planta ha de mesurar, com a mínim:",
+   "options": [
+    "1,00 × 1,25 m",
+    "0,80 × 1,20 m",
+    "1,10 × 1,40 m",
+    "1,50 × 1,50 m"
+   ],
+   "correct": 0,
+   "explain": "L'ASCENSOR ACCESSIBLE del DB SUA 9 ha de tenir una cabina mínima d'1,00 × 1,25 m en edificis de fins a 1.000 m² útils per planta i d'1,10 × 1,40 m en edificis de superfície superior, amb botoneres en alt relleu i braille i senyalització acústica i visual.",
+   "source": "CTE",
+   "article": "DB SUA 9, annex A"
+  },
+  {
+   "id": "t115q10",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons el DB SUA 9, cal un ascensor accessible (o rampa) en els edificis d'habitatges quan:",
+   "options": [
+    "L'edifici té més d'una planta sobre rasant, sigui quin sigui el nombre d'habitatges",
+    "S'han de salvar més de 2 plantes o hi ha més de 12 habitatges sobre l'entrada accessible",
+    "L'edifici té més de 4 plantes o més de 20 habitatges en plantes sense entrada accessible",
+    "Ho exigeix l'ordenança municipal d'edificació, ja que el CTE no en fixa cap supòsit"
+   ],
+   "correct": 1,
+   "explain": "El DB SUA 9 exigeix ASCENSOR ACCESSIBLE o RAMPA accessible en els edificis d'ús residencial habitatge quan cal salvar MÉS DE 2 PLANTES des d'alguna entrada principal accessible o quan hi ha MÉS DE 12 HABITATGES en plantes sense entrada accessible.",
+   "source": "CTE",
+   "article": "DB SUA 9.1.1.2"
   }
  ]
 }
