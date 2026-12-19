@@ -6882,6 +6882,806 @@
    "explain": "El RD 1890/2008 obliga a disposar de sistemes d'ACCIONAMENT (rellotges astronòmics, cèl·lules) i de REGULACIÓ DEL NIVELL LLUMINÓS per REDUIR EL FLUX en les hores de menys activitat de la nit, amb uniformitat suficient, per estalviar energia i reduir la contaminació lluminosa.",
    "source": "RD1890_2008",
    "article": "ITC-EA-04 RD 1890/2008"
+  },
+  {
+   "id": "t128q1",
+   "theme": 128,
+   "block": 10,
+   "q": "L'eficàcia lluminosa d'una font de llum s'expressa en:",
+   "options": [
+    "Lux (lx)",
+    "Kelvin (K)",
+    "Lúmens per watt (lm/W)",
+    "Candeles per m² (cd/m²)"
+   ],
+   "correct": 2,
+   "explain": "L'EFICÀCIA LLUMINOSA és la relació entre el FLUX LLUMINÓS emès (lúmens) i la POTÈNCIA consumida (watts): lm/W. El lux mesura la IL·LUMINÀNCIA, el kelvin la TEMPERATURA DE COLOR i les cd/m² la LUMINÀNCIA.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-04 RD 1890/2008"
+  },
+  {
+   "id": "t128q2",
+   "theme": 128,
+   "block": 10,
+   "q": "Quina d'aquestes fonts de llum té una comercialització prohibida a la UE per les normes d'ecodisseny, a causa de la seva baixa eficàcia?",
+   "options": [
+    "La làmpada de vapor de sodi d'alta pressió",
+    "La làmpada d'halogenurs metàl·lics",
+    "El LED amb temperatura de color càlida",
+    "La làmpada de vapor de mercuri"
+   ],
+   "correct": 3,
+   "explain": "Les làmpades de VAPOR DE MERCURI d'alta pressió, de baixa eficàcia, van deixar de poder-se comercialitzar a la UE per les normes d'ECODISSENY. A l'enllumenat públic s'havien substituït pel vapor de sodi i, avui, pel LED.",
+   "source": "RD1890_2008",
+   "article": "Ecodisseny (enllumenat)"
+  },
+  {
+   "id": "t128q3",
+   "theme": 128,
+   "block": 10,
+   "q": "La làmpada de vapor de sodi de baixa pressió es caracteritza per:",
+   "options": [
+    "Una llum monocromàtica molt eficient, però amb una reproducció cromàtica nul·la",
+    "Una llum blanca freda amb una reproducció cromàtica excel·lent i encesa instantània",
+    "Una eficàcia molt baixa i una vida útil curta, per això s'usa poc a la via pública",
+    "Una emissió molt rica en component blava, inadequada a prop dels observatoris"
+   ],
+   "correct": 0,
+   "explain": "El VAPOR DE SODI DE BAIXA PRESSIÓ emet una llum MONOCROMÀTICA (groc-taronja) de molt alta eficàcia i poc perjudicial per a l'observació astronòmica, però amb una REPRODUCCIÓ CROMÀTICA pràcticament NUL·LA, motiu pel qual el seu ús urbà és limitat.",
+   "source": "L6_2001",
+   "article": "Fonts de llum"
+  },
+  {
+   "id": "t128q4",
+   "theme": 128,
+   "block": 10,
+   "q": "En el context de la contaminació lluminosa, una temperatura de color «càlida» correspon a:",
+   "options": [
+    "Valors alts de temperatura de color, amb més component blava",
+    "Valors baixos de temperatura de color, amb menys component blava",
+    "Una làmpada que s'escalfa més durant el funcionament",
+    "Una lluminària amb un percentatge de flux cap amunt elevat"
+   ],
+   "correct": 1,
+   "explain": "La TEMPERATURA DE COLOR (en kelvin) indica el to de la llum: valors BAIXOS (llum CÀLIDA, groguenca) tenen MENYS COMPONENT BLAVA, que és la que més dispersa l'atmosfera i més afecta la fauna i el cicle circadiari; per això la normativa de protecció del medi nocturn afavoreix les llums càlides.",
+   "source": "D190_2015",
+   "article": "Decret 190/2015"
+  },
+  {
+   "id": "t128q5",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la Llei 6/2001, la zona de protecció màxima envers la contaminació lluminosa és la:",
+   "options": [
+    "E2",
+    "E3",
+    "E1",
+    "E4"
+   ],
+   "correct": 2,
+   "explain": "La Llei 6/2001 estableix quatre zones: E1, protecció MÀXIMA (espais d'interès natural i àrees de valor astronòmic); E2, protecció ALTA (sòl no urbanitzable fora de E1); E3, protecció MODERADA (sòl urbà i urbanitzable); E4, protecció MENOR (sòl urbà amb intensa activitat nocturna).",
+   "source": "L6_2001",
+   "article": "Art. 5 Llei 6/2001"
+  },
+  {
+   "id": "t128q6",
+   "theme": 128,
+   "block": 10,
+   "q": "Les àrees de sòl urbà o urbanitzable sense activitat nocturna especialment intensa pertanyen a la zona de protecció:",
+   "options": [
+    "E1, de protecció màxima",
+    "E2, de protecció alta",
+    "E4, de protecció menor",
+    "E3, de protecció moderada"
+   ],
+   "correct": 3,
+   "explain": "La majoria del sòl URBÀ o URBANITZABLE és zona E3 (protecció MODERADA); la zona E4 es reserva per a les àrees urbanes amb una INTENSA ACTIVITAT NOCTURNA (comercial, industrial o de serveis). El mapa de protecció de Catalunya concreta la zonificació de cada municipi.",
+   "source": "L6_2001",
+   "article": "Art. 5 Llei 6/2001"
+  },
+  {
+   "id": "t128q7",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-03 del RD 1890/2008, el percentatge màxim de flux emès cap a l'hemisferi superior en una zona E1 és:",
+   "options": [
+    "1 %",
+    "5 %",
+    "15 %",
+    "25 %"
+   ],
+   "correct": 0,
+   "explain": "La ITC-EA-03 limita el FLUX A L'HEMISFERI SUPERIOR instal·lat (FHS) segons la zona: E1, ≤ 1 %; E2, ≤ 5 %; E3, ≤ 15 %; E4, ≤ 25 %. La normativa catalana (Llei 6/2001 i Decret 190/2015) aplica criteris anàlegs per a la protecció del medi nocturn.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-03 RD 1890/2008"
+  },
+  {
+   "id": "t128q8",
+   "theme": 128,
+   "block": 10,
+   "q": "Quin d'aquests és un objectiu de la Llei 6/2001, d'ordenació ambiental de l'enllumenament?",
+   "options": [
+    "Garantir un nivell mínim d'il·luminació de 50 lux a totes les vies públiques",
+    "Mantenir les condicions naturals de les hores nocturnes en benefici de fauna i ecosistemes",
+    "Fixar el preu de l'energia elèctrica destinada a l'enllumenat públic municipal",
+    "Obligar a mantenir encès tot l'enllumenat ornamental durant tota la nit"
+   ],
+   "correct": 1,
+   "explain": "L'art. 1 de la Llei 6/2001 fixa com a objectius MANTENIR LES CONDICIONS NATURALS de les hores nocturnes en benefici de la fauna, la flora i els ecosistemes, promoure l'EFICIÈNCIA ENERGÈTICA, evitar la INTRUSIÓ LLUMINOSA a l'entorn domèstic i preservar la visió del cel.",
+   "source": "L6_2001",
+   "article": "Art. 1 Llei 6/2001"
+  },
+  {
+   "id": "t128q9",
+   "theme": 128,
+   "block": 10,
+   "q": "En un sistema de telegestió de l'enllumenat «punt a punt»:",
+   "options": [
+    "Només es controla l'encesa general des del quadre amb un rellotge astronòmic",
+    "Les lluminàries funcionen sempre al 100 % del flux sense possibilitat de regular",
+    "Cada lluminària té un node que permet controlar-la i rebre'n dades individualment",
+    "El control es fa manualment pels operaris de manteniment a cada suport"
+   ],
+   "correct": 2,
+   "explain": "La TELEGESTIÓ pot actuar a nivell de QUADRE (control de línies senceres) o PUNT A PUNT, amb un NODE a cada LLUMINÀRIA que permet encendre-la, regular-la, mesurar-ne el consum i rebre'n alarmes individualment, mitjançant ona portadora, radiofreqüència o altres comunicacions.",
+   "source": "RD1890_2008",
+   "article": "Telegestió de l'enllumenat"
+  },
+  {
+   "id": "t128q10",
+   "theme": 128,
+   "block": 10,
+   "q": "En un estudi lumínic d'una via de trànsit rodat, el paràmetre principal per avaluar el nivell lluminós és:",
+   "options": [
+    "La temperatura de color de les làmpades",
+    "La il·luminància vertical a les façanes",
+    "El nombre de lluminàries per quilòmetre",
+    "La luminància mitjana de la calçada"
+   ],
+   "correct": 3,
+   "explain": "Per a les vies de TRÀNSIT RODAT, la ITC-EA-02 fa servir la LUMINÀNCIA MITJANA de la calçada (cd/m²), juntament amb les UNIFORMITATS i la limitació de l'ENLLUERNAMENT pertorbador; per a zones de vianants i places s'utilitza la IL·LUMINÀNCIA mitjana (lux).",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-02 RD 1890/2008"
+  },
+  {
+   "id": "t129q1",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons la Llei 24/2013, del sector elèctric, són activitats liberalitzades:",
+   "options": [
+    "La generació i la comercialització d'energia elèctrica",
+    "El transport i la distribució d'energia elèctrica",
+    "La distribució i la comercialització d'energia",
+    "La generació i el transport d'energia elèctrica"
+   ],
+   "correct": 0,
+   "explain": "La Llei 24/2013 separa les activitats LLIURES, en competència (GENERACIÓ i COMERCIALITZACIÓ), de les REGULADES, que són monopolis naturals (TRANSPORT, a càrrec de Red Eléctrica, i DISTRIBUCIÓ, a càrrec de les distribuïdores de cada zona).",
+   "source": "L24_2013",
+   "article": "Llei 24/2013"
+  },
+  {
+   "id": "t129q2",
+   "theme": 129,
+   "block": 11,
+   "q": "La funció d'operador del sistema elèctric a Espanya l'exerceix:",
+   "options": [
+    "OMIE",
+    "Red Eléctrica",
+    "La CNMC",
+    "L'IDAE"
+   ],
+   "correct": 1,
+   "explain": "RED ELÉCTRICA és el TRANSPORTISTA únic i l'OPERADOR DEL SISTEMA (garanteix l'equilibri entre generació i demanda); OMIE és l'OPERADOR DEL MERCAT majorista; la CNMC és el regulador, que fixa la metodologia dels peatges; l'IDAE és l'agència estatal d'eficiència energètica.",
+   "source": "L24_2013",
+   "article": "Llei 24/2013"
+  },
+  {
+   "id": "t129q3",
+   "theme": 129,
+   "block": 11,
+   "q": "Els peatges de transport i distribució d'electricitat els fixa:",
+   "options": [
+    "Cada empresa comercialitzadora en el seu contracte",
+    "L'operador del mercat (OMIE) en la subhasta diària",
+    "La Comissió Nacional dels Mercats i la Competència (CNMC)",
+    "La Generalitat de Catalunya per a cada distribuïdora"
+   ],
+   "correct": 2,
+   "explain": "Des de la reforma de 2019, la CNMC aprova la metodologia i els valors dels PEATGES DE TRANSPORT I DISTRIBUCIÓ; el Govern fixa els CÀRRECS (que financen, entre d'altres, el règim de les renovables i el deute del sistema). La comercialitzadora els repercuteix a la factura.",
+   "source": "L24_2013",
+   "article": "Llei 24/2013 i Circular CNMC 3/2020"
+  },
+  {
+   "id": "t129q4",
+   "theme": 129,
+   "block": 11,
+   "q": "El peatge d'accés 2.0TD s'aplica als subministraments en baixa tensió amb una potència contractada de fins a:",
+   "options": [
+    "10 kW",
+    "50 kW",
+    "100 kW",
+    "15 kW"
+   ],
+   "correct": 3,
+   "explain": "El peatge 2.0TD s'aplica en BAIXA TENSIÓ fins a 15 kW, amb TRES períodes d'energia (punta, pla i vall) i DOS de potència; per sobre de 15 kW en baixa tensió s'aplica el 3.0TD, amb sis períodes, i en alta tensió els peatges 6.xTD.",
+   "source": "L24_2013",
+   "article": "Circular CNMC 3/2020"
+  },
+  {
+   "id": "t129q5",
+   "theme": 129,
+   "block": 11,
+   "q": "El peatge 3.0TD es caracteritza per tenir:",
+   "options": [
+    "Sis períodes d'energia i sis de potència",
+    "Tres períodes d'energia i dos de potència",
+    "Un sol període d'energia sense potència",
+    "Dos períodes d'energia i tres de potència"
+   ],
+   "correct": 0,
+   "explain": "El peatge 3.0TD, per a subministraments en BAIXA TENSIÓ de MÉS DE 15 kW (habitual en equipaments municipals), té SIS PERÍODES tant d'energia com de potència, i porta maxímetre per controlar els excessos.",
+   "source": "L24_2013",
+   "article": "Circular CNMC 3/2020"
+  },
+  {
+   "id": "t129q6",
+   "theme": 129,
+   "block": 11,
+   "q": "El codi que identifica de manera única cada punt de subministrament d'electricitat o de gas és el:",
+   "options": [
+    "CIE",
+    "CUPS",
+    "NIF",
+    "CNAE"
+   ],
+   "correct": 1,
+   "explain": "El CUPS (codi universal del punt de subministrament) identifica cada punt de connexió a la xarxa i s'utilitza en la contractació i en els canvis de comercialitzadora. El CIE és el certificat d'instal·lació elèctrica i el CNAE la classificació d'activitats econòmiques.",
+   "source": "L24_2013",
+   "article": "Normativa del sector elèctric (CUPS)"
+  },
+  {
+   "id": "t129q7",
+   "theme": 129,
+   "block": 11,
+   "q": "Per a un nou subministrament elèctric d'un equipament municipal, la sol·licitud d'accés i connexió a la xarxa s'adreça a:",
+   "options": [
+    "La comercialitzadora que es vulgui",
+    "L'operador del mercat (OMIE)",
+    "L'empresa distribuïdora de la zona",
+    "Red Eléctrica com a transportista"
+   ],
+   "correct": 2,
+   "explain": "L'ACCÉS i la CONNEXIÓ a la xarxa es demanen a la DISTRIBUÏDORA de la zona, que n'informa de les condicions tècniques i econòmiques (drets d'escomesa i, si escau, extensió de xarxa). Un cop connectat, el titular contracta l'energia amb la COMERCIALITZADORA que triï.",
+   "source": "L24_2013",
+   "article": "RD 1183/2020 (accés i connexió)"
+  },
+  {
+   "id": "t129q8",
+   "theme": 129,
+   "block": 11,
+   "q": "El gestor tècnic del sistema gasista a Espanya és:",
+   "options": [
+    "OMIE",
+    "Red Eléctrica",
+    "La CNMC",
+    "Enagás"
+   ],
+   "correct": 3,
+   "explain": "En el sector del gas natural (Llei 34/1998), ENAGÁS és el GESTOR TÈCNIC DEL SISTEMA i el principal transportista. Les distribuïdores gestionen les xarxes locals i les comercialitzadores venen el gas; la CNMC regula els peatges.",
+   "source": "L24_2013",
+   "article": "Llei 34/1998"
+  },
+  {
+   "id": "t129q9",
+   "theme": 129,
+   "block": 11,
+   "q": "Des del punt de vista de la LCSP, la compra d'electricitat per als equipaments municipals és un contracte de:",
+   "options": [
+    "Subministrament",
+    "Serveis",
+    "Concessió de serveis",
+    "Obres"
+   ],
+   "correct": 0,
+   "explain": "L'adquisició d'ENERGIA (electricitat o gas) és un CONTRACTE DE SUBMINISTRAMENT: adquisició de béns mobles de forma successiva i per preu unitari. Els ajuntaments sovint s'adhereixen a CENTRALS DE CONTRACTACIÓ o acords marc agregats per obtenir millors preus.",
+   "source": "LCSP",
+   "article": "Art. 16 LCSP"
+  },
+  {
+   "id": "t129q10",
+   "theme": 129,
+   "block": 11,
+   "q": "Quin d'aquests conceptes de la factura elèctrica fixa el Govern i no la CNMC?",
+   "options": [
+    "Els peatges de distribució",
+    "Els càrrecs del sistema elèctric",
+    "Els peatges de transport",
+    "El preu del mercat diari"
+   ],
+   "correct": 1,
+   "explain": "La factura inclou PEATGES (transport i distribució, que fixa la CNMC) i CÀRRECS (renovables, cogeneració i residus, deute del sistema, compensació extrapeninsular), que fixa el GOVERN. El preu del mercat diari resulta de la casació d'ofertes gestionada per OMIE.",
+   "source": "L24_2013",
+   "article": "Llei 24/2013"
+  },
+  {
+   "id": "t130q1",
+   "theme": 130,
+   "block": 11,
+   "q": "El maxímetre d'un subministrament elèctric registra:",
+   "options": [
+    "L'energia reactiva consumida durant tot el mes",
+    "La tensió màxima de la xarxa durant el període",
+    "La potència màxima demandada en intervals de 15 minuts",
+    "El nombre de talls de subministrament del mes"
+   ],
+   "correct": 2,
+   "explain": "El MAXÍMETRE registra la POTÈNCIA MÀXIMA demandada, mesurada en intervals de 15 MINUTS, en cada període tarifari. En els subministraments de més de 15 kW serveix per facturar els EXCESSOS respecte de la potència contractada.",
+   "source": "L24_2013",
+   "article": "Mesura (maxímetre)"
+  },
+  {
+   "id": "t130q2",
+   "theme": 130,
+   "block": 11,
+   "q": "En un subministrament de més de 15 kW, es penalitza el consum d'energia reactiva quan el factor de potència (cos φ) és inferior a:",
+   "options": [
+    "0,80",
+    "0,90",
+    "0,85",
+    "0,95"
+   ],
+   "correct": 3,
+   "explain": "La normativa de peatges factura l'ENERGIA REACTIVA quan el COS φ és INFERIOR A 0,95 en els subministraments de més de 15 kW, amb un preu més elevat quan és inferior a 0,80. La solució és compensar-la amb BATERIES DE CONDENSADORS.",
+   "source": "L24_2013",
+   "article": "Circular CNMC 3/2020 (reactiva)"
+  },
+  {
+   "id": "t130q3",
+   "theme": 130,
+   "block": 11,
+   "q": "Per compensar l'energia reactiva d'una instal·lació amb càrregues inductives s'instal·len:",
+   "options": [
+    "Bateries de condensadors",
+    "Bobines de reactància",
+    "Interruptors diferencials",
+    "Limitadors de sobretensió"
+   ],
+   "correct": 0,
+   "explain": "Els motors, transformadors i balasts consumeixen energia REACTIVA INDUCTIVA; per compensar-la s'instal·len BATERIES DE CONDENSADORS (fixes o automàtiques), que aporten reactiva capacitiva i milloren el factor de potència, eliminant recàrrecs i reduint pèrdues.",
+   "source": "REBT",
+   "article": "Compensació de reactiva"
+  },
+  {
+   "id": "t130q4",
+   "theme": 130,
+   "block": 11,
+   "q": "La potència reactiva de la bateria de condensadors necessària per passar d'un factor de potència φ1 a un φ2, amb una potència activa P, es calcula amb:",
+   "options": [
+    "Q = P × (cos φ1 − cos φ2)",
+    "Q = P × (tg φ1 − tg φ2)",
+    "Q = P / (sin φ1 + sin φ2)",
+    "Q = P × (tg φ2 + tg φ1)"
+   ],
+   "correct": 1,
+   "explain": "La potència reactiva a compensar és la diferència entre la reactiva inicial (P × tg φ1) i la desitjada (P × tg φ2): Q = P × (tg φ1 − tg φ2). Per exemple, per passar de cos φ = 0,80 a 0,95 cal Q ≈ 0,42 × P.",
+   "source": "REBT",
+   "article": "Compensació de reactiva"
+  },
+  {
+   "id": "t130q5",
+   "theme": 130,
+   "block": 11,
+   "q": "Els comptadors dels subministraments de baixa tensió de fins a 15 kW són avui, amb caràcter general:",
+   "options": [
+    "Comptadors electromecànics de lectura manual cada dos mesos",
+    "Maxímetres analògics amb lectura presencial de la distribuïdora",
+    "Comptadors intel·ligents integrats en sistemes de telegestió",
+    "Comptadors propietat de l'usuari sense comunicació remota"
+   ],
+   "correct": 2,
+   "explain": "La normativa va obligar a substituir els comptadors de fins a 15 kW per COMPTADORS INTEL·LIGENTS amb capacitat de TELEGESTIÓ i lectura remota, que proporcionen les CORBES DE CÀRREGA horàries, molt útils per a l'anàlisi de consums dels equipaments.",
+   "source": "L24_2013",
+   "article": "Punts de mesura tipus 5"
+  },
+  {
+   "id": "t130q6",
+   "theme": 130,
+   "block": 11,
+   "q": "Quina d'aquestes actuacions redueix el terme fix de la factura elèctrica sense afectar el consum d'energia?",
+   "options": [
+    "Substituir les lluminàries per LED de més eficàcia lluminosa",
+    "Instal·lar plaques fotovoltaiques per a l'autoconsum de l'edifici",
+    "Desplaçar el funcionament de les bombes a les hores vall",
+    "Ajustar la potència contractada a la demanda real de cada període"
+   ],
+   "correct": 3,
+   "explain": "El TERME FIX depèn de la POTÈNCIA CONTRACTADA: ajustar-la a la demanda real (amb les dades del maxímetre) el redueix sense modificar el consum. El LED i la fotovoltaica redueixen l'ENERGIA; el desplaçament a hores vall en redueix el PREU.",
+   "source": "L24_2013",
+   "article": "Optimització de tarifes"
+  },
+  {
+   "id": "t130q7",
+   "theme": 130,
+   "block": 11,
+   "q": "En els subministraments de fins a 15 kW, la limitació de la potència demandada a la contractada es fa mitjançant:",
+   "options": [
+    "La funció de control de potència del comptador",
+    "El maxímetre amb facturació d'excessos",
+    "La bateria de condensadors automàtica",
+    "El diferencial general de l'instal·lació"
+   ],
+   "correct": 0,
+   "explain": "En els subministraments de FINS A 15 kW, el mateix COMPTADOR INTEL·LIGENT fa la funció de control de potència (antic ICP) i talla el subministrament si es supera la potència contractada. Per sobre de 15 kW s'utilitza el MAXÍMETRE i es facturen els EXCESSOS.",
+   "source": "L24_2013",
+   "article": "Control de potència"
+  },
+  {
+   "id": "t130q8",
+   "theme": 130,
+   "block": 11,
+   "q": "Per comparar el consum de calefacció d'un equipament entre dos hiverns de temperatura diferent, cal corregir les dades amb:",
+   "options": [
+    "El preu mitjà de l'electricitat de cada any",
+    "Els graus-dia de calefacció de cada període",
+    "El nombre de CUPS actius de l'Ajuntament",
+    "La potència contractada de l'equipament"
+   ],
+   "correct": 1,
+   "explain": "Els GRAUS-DIA mesuren la severitat climàtica d'un període; normalitzar els consums de calefacció o refrigeració amb els graus-dia permet comparar anys diferents i verificar si els estalvis d'una actuació són reals o es deuen al clima.",
+   "source": "RD56_2016",
+   "article": "Gestió energètica (indicadors)"
+  },
+  {
+   "id": "t130q9",
+   "theme": 130,
+   "block": 11,
+   "q": "Quan es desplacen consums flexibles (bombaments, recàrrega de vehicles, producció d'ACS) a les hores de període vall, es redueix principalment:",
+   "options": [
+    "La potència màxima contractada",
+    "El consum d'energia reactiva",
+    "El cost de l'energia consumida",
+    "La caiguda de tensió de la línia"
+   ],
+   "correct": 2,
+   "explain": "Les tarifes amb DISCRIMINACIÓ HORÀRIA tenen preus d'energia i peatges més baixos en els períodes VALL; desplaçar-hi els consums flexibles redueix el COST de l'energia consumida, encara que el total de kWh sigui el mateix.",
+   "source": "L24_2013",
+   "article": "Optimització de tarifes"
+  },
+  {
+   "id": "t130q10",
+   "theme": 130,
+   "block": 11,
+   "q": "Un recàrrec per energia reactiva més elevat s'aplica quan el factor de potència és inferior a:",
+   "options": [
+    "0,95",
+    "0,98",
+    "0,90",
+    "0,80"
+   ],
+   "correct": 3,
+   "explain": "La facturació de l'ENERGIA REACTIVA té dos trams: entre cos φ 0,95 i 0,80 s'aplica un preu per kvarh, i per sota de 0,80 s'aplica un preu MÉS ELEVAT. Una instal·lació ben compensada (cos φ ≥ 0,95) no paga reactiva.",
+   "source": "L24_2013",
+   "article": "Circular CNMC 3/2020 (reactiva)"
+  },
+  {
+   "id": "t131q1",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons la Directiva (UE) 2023/1791, d'eficiència energètica, els organismes públics han de renovar cada any com a mínim:",
+   "options": [
+    "El 3 % de la superfície dels seus edificis",
+    "El 1 % de la superfície dels seus edificis",
+    "El 10 % de la superfície dels seus edificis",
+    "El 25 % de la superfície dels seus edificis"
+   ],
+   "correct": 0,
+   "explain": "L'art. 6 de la Directiva 2023/1791 obliga cada estat a garantir que com a mínim el 3 % de la SUPERFÍCIE TOTAL dels edificis climatitzats de propietat dels ORGANISMES PÚBLICS es renovi cada any per convertir-los, com a mínim, en edificis de consum gairebé nul o de zero emissions.",
+   "source": "L7_2021",
+   "article": "Art. 6 Directiva (UE) 2023/1791"
+  },
+  {
+   "id": "t131q2",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons la Directiva (UE) 2024/1275, els edificis nous de propietat d'organismes públics han de ser edificis de zero emissions a partir de:",
+   "options": [
+    "2025",
+    "2028",
+    "2030",
+    "2035"
+   ],
+   "correct": 1,
+   "explain": "La Directiva (UE) 2024/1275, d'eficiència energètica dels edificis, exigeix que els edificis NOUS ocupats o de propietat d'ORGANISMES PÚBLICS siguin EDIFICIS DE ZERO EMISSIONS a partir de l'1 de gener de 2028, i tots els edificis nous a partir de 2030.",
+   "source": "L7_2021",
+   "article": "Art. 7 Directiva (UE) 2024/1275"
+  },
+  {
+   "id": "t131q3",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons el RITE (IT 3.8), la temperatura de l'aire dels recintes habitables d'edificis d'ús públic en calefacció no pot ser superior a:",
+   "options": [
+    "19 °C",
+    "23 °C",
+    "21 °C",
+    "25 °C"
+   ],
+   "correct": 2,
+   "explain": "La IT 3.8 del RITE (introduïda pel RD 1826/2009) LIMITA LES TEMPERATURES en edificis i locals d'ús públic: en CALEFACCIÓ, no superior a 21 °C; en REFRIGERACIÓ, no inferior a 26 °C; amb una humitat relativa entre el 30 % i el 70 %.",
+   "source": "RITE",
+   "article": "IT 3.8 RITE"
+  },
+  {
+   "id": "t131q4",
+   "theme": 131,
+   "block": 11,
+   "q": "En un contracte de serveis energètics (empresa de serveis energètics, ESE), l'empresa contractista:",
+   "options": [
+    "Subministra només l'energia elèctrica a preu fix durant tot el contracte",
+    "Assessora l'Ajuntament sense assumir cap risc sobre els resultats",
+    "Executa obres d'eficiència que l'Ajuntament paga al comptat en acabar",
+    "Inverteix en mesures d'estalvi i es retribueix a partir dels estalvis garantits"
+   ],
+   "correct": 3,
+   "explain": "En els CONTRACTES DE SERVEIS ENERGÈTICS, l'empresa (ESE) fa les INVERSIONS en millores d'eficiència, gestiona les instal·lacions i es RETRIBUEIX amb una part dels ESTALVIS obtinguts, que normalment GARANTEIX contractualment, amb protocols de mesura i verificació.",
+   "source": "LCSP",
+   "article": "Contractes de serveis energètics"
+  },
+  {
+   "id": "t131q5",
+   "theme": 131,
+   "block": 11,
+   "q": "Per reduir el consum d'il·luminació d'una escola municipal, la combinació més eficaç és:",
+   "options": [
+    "Lluminàries LED amb detecció de presència i regulació segons la llum natural",
+    "Mantenir les fluorescents i encendre-les totes des d'un únic interruptor",
+    "Substituir les làmpades per halògenes de més potència i menys hores d'ús",
+    "Augmentar el nivell d'il·luminació per reduir les hores d'encesa"
+   ],
+   "correct": 0,
+   "explain": "Les mesures d'eficiència en il·luminació combinen fonts LED d'alta eficàcia amb SISTEMES DE CONTROL: DETECCIÓ DE PRESÈNCIA en espais d'ús esporàdic i REGULACIÓ segons l'aportació de LLUM NATURAL a prop de les finestres, a més de la sectorització dels circuits (CTE HE 3).",
+   "source": "CTE",
+   "article": "DB HE 3"
+  },
+  {
+   "id": "t131q6",
+   "theme": 131,
+   "block": 11,
+   "q": "Els sistemes de gestió tècnica d'edificis (BMS o SCADA) aporten a l'eficiència energètica municipal:",
+   "options": [
+    "La substitució automàtica dels equips de climatització quan s'avarien",
+    "La programació d'horaris i consignes, el control remot i les alarmes dels equips",
+    "La reducció de la potència contractada sense cap intervenció humana",
+    "La generació d'electricitat renovable a partir dels consums de l'edifici"
+   ],
+   "correct": 1,
+   "explain": "Un BMS (building management system) o SCADA permet PROGRAMAR HORARIS i CONSIGNES, controlar a distància la climatització, la il·luminació i altres instal·lacions, rebre ALARMES i registrar consums, cosa que evita funcionaments innecessaris i facilita el manteniment.",
+   "source": "RITE",
+   "article": "IT 1.2.4.3 RITE (control)"
+  },
+  {
+   "id": "t131q7",
+   "theme": 131,
+   "block": 11,
+   "q": "En la rehabilitació energètica de l'envolupant d'un equipament, l'aïllament de les façanes per l'exterior (SATE) té l'avantatge de:",
+   "options": [
+    "Evitar la necessitat d'obtenir cap llicència o comunicació d'obres",
+    "Augmentar la demanda de refrigeració a l'estiu de manera controlada",
+    "Reduir els ponts tèrmics i no reduir la superfície útil interior",
+    "Permetre eliminar la ventilació dels espais interiors de l'edifici"
+   ],
+   "correct": 2,
+   "explain": "Els SISTEMES D'AÏLLAMENT TÈRMIC PER L'EXTERIOR (SATE) cobreixen de manera contínua la façana i redueixen els PONTS TÈRMICS (fronts de forjat, pilars), sense ocupar SUPERFÍCIE ÚTIL interior ni interrompre l'ús de l'edifici; la ventilació continua sent imprescindible per a la qualitat de l'aire.",
+   "source": "CTE",
+   "article": "DB HE 1 (envolupant)"
+  },
+  {
+   "id": "t131q8",
+   "theme": 131,
+   "block": 11,
+   "q": "La incorporació de criteris ambientals (etiquetes energètiques, eficiència mínima, cost del cicle de vida) als plecs de contractació es coneix com a:",
+   "options": [
+    "Contractació reservada",
+    "Compra pública precomercial",
+    "Contracte menor ambiental",
+    "Compra pública verda"
+   ],
+   "correct": 3,
+   "explain": "La COMPRA PÚBLICA VERDA consisteix a incorporar criteris AMBIENTALS als contractes públics: prescripcions tècniques, ETIQUETES (art. 127 LCSP), criteris d'adjudicació com el COST DEL CICLE DE VIDA (arts. 145-148) i condicions especials d'execució mediambientals (art. 202).",
+   "source": "LCSP",
+   "article": "Arts. 127, 145 i 202 LCSP"
+  },
+  {
+   "id": "t131q9",
+   "theme": 131,
+   "block": 11,
+   "q": "Per reduir el consum d'energia en la climatització d'un edifici amb ventilació mecànica, una mesura molt eficaç és:",
+   "options": [
+    "Recuperar la calor o el fred de l'aire d'extracció per tractar l'aire exterior",
+    "Augmentar el cabal d'aire exterior per sobre dels mínims de qualitat",
+    "Desconnectar la ventilació durant les hores d'ús de l'edifici",
+    "Instal·lar calderes de gasoil en substitució de les bombes de calor"
+   ],
+   "correct": 0,
+   "explain": "La RECUPERACIÓ D'ENERGIA de l'aire d'extracció (recuperadors de calor) preescalfa o prerefreda l'aire exterior de ventilació i redueix molt la càrrega tèrmica; el RITE l'exigeix a partir de determinats cabals (IT 1.2.4.5). La ventilació no es pot suprimir durant l'ús per motius de qualitat de l'aire.",
+   "source": "RITE",
+   "article": "IT 1.2.4.5 RITE"
+  },
+  {
+   "id": "t131q10",
+   "theme": 131,
+   "block": 11,
+   "q": "En equips de bombament i ventilació amb càrrega variable, l'estalvi energètic s'obté principalment amb:",
+   "options": [
+    "Arrencades directes del motor a plena tensió en tots els casos",
+    "Variadors de freqüència que adapten la velocitat del motor a la demanda",
+    "Vàlvules d'estrangulament que redueixen el cabal amb el motor al màxim",
+    "Motors sobredimensionats que funcionen sempre a càrrega parcial"
+   ],
+   "correct": 1,
+   "explain": "Els VARIADORS DE FREQÜÈNCIA ajusten la VELOCITAT del motor a la demanda; com que en bombes i ventiladors la potència varia aproximadament amb el cub de la velocitat, una petita reducció de velocitat dona estalvis molt grans respecte de l'estrangulament amb vàlvules.",
+   "source": "RITE",
+   "article": "Eficiència en motors"
+  },
+  {
+   "id": "t132q1",
+   "theme": 132,
+   "block": 11,
+   "q": "Quina secció del DB HE del CTE limita el consum energètic de l'edifici?",
+   "options": [
+    "HE 1",
+    "HE 2",
+    "HE 0",
+    "HE 4"
+   ],
+   "correct": 2,
+   "explain": "El DB HE té set seccions: HE 0, limitació del CONSUM; HE 1, control de la DEMANDA; HE 2, instal·lacions TÈRMIQUES (RITE); HE 3, IL·LUMINACIÓ; HE 4, renovables per a ACS; HE 5, generació d'electricitat renovable; HE 6, RECÀRREGA de vehicles elèctrics.",
+   "source": "CTE",
+   "article": "DB HE 0"
+  },
+  {
+   "id": "t132q2",
+   "theme": 132,
+   "block": 11,
+   "q": "La secció HE 2 del CTE (condicions de les instal·lacions tèrmiques) es desenvolupa en:",
+   "options": [
+    "El Reglament electrotècnic per a baixa tensió (REBT)",
+    "El document bàsic HS 4 de subministrament d'aigua",
+    "El Reglament d'eficiència en enllumenat exterior",
+    "El Reglament d'instal·lacions tèrmiques en els edificis (RITE)"
+   ],
+   "correct": 3,
+   "explain": "L'HE 2 estableix que els edificis han de disposar d'instal·lacions tèrmiques apropiades per al benestar dels ocupants, i remet el seu desenvolupament al REGLAMENT D'INSTAL·LACIONS TÈRMIQUES EN ELS EDIFICIS (RITE, RD 1027/2007).",
+   "source": "CTE",
+   "article": "DB HE 2"
+  },
+  {
+   "id": "t132q3",
+   "theme": 132,
+   "block": 11,
+   "q": "En la designació de la zona climàtica del CTE (per exemple, C2), la lletra indica:",
+   "options": [
+    "La severitat climàtica d'hivern",
+    "La severitat climàtica d'estiu",
+    "La zona pluviomètrica",
+    "La zona de radó"
+   ],
+   "correct": 0,
+   "explain": "La ZONA CLIMÀTICA combina una LLETRA (α, A, B, C, D, E) que indica la SEVERITAT D'HIVERN i un NÚMERO (1 a 4) que indica la SEVERITAT D'ESTIU. Barcelona i el seu entorn litoral, com Cornellà, són zona C2.",
+   "source": "CTE",
+   "article": "DB HE, annex B"
+  },
+  {
+   "id": "t132q4",
+   "theme": 132,
+   "block": 11,
+   "q": "La zona climàtica del CTE corresponent a Cornellà de Llobregat és:",
+   "options": [
+    "B3",
+    "C2",
+    "D2",
+    "C1"
+   ],
+   "correct": 1,
+   "explain": "Barcelona i els municipis del seu entorn litoral a baixa altitud, com CORNELLÀ DE LLOBREGAT, són ZONA CLIMÀTICA C2: severitat d'hivern C (moderada) i d'estiu 2. La zona determina les exigències de transmitància, consum i control solar.",
+   "source": "CTE",
+   "article": "DB HE, annex B"
+  },
+  {
+   "id": "t132q5",
+   "theme": 132,
+   "block": 11,
+   "q": "L'HE 0 limita el consum d'energia primària no renovable, que s'expressa amb l'indicador:",
+   "options": [
+    "K, en W/m²·K",
+    "n50, en renovacions per hora",
+    "Cep,nren, en kWh/m²·any",
+    "qsol;jul, en kWh/m²·mes"
+   ],
+   "correct": 2,
+   "explain": "L'HE 0 limita el CONSUM D'ENERGIA PRIMÀRIA NO RENOVABLE (Cep,nren) i el CONSUM D'ENERGIA PRIMÀRIA TOTAL (Cep,tot), en kWh/m²·any. K, n50 i qsol;jul són indicadors de l'HE 1 (demanda: transmissió, estanquitat i control solar).",
+   "source": "CTE",
+   "article": "DB HE 0"
+  },
+  {
+   "id": "t132q6",
+   "theme": 132,
+   "block": 11,
+   "q": "El paràmetre K de l'HE 1 del CTE és:",
+   "options": [
+    "La relació de canvis d'aire amb una diferència de pressió de 50 Pa",
+    "El factor de guanys solars al mes de juliol amb proteccions activades",
+    "El consum d'energia primària total de l'edifici per metre quadrat",
+    "El coeficient global de transmissió de calor a través de l'envolupant"
+   ],
+   "correct": 3,
+   "explain": "L'HE 1 limita el COEFICIENT GLOBAL DE TRANSMISSIÓ DE CALOR (K), que mesura les pèrdues per transmissió del conjunt de l'envolupant per unitat de superfície i de diferència de temperatura. També limita el control solar (qsol;jul) i, en habitatges, la permeabilitat a l'aire (n50).",
+   "source": "CTE",
+   "article": "DB HE 1"
+  },
+  {
+   "id": "t132q7",
+   "theme": 132,
+   "block": 11,
+   "q": "El paràmetre n50 de l'HE 1 del CTE mesura:",
+   "options": [
+    "La permeabilitat a l'aire de l'envolupant amb una diferència de pressió de 50 Pa",
+    "La transmitància tèrmica de les obertures orientades al sud de l'edifici",
+    "El nombre de renovacions d'aire exigides per la qualitat de l'aire interior",
+    "La humitat relativa màxima admissible en els recintes habitables"
+   ],
+   "correct": 0,
+   "explain": "L'n50 és la RELACIÓ DE CANVIS D'AIRE amb una diferència de pressió de 50 Pa, que s'obté amb l'assaig de pressurització (blower door) i mesura l'ESTANQUITAT de l'envolupant; l'HE 1 en fixa un valor límit per als habitatges.",
+   "source": "CTE",
+   "article": "DB HE 1"
+  },
+  {
+   "id": "t132q8",
+   "theme": 132,
+   "block": 11,
+   "q": "La versió vigent del DB HE, que va introduir el concepte d'edifici de consum d'energia gairebé nul, la va aprovar:",
+   "options": [
+    "El RD 314/2006",
+    "El RD 732/2019",
+    "El RD 1027/2007",
+    "El RD 390/2021"
+   ],
+   "correct": 1,
+   "explain": "El RD 732/2019 va modificar el CTE i va aprovar el DB HE actual (amb HE 0 a HE 6), que defineix els requisits dels EDIFICIS DE CONSUM D'ENERGIA GAIREBÉ NUL. El RD 314/2006 va aprovar el CTE original; el RD 1027/2007, el RITE; i el RD 390/2021, la certificació energètica.",
+   "source": "CTE",
+   "article": "RD 732/2019"
+  },
+  {
+   "id": "t132q9",
+   "theme": 132,
+   "block": 11,
+   "q": "El control solar de l'HE 1 (qsol;jul) limita:",
+   "options": [
+    "Les pèrdues de calor a l'hivern a través dels vidres de les finestres",
+    "La contribució mínima de l'energia solar a l'aigua calenta sanitària",
+    "Els guanys solars al juliol amb les proteccions solars mòbils activades",
+    "La producció mínima de les plaques fotovoltaiques de l'edifici"
+   ],
+   "correct": 2,
+   "explain": "El paràmetre de CONTROL SOLAR qsol;jul limita els GUANYS SOLARS a través dels forats durant el mes de JULIOL, considerant les PROTECCIONS SOLARS MÒBILS activades, per reduir la demanda de refrigeració i el sobreescalfament.",
+   "source": "CTE",
+   "article": "DB HE 1"
+  },
+  {
+   "id": "t132q10",
+   "theme": 132,
+   "block": 11,
+   "q": "L'àmbit d'aplicació de l'HE 0 inclou:",
+   "options": [
+    "Només els edificis de titularitat pública de nova construcció",
+    "Qualsevol obra de manteniment o reparació d'edificis existents",
+    "Exclusivament els edificis d'habitatges de més de tres plantes",
+    "Els edificis de nova construcció, les ampliacions i els canvis d'ús"
+   ],
+   "correct": 3,
+   "explain": "L'HE 0 s'aplica als EDIFICIS DE NOVA CONSTRUCCIÓ i a les AMPLIACIONS d'edificis existents, així com als CANVIS D'ÚS i a les reformes de gran abast en els termes del DB. Les obres de simple manteniment o reparació no hi estan subjectes.",
+   "source": "CTE",
+   "article": "DB HE 0, ap. 1"
   }
  ]
 }
