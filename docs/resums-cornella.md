@@ -2497,3 +2497,277 @@ L'ENLLUMENAT PÚBLIC és un servei mínim obligatori de tots els municipis (art.
 - **ITC-BT-09**: Caiguda de tensió ≤ 3 %; Factor de potència ≥ 0,90; Cables 0,6/1 kV, ≥ 6 mm²; Diferencial ≤ 300 mA; terra cada 5 suports i al primer i últim
 - **REEEIE**: Qualificació A-G i etiqueta; EA-02 nivells; EA-03 resplendor; EA-06 manteniment; Regulació del flux
 - **Inspeccions**: > 5 kW: projecte, inspecció inicial i cada 5 anys
+
+---
+
+## Tema 128. Enllumenat públic: tipus de làmpades i característiques principals. Sistemes de telegestió. Contaminació lluminosa: normativa d'aplicació (Llei 6/2001 i Decret 190/2015). Estudis lumínics.
+*Bloc 10 · Específic · Baixa tensió i enllumenat públic*
+
+Normes: **L6_2001** (Llei 6/2001, de 31 de maig, d'ordenació ambiental de l'enllumenament per a la protecció del medi nocturn); **D190_2015** (Decret 190/2015, de 25 d'agost, de desplegament de la Llei 6/2001); **RD1890_2008** (RD 1890/2008, Reglament d'eficiència energètica en instal·lacions d'enllumenat exterior).
+
+L'enllumenat públic ha passat en pocs anys de les làmpades de descàrrega a la tecnologia LED i a la TELEGESTIÓ, amb grans estalvis energètics. Alhora, la llum artificial mal dirigida genera CONTAMINACIÓ LLUMINOSA, que a Catalunya regula la Llei 6/2001, d'ordenació ambiental de l'enllumenament per a la protecció del medi nocturn, desplegada pel Decret 190/2015. El tema demana les característiques de les fonts de llum, la telegestió, les zones de protecció i els estudis lumínics.
+
+### 1. Paràmetres de les fonts de llum
+| Paràmetre | Significat |
+|---|---|
+| Flux lluminós (lm) | Quantitat de llum emesa per la font |
+| Eficàcia lluminosa (lm/W) | Flux per unitat de potència consumida: indicador d'eficiència |
+| Temperatura de color (K) | To de la llum: càlida (baixa, < 3.300 K) o freda (alta, > 5.000 K) |
+| Índex de reproducció cromàtica (IRC o Ra) | Fidelitat dels colors (0-100) |
+| Vida útil | Hores de funcionament fins a una pèrdua de flux determinada |
+*Les temperatures de color CÀLIDES tenen menys component blava i afecten menys el medi nocturn.*
+
+### 2. Tipus de làmpades
+- VAPOR DE MERCURI: baixa eficàcia; la seva comercialització està prohibida a la UE per les normes d'ecodisseny.
+- VAPOR DE SODI D'ALTA PRESSIÓ (VSAP): llum groguenca, bona eficàcia i llarga durada; molt estesa a l'enllumenat viari fins a l'arribada del LED.
+- VAPOR DE SODI DE BAIXA PRESSIÓ: llum monocromàtica, molt eficient i poc contaminant per a l'observació astronòmica, però amb reproducció cromàtica nul·la.
+- HALOGENURS METÀL·LICS: llum blanca i bona reproducció cromàtica, per a zones de vianants i monumentals.
+- LED: alta eficàcia, llarga vida, encesa instantània, fàcil regulació i bon control òptic del flux; permet temperatures de color càlides.
+
+### 3. Sistemes de telegestió
+- Permeten l'ENCESA i l'APAGADA, la REGULACIÓ del flux per franges horàries o per presència i la MESURA DEL CONSUM.
+- Poden actuar a nivell de QUADRE (control de línies) o PUNT A PUNT (cada lluminària amb el seu node).
+- Comunicació per ona portadora (PLC), radiofreqüència, xarxes mòbils o protocols de lluminària (DALI i similars).
+- Generen ALARMES d'avaria i un INVENTARI georeferenciat, i faciliten el manteniment preventiu i la facturació real.
+
+### 4. Llei 6/2001 i Decret 190/2015: zones de protecció
+| Zona | Protecció | Àmbit |
+|---|---|---|
+| E1 | Màxima | Espais d'interès natural i àrees de valor astronòmic |
+| E2 | Alta | Àrees de sòl no urbanitzable fora de la zona E1 |
+| E3 | Moderada | Àrees de sòl urbà o urbanitzable |
+| E4 | Menor | Àrees de sòl urbà amb intensa activitat nocturna |
+*El MAPA DE LA PROTECCIÓ ENVERS LA CONTAMINACIÓ LLUMINOSA de Catalunya assigna les zones; els ajuntaments poden proposar-ne canvis.*
+
+Els límits del flux cap a l'hemisferi superior de les lluminàries (FHS) són més estrictes com més alta és la protecció; el RD 1890/2008 (ITC-EA-03) els fixa en el 1 % (E1), 5 % (E2), 15 % (E3) i 25 % (E4).
+
+### 5. Criteris de la normativa catalana
+- Objecte de la Llei 6/2001: mantenir les condicions naturals de les hores nocturnes, en benefici de la fauna, la flora i els ecosistemes; promoure l'eficiència energètica; evitar la intrusió lluminosa a l'entorn domèstic; i preservar la visió del cel.
+- Les lluminàries han d'estar dissenyades i instal·lades per evitar l'emissió de llum per sobre de l'horitzontal i limitar la llum intrusa.
+- S'estableix un RÈGIM D'HORARI DE NIT durant el qual l'enllumenat s'ha d'apagar o reduir, llevat del necessari per seguretat.
+- Es limita la llum amb component blava excessiva i es fixen condicions per a l'enllumenat ornamental, publicitari i de rètols.
+- Els projectes d'enllumenat exterior han d'incloure la justificació del compliment d'aquesta normativa.
+
+### 6. Estudis lumínics
+- Es calculen la LUMINÀNCIA mitjana (vies de trànsit rodat), la IL·LUMINÀNCIA mitjana (vianants, places), les UNIFORMITATS global i longitudinal, l'enlluernament pertorbador (increment de llindar TI) i la relació d'entorn.
+- Les dades d'entrada són la classe d'enllumenat de la via, la geometria (amplada, interdistància, altura, sortint), la fotometria de la lluminària i el FACTOR DE MANTENIMENT.
+- El resultat permet calcular l'ÍNDEX D'EFICIÈNCIA ENERGÈTICA i la qualificació energètica (A-G) del RD 1890/2008.
+- En substitucions a LED s'ha d'assegurar que es mantenen els nivells i les uniformitats, no només la potència.
+
+### Punts clau
+- **Fonts**: Eficàcia (lm/W), temperatura de color (K), IRC, vida útil; Mercuri prohibit; VSAP; baixa pressió monocromàtica; halogenurs; LED
+- **Telegestió**: Encesa, regulació, mesura, alarmes, inventari; A quadre o punt a punt
+- **Contaminació lluminosa**: Llei 6/2001 i Decret 190/2015; Zones E1 (màxima) a E4 (menor); FHS: 1 / 5 / 15 / 25 %; Horari de nit: apagada o reducció
+- **Estudis**: Luminància, il·luminància, uniformitats, TI; Factor de manteniment; índex d'eficiència i qualificació
+
+---
+
+## Tema 129. Subministrament elèctric i de gas natural. Estructura del mercat energètic. Tarifes, peatges d'accés i càrrecs. Distribució i comercialització. Nous subministraments i procediment de contractació.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **L24_2013** (Llei 24/2013, del sector elèctric); **LCSP** (Llei 9/2017 de contractes del sector públic).
+
+Els ajuntaments són grans consumidors d'electricitat (enllumenat, equipaments, bombament) i de gas natural (calefacció, ACS, piscines). Per contractar bé cal conèixer l'ESTRUCTURA DEL MERCAT ENERGÈTIC (Llei 24/2013 del sector elèctric i Llei 34/1998 del sector d'hidrocarburs), els components de la factura (TERME D'ENERGIA, TERME DE POTÈNCIA, PEATGES I CÀRRECS), el paper de distribuïdores i comercialitzadores i el procediment per als nous subministraments i la seva contractació pública.
+
+### 1. Estructura del sector elèctric (Llei 24/2013)
+| Activitat | Règim | Agents |
+|---|---|---|
+| GENERACIÓ | Lliure (competència) | Productors; mercat majorista gestionat per OMIE |
+| TRANSPORT | Regulada | Red Eléctrica, transportista únic i OPERADOR DEL SISTEMA |
+| DISTRIBUCIÓ | Regulada (monopoli natural per zona) | Distribuïdores: xarxes, connexions i lectures |
+| COMERCIALITZACIÓ | Lliure | Comercialitzadores: venda d'energia als consumidors |
+*La CNMC fixa la metodologia dels peatges; el Govern, la dels càrrecs.*
+
+### 2. Components de la factura elèctrica
+- TERME DE POTÈNCIA: per la potència contractada en cada període (€/kW i any).
+- TERME D'ENERGIA: per l'energia consumida en cada període (€/kWh), que inclou el preu de l'energia i els PEATGES i CÀRRECS.
+- PEATGES DE TRANSPORT I DISTRIBUCIÓ (fixats per la CNMC) i CÀRRECS (renovables, deute del sistema, compensació extrapeninsular, fixats pel Govern).
+- Impost especial sobre l'electricitat, lloguer del comptador i IVA; si escau, penalitzacions per EXCÉS DE POTÈNCIA i per ENERGIA REACTIVA (tema 130).
+
+### 3. Peatges d'accés en baixa i alta tensió
+| Peatge | Àmbit | Períodes |
+|---|---|---|
+| 2.0TD | Baixa tensió fins a 15 kW | 3 períodes d'energia (punta, pla, vall) i 2 de potència |
+| 3.0TD | Baixa tensió de més de 15 kW | 6 períodes d'energia i de potència |
+| 6.1TD i següents | Alta tensió (a partir d'1 kV) | 6 períodes |
+*Els períodes depenen de l'hora, del dia (feiners o festius) i de la temporada.*
+
+### 4. Gas natural (Llei 34/1998)
+- El sector també separa les activitats REGULADES (transport, distribució, regasificació, emmagatzematge) de les LLIURES (aprovisionament i comercialització).
+- El GESTOR TÈCNIC DEL SISTEMA és Enagás; les distribuïdores gestionen les xarxes locals.
+- La factura inclou un TERME FIX (segons el peatge, determinat pel consum anual) i un TERME VARIABLE per l'energia consumida, més l'impost d'hidrocarburs i l'IVA.
+- Hi ha una TARIFA D'ÚLTIM RECURS (TUR) per a consumidors de baix consum i el mercat lliure per a la resta.
+
+### 5. Nous subministraments
+- Cal sol·licitar a la DISTRIBUÏDORA l'ACCÉS i la CONNEXIÓ a la xarxa, amb la potència sol·licitada; la distribuïdora informa de les condicions tècniques i econòmiques (drets d'escomesa i, si cal, extensió de xarxa).
+- Cada punt de subministrament s'identifica amb el CUPS (codi universal del punt de subministrament).
+- La instal·lació ha de disposar del CERTIFICAT D'INSTAL·LACIÓ diligenciat (REBT, ITC-BT-04) per poder contractar l'energia.
+- Amb la xarxa connectada, el titular contracta l'energia i la potència amb una COMERCIALITZADORA, que tramita el contracte d'accés davant la distribuïdora.
+
+### 6. Contractació pública de l'energia
+- La compra d'electricitat i gas és un CONTRACTE DE SUBMINISTRAMENT (LCSP), que s'ha de licitar segons el valor estimat.
+- És habitual l'adhesió a CENTRALS DE CONTRACTACIÓ o ACORDS MARC agregats (per exemple, els de l'Associació Catalana de Municipis o de la Diputació), que milloren el preu.
+- Els plecs poden fixar preu fix o indexat al mercat majorista, garanties d'origen RENOVABLE i serveis d'informació de consums.
+- Cal fer un INVENTARI de tots els CUPS municipals amb les seves potències i peatges per optimitzar el contracte (tema 130).
+
+### Punts clau
+- **Sector elèctric**: Lliures: generació i comercialització; Regulades: transport (Red Eléctrica) i distribució; OMIE: operador del mercat
+- **Factura**: Potència + energia + peatges (CNMC) + càrrecs (Govern) + impostos; Excessos de potència i reactiva
+- **Peatges**: 2.0TD ≤ 15 kW: 3 períodes d'energia i 2 de potència; 3.0TD > 15 kW BT: 6 períodes; 6.1TD alta tensió
+- **Gas i contractació**: Llei 34/1998; Enagás gestor tècnic; TUR; Accés i connexió a la distribuïdora; CUPS; Contracte de subministrament; centrals de compra
+
+---
+
+## Tema 130. Mesura i control dels consums elèctrics. Optimització de tarifes. Maxímetre. L'energia reactiva i la millora del factor de potència.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **L24_2013** (Llei 24/2013, del sector elèctric); **REBT** (RD 842/2002, Reglament electrotècnic per a baixa tensió (REBT)).
+
+Controlar el consum és el primer pas per reduir la factura energètica municipal. El tema tracta els EQUIPS DE MESURA (comptadors intel·ligents i punts de mesura), el MAXÍMETRE i els excessos de potència, l'ENERGIA REACTIVA i la seva compensació amb bateries de condensadors, i les estratègies d'OPTIMITZACIÓ DE TARIFES: ajust de potències, discriminació horària i desplaçament de consums.
+
+### 1. Equips i punts de mesura
+- Els comptadors de baixa tensió fins a 15 kW són avui COMPTADORS INTEL·LIGENTS integrats en sistemes de TELEGESTIÓ, amb lectura remota i corbes de càrrega horàries.
+- Els punts de mesura es classifiquen en TIPUS 1 a 5 segons la potència i l'energia (els tipus 5 són els de potència fins a 15 kW).
+- Les dades de consum es poden obtenir de la distribuïdora (corbes horàries o quartohoràries), cosa que permet analitzar el perfil de cada equipament.
+- Els SISTEMES DE MONITORATGE propis (subcomptadors, analitzadors de xarxa, plataformes energètiques) permeten detectar consums anòmals.
+
+### 2. Potència contractada i maxímetre
+- La POTÈNCIA CONTRACTADA és la que el consumidor pot demanar a la xarxa i es paga pel TERME DE POTÈNCIA.
+- El MAXÍMETRE registra la POTÈNCIA MÀXIMA demandada en intervals de 15 MINUTS en cada període.
+- En els peatges amb maxímetre (subministraments de més de 15 kW), si la potència demandada supera la contractada es factura un EXCÉS DE POTÈNCIA; en els de fins a 15 kW, el límit l'imposa l'interruptor de control de potència del comptador.
+- Una potència contractada SOBREDIMENSIONADA encareix el terme fix; una d'INFRADIMENSIONADA genera excessos o talls.
+
+### 3. Energia reactiva
+- Els motors, transformadors i equips de descàrrega consumeixen ENERGIA REACTIVA, que no fa treball útil però circula per la xarxa i provoca pèrdues.
+- El FACTOR DE POTÈNCIA (cos φ) relaciona la potència activa i l'aparent; com més proper a 1, millor.
+- En els subministraments de més de 15 kW es penalitza la reactiva quan el cos φ és INFERIOR A 0,95, amb un preu més alt si és inferior a 0,80.
+- La correcció es fa amb BATERIES DE CONDENSADORS (fixes o automàtiques), dimensionades amb Q = P × (tg φ1 − tg φ2).
+
+### 4. Optimització de tarifes
+| Mesura | Efecte |
+|---|---|
+| Ajustar la potència contractada a cada període | Reduir el terme fix sense provocar excessos |
+| Desplaçar consums a períodes vall | Reduir el cost de l'energia (bombaments, recàrregues, ACS) |
+| Compensar l'energia reactiva | Eliminar recàrrecs i reduir pèrdues |
+| Agrupar o donar de baixa CUPS sense ús | Eliminar termes fixos innecessaris |
+| Autoconsum fotovoltaic | Reduir l'energia comprada a la xarxa en hores solars |
+*La revisió periòdica de les factures (auditoria de facturació) detecta errors de lectura, peatges mal assignats i potències inadequades.*
+
+### 5. Gestió energètica municipal
+- Cal un INVENTARI de punts de subministrament (CUPS) amb tarifa, potència i consum, vinculat a cada equipament o quadre d'enllumenat.
+- Els indicadors de seguiment més habituals són el consum per superfície (kWh/m²), per usuari o per hora d'ús, i el cost per equipament.
+- El seguiment mensual permet comparar amb anys anteriors (corregint per graus-dia) i verificar els estalvis de les actuacions.
+- Aquestes dades alimenten els PLANS D'ESTALVI i el PAESC (temes 134 i 135).
+
+### Punts clau
+- **Mesura**: Comptadors intel·ligents i telegestió; Punts de mesura tipus 1-5 (tipus 5 ≤ 15 kW); Corbes horàries de la distribuïdora
+- **Maxímetre**: Potència màxima en intervals de 15 min; Excessos de potència en subministraments > 15 kW
+- **Reactiva**: Penalització si cos φ < 0,95; més si < 0,80; Bateries de condensadors: Q = P (tg φ1 − tg φ2)
+- **Optimització**: Ajustar potències, desplaçar consums, compensar reactiva; Inventari de CUPS i auditoria de factures
+
+---
+
+## Tema 131. Mesures d'eficiència energètica, d'estalvi i altres criteris ambientals a incorporar als diferents edificis i instal·lacions municipals. Criteris generals per a l'estalvi energètic en els edificis públics.
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)); **CTE** (RD 314/2006, Codi tècnic de l'edificació); **L7_2021** (Llei 7/2021, de canvi climàtic i transició energètica (estatal)); **L16_2017** (Llei 16/2017, de l'1 d'agost, del canvi climàtic (Catalunya)).
+
+Les administracions han de ser EXEMPLARS en eficiència energètica: les directives europees d'eficiència energètica i d'eficiència dels edificis, la Llei 7/2021 de canvi climàtic i la Llei catalana 16/2017 els imposen objectius de renovació i de reducció de consums. Per al cap de manteniment, això es tradueix en mesures concretes en l'envolupant, la il·luminació, la climatització, el control i les renovables, i en criteris de COMPRA PÚBLICA VERDA.
+
+### 1. Marc i objectius
+- Directiva d'eficiència energètica (UE) 2023/1791: els organismes públics han de renovar cada any com a mínim el 3 % de la superfície dels seus edificis per convertir-los en edificis de consum gairebé nul o de zero emissions, i reduir el consum final d'energia del conjunt del sector públic.
+- Directiva (UE) 2024/1275 d'eficiència energètica dels edificis: els edificis NOUS de propietat pública han de ser de ZERO EMISSIONS a partir de 2028 (tots els nous, a partir de 2030).
+- Llei 7/2021 i Llei 16/2017 de Catalunya: objectius de reducció d'emissions i d'impuls de les renovables i de l'eficiència en el sector públic.
+- El RITE fixa les LIMITACIONS DE TEMPERATURA en edificis d'ús públic (IT 3.8): calefacció no superior a 21 °C i refrigeració no inferior a 26 °C.
+
+### 2. Envolupant tèrmica
+- AÏLLAMENT de façanes (preferentment per l'exterior, sistemes SATE), cobertes i terres.
+- Substitució de FUSTERIES i vidres per altres amb millor transmitància i control solar.
+- Reducció de PONTS TÈRMICS i millora de l'ESTANQUITAT a l'aire.
+- PROTECCIONS SOLARS (para-sols, lames, vegetació) per reduir la demanda de refrigeració.
+
+### 3. Instal·lacions i il·luminació
+| Àmbit | Mesures |
+|---|---|
+| Il·luminació | LED, detectors de presència, regulació segons la llum natural, sectorització |
+| Climatització | Bombes de calor d'alta eficiència, recuperació de calor de l'aire d'extracció, free-cooling, aïllament de canonades |
+| ACS i piscines | Solar tèrmica, bomba de calor, mantes tèrmiques als vasos, recuperació de calor |
+| Motors i bombes | Variadors de freqüència i motors d'alta eficiència |
+| Renovables | Fotovoltaica d'autoconsum, solar tèrmica, biomassa, geotèrmia |
+*Les mesures es prioritzen segons el període de retorn i la reducció d'emissions.*
+
+### 4. Control i gestió
+- SISTEMES DE GESTIÓ D'EDIFICIS (BMS o SCADA) per programar horaris, consignes i alarmes, i telegestionar els equipaments.
+- MONITORATGE dels consums i indicadors (kWh/m², kWh/usuari) amb una plataforma energètica municipal.
+- Formació i implicació dels usuaris (bones pràctiques, horaris, consignes) i designació d'un responsable energètic per equipament.
+- Comptabilització de consums per equipament i per ús (calefacció, refrigeració, il·luminació, ACS) per detectar desviacions i prioritzar inversions.
+- Manteniment preventiu orientat a l'eficiència (neteja de filtres, ajust de cremadors, equilibrat).
+
+### 5. Instruments de contractació
+- CONTRACTES DE SERVEIS ENERGÈTICS (ESE): una empresa inverteix en millores i cobra a partir dels estalvis garantits, amb mesura i verificació.
+- COMPRA PÚBLICA VERDA: criteris ambientals als plecs (etiquetes energètiques, eficiència mínima, cicle de vida), a l'empara dels arts. 126-127 i 145 LCSP.
+- Subvencions i fons (programes europeus, IDAE, Generalitat) per finançar rehabilitacions i renovables.
+- Certificació d'eficiència energètica dels edificis públics i exhibició de l'etiqueta (tema 134).
+
+### Punts clau
+- **Objectius**: Renovació del 3 % anual de la superfície pública (Directiva 2023/1791); Edificis públics nous de zero emissions des de 2028; RITE: calefacció ≤ 21 °C, refrigeració ≥ 26 °C en ús públic
+- **Mesures**: Envolupant: aïllament, fusteries, ponts tèrmics, proteccions solars; LED + presència + llum natural; Bomba de calor, recuperació, variadors, renovables
+- **Gestió**: BMS/SCADA i monitoratge; Contractes de serveis energètics; Compra pública verda (arts. 126-127 i 145 LCSP)
+
+---
+
+## Tema 132. CTE: Document bàsic HE (Estalvi d'energia) (I). Limitació del consum energètic (HE 0), limitació de la demanda energètica (HE 1) i rendiment de les instal·lacions tèrmiques (HE 2).
+*Bloc 11 · Específic · Energia, eficiència i renovables*
+
+Normes: **CTE** (RD 314/2006, Codi tècnic de l'edificació); **RITE** (RD 1027/2007, Reglament d'instal·lacions tèrmiques en els edificis (RITE)).
+
+El Document bàsic HE (Estalvi d'energia) del CTE, en la versió del RD 732/2019, persegueix que els edificis tinguin un CONSUM D'ENERGIA gairebé nul. Aquest primer tema tracta la limitació del CONSUM (HE 0), el control de la DEMANDA a través de l'envolupant (HE 1) i el RENDIMENT de les instal·lacions tèrmiques (HE 2, que remet al RITE). Els conceptes de zona climàtica, energia primària no renovable i transmitància són clau.
+
+### 1. Estructura del DB HE
+| Secció | Exigència |
+|---|---|
+| HE 0 | Limitació del CONSUM energètic |
+| HE 1 | Condicions per al control de la DEMANDA energètica |
+| HE 2 | Condicions de les INSTAL·LACIONS TÈRMIQUES (remet al RITE) |
+| HE 3 | Condicions de les instal·lacions d'IL·LUMINACIÓ |
+| HE 4 | Contribució mínima d'energia RENOVABLE per cobrir la demanda d'ACS |
+| HE 5 | Generació mínima d'energia ELÈCTRICA procedent de fonts renovables |
+| HE 6 | Dotació mínima per a la RECÀRREGA de vehicles elèctrics |
+*L'exigència bàsica és l'art. 15 de la part I del CTE.*
+
+### 2. Zones climàtiques
+- Cada localitat té una ZONA CLIMÀTICA formada per una LLETRA, que indica la severitat d'HIVERN (α, A, B, C, D, E), i un NÚMERO, que indica la severitat d'ESTIU (1 a 4).
+- La zona depèn de la capital de província i de l'altitud; Barcelona i el seu entorn costaner, com Cornellà, són zona C2.
+- Les exigències de transmitància, consum i control solar són més estrictes com més severa és la zona.
+
+### 3. HE 0: limitació del consum
+- Es limita el CONSUM D'ENERGIA PRIMÀRIA NO RENOVABLE (Cep,nren) i el CONSUM D'ENERGIA PRIMÀRIA TOTAL (Cep,tot), en kWh/m²·any.
+- Els valors límit depenen de la zona climàtica, de l'ús (residencial privat o altres usos) i, en altres usos, de la intensitat d'ús.
+- S'aplica als edificis de NOVA CONSTRUCCIÓ, a les AMPLIACIONS i als CANVIS D'ÚS i reformes de gran abast.
+- El càlcul es fa amb programes reconeguts (eina unificada LIDER-CALENER o equivalents), que consideren calefacció, refrigeració, ACS, ventilació i, en terciari, il·luminació.
+
+### 4. HE 1: control de la demanda
+| Indicador | Què limita |
+|---|---|
+| K (coeficient global de transmissió de calor) | Les pèrdues per transmissió del conjunt de l'envolupant |
+| qsol;jul (control solar) | Els guanys solars al juliol amb les proteccions mòbils activades |
+| n50 (relació de canvis d'aire a 50 Pa) | La permeabilitat a l'aire de l'envolupant (habitatges) |
+| Transmitàncies (U) d'elements | Valors màxims per a façanes, cobertes, terres i forats |
+*També es limiten les descompensacions entre unitats d'ús i les condensacions intersticials i superficials.*
+
+### 5. HE 2: rendiment de les instal·lacions tèrmiques
+- Els edificis han de disposar d'instal·lacions tèrmiques apropiades per garantir el benestar dels ocupants.
+- Aquesta exigència es desenvolupa en el REGLAMENT D'INSTAL·LACIONS TÈRMIQUES EN ELS EDIFICIS (RITE), que fixa el rendiment dels generadors, l'aïllament de xarxes, el control i la recuperació d'energia (temes 140 a 143).
+- La justificació de l'HE 2 es fa, per tant, d'acord amb el RITE i els seus procediments.
+
+### 6. Edificis de consum gairebé nul
+- El CTE 2019 defineix l'EDIFICI DE CONSUM D'ENERGIA GAIREBÉ NUL com el que compleix les exigències del DB HE per a edificis nous.
+- Combina una DEMANDA molt baixa (envolupant eficient) amb INSTAL·LACIONS eficients i aportació de RENOVABLES.
+- La Directiva (UE) 2024/1275 avança cap als EDIFICIS DE ZERO EMISSIONS, exigibles als edificis públics nous a partir de 2028.
+- En la rehabilitació d'edificis existents, el DB HE s'aplica als elements intervinguts, amb criteris de flexibilitat quan no és viable.
+
+### Punts clau
+- **Estructura**: HE0 consum, HE1 demanda, HE2 tèrmiques (RITE), HE3 il·luminació, HE4 ACS renovable, HE5 electricitat renovable, HE6 recàrrega
+- **Zones**: Lletra hivern (α-E) + número estiu (1-4); Cornellà: C2
+- **HE 0 i HE 1**: Cep,nren i Cep,tot (kWh/m²·any); K, qsol;jul, n50 i transmitàncies
+- **nZEB**: Compleix l'HE per a edificis nous; Públics de zero emissions des de 2028
