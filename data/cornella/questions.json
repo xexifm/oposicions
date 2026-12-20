@@ -19202,6 +19202,966 @@
    "explain": "El DB HR exclou del seu àmbit els recintes i edificis de pública concurrència destinats a ESPECTACLES (auditoris, sales de música, teatres, cinemes), que són objecte d'un ESTUDI ESPECIAL en cada cas, així com les aules i sales de conferències de volum superior a 350 m³.",
    "source": "CTE",
    "article": "DB HR, àmbit"
+  },
+  {
+   "id": "t113q11",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, les barreres de protecció no han de tenir obertures que puguin ser travessades per una esfera de diàmetre:",
+   "options": [
+    "15 cm",
+    "5 cm",
+    "20 cm",
+    "10 cm"
+   ],
+   "correct": 3,
+   "explain": "El DB SUA 1, apartat 3.2.3, exigeix que les BARRERES DE PROTECCIÓ en zones on hi pugui haver infants no siguin escalables i NO TINGUIN OBERTURES que puguin ser travessades per una ESFERA DE 10 CM de diàmetre (excepte els triangles entre graó i barana, amb condicions).",
+   "source": "CTE",
+   "article": "DB SUA 1, apt. 3.2.3"
+  },
+  {
+   "id": "t113q12",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, en les escales d'ús general l'estesa (petja) ha de mesurar com a mínim:",
+   "options": [
+    "28 cm",
+    "25 cm",
+    "30 cm",
+    "22 cm"
+   ],
+   "correct": 0,
+   "explain": "El DB SUA 1, apartat 4.2.1, fixa en les ESCALES D'ÚS GENERAL una ESTESA MÍNIMA DE 28 CM i una contrapetja entre 13 i 17,5 cm (18,5 cm en edificis existents), complint la relació 54 cm ≤ 2C + H ≤ 70 cm; no s'admeten graons sense contrapetja en itineraris accessibles.",
+   "source": "CTE",
+   "article": "DB SUA 1, apt. 4.2.1"
+  },
+  {
+   "id": "t113q13",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, l'altura màxima que pot salvar un tram d'escala en zones d'ús públic és:",
+   "options": [
+    "3,20 m",
+    "2,25 m",
+    "1,80 m",
+    "2,50 m"
+   ],
+   "correct": 1,
+   "explain": "El DB SUA 1, apartat 4.2.2, limita l'ALTURA QUE POT SALVAR UN TRAM a 2,25 M en zones d'ÚS PÚBLIC i sempre que no hi hagi ascensor alternatiu, i a 3,20 m en la resta de casos; cada tram ha de tenir com a mínim 3 graons.",
+   "source": "CTE",
+   "article": "DB SUA 1, apt. 4.2.2"
+  },
+  {
+   "id": "t113q14",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, el pendent màxim d'una rampa que no pertany a un itinerari accessible és:",
+   "options": [
+    "10 %",
+    "8 %",
+    "12 %",
+    "16 %"
+   ],
+   "correct": 2,
+   "explain": "El DB SUA 1, apartat 4.3.1, fixa el PENDENT MÀXIM de les rampes en el 12 % amb caràcter general; en ITINERARIS ACCESSIBLES el límit és del 10 % (fins a 3 m), 8 % (fins a 6 m) o 6 %, i en rampes per a vehicles d'aparcament també usades per persones, el 16 %.",
+   "source": "CTE",
+   "article": "DB SUA 1, apt. 4.3.1"
+  },
+  {
+   "id": "t113q15",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 1, les rampes de circulació de vehicles en aparcaments previstes també per a persones poden tenir un pendent màxim del:",
+   "options": [
+    "12 %",
+    "20 %",
+    "10 %",
+    "16 %"
+   ],
+   "correct": 3,
+   "explain": "El DB SUA 1, apartat 4.3.1, admet en les RAMPES PER A CIRCULACIÓ DE VEHICLES en aparcaments que també estiguin previstes per a la circulació de persones (i no pertanyin a un itinerari accessible) un PENDENT MÀXIM DEL 16 %; en la resta de rampes el màxim és el 12 %.",
+   "source": "CTE",
+   "article": "DB SUA 1, apt. 4.3.1"
+  },
+  {
+   "id": "t113q16",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 2, l'altura lliure de pas en zones de circulació d'ús no restringit ha de ser com a mínim:",
+   "options": [
+    "2,20 m",
+    "2,10 m",
+    "2,00 m",
+    "2,50 m"
+   ],
+   "correct": 0,
+   "explain": "El DB SUA 2, apartat 1.1, exigeix una ALTURA LLIURE DE PAS mínima de 2,10 m en zones d'ús restringit i de 2,20 M EN LA RESTA; als llindars de les portes l'altura lliure ha de ser com a mínim de 2,00 m, i els elements fixos que sobresurtin han d'estar a més de 2,20 m.",
+   "source": "CTE",
+   "article": "DB SUA 2, apt. 1.1"
+  },
+  {
+   "id": "t113q17",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 4, l'enllumenat normal ha de proporcionar en zones interiors de circulació una il·luminància mínima de:",
+   "options": [
+    "20 lux",
+    "100 lux",
+    "50 lux",
+    "200 lux"
+   ],
+   "correct": 1,
+   "explain": "El DB SUA 4, apartat 1, exigeix a cada zona una instal·lació d'enllumenat capaç de proporcionar, mesurada a nivell del terra, almenys 20 LUX en zones EXTERIORS i 100 LUX en zones INTERIORS, excepte aparcaments interiors, on n'hi ha prou amb 50 lux, amb una uniformitat mínima del 40 %.",
+   "source": "CTE",
+   "article": "DB SUA 4, apt. 1"
+  },
+  {
+   "id": "t113q18",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 4, en els punts on hi ha equips de seguretat i instal·lacions de protecció contra incendis d'ús manual, l'enllumenat d'emergència ha de donar com a mínim:",
+   "options": [
+    "1 lux",
+    "0,5 lux",
+    "5 lux",
+    "10 lux"
+   ],
+   "correct": 2,
+   "explain": "El DB SUA 4, apartat 2.3, exigeix a l'ENLLUMENAT D'EMERGÈNCIA 1 lux a l'eix dels recorreguts d'evacuació i una il·luminància horitzontal de 5 LUX als punts on hi ha EQUIPS DE SEGURETAT, instal·lacions de protecció contra incendis d'ús manual i quadres de distribució de l'enllumenat.",
+   "source": "CTE",
+   "article": "DB SUA 4, apt. 2.3"
+  },
+  {
+   "id": "t113q19",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 8, cal una instal·lació de protecció contra el llamp quan:",
+   "options": [
+    "L'edifici té més de quatre plantes sobre rasant",
+    "L'edifici es troba en una zona de risc sísmic",
+    "La coberta és metàl·lica i té més de 1.000 m²",
+    "La freqüència esperada d'impactes Ne supera el risc admissible Na"
+   ],
+   "correct": 3,
+   "explain": "El DB SUA 8 exigeix una INSTAL·LACIÓ DE PROTECCIÓ CONTRA EL LLAMP quan la FREQÜÈNCIA ESPERADA D'IMPACTES Ne és superior al RISC ADMISSIBLE Na, i en tot cas en edificis on es manipulen substàncies tòxiques, radioactives, altament inflamables o explosives, i en els de més de 43 m d'alçada.",
+   "source": "CTE",
+   "article": "DB SUA 8"
+  },
+  {
+   "id": "t113q20",
+   "theme": 113,
+   "block": 8,
+   "q": "Segons el DB SUA 3, la força d'obertura de les portes de sortida, excepte en itineraris accessibles, ha de ser com a màxim de:",
+   "options": [
+    "140 N",
+    "25 N",
+    "65 N",
+    "250 N"
+   ],
+   "correct": 0,
+   "explain": "El DB SUA 3, apartat 2, limita la FORÇA D'OBERTURA de les portes de sortida a 140 N com a màxim, excepte en els ITINERARIS ACCESSIBLES, en què s'aplica el que estableix l'annex A del DB SUA (25 N en general i 65 N en portes resistents al foc).",
+   "source": "CTE",
+   "article": "DB SUA 3, apt. 2"
+  },
+  {
+   "id": "t114q11",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 19.1 del Codi d'accessibilitat (Decret 209/2023), les zones d'aparcament a la via pública han de reservar places accessibles en una proporció mínima de:",
+   "options": [
+    "Una per cada 50 places o fracció",
+    "Una per cada 30 places o fracció",
+    "Una per cada 40 places o fracció",
+    "Una per cada 100 places o fracció"
+   ],
+   "correct": 1,
+   "explain": "L'art. 19.1 del Decret 209/2023 obliga les zones d'APARCAMENT a la VIA PÚBLICA o en espais lliures d'ús públic a reservar places accessibles per a titulars de targeta en una proporció mínima d'UNA PER CADA 30 PLACES o fracció, sense comptar les reserves individuals.",
+   "source": "D209_2023",
+   "article": "Art. 19.1 Decret 209/2023"
+  },
+  {
+   "id": "t114q12",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 20.2 del Decret 209/2023, un pàrquing públic a l'aire lliure de fins a 200 places ha de reservar:",
+   "options": [
+    "1 plaça accessible cada 50 places o fracció",
+    "1 plaça accessible cada 25 places o fracció",
+    "1 plaça accessible cada 33 places o fracció",
+    "2 places accessibles en qualsevol cas"
+   ],
+   "correct": 2,
+   "explain": "L'art. 20.2 del Decret 209/2023 fixa per als PÀRQUINGS PÚBLICS a l'aire lliure: fins a 200 places, 1 PLAÇA ACCESSIBLE CADA 33 o fracció; de 201 a 1.000, 6 places més 1 per cada 100 que superin les 200; i a partir de 1.001, 14 places més 1 per cada 200 que superin les 1.000.",
+   "source": "D209_2023",
+   "article": "Art. 20.2 Decret 209/2023"
+  },
+  {
+   "id": "t114q13",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 22.1 del Decret 209/2023, els serveis higiènics d'ús públic en espais urbans han de tenir una cambra higiènica accessible per cada:",
+   "options": [
+    "5 unitats o fracció del mateix bloc",
+    "20 unitats o fracció del mateix bloc",
+    "Bloc de serveis, sigui quin sigui",
+    "10 unitats o fracció del mateix bloc"
+   ],
+   "correct": 3,
+   "explain": "L'art. 22.1 del Decret 209/2023 exigeix que els SERVEIS HIGIÈNICS D'ÚS PÚBLIC, permanents o provisionals, instal·lats en espais urbans disposin d'UNA CAMBRA HIGIÈNICA ACCESSIBLE PER CADA 10 UNITATS o fracció que formin part del mateix bloc de serveis.",
+   "source": "D209_2023",
+   "article": "Art. 22.1 Decret 209/2023"
+  },
+  {
+   "id": "t114q14",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 25 del Decret 209/2023, si la runa d'una obra s'ha d'ubicar a la vorera, cal deixar un pas lliure mínim de:",
+   "options": [
+    "0,90 m",
+    "1,20 m",
+    "1,50 m",
+    "0,60 m"
+   ],
+   "correct": 0,
+   "explain": "L'art. 25 del Decret 209/2023 (rases i obres a la via pública) disposa que el material i la runa s'ubiquin preferentment a la calçada; si és imprescindible fer-ho a la VORERA, cal deixar un PAS LLIURE DE 0,90 M i respectar 1,20 m davant de qualsevol accés, amb senyalització i protecció.",
+   "source": "D209_2023",
+   "article": "Art. 25 Decret 209/2023"
+  },
+  {
+   "id": "t114q15",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 18.12 del Decret 209/2023, les grades i zones per a espectadors a l'espai públic han de tenir una plaça accessible per cada:",
+   "options": [
+    "30 places o fracció",
+    "40 places o fracció",
+    "50 places o fracció",
+    "100 places o fracció"
+   ],
+   "correct": 1,
+   "explain": "L'art. 18.12 del Decret 209/2023 exigeix que les GRADES i zones habilitades per a espectadors en l'espai urbà tinguin UNA PLAÇA ACCESSIBLE PER CADA 40 PLACES o fracció, reservada a persones usuàries de cadira de rodes o de productes de suport, amb les dimensions de l'annex corresponent.",
+   "source": "D209_2023",
+   "article": "Art. 18.12 Decret 209/2023"
+  },
+  {
+   "id": "t114q16",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 48 del Decret 209/2023, en un recinte de fins a 300 places cal reservar places d'espectador accessibles en la proporció de:",
+   "options": [
+    "1 cada 33 seients o fracció",
+    "1 cada 100 seients o fracció",
+    "1 cada 50 seients o fracció",
+    "1 cada 25 seients o fracció"
+   ],
+   "correct": 2,
+   "explain": "L'art. 48 del Decret 209/2023 fixa les PLACES D'ESPECTADOR ACCESSIBLES: en recintes de 0 a 300 places, 1 CADA 50 SEIENTS o fracció; de 301 a 2.000, 6 places més 1 cada 100 seients que excedeixin de 300; i de 2.001 a 20.000, 23 places més 1 cada 200 que excedeixin de 2.000.",
+   "source": "D209_2023",
+   "article": "Art. 48 Decret 209/2023"
+  },
+  {
+   "id": "t114q17",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 37.7 del Decret 209/2023, les plantes amb una alçària d'evacuació superior a 28 m han de disposar d'un ascensor d'emergència accessible per cada:",
+   "options": [
+    "500 ocupants o fracció",
+    "2.000 ocupants o fracció",
+    "Planta de l'edifici",
+    "1.000 ocupants o fracció"
+   ],
+   "correct": 3,
+   "explain": "L'art. 37.7 del Decret 209/2023 exigeix que les plantes amb una ALÇÀRIA D'EVACUACIÓ SUPERIOR A 28 M disposin d'un ASCENSOR D'EMERGÈNCIA ACCESSIBLE per cada 1.000 OCUPANTS o fracció de l'edifici, sense comptar les plantes amb sortida directa a un espai exterior segur.",
+   "source": "D209_2023",
+   "article": "Art. 37.7 Decret 209/2023"
+  },
+  {
+   "id": "t114q18",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 68 de la Llei 13/2014, les infraccions greus en matèria d'accessibilitat se sancionen amb multes de:",
+   "options": [
+    "6.001 a 30.000 euros",
+    "301 a 6.000 euros",
+    "30.001 a 300.000 euros",
+    "3.001 a 60.000 euros"
+   ],
+   "correct": 0,
+   "explain": "L'art. 68 de la Llei 13/2014 fixa les SANCIONS: infraccions LLEUS de 301 a 6.000 euros, GREUS DE 6.001 A 30.000 EUROS i MOLT GREUS de 30.001 a 300.000 euros; les molt greus amb sanció superior a 200.000 euros les resol el Govern (art. 75.1.e).",
+   "source": "L13_2014",
+   "article": "Art. 68 Llei 13/2014"
+  },
+  {
+   "id": "t114q19",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 75.1 de la Llei 13/2014, l'òrgan competent per sancionar les infraccions lleus per ús fraudulent d'una targeta d'aparcament és:",
+   "options": [
+    "El conseller competent en accessibilitat",
+    "L'alcalde del municipi on té lloc la infracció",
+    "El secretari general del departament",
+    "El Govern de la Generalitat per acord"
+   ],
+   "correct": 1,
+   "explain": "L'art. 75.1 de la Llei 13/2014 atribueix a l'ALCALDE DEL MUNICIPI ON TÉ LLOC LA INFRACCIÓ la incoació i resolució de les infraccions LLEUS derivades de l'ÚS FRAUDULENT de la TARGETA D'APARCAMENT; la resta de lleus i les greus corresponen al secretari general del departament i les molt greus al conseller.",
+   "source": "L13_2014",
+   "article": "Art. 75.1 Llei 13/2014"
+  },
+  {
+   "id": "t114q20",
+   "theme": 114,
+   "block": 8,
+   "q": "Segons l'art. 1 del Decret 209/2023, el Codi d'accessibilitat de Catalunya té per objecte, entre d'altres:",
+   "options": [
+    "Modificar el Codi tècnic de l'edificació",
+    "Regular les llicències d'obres municipals",
+    "Desplegar la Llei 13/2014, d'accessibilitat",
+    "Aprovar el pla d'accessibilitat de cada municipi"
+   ],
+   "correct": 2,
+   "explain": "L'art. 1 del Decret 209/2023 estableix que el CODI D'ACCESSIBILITAT DE CATALUNYA DESPLEGA LA LLEI 13/2014, de 30 d'octubre, i en fixa les condicions d'accessibilitat dels espais d'ús públic, els edificis, els mitjans de transport, els productes, els serveis i la comunicació.",
+   "source": "D209_2023",
+   "article": "Art. 1 Decret 209/2023"
+  },
+  {
+   "id": "t115q11",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), els ascensors d'edificis d'ús industrial o de pública concurrència s'han d'inspeccionar periòdicament:",
+   "options": [
+    "Cada quatre anys",
+    "Cada sis anys",
+    "Cada any",
+    "Cada dos anys"
+   ],
+   "correct": 3,
+   "explain": "La ITC AEM 1 del RD 355/2024 fixa les INSPECCIONS PERIÒDIQUES per organisme de control: CADA DOS ANYS en edificis d'ÚS INDUSTRIAL o de PÚBLICA CONCURRÈNCIA, cada quatre anys en edificis de més de vint habitatges o més de quatre plantes servides, i cada sis anys en la resta.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 11.4"
+  },
+  {
+   "id": "t115q12",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), un ascensor d'un edifici de més de vint habitatges s'ha d'inspeccionar periòdicament:",
+   "options": [
+    "Cada quatre anys",
+    "Cada dos anys",
+    "Cada sis anys",
+    "Cada tres anys"
+   ],
+   "correct": 0,
+   "explain": "La ITC AEM 1 del RD 355/2024 estableix inspeccions CADA QUATRE ANYS per als ascensors d'edificis de MÉS DE VINT HABITATGES o amb MÉS DE QUATRE PLANTES SERVIDES; cada dos anys en ús industrial o pública concurrència i cada sis anys en els altres casos.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 11.4"
+  },
+  {
+   "id": "t115q13",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), les revisions presencials de manteniment preventiu d'un ascensor d'un equipament públic s'han de fer:",
+   "options": [
+    "Cada quatre mesos com a mínim",
+    "Cada mes, amb entre 20 i 45 dies entre revisions",
+    "Cada sis mesos amb un informe anual",
+    "Cada any, coincidint amb la inspecció"
+   ],
+   "correct": 1,
+   "explain": "La ITC AEM 1 del RD 355/2024 obliga l'empresa conservadora a fer les REVISIONS PRESENCIALS de manteniment CADA MES, sense que puguin transcórrer menys de 20 DIES ni més de 45 entre revisions; només els unifamiliars i petits ascensors residencials admeten revisions cada quatre mesos.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 5.4"
+  },
+  {
+   "id": "t115q14",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), després de cada actuació l'empresa conservadora ha de lliurar al titular un butlletí en un termini màxim de:",
+   "options": [
+    "Un mes",
+    "Tres dies",
+    "Deu dies",
+    "Quinze dies"
+   ],
+   "correct": 2,
+   "explain": "La ITC AEM 1 del RD 355/2024 obliga l'empresa conservadora a lliurar al titular, de manera fidedigna i en un termini màxim de DEU DIES després de cada actuació, un BUTLLETÍ amb la data de la revisió i les operacions fetes, i a mantenir actualitzat el registre de manteniment.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 5.5"
+  },
+  {
+   "id": "t115q15",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), els defectes lleus detectats en una inspecció periòdica s'han d'esmenar com a màxim abans de:",
+   "options": [
+    "Un mes des de la detecció",
+    "Un any des de la detecció",
+    "La inspecció periòdica següent",
+    "Sis mesos des de la detecció"
+   ],
+   "correct": 3,
+   "explain": "La ITC AEM 1 del RD 355/2024 qualifica de FAVORABLE la inspecció amb DEFECTES LLEUS, que s'han d'esmenar com a màxim abans de SIS MESOS des de la detecció, acreditant-ho amb un certificat de correcció de l'empresa conservadora; si no s'esmenen, poden ser sancionats.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 11.9"
+  },
+  {
+   "id": "t115q16",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), quan una inspecció és desfavorable per defectes greus, a la cabina s'hi col·loca una etiqueta amb el resultat:",
+   "options": [
+    "«Condicionada»",
+    "«Fora de servei»",
+    "«Favorable»",
+    "«Provisional»"
+   ],
+   "correct": 0,
+   "explain": "La ITC AEM 1 del RD 355/2024 disposa que, en una inspecció DESFAVORABLE AMB DEFECTES GREUS, s'anoten els defectes i el termini d'esmena (màxim sis mesos) i a la cabina es col·loca una etiqueta «CONDICIONADA»; amb defectes molt greus, l'ascensor queda «fora de servei».",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 11.9"
+  },
+  {
+   "id": "t115q17",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), si un ascensor ha estat parat més de tres mesos, abans de tornar-lo a fer servir cal:",
+   "options": [
+    "Una nova inspecció inicial per un altre OC",
+    "Una revisió amb l'abast d'una revisió anual",
+    "Una nova declaració UE de conformitat",
+    "Només comunicar-ho a l'ajuntament"
+   ],
+   "correct": 1,
+   "explain": "La ITC AEM 1 del RD 355/2024 estableix que si l'aparell porta PARAT UN PERÍODE SUPERIOR A TRES MESOS s'ha de fer una REVISIÓ DE MANTENIMENT amb l'abast d'una REVISIÓ ANUAL segons la norma UNE 58720; aquest període no altera els terminis de les inspeccions periòdiques.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 4"
+  },
+  {
+   "id": "t115q18",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), l'empresa conservadora ha de notificar al titular la data de la propera inspecció periòdica amb una antelació mínima de:",
+   "options": [
+    "Un mes",
+    "Quinze dies",
+    "Tres mesos",
+    "Sis mesos"
+   ],
+   "correct": 2,
+   "explain": "La ITC AEM 1 del RD 355/2024 obliga l'empresa conservadora a NOTIFICAR al titular, de forma fidedigna i amb una ANTELACIÓ MÍNIMA DE TRES MESOS, la data de la propera inspecció periòdica, advertint que si no es fa l'ascensor es deixarà fora de servei el dia hàbil següent a la data límit.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 7.6"
+  },
+  {
+   "id": "t115q19",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), la inspecció inicial abans de la primera posada en servei l'ha de fer:",
+   "options": [
+    "L'empresa instal·ladora que ha muntat l'aparell",
+    "El mateix OC que ha fet l'avaluació de conformitat",
+    "Els serveis tècnics de l'ajuntament del municipi",
+    "Un OC diferent del que ha avaluat la conformitat"
+   ],
+   "correct": 3,
+   "explain": "La ITC AEM 1 del RD 355/2024 exigeix, abans de la PRIMERA POSADA EN SERVEI, una INSPECCIÓ INICIAL feta per un ORGANISME DE CONTROL habilitat DIFERENT del que ha intervingut en l'avaluació de la conformitat, amb resultat favorable sense defectes.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 11.3"
+  },
+  {
+   "id": "t115q20",
+   "theme": 115,
+   "block": 8,
+   "q": "Segons la ITC AEM 1 (RD 355/2024), l'empresa conservadora pot subcontractar el manteniment:",
+   "options": [
+    "Només amb una altra conservadora i no per a tot el parc",
+    "Amb qualsevol empresa d'instal·lacions elèctriques",
+    "Per a la totalitat dels ascensors que conserva",
+    "Únicament si ho autoritza cada comunitat de propietaris"
+   ],
+   "correct": 0,
+   "explain": "La ITC AEM 1 del RD 355/2024 permet a l'empresa conservadora SUBCONTRACTAR el servei de manteniment ÚNICAMENT AMB UNA ALTRA EMPRESA CONSERVADORA i només per a part del parc d'ascensors amb contracte, però NO PER A LA TOTALITAT.",
+   "source": "RD355_2024",
+   "article": "ITC AEM 1, art. 7.14"
+  },
+  {
+   "id": "t116q11",
+   "theme": 116,
+   "block": 9,
+   "q": "Després del RD 164/2025, el DB SI considera ús magatzem les zones d'emmagatzematge amb una càrrega de foc total ponderada i corregida igual o superior a:",
+   "options": [
+    "Un milió de megajulis",
+    "Tres milions de megajulis",
+    "Cinc-cents mil megajulis",
+    "Deu milions de megajulis"
+   ],
+   "correct": 1,
+   "explain": "La DF 2a del RD 164/2025 incorpora a l'annex A del DB SI la definició d'ÚS MAGATZEM: edificis o establiments destinats principalment a emmagatzemar i zones d'emmagatzematge amb una càrrega de foc QT, calculada segons l'annex I del RSCIEI, IGUAL O SUPERIOR A TRES MILIONS DE MJ.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI, annex A)"
+  },
+  {
+   "id": "t116q12",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI modificat pel RD 164/2025, en els edificis d'ús magatzem la seguretat en cas d'incendi es justifica aplicant la taula 1.1 del SI 1 i:",
+   "options": [
+    "Només el DB SUA",
+    "El RITE i el REBT",
+    "Els annexos I a IV del RSCIEI",
+    "L'annex C del DB SI"
+   ],
+   "correct": 2,
+   "explain": "El nou punt 5 dels criteris generals del DB SI (RD 164/2025) disposa que en edificis, establiments o zones d'ÚS MAGATZEM es compleixen les exigències aplicant la TAULA 1.1 DEL SI 1 i la caracterització i els requisits dels ANNEXOS I, II, III I IV DEL RSCIEI; l'ocupació es calcula amb la taula 2.1 del SI 3.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI, introducció)"
+  },
+  {
+   "id": "t116q13",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI modificat pel RD 164/2025, els establiments de lloguer de trasters es consideren:",
+   "options": [
+    "D'ús comercial",
+    "D'ús residencial",
+    "D'ús administratiu",
+    "D'ús magatzem"
+   ],
+   "correct": 3,
+   "explain": "El nou punt 6 dels criteris generals del DB SI (RD 164/2025) considera d'ÚS MAGATZEM els establiments de LLOGUER DE TRASTERS i magatzems; els seus sectors es classifiquen com a NRI mitjà, subnivell 5, si l'altura d'emmagatzematge és igual o inferior a 3 m.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI, introducció)"
+  },
+  {
+   "id": "t116q14",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI modificat pel RD 164/2025, les àrees públiques de venda on el públic s'autoabasteix de productes es consideren:",
+   "options": [
+    "Zones d'ús comercial",
+    "Zones d'ús magatzem",
+    "Locals de risc especial",
+    "Zones d'ús industrial"
+   ],
+   "correct": 0,
+   "explain": "El nou punt 7 dels criteris generals del DB SI (RD 164/2025) aclareix que les ÀREES PÚBLIQUES DE VENDA integrades en establiments comercials on el públic S'AUTOABASTEIX no són zones d'ús magatzem sinó ZONES D'ÚS COMERCIAL, sigui quina sigui la seva càrrega de foc.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI, introducció)"
+  },
+  {
+   "id": "t116q15",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons la taula 1.1 del SI 1 modificada pel RD 164/2025, en un edifici d'ús principal magatzem una zona administrativa ha de ser sector diferent si supera:",
+   "options": [
+    "500 m² construïts",
+    "250 m² construïts",
+    "100 m² construïts",
+    "1.000 m² construïts"
+   ],
+   "correct": 1,
+   "explain": "La taula 1.1 del SI 1, modificada pel RD 164/2025, manté que les zones d'ús administratiu, comercial o docent subsidiàries són sector diferent si superen 500 m², però si l'ÚS PRINCIPAL ÉS MAGATZEM el límit baixa a 250 M²; també cal sector propi per a zones de magatzem amb QT ≥ 3·10⁶ MJ.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI 1, taula 1.1)"
+  },
+  {
+   "id": "t116q16",
+   "theme": 116,
+   "block": 9,
+   "q": "Amb la nova definició de «sortida de planta» del DB SI (RD 164/2025), deixa de ser sortida de planta:",
+   "options": [
+    "La porta d'accés a una escala protegida",
+    "Una sortida d'edifici a l'espai exterior",
+    "L'arrencada d'una escala no protegida",
+    "La porta a un passadís protegit"
+   ],
+   "correct": 2,
+   "explain": "El RD 164/2025 modifica la definició de SORTIDA DE PLANTA de l'annex A del DB SI i SUPRIMEIX el supòsit de l'ARRENCADA D'UNA ESCALA NO PROTEGIDA; continuen sent sortida de planta l'accés a escala compartimentada o protegida, a passadís protegit, el pas a un altre sector per vestíbul d'independència i la sortida d'edifici.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI, annex A)"
+  },
+  {
+   "id": "t116q17",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons la taula 2.1 del SI 1 (RD 164/2025), per calcular la potència instal·lada d'una cuina, les fregidores es computen a raó de:",
+   "options": [
+    "2 kW per cada litre de capacitat",
+    "0,5 kW per cada litre de capacitat",
+    "La seva potència nominal real",
+    "1 kW per cada litre de capacitat"
+   ],
+   "correct": 3,
+   "explain": "La nota (2) de la taula 2.1 del SI 1 (redacció del RD 164/2025) indica que per determinar la POTÈNCIA INSTAL·LADA de les cuines només es consideren els aparells de preparació d'aliments susceptibles de provocar ignició, i que les FREGIDORES i paelles basculants es computen a 1 KW PER LITRE de capacitat.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI 1, taula 2.1)"
+  },
+  {
+   "id": "t116q18",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI (redacció del RD 164/2025), les cuines han de disposar d'un sistema automàtic d'extinció quan la potència instal·lada supera:",
+   "options": [
+    "50 kW",
+    "20 kW",
+    "30 kW",
+    "70 kW"
+   ],
+   "correct": 0,
+   "explain": "La nota (2) de la taula 2.1 del SI 1 (RD 164/2025) remet al SI 4, segons el qual les CUINES han de tenir un SISTEMA AUTOMÀTIC D'EXTINCIÓ quan la POTÈNCIA INSTAL·LADA SUPERA 50 KW; fora dels usos hospitalari i residencial públic, amb aquest sistema la cuina no es considera local de risc especial.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI 1, taula 2.1)"
+  },
+  {
+   "id": "t116q19",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons el DB SI (RD 164/2025), en les cuines que són local de risc especial, les campanes han d'estar separades de qualsevol material que no sigui A1 almenys:",
+   "options": [
+    "20 cm",
+    "50 cm",
+    "1,20 m",
+    "1,50 m"
+   ],
+   "correct": 1,
+   "explain": "La nota (3) de la taula 2.1 del SI 1 (RD 164/2025) exigeix en els sistemes d'extracció de cuines de risc especial que les CAMPANES estiguin SEPARADES ALMENYS 50 CM de qualsevol material que no sigui A1, conductes independents i registrables, filtres separats dels focus de calor i ventiladors F400 90.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI 1, taula 2.1)"
+  },
+  {
+   "id": "t116q20",
+   "theme": 116,
+   "block": 9,
+   "q": "Segons la taula 2.1 del SI 3 (RD 164/2025), la densitat d'ocupació d'un aparcament no vinculat a una activitat sotmesa a horaris és:",
+   "options": [
+    "15 m² per persona",
+    "10 m² per persona",
+    "40 m² per persona",
+    "2 m² per persona"
+   ],
+   "correct": 2,
+   "explain": "La taula 2.1 del SI 3, modificada pel RD 164/2025, assigna als APARCAMENTS 15 m²/persona si estan vinculats a una activitat sotmesa a horaris (comercial, espectacles, oficina) i 40 M²/PERSONA EN ALTRES CASOS, inclosos els estacionaments de vehicles de transport de persones i mercaderies.",
+   "source": "RD164_2025",
+   "article": "DF 2a RD 164/2025 (DB SI 3, taula 2.1)"
+  },
+  {
+   "id": "t117q11",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI (RD 513/2017), els extintors s'han de situar de manera que la seva part superior quedi entre:",
+   "options": [
+    "50 cm i 100 cm sobre el terra",
+    "100 cm i 170 cm sobre el terra",
+    "120 cm i 150 cm sobre el terra",
+    "80 cm i 120 cm sobre el terra"
+   ],
+   "correct": 3,
+   "explain": "L'annex I, secció 1, del RIPCI disposa que els EXTINTORS han de ser visibles i accessibles, propers als punts de més probabilitat d'incendi i a les sortides, preferentment en suports verticals, de manera que la PART SUPERIOR quedi ENTRE 80 CM I 120 CM sobre el terra.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 1"
+  },
+  {
+   "id": "t117q12",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, un extintor es considera portàtil si en condicions de funcionament té una massa igual o inferior a:",
+   "options": [
+    "20 kg",
+    "15 kg",
+    "25 kg",
+    "12 kg"
+   ],
+   "correct": 0,
+   "explain": "L'annex I, secció 1, del RIPCI defineix l'EXTINTOR PORTÀTIL com el dissenyat per ser portat i utilitzat a mà amb una MASSA IGUAL O INFERIOR A 20 KG en condicions de funcionament; l'extintor MÒBIL està muntat sobre rodes i té una massa total de més de 20 kg.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 1"
+  },
+  {
+   "id": "t117q13",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, quan s'exigeixen BIE, se n'ha de situar sempre una a una distància màxima de cada sortida de sector d'incendi de:",
+   "options": [
+    "10 m",
+    "5 m",
+    "15 m",
+    "25 m"
+   ],
+   "correct": 1,
+   "explain": "L'annex I, secció 2, del RIPCI disposa que les BIE se situïn preferentment a prop de portes o sortides, i que SEMPRE hi hagi una BIE a una DISTÀNCIA MÀXIMA DE 5 M de cada SORTIDA DE SECTOR D'INCENDI, mesurada sobre un recorregut d'evacuació, sense que facin obstacle.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 2"
+  },
+  {
+   "id": "t117q14",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, la separació màxima entre una BIE de mànega semirígida o plana i la més propera és de:",
+   "options": [
+    "25 m",
+    "30 m",
+    "50 m",
+    "75 m"
+   ],
+   "correct": 2,
+   "explain": "L'annex I, secció 2, del RIPCI fixa per a les BIE de MÀNEGA SEMIRÍGIDA O PLANA una SEPARACIÓ MÀXIMA DE 50 M entre cada BIE i la més propera; el radi d'acció és la longitud de la mànega més 5 m, i totes les distàncies es mesuren per recorreguts d'evacuació.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 2"
+  },
+  {
+   "id": "t117q15",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, la longitud màxima de la mànega d'una BIE amb mànega plana és de:",
+   "options": [
+    "30 m",
+    "25 m",
+    "15 m",
+    "20 m"
+   ],
+   "correct": 3,
+   "explain": "L'annex I, secció 2, del RIPCI limita, per facilitar-ne el maneig, la LONGITUD MÀXIMA de la mànega de les BIE AMB MÀNEGA PLANA (45 mm) a 20 M i la de les BIE amb mànega semirígida (25 mm) a 30 m; les BIE d'alta pressió també poden arribar a 30 m.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 2"
+  },
+  {
+   "id": "t117q16",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, la xarxa de BIE ha d'assegurar durant una hora com a mínim el cabal descarregat per:",
+   "options": [
+    "Les dues BIE hidràulicament més desfavorables",
+    "Totes les BIE de l'edifici simultàniament",
+    "La BIE més propera a la sortida de l'edifici",
+    "Les quatre BIE de la planta més alta"
+   ],
+   "correct": 0,
+   "explain": "L'annex I, secció 2, del RIPCI exigeix que la xarxa de BIE de mànega semirígida o plana asseguri, DURANT UNA HORA COM A MÍNIM, el cabal de les DUES BIE HIDRÀULICAMENT MÉS DESFAVORABLES (o de l'única, si n'hi ha una), amb 85 l/min a les de 25 mm i 160 l/min a les de 45 mm.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 2"
+  },
+  {
+   "id": "t117q17",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, en una columna seca ascendent hi ha d'haver sortides:",
+   "options": [
+    "Només a la planta baixa i a la coberta de l'edifici",
+    "A les plantes parells fins a la vuitena i a totes a partir d'aquesta",
+    "A totes les plantes des de la primera sense excepció",
+    "Cada tres plantes, començant per la planta primera"
+   ],
+   "correct": 1,
+   "explain": "L'annex I, secció 2, del RIPCI estableix que els sistemes de COLUMNA SECA ASCENDENTS tinguin SORTIDES A LES PLANTES PARELLS FINS A LA VUITENA i a TOTES a partir d'aquesta, amb connexió siamesa i racors de 45 mm, i una vàlvula de seccionament cada quatre plantes.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 2"
+  },
+  {
+   "id": "t117q18",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'art. 22 del RIPCI, quan la inspecció no està regulada per una reglamentació específica, els titulars han de sol·licitar-la a un organisme de control almenys cada:",
+   "options": [
+    "Cinc anys",
+    "Dos anys",
+    "Deu anys",
+    "Quinze anys"
+   ],
+   "correct": 2,
+   "explain": "L'art. 22 del RIPCI obliga els titulars d'instal·lacions de protecció activa contra incendis, quan la seva inspecció no està regulada per reglamentació específica, a sol·licitar ALMENYS CADA DEU ANYS una inspecció a un ORGANISME DE CONTROL acreditat.",
+   "source": "RD513_2017",
+   "article": "Art. 22 RIPCI"
+  },
+  {
+   "id": "t117q19",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex II del RIPCI, les mànegues de les BIE s'han de substituir com a mínim cada:",
+   "options": [
+    "10 anys des de la posada en servei",
+    "5 anys des de la darrera revisió",
+    "15 anys des de la fabricació",
+    "20 anys des de la posada en servei"
+   ],
+   "correct": 3,
+   "explain": "L'annex II del RIPCI, en el manteniment de les BIE, disposa que les MÀNEGUES contra incendis s'han de SUBSTITUIR ALMENYS CADA 20 ANYS des de la posada en servei, llevat que el fabricant en certifiqui una durabilitat més gran; a més, cal fer les operacions quinquennals de la UNE-EN 671-3.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex II"
+  },
+  {
+   "id": "t117q20",
+   "theme": 117,
+   "block": 9,
+   "q": "Segons l'annex II del RIPCI, si el fabricant no estableix la vida útil dels detectors d'incendi, es considera de:",
+   "options": [
+    "10 anys des de la posada en servei",
+    "5 anys des de la posada en servei",
+    "20 anys des de la posada en servei",
+    "15 anys des de la fabricació"
+   ],
+   "correct": 0,
+   "explain": "L'annex II del RIPCI disposa que la VIDA ÚTIL DELS DETECTORS d'incendi és la que estableix el fabricant i, si no l'estableix, es considera de 10 ANYS des de la posada en servei; superada aquesta vida útil, s'han de substituir llevat que se'n verifiqui el bon funcionament.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex II"
+  },
+  {
+   "id": "t118q11",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 23.2.b de la Llei 3/2010, cal informe previ de prevenció per a estructures desmuntables com carpes amb un aforament superior a:",
+   "options": [
+    "500 persones",
+    "1.000 persones",
+    "2.000 persones",
+    "300 persones"
+   ],
+   "correct": 1,
+   "explain": "L'art. 23.2 de la Llei 3/2010 exigeix informe previ de prevenció d'incendis per a les activitats ESPORÀDIQUES de més de 500 persones en establiments tancats i per a les ESTRUCTURES DESMUNTABLES I ITINERANTS (carpes, envelats, tendals) amb un AFORAMENT SUPERIOR A 1.000 PERSONES.",
+   "source": "L3_2010",
+   "article": "Art. 23.2 Llei 3/2010"
+  },
+  {
+   "id": "t118q12",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 23.3 de la Llei 3/2010, l'informe de prevenció d'una activitat recreativa esporàdica s'ha de sol·licitar amb una antelació mínima de:",
+   "options": [
+    "Un mes natural",
+    "Deu dies naturals",
+    "Quinze dies hàbils",
+    "Dos mesos"
+   ],
+   "correct": 2,
+   "explain": "L'art. 23.3 de la Llei 3/2010 obliga els titulars d'espectacles o activitats recreatives esporàdiques a sol·licitar l'INFORME DE PREVENCIÓ amb un MÍNIM DE QUINZE DIES HÀBILS d'antelació, amb el projecte tècnic; si transcorre el termini sense informe, s'entén favorable (art. 23.5).",
+   "source": "L3_2010",
+   "article": "Art. 23.3 Llei 3/2010"
+  },
+  {
+   "id": "t118q13",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 23.5 de la Llei 3/2010, si no s'emet l'informe de prevenció d'una activitat esporàdica dins del termini:",
+   "options": [
+    "S'entén que l'informe és desfavorable",
+    "L'activitat queda suspesa automàticament",
+    "Cal tornar a presentar la sol·licitud",
+    "S'entén que l'informe és favorable"
+   ],
+   "correct": 3,
+   "explain": "L'art. 23.5 de la Llei 3/2010 estableix que, un cop transcorregut el termini de l'apartat 3 sense que s'hagi emès l'INFORME DE PREVENCIÓ de l'activitat esporàdica, S'ENTÉN QUE L'INFORME ÉS FAVORABLE.",
+   "source": "L3_2010",
+   "article": "Art. 23.5 Llei 3/2010"
+  },
+  {
+   "id": "t118q14",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 34.1 de la Llei 3/2010, les faltes molt greus es poden sancionar amb una multa de:",
+   "options": [
+    "100.001 a 1.000.000 d'euros",
+    "10.001 a 100.000 euros",
+    "30.001 a 300.000 euros",
+    "Fins a 10.000 euros"
+   ],
+   "correct": 0,
+   "explain": "L'art. 34 de la Llei 3/2010 fixa per a les faltes MOLT GREUS una MULTA DE 100.001 A 1.000.000 D'EUROS, la clausura definitiva o la clausura provisional fins a 36 mesos; per a les greus, de 10.001 a 100.000 euros, i per a les lleus, fins a 10.000 euros.",
+   "source": "L3_2010",
+   "article": "Art. 34.1 Llei 3/2010"
+  },
+  {
+   "id": "t118q15",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 34.1.c de la Llei 3/2010, la clausura provisional per una falta molt greu pot durar com a màxim:",
+   "options": [
+    "Vint-i-quatre mesos",
+    "Trenta-sis mesos",
+    "Dotze mesos",
+    "Sis mesos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 34.1.c de la Llei 3/2010 preveu per a les faltes MOLT GREUS la CLAUSURA PROVISIONAL, total o parcial, de l'establiment per un període màxim de TRENTA-SIS MESOS; per a les faltes greus, el màxim és de vint-i-quatre mesos (art. 34.2.b).",
+   "source": "L3_2010",
+   "article": "Art. 34.1 Llei 3/2010"
+  },
+  {
+   "id": "t118q16",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 36.4 de la Llei 3/2010, les multes coercitives per a les faltes greus tenen un import igual a:",
+   "options": [
+    "Una tercera part de la sanció principal",
+    "Una desena part de la sanció principal",
+    "Una cinquena part de la sanció principal",
+    "El doble de la sanció principal"
+   ],
+   "correct": 2,
+   "explain": "L'art. 36.4 de la Llei 3/2010 fixa l'import de les MULTES COERCITIVES: una tercera part de la sanció principal en faltes molt greus, UNA CINQUENA PART EN LES GREUS i una desena part en les lleus; s'imposen amb una periodicitat igual al termini de correcció concedit.",
+   "source": "L3_2010",
+   "article": "Art. 36.4 Llei 3/2010"
+  },
+  {
+   "id": "t118q17",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 30.1 de la Llei 3/2010, si el termini per esmenar un incompliment no consta a l'acta d'inspecció, s'ha de comunicar als interessats en el termini de:",
+   "options": [
+    "Deu dies",
+    "Tres mesos",
+    "Quinze dies",
+    "Un mes"
+   ],
+   "correct": 3,
+   "explain": "L'art. 30.1 de la Llei 3/2010 obliga a concedir un TERMINI PER ESMENAR l'incompliment detectat en la inspecció, que es pot fer constar a la mateixa acta o, si no, s'ha de COMUNICAR ALS INTERESSATS EN EL TERMINI D'UN MES; davant d'un risc important es poden adoptar mesures cautelars.",
+   "source": "L3_2010",
+   "article": "Art. 30.1 Llei 3/2010"
+  },
+  {
+   "id": "t118q18",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 30.3 de la Llei 3/2010, les mesures cautelars com la clausura temporal o el precinte d'instal·lacions:",
+   "options": [
+    "No tenen caràcter de sanció",
+    "Són sancions per faltes molt greus",
+    "Requereixen sentència judicial prèvia",
+    "Només les pot acordar el Govern"
+   ],
+   "correct": 0,
+   "explain": "L'art. 30.3 de la Llei 3/2010 disposa que les MESURES CAUTELARS (clausura temporal, precinte d'instal·lacions, inutilització de maquinària) NO TENEN CARÀCTER DE SANCIÓ, han de ser motivades i proporcionades i duren el mateix que el termini concedit per corregir l'incompliment.",
+   "source": "L3_2010",
+   "article": "Art. 30.3 Llei 3/2010"
+  },
+  {
+   "id": "t118q19",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 26.1 de la Llei 3/2010, la funció inspectora de la Generalitat en prevenció d'incendis l'exerceix:",
+   "options": [
+    "La policia local de cada municipi afectat",
+    "El personal del Cos de Bombers de la Generalitat",
+    "Els organismes de control acreditats per ENAC",
+    "Els agents rurals del departament competent"
+   ],
+   "correct": 1,
+   "explain": "L'art. 26.1 de la Llei 3/2010 atribueix la FUNCIÓ INSPECTORA de la Generalitat al departament competent en prevenció i extinció d'incendis, que l'exerceix per mitjà del personal del COS DE BOMBERS DE LA GENERALITAT; també la poden exercir funcionaris tècnics facultats de la direcció general.",
+   "source": "L3_2010",
+   "article": "Art. 26.1 Llei 3/2010"
+  },
+  {
+   "id": "t118q20",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'art. 7 de la Llei 3/2010, la competència municipal en prevenció d'incendis inclou, entre d'altres, les funcions:",
+   "options": [
+    "Només d'informe previ a les llicències municipals",
+    "D'extinció d'incendis amb bombers municipals propis",
+    "Normatives, de control, d'inspecció, d'informe i sancionadores",
+    "D'autorització d'entitats col·laboradores"
+   ],
+   "correct": 2,
+   "explain": "L'art. 7 de la Llei 3/2010 estableix que la COMPETÈNCIA MUNICIPAL de prevenció d'incendis inclou les funcions necessàries per garantir la seguretat al municipi, en especial les FUNCIONS NORMATIVES, DE CONTROL, D'INSPECCIÓ, D'INFORME I SANCIONADORES, sens perjudici del control superior de la Generalitat.",
+   "source": "L3_2010",
+   "article": "Art. 7 Llei 3/2010"
   }
  ]
 }
