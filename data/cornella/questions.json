@@ -7857,7 +7857,7 @@
    "correct": 2,
    "explain": "El RD 390/2021 obliga a obtenir el CERTIFICAT i a EXHIBIR l'ETIQUETA d'eficiència energètica en un lloc destacat als edificis o parts ocupats per una AUTORITAT PÚBLICA amb una superfície útil total de MÉS DE 250 m² freqüentats pel públic; per als edificis privats freqüentats pel públic, el llindar és de 500 m².",
    "source": "RD390_2021",
-   "article": "Art. 13 RD 390/2021"
+   "article": "Arts. 3.1.c i 16 RD 390/2021"
   },
   {
    "id": "t134q2",
@@ -7873,7 +7873,7 @@
    "correct": 3,
    "explain": "El certificat d'eficiència energètica té una VALIDESA MÀXIMA de 10 ANYS, però el RD 390/2021 la redueix a 5 ANYS quan la QUALIFICACIÓ és G, per incentivar la millora dels edificis menys eficients.",
    "source": "RD390_2021",
-   "article": "Art. 12 RD 390/2021"
+   "article": "Art. 13 RD 390/2021"
   },
   {
    "id": "t134q3",
@@ -22082,6 +22082,966 @@
    "explain": "La potència de compensació és Qc = P · (tg φ1 − tg φ2) = 100 · (0,75 − 0) = 75 kVAr. A la pràctica no es compensa fins a 1 sinó fins a valors propers (0,95-0,98) per evitar sobrecompensació i ressonàncies.",
    "source": "REBT",
    "article": "Compensació de reactiva"
+  },
+  {
+   "id": "t131q11",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 8.2 de la Llei 7/2021, els materials utilitzats en la construcció i la rehabilitació d'edificis han de:",
+   "options": [
+    "Ser sempre d'origen local i reciclat",
+    "Disposar del marcat CE i del distintiu verd",
+    "Tenir la menor petjada de carboni possible",
+    "Tenir una vida útil mínima de cinquanta anys"
+   ],
+   "correct": 2,
+   "explain": "L'art. 8.2 de la Llei 7/2021, de canvi climàtic i transició energètica, exigeix que els MATERIALS DE CONSTRUCCIÓ utilitzats tant en la construcció com en la rehabilitació d'edificis tinguin la MENOR PETJADA DE CARBONI POSSIBLE, per reduir les emissions totals de l'actuació o de l'edifici.",
+   "source": "L7_2021",
+   "article": "Art. 8.2 Llei 7/2021"
+  },
+  {
+   "id": "t131q12",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 14.3 de la Llei 7/2021, els municipis de més de 50.000 habitants havien d'adoptar plans de mobilitat urbana sostenible i zones de baixes emissions abans de:",
+   "options": [
+    "2025",
+    "2030",
+    "2021",
+    "2023"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.3 de la Llei 7/2021 obliga els MUNICIPIS DE MÉS DE 50.000 HABITANTS i els territoris insulars a adoptar, ABANS DE 2023, plans de mobilitat urbana sostenible amb mesures de mitigació que incloguin, almenys, l'establiment de ZONES DE BAIXES EMISSIONS.",
+   "source": "L7_2021",
+   "article": "Art. 14.3 Llei 7/2021"
+  },
+  {
+   "id": "t131q13",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 14.3 de la Llei 7/2021, l'obligació d'establir zones de baixes emissions s'aplica als municipis de més de:",
+   "options": [
+    "50.000 habitants",
+    "20.000 habitants",
+    "100.000 habitants",
+    "5.000 habitants"
+   ],
+   "correct": 0,
+   "explain": "L'art. 14.3 de la Llei 7/2021 imposa els plans de mobilitat urbana sostenible amb ZONES DE BAIXES EMISSIONS als MUNICIPIS DE MÉS DE 50.000 HABITANTS (com Cornellà) i als territoris insulars; el RD 1052/2022 en desenvolupa els requisits mínims.",
+   "source": "L7_2021",
+   "article": "Art. 14.3 Llei 7/2021"
+  },
+  {
+   "id": "t131q14",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 31.1 de la Llei 7/2021, en tota contractació pública s'han d'incorporar criteris mediambientals i de sostenibilitat energètica de manera:",
+   "options": [
+    "Voluntària i puntual",
+    "Transversal i preceptiva",
+    "Només en contractes harmonitzats",
+    "Exclusiva en contractes d'obres"
+   ],
+   "correct": 1,
+   "explain": "L'art. 31.1 de la Llei 7/2021 disposa que, d'acord amb la LCSP, en TOTA CONTRACTACIÓ PÚBLICA s'han d'incorporar de manera TRANSVERSAL I PRECEPTIVA criteris mediambientals i de sostenibilitat energètica, que han d'estar vinculats a l'objecte del contracte i ser proporcionats.",
+   "source": "L7_2021",
+   "article": "Art. 31.1 Llei 7/2021"
+  },
+  {
+   "id": "t131q15",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 31.2 de la Llei 7/2021, en les licitacions estatals de projectes i obres es poden incloure com a criteri d'adjudicació, entre d'altres:",
+   "options": [
+    "El nombre de treballadors de plantilla de l'empresa",
+    "La proximitat del domicili social al municipi",
+    "Requisits de màxima qualificació energètica",
+    "L'antiguitat de l'empresa licitadora al sector"
+   ],
+   "correct": 2,
+   "explain": "L'art. 31.2 de la Llei 7/2021 preveu incloure en les licitacions de redacció de projectes i obres criteris com la MÀXIMA QUALIFICACIÓ ENERGÈTICA, l'estalvi i l'eficiència energètica, materials sostenibles, la reducció d'emissions, l'adaptació al canvi climàtic i la minimització de residus.",
+   "source": "L7_2021",
+   "article": "Art. 31.2 Llei 7/2021"
+  },
+  {
+   "id": "t131q16",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 31.3 de la Llei 7/2021, es pot incloure com a prescripció tècnica en contractes d'obra que la fusta utilitzada:",
+   "options": [
+    "Sigui exclusivament d'espècies tropicals",
+    "S'importi de països de la Unió Europea",
+    "Tingui un tractament amb biocides clorats",
+    "Provingui de boscos de gestió sostenible"
+   ],
+   "correct": 3,
+   "explain": "L'art. 31.3 de la Llei 7/2021 permet incloure com a PRESCRIPCIONS TÈCNIQUES que la FUSTA PROCEDEIXI DE BOSCOS GESTIONATS DE FORMA SOSTENIBLE, atenent la seva petjada ecològica, o actuacions de repoblació amb espècies autòctones per compensar la petjada de carboni de l'obra.",
+   "source": "L7_2021",
+   "article": "Art. 31.3 Llei 7/2021"
+  },
+  {
+   "id": "t131q17",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 8.5 de la Llei 7/2021, els incentius públics per a la rehabilitació han de prestar especial atenció, entre d'altres, a:",
+   "options": [
+    "L'autoconsum i la climatització sense emissions",
+    "La substitució de calderes antigues per gasoil",
+    "L'ampliació de les superfícies construïdes",
+    "La instal·lació d'aire condicionat portàtil a casa"
+   ],
+   "correct": 0,
+   "explain": "L'art. 8.5 de la Llei 7/2021 permet a les administracions establir INCENTIUS amb especial atenció a la introducció de les energies renovables en la rehabilitació d'habitatges, fomentant l'AUTOCONSUM, les instal·lacions de petita potència i la CALEFACCIÓ I REFRIGERACIÓ ZERO EMISSIONS.",
+   "source": "L7_2021",
+   "article": "Art. 8.5 Llei 7/2021"
+  },
+  {
+   "id": "t131q18",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 2.3 del RITE, quina d'aquestes actuacions es considera reforma d'una instal·lació tèrmica?",
+   "options": [
+    "Netejar els filtres de les unitats de tractament d'aire",
+    "Substituir un generador per un altre de diferent",
+    "Canviar el termòstat per un de les mateixes característiques",
+    "Purgar l'aire dels radiadors al començament de l'hivern"
+   ],
+   "correct": 1,
+   "explain": "L'art. 2.3 del RITE considera REFORMA tot canvi que modifiqui el projecte o la memòria tècnica, com incorporar nous subsistemes, SUBSTITUIR UN GENERADOR DE CALOR O FRED PER UN ALTRE DE DIFERENTS CARACTERÍSTIQUES o connectar-se a una xarxa urbana; les reformes han de complir el RITE en la part reformada.",
+   "source": "RITE",
+   "article": "Art. 2.3 RITE"
+  },
+  {
+   "id": "t131q19",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 31.2.f de la Llei 7/2021, un dels criteris que es poden incloure en les licitacions d'obra és:",
+   "options": [
+    "La maximització de la potència instal·lada",
+    "L'ús preferent de combustibles fòssils",
+    "La minimització de la generació de residus",
+    "La reducció del termini de garantia"
+   ],
+   "correct": 2,
+   "explain": "L'art. 31.2 de la Llei 7/2021 enumera, entre els criteris d'adjudicació de projectes i obres, els de màxima qualificació energètica, eficiència, materials sostenibles, reducció d'emissions, adaptació al canvi climàtic i MINIMITZACIÓ DE LA GENERACIÓ DE RESIDUS.",
+   "source": "L7_2021",
+   "article": "Art. 31.2 Llei 7/2021"
+  },
+  {
+   "id": "t131q20",
+   "theme": 131,
+   "block": 11,
+   "q": "Segons l'art. 8.4 de la Llei 7/2021, el Govern ha de fomentar la rehabilitació dels edificis existents, públics i privats, per assolir l'alta eficiència energètica i la descarbonització l'any:",
+   "options": [
+    "2030",
+    "2040",
+    "2035",
+    "2050"
+   ],
+   "correct": 3,
+   "explain": "L'art. 8.4 de la Llei 7/2021 encarrega al Govern fomentar la renovació i REHABILITACIÓ dels edificis existents, tant públics com privats, per assolir l'alta eficiència energètica i la DESCARBONITZACIÓ A 2050, i elaborar un pla de rehabilitació d'habitatges i renovació urbana.",
+   "source": "L7_2021",
+   "article": "Art. 8.4 Llei 7/2021"
+  },
+  {
+   "id": "t132q11",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.a-HE0, el consum d'energia primària no renovable límit d'un edifici residencial privat nou en zona climàtica C és:",
+   "options": [
+    "32 kWh/m²·any",
+    "28 kWh/m²·any",
+    "65 kWh/m²·any",
+    "43 kWh/m²·any"
+   ],
+   "correct": 0,
+   "explain": "La taula 3.1.a-HE0 (RD 732/2019) fixa el Cep,nren,lim per a ús RESIDENCIAL PRIVAT: per a EDIFICIS NOUS I AMPLIACIONS, α 20, A 25, B 28, C 32, D 38 i E 43 kWh/m²·any; per a canvis d'ús i reformes són més alts (C 65). Cornellà és a la zona climàtica C2.",
+   "source": "CTE",
+   "article": "DB HE 0, taula 3.1.a"
+  },
+  {
+   "id": "t132q12",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.a-HE0, en canvis d'ús a residencial privat i reformes en zona climàtica C, el Cep,nren límit és:",
+   "options": [
+    "32 kWh/m²·any",
+    "65 kWh/m²·any",
+    "55 kWh/m²·any",
+    "80 kWh/m²·any"
+   ],
+   "correct": 1,
+   "explain": "La taula 3.1.a-HE0 fixa per a CANVIS D'ÚS A RESIDENCIAL PRIVAT I REFORMES els valors α 40, A 50, B 55, C 65, D 70 i E 80 kWh/m²·any, més permissius que els d'obra nova; en territori extrapeninsular es multipliquen per 1,25.",
+   "source": "CTE",
+   "article": "DB HE 0, taula 3.1.a"
+  },
+  {
+   "id": "t132q13",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons el DB HE 0, en territori extrapeninsular els valors límit de consum d'energia primària no renovable es multipliquen per:",
+   "options": [
+    "1,10",
+    "1,50",
+    "1,25",
+    "0,80"
+   ],
+   "correct": 2,
+   "explain": "La taula 3.1.a-HE0 indica que en territori EXTRAPENINSULAR (Illes Balears, Canàries, Ceuta i Melilla) els valors límit de Cep,nren es MULTIPLIQUEN PER 1,25, per tenir en compte els factors de pas dels sistemes elèctrics no peninsulars.",
+   "source": "CTE",
+   "article": "DB HE 0, taula 3.1.a"
+  },
+  {
+   "id": "t132q14",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.1.a-HE1, la transmitància límit dels murs en contacte amb l'aire exterior en zona climàtica C és:",
+   "options": [
+    "0,56 W/m²K",
+    "0,70 W/m²K",
+    "0,41 W/m²K",
+    "0,49 W/m²K"
+   ],
+   "correct": 3,
+   "explain": "La taula 3.1.1.a-HE1 fixa la Ulim de MURS I TERRES EN CONTACTE AMB L'AIRE EXTERIOR: α 0,80, A 0,70, B 0,56, C 0,49, D 0,41 i E 0,37 W/m²K. Per tant, a la ZONA C (Cornellà, C2) el límit és 0,49 W/m²K.",
+   "source": "CTE",
+   "article": "DB HE 1, taula 3.1.1.a"
+  },
+  {
+   "id": "t132q15",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.1.a-HE1, la transmitància límit de les cobertes en contacte amb l'aire exterior en zona climàtica C és:",
+   "options": [
+    "0,40 W/m²K",
+    "0,44 W/m²K",
+    "0,35 W/m²K",
+    "0,55 W/m²K"
+   ],
+   "correct": 0,
+   "explain": "La taula 3.1.1.a-HE1 fixa la Ulim de les COBERTES en contacte amb l'aire exterior: α 0,55, A 0,50, B 0,44, C 0,40, D 0,35 i E 0,33 W/m²K; per tant, a la ZONA C el límit és 0,40 W/m²K.",
+   "source": "CTE",
+   "article": "DB HE 1, taula 3.1.1.a"
+  },
+  {
+   "id": "t132q16",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.1.a-HE1, els buits amb ús d'aparador en unitats d'ús comercial poden incrementar el valor límit UH en un:",
+   "options": [
+    "25 %",
+    "50 %",
+    "10 %",
+    "100 %"
+   ],
+   "correct": 1,
+   "explain": "La nota de la taula 3.1.1.a-HE1 permet que els BUITS AMB ÚS D'APARADOR en unitats d'ús amb activitat comercial INCREMENTIN EL VALOR DE UH EN UN 50 %, perquè la seva funció exigeix grans superfícies vidrades.",
+   "source": "CTE",
+   "article": "DB HE 1, taula 3.1.1.a"
+  },
+  {
+   "id": "t132q17",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons el DB HE 1, el límit de la relació de canvi d'aire a 50 Pa (n50) s'exigeix en edificis nous residencials privats amb una superfície útil total superior a:",
+   "options": [
+    "250 m²",
+    "50 m²",
+    "120 m²",
+    "500 m²"
+   ],
+   "correct": 2,
+   "explain": "El DB HE 1, apartat 3.1.3, exigeix que en els EDIFICIS NOUS D'ÚS RESIDENCIAL PRIVAT amb SUPERFÍCIE ÚTIL TOTAL SUPERIOR A 120 M² la relació del canvi d'aire amb una pressió diferencial de 50 Pa (n50) no superi el límit de la taula 3.1.3.b-HE1, en funció de la compacitat.",
+   "source": "CTE",
+   "article": "DB HE 1, apt. 3.1.3"
+  },
+  {
+   "id": "t132q18",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.3.b-HE1, per a una compacitat V/A ≤ 2 m³/m², el valor límit de n50 és:",
+   "options": [
+    "3 h⁻¹",
+    "9 h⁻¹",
+    "1,5 h⁻¹",
+    "6 h⁻¹"
+   ],
+   "correct": 3,
+   "explain": "La taula 3.1.3.b-HE1 fixa el límit de n50 en 6 H⁻¹ per a compacitats V/A ≤ 2 m³/m² i en 3 h⁻¹ per a V/A ≥ 4 m³/m²; per a compacitats intermèdies s'interpola. Els edificis més compactes han de ser més estancs.",
+   "source": "CTE",
+   "article": "DB HE 1, taula 3.1.3.b"
+  },
+  {
+   "id": "t132q19",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.3.b-HE1, per a una compacitat V/A ≥ 4 m³/m², el valor límit de n50 és:",
+   "options": [
+    "3 h⁻¹",
+    "6 h⁻¹",
+    "4 h⁻¹",
+    "1 h⁻¹"
+   ],
+   "correct": 0,
+   "explain": "La taula 3.1.3.b-HE1 estableix per a edificis amb COMPACITAT V/A ≥ 4 m³/m² un n50 límit de 3 H⁻¹, i de 6 h⁻¹ per a V/A ≤ 2; l'annex H del DB HE fixa la metodologia per determinar la permeabilitat a l'aire de l'edifici.",
+   "source": "CTE",
+   "article": "DB HE 1, taula 3.1.3.b"
+  },
+  {
+   "id": "t132q20",
+   "theme": 132,
+   "block": 11,
+   "q": "Segons la taula 3.1.1.a-HE1, la transmitància límit dels buits (marc, vidre i calaix de persiana) en zona climàtica C és:",
+   "options": [
+    "2,7 W/m²K",
+    "2,1 W/m²K",
+    "1,8 W/m²K",
+    "3,2 W/m²K"
+   ],
+   "correct": 1,
+   "explain": "La taula 3.1.1.a-HE1 fixa la Ulim dels BUITS (conjunt de marc, vidre i, si escau, calaix de persiana): α 3,2, A 2,7, B 2,3, C 2,1, D 1,8 i E 1,80 W/m²K; les portes amb superfície semitransparent ≤ 50 % tenen un límit de 5,7.",
+   "source": "CTE",
+   "article": "DB HE 1, taula 3.1.1.a"
+  },
+  {
+   "id": "t133q11",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.1-HE3, el VEEI límit dels recintes d'ús administratiu en general és:",
+   "options": [
+    "4,0 W/m² per 100 lux",
+    "5,0 W/m² per 100 lux",
+    "3,0 W/m² per 100 lux",
+    "2,5 W/m² per 100 lux"
+   ],
+   "correct": 2,
+   "explain": "La taula 3.1-HE3 fixa el VEEI LÍMIT (W/m² per cada 100 lux): ADMINISTRATIU EN GENERAL 3,0; aules i laboratoris 3,5; zones comunes, aparcaments i espais esportius 4,0; biblioteques i museus 5,0; i locals de més de 600 lux 2,5.",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.1"
+  },
+  {
+   "id": "t133q12",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.1-HE3, el VEEI límit de les aules i laboratoris és:",
+   "options": [
+    "3,0 W/m² per 100 lux",
+    "4,0 W/m² per 100 lux",
+    "5,0 W/m² per 100 lux",
+    "3,5 W/m² per 100 lux"
+   ],
+   "correct": 3,
+   "explain": "La taula 3.1-HE3 assigna a les AULES I LABORATORIS un VEEI límit de 3,5 W/m² per cada 100 lux (inclou la il·luminació de l'aula i de les pissarres), el mateix que a les sales de diagnòstic, mentre que l'administratiu en general té 3,0.",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.1"
+  },
+  {
+   "id": "t133q13",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.1-HE3, el VEEI límit dels aparcaments i dels espais esportius és:",
+   "options": [
+    "4,0 W/m² per 100 lux",
+    "3,0 W/m² per 100 lux",
+    "6,0 W/m² per 100 lux",
+    "8,0 W/m² per 100 lux"
+   ],
+   "correct": 0,
+   "explain": "La taula 3.1-HE3 fixa un VEEI límit de 4,0 W/m² per 100 lux per a APARCAMENTS, ESPAIS ESPORTIUS, zones comunes, magatzems, sales tècniques, cuines i recintes interiors no descrits; les biblioteques i museus tenen 5,0.",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.1"
+  },
+  {
+   "id": "t133q14",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.1-HE3, el VEEI límit de les biblioteques, museus i galeries d'art és:",
+   "options": [
+    "3,5 W/m² per 100 lux",
+    "5,0 W/m² per 100 lux",
+    "8,0 W/m² per 100 lux",
+    "4,0 W/m² per 100 lux"
+   ],
+   "correct": 1,
+   "explain": "La taula 3.1-HE3 assigna a les BIBLIOTEQUES, MUSEUS I GALERIES D'ART un VEEI límit de 5,0 W/m² per 100 lux, igual que a estacions de transport i supermercats; els salons d'actes i la restauració arriben a 8,0.",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.1"
+  },
+  {
+   "id": "t133q15",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.1-HE3, els locals amb un nivell d'il·luminació superior a 600 lux tenen un VEEI límit de:",
+   "options": [
+    "5,0 W/m² per 100 lux",
+    "10,0 W/m² per 100 lux",
+    "2,5 W/m² per 100 lux",
+    "3,0 W/m² per 100 lux"
+   ],
+   "correct": 2,
+   "explain": "La taula 3.1-HE3 fixa per als LOCALS AMB NIVELL D'IL·LUMINACIÓ SUPERIOR A 600 LUX un VEEI límit de 2,5 W/m² per 100 lux: com que la il·luminància és alta, s'exigeix més eficiència per cada 100 lux.",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.1"
+  },
+  {
+   "id": "t133q16",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.2-HE3, la potència màxima d'il·luminació per superfície il·luminada en un aparcament és:",
+   "options": [
+    "10 W/m²",
+    "25 W/m²",
+    "2,5 W/m²",
+    "5 W/m²"
+   ],
+   "correct": 3,
+   "explain": "La taula 3.2-HE3 limita la POTÈNCIA TOTAL de làmpades i equips auxiliars per superfície il·luminada: APARCAMENT 5 W/m²; altres usos amb il·luminància mitjana ≤ 600 lux, 10 W/m²; i altres usos amb més de 600 lux, 25 W/m².",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.2"
+  },
+  {
+   "id": "t133q17",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons la taula 3.2-HE3, en usos diferents de l'aparcament amb il·luminància mitjana de fins a 600 lux, la potència màxima instal·lada és:",
+   "options": [
+    "10 W/m²",
+    "5 W/m²",
+    "25 W/m²",
+    "15 W/m²"
+   ],
+   "correct": 0,
+   "explain": "La taula 3.2-HE3 fixa una POTÈNCIA MÀXIMA de 10 W/m² en els usos diferents de l'aparcament amb il·luminància mitjana ≤ 600 LUX, de 25 W/m² si superen els 600 lux i de 5 W/m² en aparcaments.",
+   "source": "CTE",
+   "article": "DB HE 3, taula 3.2"
+  },
+  {
+   "id": "t133q18",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons el DB HE 5, la potència mínima de generació elèctrica renovable a instal·lar es calcula com:",
+   "options": [
+    "Pmin = 0,05 · S",
+    "Pmin = 0,01 · S",
+    "Pmin = 0,1 · S",
+    "Pmin = 1 · S"
+   ],
+   "correct": 1,
+   "explain": "El DB HE 5, apartat 3, calcula la POTÈNCIA MÍNIMA de generació elèctrica renovable com Pmin = 0,01 · S (kW), on S és la superfície construïda, sense superar Plim = 0,05 · Sc, on Sc és la superfície construïda de coberta.",
+   "source": "CTE",
+   "article": "DB HE 5, apt. 3"
+  },
+  {
+   "id": "t133q19",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons el DB HE 5, la potència de generació renovable exigida no ha de superar el límit:",
+   "options": [
+    "Plim = 0,01 · S",
+    "Plim = 0,5 · Sc",
+    "Plim = 0,05 · Sc",
+    "Plim = 100 kW"
+   ],
+   "correct": 2,
+   "explain": "El DB HE 5, apartat 3, limita la potència exigida a Plim = 0,05 · Sc, on Sc és la SUPERFÍCIE CONSTRUÏDA DE COBERTA, perquè l'obligació no depassi la capacitat de la coberta; la potència mínima és Pmin = 0,01 · S.",
+   "source": "CTE",
+   "article": "DB HE 5, apt. 3"
+  },
+  {
+   "id": "t133q20",
+   "theme": 133,
+   "block": 11,
+   "q": "Segons el DB HE 5, si per raons urbanístiques o de protecció no es pot instal·lar tota la potència exigida, cal:",
+   "options": [
+    "Pagar una taxa compensatòria a l'ajuntament",
+    "Instal·lar la potència en un altre edifici del titular",
+    "Renunciar-hi sense cap justificació",
+    "Justificar-ho i adoptar la solució més propera a la màxima producció"
+   ],
+   "correct": 3,
+   "explain": "El DB HE 5, apartat 1.2, disposa que en edificis on per raons urbanístiques, arquitectòniques o de protecció oficial no es pugui instal·lar tota la potència, s'ha de JUSTIFICAR la impossibilitat analitzant alternatives i adoptar la SOLUCIÓ QUE MÉS S'APROPI A LA MÀXIMA PRODUCCIÓ.",
+   "source": "CTE",
+   "article": "DB HE 5, apt. 1"
+  },
+  {
+   "id": "t134q11",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 13 del RD 390/2021, la validesa màxima d'un certificat d'eficiència energètica amb qualificació diferent de G és de:",
+   "options": [
+    "Deu anys",
+    "Cinc anys",
+    "Quinze anys",
+    "Vint anys"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13 del RD 390/2021 fixa una VALIDESA MÀXIMA de DEU ANYS per al certificat d'eficiència energètica, excepte quan la qualificació és G, cas en què la validesa màxima és de cinc anys; el titular el pot actualitzar voluntàriament.",
+   "source": "RD390_2021",
+   "article": "Art. 13 RD 390/2021"
+  },
+  {
+   "id": "t134q12",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 3.1.e del RD 390/2021, han de tenir certificat d'eficiència energètica els edificis d'ús administratiu, docent o cultural de superfície útil superior a:",
+   "options": [
+    "250 m²",
+    "500 m²",
+    "1.000 m²",
+    "50 m²"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3.1.e del RD 390/2021 inclou en l'àmbit els edificis o parts d'edificis amb SUPERFÍCIE ÚTIL TOTAL SUPERIOR A 500 M² destinats a usos administratiu, sanitari, comercial, residencial públic, docent, cultural, recreatiu, restauració, transport, esportiu i de culte.",
+   "source": "RD390_2021",
+   "article": "Art. 3.1.e RD 390/2021"
+  },
+  {
+   "id": "t134q13",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 3.1.d del RD 390/2021, una reforma obliga a certificar quan comporta una intervenció en més del:",
+   "options": [
+    "10 % de la superfície útil de l'edifici",
+    "50 % de la potència tèrmica instal·lada",
+    "25 % de la superfície de l'envolupant tèrmica",
+    "15 % del volum construït de l'edifici"
+   ],
+   "correct": 2,
+   "explain": "L'art. 3.1.d del RD 390/2021 inclou les REFORMES que exigeixen projecte d'instal·lacions tèrmiques segons el RITE, les que intervenen en MÉS DEL 25 % DE LA SUPERFÍCIE DE L'ENVOLUPANT TÈRMICA final i les ampliacions de més del 10 % que superin 50 m² útils.",
+   "source": "RD390_2021",
+   "article": "Art. 3.1.d RD 390/2021"
+  },
+  {
+   "id": "t134q14",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 3.1.d del RD 390/2021, una ampliació obliga a certificar si incrementa més d'un 10 % la superfície o el volum i la superfície útil ampliada supera:",
+   "options": [
+    "100 m²",
+    "250 m²",
+    "25 m²",
+    "50 m²"
+   ],
+   "correct": 3,
+   "explain": "L'art. 3.1.d.3r del RD 390/2021 inclou les AMPLIACIONS que incrementin MÉS D'UN 10 % la superfície o el volum construït de les unitats d'ús afectades quan la SUPERFÍCIE ÚTIL TOTAL AMPLIADA SUPERI ELS 50 M².",
+   "source": "RD390_2021",
+   "article": "Art. 3.1.d RD 390/2021"
+  },
+  {
+   "id": "t134q15",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 3.2 del RD 390/2021, queden excloses de la certificació les construccions provisionals amb un termini previst d'utilització igual o inferior a:",
+   "options": [
+    "Dos anys",
+    "Un any",
+    "Cinc anys",
+    "Sis mesos"
+   ],
+   "correct": 0,
+   "explain": "L'art. 3.2 del RD 390/2021 exclou els edificis protegits quan la millora n'alteraria el caràcter, les CONSTRUCCIONS PROVISIONALS d'ús IGUAL O INFERIOR A DOS ANYS, els edificis industrials, de defensa i agrícoles de baixa demanda i els edificis independents de menys de 50 m².",
+   "source": "RD390_2021",
+   "article": "Art. 3.2 RD 390/2021"
+  },
+  {
+   "id": "t134q16",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 3.2.d del RD 390/2021, queden exclosos els edificis independents (no en contacte amb altres) amb superfície útil total inferior a:",
+   "options": [
+    "100 m²",
+    "50 m²",
+    "250 m²",
+    "20 m²"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3.2.d del RD 390/2021 exclou de la certificació els EDIFICIS INDEPENDENTS, és a dir, que no estan en contacte amb altres edificis, amb una SUPERFÍCIE ÚTIL TOTAL INFERIOR A 50 M².",
+   "source": "RD390_2021",
+   "article": "Art. 3.2 RD 390/2021"
+  },
+  {
+   "id": "t134q17",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 16 del RD 390/2021, han d'exhibir obligatòriament l'etiqueta d'eficiència energètica en lloc destacat:",
+   "options": [
+    "Tots els habitatges en venda o lloguer",
+    "Només els edificis de nova construcció",
+    "Els edificis d'AAPP de més de 250 m² i els d'usos de l'art. 3.1.e",
+    "Els edificis industrials de més de 1.000 m²"
+   ],
+   "correct": 2,
+   "explain": "L'art. 16 del RD 390/2021 obliga a EXHIBIR L'ETIQUETA en lloc destacat i visible els edificis dels arts. 3.1.c (ocupats per administracions públiques, més de 250 m²) i 3.1.e (usos administratius, docents, culturals, etc. de més de 500 m²); en la resta és voluntari.",
+   "source": "RD390_2021",
+   "article": "Art. 16 RD 390/2021"
+  },
+  {
+   "id": "t134q18",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 15.2 del RD 390/2021, l'etiqueta d'eficiència energètica s'ha d'incloure:",
+   "options": [
+    "Només en el contracte de compravenda",
+    "Únicament en edificis públics",
+    "Només si la qualificació és A o B",
+    "En tota oferta i publicitat de venda o lloguer"
+   ],
+   "correct": 3,
+   "explain": "L'art. 15.2 del RD 390/2021 exigeix incloure l'ETIQUETA D'EFICIÈNCIA ENERGÈTICA en TOTA OFERTA, PROMOCIÓ I PUBLICITAT dirigida a la venda o arrendament de l'edifici o de part d'aquest, indicant si correspon al certificat de projecte o d'obra acabada.",
+   "source": "RD390_2021",
+   "article": "Art. 15.2 RD 390/2021"
+  },
+  {
+   "id": "t134q19",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 2 del RD 56/2016, es consideren grans empreses obligades a l'auditoria energètica les que ocupen almenys:",
+   "options": [
+    "250 persones",
+    "50 persones",
+    "100 persones",
+    "500 persones"
+   ],
+   "correct": 0,
+   "explain": "L'art. 2 del RD 56/2016 considera GRANS EMPRESES les que ocupen ALMENYS 250 PERSONES i les que, sense complir-ho, tenen un volum de negoci superior a 50 milions d'euros i un balanç general superior a 43 milions; han de fer una auditoria cada quatre anys.",
+   "source": "RD56_2016",
+   "article": "Art. 2 RD 56/2016"
+  },
+  {
+   "id": "t134q20",
+   "theme": 134,
+   "block": 11,
+   "q": "Segons l'art. 3 del RD 56/2016, l'auditoria energètica de les grans empreses ha de cobrir almenys el:",
+   "options": [
+    "50 % del consum total d'energia final",
+    "85 % del consum total d'energia final",
+    "100 % del consum d'energia primària",
+    "70 % del consum d'electricitat"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3 del RD 56/2016 obliga les grans empreses a sotmetre's a una AUDITORIA ENERGÈTICA cada quatre anys que cobreixi ALMENYS EL 85 % DEL CONSUM TOTAL D'ENERGIA FINAL del conjunt de les instal·lacions ubicades a l'Estat.",
+   "source": "RD56_2016",
+   "article": "Art. 3 RD 56/2016"
+  },
+  {
+   "id": "t135q11",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 3.1.a de la Llei 7/2021, les emissions de gasos d'efecte hivernacle s'han de reduir el 2030, respecte del 1990, almenys un:",
+   "options": [
+    "40 %",
+    "55 %",
+    "23 %",
+    "15 %"
+   ],
+   "correct": 2,
+   "explain": "L'art. 3.1 de la Llei 7/2021 fixa per al 2030 els objectius mínims de REDUIR LES EMISSIONS DE GEH almenys un 23 % RESPECTE DEL 1990, assolir un 42 % de renovables en el consum final, un 74 % de generació elèctrica renovable i reduir el consum d'energia primària un 39,5 %.",
+   "source": "L7_2021",
+   "article": "Art. 3.1 Llei 7/2021"
+  },
+  {
+   "id": "t135q12",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 3.1.b de la Llei 7/2021, la penetració de renovables en el consum d'energia final el 2030 ha de ser almenys del:",
+   "options": [
+    "74 %",
+    "23 %",
+    "32 %",
+    "42 %"
+   ],
+   "correct": 3,
+   "explain": "L'art. 3.1.b de la Llei 7/2021 estableix que el 2030 les ENERGIES RENOVABLES han d'assolir almenys un 42 % DEL CONSUM D'ENERGIA FINAL; en el sistema elèctric, l'objectiu és un 74 % de generació renovable.",
+   "source": "L7_2021",
+   "article": "Art. 3.1 Llei 7/2021"
+  },
+  {
+   "id": "t135q13",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 3.1.c de la Llei 7/2021, el sistema elèctric ha de tenir el 2030 una generació d'origen renovable d'almenys el:",
+   "options": [
+    "74 %",
+    "42 %",
+    "100 %",
+    "50 %"
+   ],
+   "correct": 0,
+   "explain": "L'art. 3.1.c de la Llei 7/2021 fixa per al 2030 un SISTEMA ELÈCTRIC amb almenys un 74 % DE GENERACIÓ RENOVABLE; abans del 2050 el sistema elèctric ha d'estar basat exclusivament en fonts renovables (art. 3.2).",
+   "source": "L7_2021",
+   "article": "Art. 3.1 Llei 7/2021"
+  },
+  {
+   "id": "t135q14",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 3.1.d de la Llei 7/2021, el consum d'energia primària s'ha de reduir el 2030, respecte de la línia de base comunitària, almenys un:",
+   "options": [
+    "23 %",
+    "39,5 %",
+    "42 %",
+    "25,5 %"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3.1.d de la Llei 7/2021 fixa l'objectiu d'EFICIÈNCIA ENERGÈTICA de disminuir el CONSUM D'ENERGIA PRIMÀRIA almenys un 39,5 % respecte de la línia de base establerta per la normativa comunitària.",
+   "source": "L7_2021",
+   "article": "Art. 3.1 Llei 7/2021"
+  },
+  {
+   "id": "t135q15",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 3.2 de la Llei 7/2021, abans del 2050 el sistema elèctric ha d'estar basat:",
+   "options": [
+    "Majoritàriament en cicles combinats de gas natural",
+    "En nuclear i renovables a parts iguals",
+    "Exclusivament en fonts d'energia renovables",
+    "En un 74 % en fonts renovables i la resta fòssil"
+   ],
+   "correct": 2,
+   "explain": "L'art. 3.2 de la Llei 7/2021 disposa que abans del 2050 Espanya ha d'assolir la NEUTRALITAT CLIMÀTICA i el sistema elèctric ha d'estar basat EXCLUSIVAMENT EN FONTS DE GENERACIÓ D'ORIGEN RENOVABLE.",
+   "source": "L7_2021",
+   "article": "Art. 3.2 Llei 7/2021"
+  },
+  {
+   "id": "t135q16",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 14.1 de la Llei 7/2021, les administracions han d'adoptar mesures per assolir un parc de turismes i vehicles comercials lleugers sense emissions directes de CO₂ l'any:",
+   "options": [
+    "2030",
+    "2040",
+    "2035",
+    "2050"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.1 de la Llei 7/2021 obliga l'Estat, les comunitats autònomes i els ens locals a adoptar mesures per assolir el 2050 un PARC DE TURISMES I VEHICLES COMERCIALS LLEUGERS SENSE EMISSIONS DIRECTES DE CO₂, d'acord amb la normativa comunitària.",
+   "source": "L7_2021",
+   "article": "Art. 14.1 Llei 7/2021"
+  },
+  {
+   "id": "t135q17",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 4 de la Llei 7/2021, l'instrument de planificació que fixa les polítiques d'energia i clima per a cada decenni és:",
+   "options": [
+    "El Pla nacional integrat d'energia i clima",
+    "L'Estratègia de transició justa i convenis",
+    "El Pla de rehabilitació d'habitatges i barris",
+    "L'inventari nacional d'emissions de GEH"
+   ],
+   "correct": 0,
+   "explain": "L'art. 4 de la Llei 7/2021 configura els PLANS NACIONALS INTEGRATS D'ENERGIA I CLIMA (PNIEC) com l'eina de planificació per assolir els objectius de l'art. 3, amb horitzó decennal, complementats per l'Estratègia de descarbonització a 2050 (art. 5).",
+   "source": "L7_2021",
+   "article": "Art. 4 Llei 7/2021"
+  },
+  {
+   "id": "t135q18",
+   "theme": 135,
+   "block": 11,
+   "q": "En el càlcul de la petjada de carboni, les emissions de diferents gasos s'expressen en tones de CO₂ equivalent aplicant:",
+   "options": [
+    "La densitat de cada gas mesurada a 20 °C",
+    "El potencial d'escalfament global de cada gas",
+    "El poder calorífic inferior de cada un dels gasos",
+    "El factor de pas a energia primària de cada font"
+   ],
+   "correct": 1,
+   "explain": "Per sumar l'efecte de gasos diferents (CO₂, CH₄, N₂O, gasos fluorats) les emissions s'expressen en tones de CO₂ EQUIVALENT multiplicant la massa de cada gas pel seu POTENCIAL D'ESCALFAMENT GLOBAL (PEG o GWP) en un horitzó de 100 anys.",
+   "source": "L7_2021",
+   "article": "Petjada de carboni (GHG Protocol)"
+  },
+  {
+   "id": "t135q19",
+   "theme": 135,
+   "block": 11,
+   "q": "En el GHG Protocol, les emissions dels béns i serveis comprats per l'ajuntament i dels desplaçaments del personal en transport públic es classifiquen com:",
+   "options": [
+    "Abast 1",
+    "Abast 2",
+    "Abast 3",
+    "Emissions evitades"
+   ],
+   "correct": 2,
+   "explain": "El GHG Protocol classifica com a ABAST 3 les EMISSIONS INDIRECTES de la cadena de valor no incloses a l'abast 2: béns i serveis comprats, residus, desplaçaments del personal, transport de mercaderies, etc. L'abast 1 són les directes i l'abast 2 les de l'energia adquirida.",
+   "source": "L7_2021",
+   "article": "Petjada de carboni (GHG Protocol)"
+  },
+  {
+   "id": "t135q20",
+   "theme": 135,
+   "block": 11,
+   "q": "Segons l'art. 5 de la Llei 7/2021, l'instrument que marca la trajectòria a llarg termini per assolir la neutralitat climàtica és:",
+   "options": [
+    "El Pla nacional d'adaptació",
+    "La Llei de contractes del sector públic",
+    "El Pla estatal d'habitatge",
+    "L'Estratègia de descarbonització a 2050"
+   ],
+   "correct": 3,
+   "explain": "L'art. 5 de la Llei 7/2021 preveu l'ESTRATÈGIA DE DESCARBONITZACIÓ A 2050, que estableix la trajectòria de reducció d'emissions i de millora de la capacitat d'absorció dels embornals per assolir la NEUTRALITAT CLIMÀTICA, revisable cada cinc anys.",
+   "source": "L7_2021",
+   "article": "Art. 5 Llei 7/2021"
+  },
+  {
+   "id": "t136q11",
+   "theme": 136,
+   "block": 11,
+   "q": "Segons l'art. 3.g del RD 244/2019, una instal·lació és pròxima a través de la xarxa, entre d'altres supòsits, si està connectada a una distància dels consumidors inferior a:",
+   "options": [
+    "500 metres",
+    "100 metres",
+    "2.000 metres",
+    "5 quilòmetres"
+   ],
+   "correct": 0,
+   "explain": "L'art. 3.g del RD 244/2019 defineix les INSTAL·LACIONS PRÒXIMES: les connectades a la xarxa interior o per línies directes i, a través de la xarxa, les connectades a la BT del mateix CT, a la mateixa referència cadastral o a una DISTÀNCIA INFERIOR A 500 M dels consumidors (mesurada entre equips de mesura en planta).",
+   "source": "RD244_2019",
+   "article": "Art. 3.g RD 244/2019"
+  },
+  {
+   "id": "t136q12",
+   "theme": 136,
+   "block": 11,
+   "q": "Segons el RD 244/2019, s'anomenen instal·lacions pròximes de xarxa interior les que:",
+   "options": [
+    "Estan a menys de 500 m del consumidor",
+    "Estan connectades a la xarxa interior o per línia directa",
+    "Comparteixen el mateix centre de transformació",
+    "Estan connectades a la xarxa de transport"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3.g del RD 244/2019 anomena INSTAL·LACIONS PRÒXIMES DE XARXA INTERIOR les que estan CONNECTADES A LA XARXA INTERIOR dels consumidors associats o unides per LÍNIES DIRECTES, i instal·lacions pròximes a través de la xarxa les dels altres supòsits.",
+   "source": "RD244_2019",
+   "article": "Art. 3.g RD 244/2019"
+  },
+  {
+   "id": "t136q13",
+   "theme": 136,
+   "block": 11,
+   "q": "En l'autoconsum col·lectiu del RD 244/2019, l'energia generada es reparteix entre els consumidors associats segons:",
+   "options": [
+    "El nombre de persones de cada habitatge",
+    "La potència contractada de cada consumidor",
+    "Els coeficients de repartiment de l'acord signat",
+    "L'ordre d'alta a la comercialitzadora"
+   ],
+   "correct": 2,
+   "explain": "En l'AUTOCONSUM COL·LECTIU del RD 244/2019 els consumidors associats signen un ACORD DE REPARTIMENT amb els COEFICIENTS que assignen a cadascun una part de l'energia generada; l'acord es comunica a la distribuïdora i es pot modificar en els termes reglamentaris.",
+   "source": "RD244_2019",
+   "article": "RD 244/2019, annex I"
+  },
+  {
+   "id": "t136q14",
+   "theme": 136,
+   "block": 11,
+   "q": "Segons l'art. 4 del RD 244/2019, en l'autoconsum sense excedents hi ha un únic subjecte, que és:",
+   "options": [
+    "El productor",
+    "La distribuïdora",
+    "La comercialitzadora",
+    "El consumidor"
+   ],
+   "correct": 3,
+   "explain": "L'art. 4 del RD 244/2019, d'acord amb l'art. 9 de la Llei 24/2013, estableix que en la modalitat SENSE EXCEDENTS hi ha un ÚNIC SUBJECTE, el CONSUMIDOR, mentre que en la modalitat amb excedents hi ha el consumidor i el productor.",
+   "source": "RD244_2019",
+   "article": "Art. 4 RD 244/2019"
+  },
+  {
+   "id": "t136q15",
+   "theme": 136,
+   "block": 11,
+   "q": "En un mòdul fotovoltaic, un augment de la temperatura de les cèl·lules provoca principalment:",
+   "options": [
+    "Una disminució de la tensió i de la potència",
+    "Un augment de la tensió de circuit obert",
+    "Un augment de la potència màxima",
+    "Cap variació en el rendiment"
+   ],
+   "correct": 0,
+   "explain": "En les cèl·lules de silici, l'AUGMENT DE LA TEMPERATURA REDUEIX LA TENSIÓ (coeficient negatiu, aproximadament −0,3 %/°C a −0,4 %/°C en potència) i, per tant, la POTÈNCIA, mentre que el corrent augmenta lleugerament; per això cal ventilar bé els mòduls.",
+   "source": "REBT",
+   "article": "Principis fotovoltaics"
+  },
+  {
+   "id": "t136q16",
+   "theme": 136,
+   "block": 11,
+   "q": "Quan es connecten diverses branques (strings) fotovoltaiques idèntiques en paral·lel:",
+   "options": [
+    "Augmenta la tensió i la intensitat es manté igual",
+    "Augmenta la intensitat i la tensió es manté",
+    "Disminueixen alhora la tensió i la intensitat",
+    "Augmenta la tensió i disminueix la potència total"
+   ],
+   "correct": 1,
+   "explain": "En PARAL·LEL, els corrents de les branques se sumen i la TENSIÓ ES MANTÉ igual a la d'una branca; en sèrie, en canvi, s'hi sumen les tensions i el corrent és el d'un mòdul. Es combinen sèrie i paral·lel per adaptar-se a la finestra MPPT de l'inversor.",
+   "source": "REBT",
+   "article": "Principis fotovoltaics"
+  },
+  {
+   "id": "t136q17",
+   "theme": 136,
+   "block": 11,
+   "q": "La funció dels díodes de bypass d'un mòdul fotovoltaic és:",
+   "options": [
+    "Convertir el corrent continu del mòdul en altern",
+    "Injectar l'excedent d'energia a la xarxa de BT",
+    "Limitar les pèrdues i els punts calents per ombres parcials",
+    "Mesurar la producció instantània de cada mòdul"
+   ],
+   "correct": 2,
+   "explain": "Els DÍODES DE BYPASS deriven el corrent al voltant d'un grup de cèl·lules OMBREJADES o defectuoses, evitant que treballin en inversa, que es formin PUNTS CALENTS i que es perdi la producció de tot el mòdul.",
+   "source": "REBT",
+   "article": "Principis fotovoltaics"
+  },
+  {
+   "id": "t136q18",
+   "theme": 136,
+   "block": 11,
+   "q": "La potència pic (Wp) d'un mòdul fotovoltaic és la potència que proporciona:",
+   "options": [
+    "A les 12 h del 21 de juny a Cornellà",
+    "Amb una irradiància de 500 W/m²",
+    "En la temperatura nominal de funcionament",
+    "En condicions estàndard de mesura (STC)"
+   ],
+   "correct": 3,
+   "explain": "La POTÈNCIA PIC (Wp) és la potència màxima que dona el mòdul en CONDICIONS ESTÀNDARD DE MESURA (STC): 1.000 W/m² d'irradiància, 25 °C de temperatura de cèl·lula i massa d'aire AM 1,5. En condicions reals la potència sol ser inferior.",
+   "source": "REBT",
+   "article": "Principis fotovoltaics"
+  },
+  {
+   "id": "t136q19",
+   "theme": 136,
+   "block": 11,
+   "q": "El seguidor del punt de màxima potència (MPPT) de l'inversor fotovoltaic serveix per:",
+   "options": [
+    "Fer treballar el generador a la tensió de màxima potència",
+    "Orientar mecànicament els mòduls cap al sol",
+    "Desconnectar la instal·lació en cas de falta",
+    "Emmagatzemar l'energia en bateries"
+   ],
+   "correct": 0,
+   "explain": "El seguidor MPPT de l'inversor ajusta contínuament el punt de treball (tensió i corrent) del generador perquè funcioni en el PUNT DE MÀXIMA POTÈNCIA de la corba I-V, que varia amb la irradiància i la temperatura.",
+   "source": "REBT",
+   "article": "Principis fotovoltaics"
+  },
+  {
+   "id": "t136q20",
+   "theme": 136,
+   "block": 11,
+   "q": "Segons l'art. 3.g del RD 244/2019, també és instal·lació pròxima a través de la xarxa la connectada:",
+   "options": [
+    "A qualsevol punt de la xarxa de distribució de la província",
+    "A la xarxa de baixa tensió derivada del mateix centre de transformació",
+    "A una línia d'alta tensió de la mateixa comarca",
+    "A la xarxa de transport en qualsevol punt"
+   ],
+   "correct": 1,
+   "explain": "L'art. 3.g del RD 244/2019 considera instal·lacions pròximes a través de la xarxa les connectades a la XARXA DE BAIXA TENSIÓ DERIVADA DEL MATEIX CENTRE DE TRANSFORMACIÓ, les situades en la mateixa referència cadastral i les connectades a menys de 500 m dels consumidors.",
+   "source": "RD244_2019",
+   "article": "Art. 3.g RD 244/2019"
   }
  ]
 }
