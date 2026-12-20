@@ -7307,6 +7307,1069 @@
     "RD487_2022",
     "CTE"
    ]
+  },
+  {
+   "id": "c-t143-proves-recepcio",
+   "theme": 143,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Proves i recepció d'una instal·lació de climatització",
+   "context": "L'empresa instal·ladora ha acabat la instal·lació de climatització (bomba de calor de 150 kW, xarxa d'aigua i UTA) del nou edifici municipal de Cornellà i vol fer la recepció provisional. La direcció facultativa detecta que no s'han fet les proves d'estanquitat de les xarxes de canonades ni de conductes, ni l'equilibrat hidràulic.",
+   "prompt": "Expliqueu: a) les proves que exigeix la IT 2 del RITE abans de la posada en servei; b) en què consisteixen les proves d'estanquitat i l'ajust i equilibrat; c) la documentació final i la recepció.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Proves IT 2: equips, estanquitat de xarxes de canonades i de conductes, lliure dilatació, recepció provisional, ajust i equilibrat i eficiència energètica",
+     "weight": 12,
+     "keywords": [
+      [
+       "it 2"
+      ],
+      [
+       "estanquitat"
+      ],
+      [
+       "lliure dilatacio"
+      ],
+      [
+       "equilibrat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Estanquitat de canonades: neteja, prova preliminar i prova de resistència a pressió (1,5 vegades la de treball, mínim 6 bar) sense pèrdues",
+     "weight": 12,
+     "keywords": [
+      [
+       "1,5"
+      ],
+      [
+       "6 bar"
+      ],
+      [
+       "pressio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Ajust i equilibrat: cabals d'aire i aigua de cada unitat terminal dins de les toleràncies del projecte; control automàtic; prova d'eficiència dels generadors",
+     "weight": 11,
+     "keywords": [
+      [
+       "cabals"
+      ],
+      [
+       "toleranc"
+      ],
+      [
+       "control automatic",
+       "regulacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Certificat de la instal·lació, manual d'ús i manteniment, projecte final executat (as built), registre",
+     "weight": 10,
+     "keywords": [
+      [
+       "certificat"
+      ],
+      [
+       "manual d'us"
+      ],
+      [
+       "as built",
+       "final d'obra"
+      ],
+      [
+       "registre"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La IT 2 del RITE (muntatge) exigeix, abans de la posada en servei, les PROVES dels EQUIPS (verificació de dades de placa i funcionament), les PROVES D'ESTANQUITAT de les XARXES DE CANONADES (aigua, fluids frigorífics) i de les XARXES DE CONDUCTES d'aire, les proves de LLIURE DILATACIÓ (comprovant que les canonades es dilaten sense deformacions en arribar a la temperatura de règim), la prova de RECEPCIÓ PROVISIONAL, l'AJUST I EQUILIBRAT dels sistemes i les proves d'EFICIÈNCIA ENERGÈTICA. Sense aquestes proves no es pot emetre el certificat de la instal·lació.\nb) Per a les canonades (IT 2.2.2) cal: NETEJA interior, prova PRELIMINAR d'estanquitat a baixa pressió i prova de RESISTÈNCIA MECÀNICA a una pressió d'1,5 VEGADES la màxima de treball, amb un mínim de 6 bar per a circuits d'aigua freda i calenta, durant el temps que permeti inspeccionar totes les unions, sense pèrdues ni deformacions. Els conductes es proven segons la UNE-EN 12237 (classes d'estanquitat). L'AJUST I EQUILIBRAT (IT 2.3) consisteix a ajustar els CABALS d'aire de cada difusor i reixeta i els d'aigua de cada unitat terminal i circuit (vàlvules d'equilibrat) als valors del projecte, dins de les TOLERÀNCIES admeses, comprovar el funcionament del CONTROL AUTOMÀTIC i les consignes, i verificar l'eficiència dels generadors i les potències absorbides.\nc) En acabar, l'empresa instal·ladora lliura els resultats de les proves, el CERTIFICAT DE LA INSTAL·LACIÓ (amb el certificat de direcció d'obra), el projecte final amb les modificacions (AS BUILT), les instruccions dels equips i el MANUAL D'ÚS I MANTENIMENT; el certificat s'ha de registrar a l'òrgan competent. Amb tot això es fa la RECEPCIÓ PROVISIONAL de l'obra; el període de garantia s'inicia en aquesta data, i el titular ha de contractar el manteniment (més de 70 kW).",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "id": "c2-t143-manteniment-gestio",
+   "theme": 143,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Programa de manteniment i gestió energètica d'una instal·lació tèrmica",
+   "context": "Cornellà licita el manteniment de la climatització de la biblioteca central (refredadora de 300 kW, calderes de 250 kW i quatre UTA). El plec ha d'incloure el programa de manteniment preventiu, la gestió energètica i el registre d'operacions. Actualment ningú no mesura el rendiment de les màquines.",
+   "prompt": "Expliqueu: a) el contingut del programa de manteniment preventiu de la IT 3.3 i la periodicitat d'algunes operacions; b) el programa de gestió energètica (IT 3.4): avaluació del rendiment de generadors; c) el registre d'operacions i les obligacions de documentació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Programa de manteniment preventiu segons la taula 3.1 de la IT 3.3 amb periodicitats mensuals, trimestrals, semestrals i anuals per a instal·lacions > 70 kW (filtres, bateries, recuperadors, estanquitat, controls)",
+     "weight": 13,
+     "keywords": [
+      [
+       "it 3.3"
+      ],
+      [
+       "taula 3.1"
+      ],
+      [
+       "mensual"
+      ],
+      [
+       "filtres"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Gestió energètica: mesura periòdica del rendiment de calderes (temperatura de fums, CO₂/O₂, CO) i de la refredadora (EER), segons la taula 3.2 i 3.3; comptabilitat de consums",
+     "weight": 13,
+     "keywords": [
+      [
+       "rendiment"
+      ],
+      [
+       "fums"
+      ],
+      [
+       "eer"
+      ],
+      [
+       "consums"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Registre d'operacions de manteniment per a cada instal·lació, conservat almenys cinc anys; certificat de manteniment anual",
+     "weight": 11,
+     "keywords": [
+      [
+       "registre d'operacions"
+      ],
+      [
+       "cinc anys",
+       "5 anys"
+      ],
+      [
+       "certificat de manteniment"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Contracte de manteniment obligatori (> 70 kW) i actualització del manual d'ús i manteniment",
+     "weight": 8,
+     "keywords": [
+      [
+       "contracte de manteniment"
+      ],
+      [
+       "manual"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La IT 3.3 del RITE estableix el PROGRAMA DE MANTENIMENT PREVENTIU amb les operacions i periodicitats de la TAULA 3.1, diferenciant instal·lacions de fins a 70 kW i de més de 70 kW. En aquest cas (més de 70 kW) inclou, entre d'altres: neteja dels evaporadors i condensadors (t), revisió i neteja de FILTRES d'aire (m), revisió de bateries d'intercanvi tèrmic, revisió i neteja dels aparells de RECUPERACIÓ de calor (2t), comprovació de l'estanquitat i nivells de refrigerant i oli, revisió de bombes i ventiladors, comprovació dels sistemes de tractament d'aigua, revisió del sistema de CONTROL automàtic i de la qualitat de l'aire (m = mensual, t = per temporada, 2t = dues vegades per temporada).\nb) El PROGRAMA DE GESTIÓ ENERGÈTICA (IT 3.4) obliga la mantenidora a AVALUAR PERIÒDICAMENT EL RENDIMENT DELS GENERADORS: en les CALDERES, mesura de la temperatura de fums, del contingut de CO₂ o O₂ i de CO, de l'índex d'opacitat (combustibles líquids o sòlids) i del rendiment (taula 3.2, amb més freqüència com més potència); en les REFREDADORES, la temperatura de l'aigua i del refrigerant, la potència absorbida i l'EER (taula 3.3). També inclou l'assessorament energètic i, en instal·lacions grans, el seguiment de consums i hores de funcionament i les instal·lacions d'energia solar.\nc) La mantenidora ha de portar un REGISTRE D'OPERACIONS DE MANTENIMENT per a cada instal·lació, amb les operacions fetes, les avaries i els resultats, que el titular ha de CONSERVAR almenys CINC ANYS. Anualment emet el CERTIFICAT DE MANTENIMENT, que el titular conserva i, si escau, presenta a l'Administració. Com que la potència supera 70 kW, cal un CONTRACTE DE MANTENIMENT (art. 26) i la mantenidora ha de mantenir actualitzat el MANUAL D'ÚS I MANTENIMENT.",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "id": "c-t144-hs4-dimensionat",
+   "theme": 144,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Subministrament d'aigua i ACS en uns vestidors municipals",
+   "context": "Cornellà projecta uns vestidors de futbol amb 16 dutxes, 8 lavabos i 6 inodors amb fluxor. La pressió a l'escomesa és de 2,5 bar, el punt de consum més desfavorable és a 6 m d'alçada sobre l'escomesa i les pèrdues de càrrega previstes són de 0,8 bar. L'ACS es produeix a 60 °C en una sala a 25 m del vestidor més llunyà.",
+   "prompt": "Expliqueu: a) la pressió mínima i màxima exigida als punts de consum pel DB HS 4 i si cal grup de pressió; b) les condicions de la xarxa d'ACS (temperatura, recirculació, aïllament); c) les mesures d'estalvi d'aigua i de prevenció de la legionel·la.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Pressió mínima 100 kPa a les aixetes comunes i 150 kPa a fluxors i escalfadors; màxima 500 kPa (DB HS 4)",
+     "weight": 12,
+     "keywords": [
+      [
+       "100 kpa"
+      ],
+      [
+       "150 kpa"
+      ],
+      [
+       "500 kpa"
+      ],
+      [
+       "fluxor"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula pressió disponible: 2,5 − 0,6 − 0,8 = 1,1 bar = 110 kPa < 150 kPa als fluxors: cal grup de pressió",
+     "weight": 14,
+     "keywords": [
+      [
+       "0,6"
+      ],
+      [
+       "1,1",
+       "110"
+      ],
+      [
+       "grup de pressio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "ACS: temperatura de preparació ≥ 60 °C i retorn ≥ 50 °C; xarxa de retorn quan la longitud fins al punt més allunyat és ≥ 15 m; aïllament de canonades",
+     "weight": 11,
+     "keywords": [
+      [
+       "15 m"
+      ],
+      [
+       "retorn",
+       "recirculacio"
+      ],
+      [
+       "50 °c",
+       "50 ºc"
+      ],
+      [
+       "aillament"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Estalvi: aixetes temporitzades o amb detecció en locals públics, limitadors de cabal; legionel·la: tractament de xoc, purga de punts poc usats, temperatura de l'aigua freda < 20 °C",
+     "weight": 8,
+     "keywords": [
+      [
+       "temporitz"
+      ],
+      [
+       "cabal"
+      ],
+      [
+       "20 °c",
+       "20 ºc"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HS 4 exigeix als punts de consum una PRESSIÓ MÍNIMA de 100 kPa a les aixetes comunes i de 150 kPa als FLUXORS i escalfadors, i una PRESSIÓ MÀXIMA de 500 kPa. Pressió disponible al punt més desfavorable: 2,5 bar − 0,6 bar (6 m de desnivell, ≈ 0,1 bar/m) − 0,8 bar de pèrdues = 1,1 bar = 110 kPa. Compleix per a les dutxes i lavabos (100 kPa), però NO per als inodors amb FLUXOR (150 kPa): cal un GRUP DE PRESSIÓ (bombes amb variador i dipòsit, amb el dimensionament de l'apartat 4.5) o substituir els fluxors per cisternes. El grup s'ha d'instal·lar amb dipòsit auxiliar o connexió directa si la companyia ho permet, i amb by-pass.\nb) La xarxa d'ACS s'ha de dissenyar de manera que la temperatura de preparació sigui com a mínim de 60 °C i que en tots els punts terminals i en el retorn sigui superior a 50 °C (RD 487/2022). El DB HS 4 obliga a disposar de RED DE RETORN quan la longitud de la canonada d'anada al punt de consum més allunyat és igual o superior a 15 m: amb 25 m, cal recirculació amb bomba i equilibrat. Les canonades d'anada i retorn s'han d'AÏLLAR segons el RITE i la xarxa d'aigua freda ha d'anar separada i per sota de la calenta.\nc) En locals de pública concurrència, les aixetes dels lavabos i les dutxes han de tenir dispositius d'ESTALVI (temporitzadors o detecció de presència) i es recomanen limitadors de cabal. Contra la LEGIONEL·LA: mantenir l'aigua freda per sota de 20 °C, evitar trams morts de més de 5 m sense circulació, purgar setmanalment les dutxes poc utilitzades, preveure la desinfecció tèrmica (70 °C) i elaborar el pla de prevenció i control.",
+   "sources": [
+    "CTE",
+    "RD487_2022"
+   ]
+  },
+  {
+   "id": "c2-t144-comptadors-contaminacio",
+   "theme": 144,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Comptadors i protecció contra retorns de la xarxa d'aigua",
+   "context": "En un centre esportiu municipal de Cornellà hi ha una xarxa d'aigua de consum, una xarxa de reg, el farciment de la piscina, la reposició del circuit de calefacció i una connexió a un dipòsit d'aigua de pluja per als inodors. La companyia subministradora exigeix revisar els dispositius antiretorn i el comptador general.",
+   "prompt": "Expliqueu: a) els elements de l'escomesa i de la instal·lació general (clau de pas, comptador general, filtre, vàlvula de retenció); b) on cal instal·lar dispositius antiretorn i com s'han de separar les xarxes d'aigua no potable; c) la senyalització i les obligacions de manteniment.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Instal·lació general: clau de presa, escomesa, clau de tall general, filtre, armari o arqueta del comptador general amb vàlvula de retenció, tub d'alimentació i distribuïdor (DB HS 4)",
+     "weight": 12,
+     "keywords": [
+      [
+       "comptador general"
+      ],
+      [
+       "filtre"
+      ],
+      [
+       "valvula de retencio"
+      ],
+      [
+       "clau de tall"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Antiretorn: després del comptador, a la base de les ascendents, abans dels equips de tractament, en les connexions a calefacció, reg i farciment de piscina",
+     "weight": 12,
+     "keywords": [
+      [
+       "antiretorn"
+      ],
+      [
+       "calefaccio"
+      ],
+      [
+       "reg"
+      ],
+      [
+       "piscina"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Les xarxes d'aigua no potable (pluja, regenerada) han de ser independents, sense connexió amb la potable, i senyalitzades",
+     "weight": 12,
+     "keywords": [
+      [
+       "independent"
+      ],
+      [
+       "no potable"
+      ],
+      [
+       "senyalitz"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Manteniment: verificació periòdica dels antiretorn i desconnectors, neteja de filtres, control de qualitat de l'aigua (RD 3/2023)",
+     "weight": 9,
+     "keywords": [
+      [
+       "filtres"
+      ],
+      [
+       "3/2023"
+      ],
+      [
+       "manteniment",
+       "verificacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons el DB HS 4, la instal·lació d'aigua consta de l'ESCOMESA (clau de presa a la xarxa, tub i clau de registre), la INSTAL·LACIÓ GENERAL (CLAU DE TALL GENERAL, FILTRE, armari o arqueta del COMPTADOR GENERAL amb clau de pas abans i després i VÀLVULA DE RETENCIÓ, tub d'alimentació, distribuïdor principal i ascendents) i les instal·lacions particulars. El filtre ha de retenir residus de 25 a 50 μm i ser fàcilment registrable.\nb) El DB HS 4 obliga a instal·lar DISPOSITIUS ANTIRETORN per evitar la inversió del flux: després dels comptadors, a la base de les ascendents, abans dels equips de tractament d'aigua, als tubs d'alimentació no destinats a ús domèstic i abans dels aparells de climatització o refrigeració. A les connexions amb el CIRCUIT DE CALEFACCIÓ (aigua amb additius), el REG i el FARCIMENT DE LA PISCINA, convé un DESCONNECTOR hidràulic o una ruptura de càrrega (vàlvula de zona de pressió reduïda) segons el risc de contaminació (UNE-EN 1717). Les xarxes d'AIGUA NO POTABLE (pluvials per a inodors, aigua regenerada) han de ser totalment INDEPENDENTS de la xarxa d'aigua de consum, sense cap connexió física, i si cal aportació de xarxa s'ha de fer per ruptura de càrrega.\nc) Les canonades d'aigua no potable i els punts de consum s'han de SENYALITZAR de manera clara (color i rètol «aigua no potable»). El titular ha de mantenir la instal·lació: neteja de FILTRES, VERIFICACIÓ periòdica del funcionament dels antiretorns i desconnectors, revisió del grup de pressió i compliment del RD 3/2023 de qualitat de l'aigua de consum (autocontrol a l'aixeta en edificis prioritaris) i del RD 487/2022.",
+   "sources": [
+    "CTE",
+    "RD3_2023"
+   ]
+  },
+  {
+   "id": "c-t145-legionella-positiu",
+   "theme": 145,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Resultat positiu de Legionella en un poliesportiu",
+   "context": "En el control periòdic de l'ACS d'un poliesportiu municipal de Cornellà, dues de les cinc mostres preses en dutxes donen Legionella a 600 i 1.500 UFC/L. Les temperatures registrades són: acumulador final 55 °C i retorn 45 °C. Hi ha dutxes que no s'utilitzen des de fa setmanes.",
+   "prompt": "Expliqueu: a) les temperatures i les mesures de prevenció exigides pel RD 487/2022 a la xarxa d'ACS i com s'han incomplert; b) l'actuació davant dels resultats analítics; c) el contingut del pla de prevenció i control (PPCL) i les responsabilitats.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Acumulador final ≥ 60 °C, punts terminals i retorn > 50 °C; aigua freda < 20 °C; trams sense circulació ≤ 5 m: 55 i 45 °C incompleixen",
+     "weight": 13,
+     "keywords": [
+      [
+       "60"
+      ],
+      [
+       "50"
+      ],
+      [
+       "incompl"
+      ],
+      [
+       "5 m"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Més del 30 % de mostres ≥ 100 UFC/L i una ≥ 1.000 UFC/L: revisió immediata del programa, neteja i desinfecció del sistema i nou mostreig (taula de l'annex)",
+     "weight": 13,
+     "keywords": [
+      [
+       "30 %",
+       "30%"
+      ],
+      [
+       "1.000"
+      ],
+      [
+       "desinfeccio"
+      ],
+      [
+       "nou mostreig",
+       "nova presa"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Desinfecció tèrmica (70 °C a l'acumulador i ≥ 60 °C als punts terminals durant el temps establert) o química; purga de dutxes poc usades",
+     "weight": 10,
+     "keywords": [
+      [
+       "70"
+      ],
+      [
+       "purga"
+      ],
+      [
+       "termica",
+       "termica",
+       "xoc"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "PPCL: diagnosi, programa de manteniment, tractament, mostreig, formació i registres conservats 5 anys; responsable tècnic; titular responsable",
+     "weight": 9,
+     "keywords": [
+      [
+       "ppcl"
+      ],
+      [
+       "registres"
+      ],
+      [
+       "5 anys",
+       "cinc anys"
+      ],
+      [
+       "titular"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RD 487/2022 (annex IV) exigeix en la xarxa d'aigua calenta sanitària: TEMPERATURA homogènia i mínima de 60 °C a tota l'aigua dels ACUMULADORS FINALS; temperatura SUPERIOR A 50 °C a tots els PUNTS TERMINALS i a la canonada de RETORN; aigua freda tan freda com sigui possible (preferiblement < 20 °C); i trams sense circulació a més de 50 °C de no més de 5 m o 3 litres. Amb 55 °C a l'acumulador i 45 °C al retorn, la instal·lació INCOMPLEIX, i les dutxes no utilitzades són trams morts on l'aigua s'estanca. El control de temperatures ha de ser diari a l'acumulador i al retorn.\nb) Dues de cinc mostres (40 %) superen 100 UFC/L i una supera 1.000 UFC/L. Segons les accions previstes a l'annex (taula d'actuacions per a ACS), si MÉS DEL 30 % DE LES MOSTRES són ≥ 100 UFC/L cal una REVISIÓ IMMEDIATA DELS PROGRAMES per identificar accions correctores, una NETEJA I DESINFECCIÓ del sistema i un NOU MOSTREIG al cap d'uns 15 dies; amb una mostra ≥ 1.000 UFC/L també s'han de revisar els programes i desinfectar. Mesures: pujar la consigna de l'acumulador, equilibrar el retorn, DESINFECCIÓ TÈRMICA (acumulador a 70 °C i purgar tots els punts terminals amb aigua a ≥ 60 °C durant el temps establert) o QUÍMICA (clor), PURGA setmanal de les dutxes poc usades o anul·lació dels trams morts, i, si escau, restringir l'ús de les dutxes fins a resultats favorables. En edificis amb risc o casos clínics s'ha de comunicar a l'autoritat sanitària.\nc) El titular és RESPONSABLE de controlar la Legionella amb un PLA DE PREVENCIÓ I CONTROL (PPCL) o un pla sanitari (PSL). El PPCL inclou: DIAGNOSI de la instal·lació i plànols, PROGRAMA DE MANTENIMENT (revisió, neteja i desinfecció), programa de TRACTAMENT de l'aigua, programa de MOSTREIG i anàlisi, programa de FORMACIÓ i un RESPONSABLE TÈCNIC. Els REGISTRES s'han de conservar almenys CINC ANYS i s'han de revisar periòdicament.",
+   "sources": [
+    "RD487_2022"
+   ]
+  },
+  {
+   "id": "c2-t145-torre-refrigeracio",
+   "theme": 145,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Torre de refrigeració d'un edifici municipal",
+   "context": "L'edifici administratiu de Cornellà té una refredadora amb torre de refrigeració a la coberta, a 6 m de la presa d'aire de la UTA de la biblioteca veïna. La torre s'ha posat en marxa fa dos mesos i no s'ha notificat a l'autoritat sanitària. No hi ha registre de les desinfeccions ni pla de prevenció.",
+   "prompt": "Expliqueu: a) les obligacions de notificació i ubicació de les torres de refrigeració; b) el programa de manteniment, neteja i desinfecció i els controls analítics; c) les alternatives tècniques per reduir el risc.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Notificació a l'autoritat sanitària en el termini màxim d'un mes des de la posada en funcionament (art. 4.3); incompliment",
+     "weight": 12,
+     "keywords": [
+      [
+       "un mes",
+       "1 mes"
+      ],
+      [
+       "notific"
+      ],
+      [
+       "autoritat sanitaria"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Ubicació allunyada de persones i de preses d'aire de ventilació pròpies o d'edificis adjacents; 6 m de la presa és desaconsellable",
+     "weight": 10,
+     "keywords": [
+      [
+       "preses d'aire"
+      ],
+      [
+       "allunyad"
+      ],
+      [
+       "adjacents"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "PPCL: revisió, neteja i desinfecció com a mínim anual i en posar-la en marxa, tractament continu del biocida, control de paràmetres i Legionella periòdic; registres 5 anys",
+     "weight": 13,
+     "keywords": [
+      [
+       "neteja i desinfeccio"
+      ],
+      [
+       "anual"
+      ],
+      [
+       "biocida"
+      ],
+      [
+       "legionella"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Alternatives: refredadora condensada per aire, circuits tancats o adiabàtics de baix risc, separadors de gotes d'alta eficiència",
+     "weight": 10,
+     "keywords": [
+      [
+       "condensada per aire",
+       "per aire"
+      ],
+      [
+       "separador de gotes"
+      ],
+      [
+       "circuit tancat",
+       "adiabatic"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 4.3 del RD 487/2022 obliga els titulars de TORRES DE REFRIGERACIÓ i condensadors evaporatius a NOTIFICAR-LES a l'autoritat sanitària competent (a Catalunya, l'Agència de Salut Pública), de forma electrònica i amb el model de l'annex II, en el termini màxim d'UN MES des de la posada en funcionament, així com les modificacions i el cessament. Haver-la posat en marxa fa dos mesos sense notificar-ho és un INCOMPLIMENT sancionable. A més, s'han d'UBICAR de manera que es redueixi el risc d'exposició als aerosols, ALLUNYADES de les persones i de les PRESES D'AIRE de ventilació o climatització, pròpies o d'EDIFICIS ADJACENTS: la torre a 6 m de la presa d'aire de la biblioteca és un risc que caldria corregir.\nb) El titular ha d'implantar un PPCL amb: diagnosi i plànol; programa de MANTENIMENT amb revisió periòdica de tots els components (separadors de gotes, safata, rebliment); NETEJA I DESINFECCIÓ completa com a mínim ANUALMENT i en la posada en marxa inicial, després d'aturades prolongades o reparacions; TRACTAMENT CONTINU de l'aigua amb BIOCIDA i inhibidors, amb control dels nivells; control de paràmetres físics i químics i analítiques periòdiques de Legionella i d'aerobis segons l'annex; i REGISTRES conservats cinc anys. Ho han de fer empreses i personal amb la formació exigida.\nc) Per reduir el risc es poden adoptar alternatives com refredadores CONDENSADES PER AIRE (sense aerosols), circuits de refredament TANCATS o refrigeradors adiabàtics de baix risc, o bé millorar la torre amb SEPARADORS DE GOTES d'alta eficiència, materials resistents a la desinfecció i dissenys que eviten zones d'estancament. En un edifici urbà amb veïns propers, la substitució per un sistema sense torre sol ser la millor opció.",
+   "sources": [
+    "RD487_2022",
+    "RITE"
+   ]
+  },
+  {
+   "id": "c-t146-piscina-control",
+   "theme": 146,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Control de la qualitat de l'aigua d'una piscina coberta",
+   "context": "En el control de rutina d'una piscina coberta municipal de Cornellà s'obtenen: pH 7,9, clor lliure residual 0,3 mg/L, clor combinat 1,1 mg/L, temperatura de l'aigua 28 °C, terbolesa 3 UNF, humitat relativa de l'aire 72 % i CO₂ de l'aire 900 ppm per sobre de l'exterior.",
+   "prompt": "Expliqueu: a) quins paràmetres incompleixen els valors del RD 742/2013 i quins obliguen a tancar el vas; b) les mesures correctores immediates; c) les obligacions de control (autocontrol, freqüències, comunicació d'incidències).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Incompleixen: clor lliure < 0,5 mg/L (rang 0,5-2,0), clor combinat > 0,6 mg/L, humitat > 65 %, CO₂ > 500 ppm sobre l'exterior; pH, temperatura i terbolesa compleixen",
+     "weight": 14,
+     "keywords": [
+      [
+       "0,5"
+      ],
+      [
+       "0,6"
+      ],
+      [
+       "65 %",
+       "65%"
+      ],
+      [
+       "500 ppm"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tancament del vas: clor lliure absent o > 5 mg/L, combinat > 3 mg/L, pH < 6 o > 9, terbolesa > 20 UNF; aquí no és obligatori però cal corregir",
+     "weight": 10,
+     "keywords": [
+      [
+       "3 mg"
+      ],
+      [
+       "5 mg"
+      ],
+      [
+       "20 unf"
+      ],
+      [
+       "no es obligatori",
+       "no cal tancar"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures: ajustar la dosificació de clor, renovar aigua i augmentar la ventilació i la renovació d'aire (clor combinat i cloramines), revisar filtració i deshumectació",
+     "weight": 11,
+     "keywords": [
+      [
+       "dosificacio"
+      ],
+      [
+       "renovacio"
+      ],
+      [
+       "ventilacio"
+      ],
+      [
+       "deshumect"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Autocontrol amb protocol, controls de rutina diaris (pH i clor), periòdics mensuals per laboratori; incidències comunicades a l'autoritat competent; informació al públic (art. 11-14)",
+     "weight": 10,
+     "keywords": [
+      [
+       "autocontrol"
+      ],
+      [
+       "diari"
+      ],
+      [
+       "mensual"
+      ],
+      [
+       "incidencia"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'annex I del RD 742/2013: pH 7,9 (rang 7,2-8,0) COMPLEIX; temperatura 28 °C (24-30 °C en vasos climatitzats) COMPLEIX; terbolesa 3 UNF (≤ 5) COMPLEIX; CLOR LLIURE RESIDUAL 0,3 mg/L INCOMPLEIX el rang de 0,5-2,0 mg/L; CLOR COMBINAT 1,1 mg/L INCOMPLEIX el màxim de 0,6 mg/L. A l'aire (annex II): HUMITAT RELATIVA 72 % INCOMPLEIX (< 65 %) i el CO₂, 900 ppm per sobre de l'exterior, INCOMPLEIX (màxim 500 ppm). Condicions de TANCAMENT DEL VAS: clor lliure absent o superior a 5 mg/L, clor combinat superior a 3 mg/L, pH inferior a 6 o superior a 9, terbolesa superior a 20 UNF, temperatura superior a 40 °C o incompliments microbiològics. Cap no es dona, així que no és obligatori tancar, però cal corregir de seguida.\nb) Mesures: ajustar la DOSIFICACIÓ de desinfectant fins al rang; reduir el clor combinat (cloramines) amb RENOVACIÓ d'aigua, cloració o tractament amb UV i millora de la higiene dels banyistes (dutxa prèvia); augmentar la VENTILACIÓ i la RENOVACIÓ D'AIRE exterior i revisar la DESHUMECTADORA per baixar la humitat i el CO₂; revisar la FILTRACIÓ i el temps de recirculació. S'han de fer nous controls fins a la normalització.\nc) El titular ha de tenir un PROTOCOL D'AUTOCONTROL (art. 11) amb CONTROL INICIAL, CONTROLS DE RUTINA (pH, desinfectant, temperatura, transparència, almenys DIÀRIAMENT abans de l'obertura i a la tarda segons l'annex III) i CONTROLS PERIÒDICS MENSUALS per laboratori (paràmetres microbiològics i físics i químics). Les dades s'han de registrar i comunicar al SILOE. Els incompliments s'han de corregir i, en les SITUACIONS D'INCIDÈNCIA (art. 13: ofegaments, lesions greus, etc.), s'ha d'informar l'autoritat competent. Els resultats dels últims controls s'han de posar a disposició del públic en un lloc visible.",
+   "sources": [
+    "RD742_2013"
+   ]
+  },
+  {
+   "id": "c2-t146-piscina-tractament",
+   "theme": 146,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Sistema de tractament d'aigua d'una piscina nova",
+   "context": "Cornellà construeix una piscina coberta amb un vas d'esbarjo de 25 × 12,5 m i 1,6 m de profunditat mitjana. Cal definir el sistema de depuració i desinfecció: recirculació, filtració, dosificació i renovació d'aigua, i el control automàtic. Es plantegen clor líquid (hipoclorit sòdic) o electròlisi salina.",
+   "prompt": "Expliqueu: a) els elements del circuit de tractament i el càlcul del cabal de recirculació per a un temps de renovació de 4 hores; b) els sistemes de desinfecció possibles i els seus avantatges i inconvenients; c) els requisits dels productes químics i de l'emmagatzematge.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Circuit: skimmers o canal desbordant, vas de compensació, prefiltre, bombes, filtres (sorra o vidre), dosificació de desinfectant i corrector de pH, escalfament i retorn per impulsors",
+     "weight": 12,
+     "keywords": [
+      [
+       "vas de compensacio"
+      ],
+      [
+       "filtre"
+      ],
+      [
+       "bombes"
+      ],
+      [
+       "corrector de ph"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: V = 25 × 12,5 × 1,6 = 500 m³; Q = 500 / 4 = 125 m³/h",
+     "weight": 13,
+     "keywords": [
+      [
+       "500"
+      ],
+      [
+       "125"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Desinfecció: hipoclorit sòdic (econòmic, eleva pH, emmagatzematge), electròlisi salina (genera clor in situ, menys manipulació, corrosió), UV com a complement contra cloramines; productes autoritzats (biocides TP2)",
+     "weight": 11,
+     "keywords": [
+      [
+       "hipoclorit"
+      ],
+      [
+       "electrolisi"
+      ],
+      [
+       "uv"
+      ],
+      [
+       "biocid"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Emmagatzematge separat d'àcids i hipoclorit (APQ, RD 656/2017), cubetes de retenció, ventilació, fitxes de seguretat i formació del personal",
+     "weight": 9,
+     "keywords": [
+      [
+       "separat"
+      ],
+      [
+       "cubeta"
+      ],
+      [
+       "656/2017"
+      ],
+      [
+       "fitxes de seguretat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El circuit de tractament de l'aigua inclou: recollida superficial per SKIMMERS o, preferiblement en piscines públiques, CANAL DESBORDANT amb VAS DE COMPENSACIÓ; PREFILTRE de pèls; BOMBES de recirculació; FILTRES (de sorra, vidre o diatomees) amb rentat a contracorrent; DOSIFICACIÓ automàtica de DESINFECTANT i de CORRECTOR DE pH (àcid), amb sondes de control; intercanviador per a l'ESCALFAMENT; i retorn al vas per IMPULSORS distribuïts per garantir la barreja. També cal la renovació diària d'aigua i el comptador d'aigua d'aportació. Volum del vas: 25 × 12,5 × 1,6 = 500 m³. Per a un temps de recirculació de 4 hores: Q = 500 / 4 = 125 m³/h, que determina la mida de bombes i filtres (velocitat de filtració adequada).\nb) DESINFECCIÓ: l'HIPOCLORIT SÒDIC és econòmic i eficaç i manté un clor residual, però eleva el pH (cal més àcid), es degrada amb el temps i requereix emmagatzematge i manipulació de productes perillosos. L'ELECTRÒLISI SALINA genera clor in situ a partir d'aigua lleugerament salada: menys manipulació i més confort, però més inversió, corrosió d'elements metàl·lics i abocament d'aigua salina. La radiació ULTRAVIOLETA o l'ozó són COMPLEMENTS que redueixen les cloramines (clor combinat) i milloren la qualitat de l'aire, però no deixen residual. Els productes han de ser BIOCIDES autoritzats (tipus de producte 2) i complir la UNE-EN corresponent (art. 9 RD 742/2013).\nc) Els productes químics (hipoclorit, àcids) s'han d'emmagatzemar SEPARATS entre ells (la barreja allibera clor gas), amb CUBETES DE RETENCIÓ, en un local ventilat i d'accés restringit, complint el RD 656/2017 (APQ) segons les quantitats, amb les FITXES DE DADES DE SEGURETAT disponibles, equips de protecció i FORMACIÓ del personal. La dosificació s'ha de fer mai directament al vas amb banyistes.",
+   "sources": [
+    "RD742_2013",
+    "RD656_2017"
+   ]
+  },
+  {
+   "id": "c-t147-tipus-xarxa",
+   "theme": 147,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Tipologia de xarxa de clavegueram en un sector nou",
+   "context": "Cornellà urbanitza un sector residencial de 12 ha que desguassa a un col·lector unitari existent que ja té episodis de sobreeiximent en pluges intenses. El projecte d'urbanització proposa una xarxa unitària. La regidoria d'Ecologia Urbana demana alternatives amb drenatge sostenible.",
+   "prompt": "Expliqueu: a) els sistemes de clavegueram unitari i separatiu, amb avantatges i inconvenients; b) quina solució recomanaríeu per al sector i per què; c) els materials i elements constructius de la xarxa (canonades, pous de registre, embornals, connexions).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Unitari: un sol col·lector per a residuals i pluvials (més simple i barat, però DSU i sobrecàrrega de l'EDAR); separatiu: dues xarxes (millor qualitat d'abocament, més cost i risc de connexions errònies)",
+     "weight": 13,
+     "keywords": [
+      [
+       "unitari"
+      ],
+      [
+       "separatiu"
+      ],
+      [
+       "dsu"
+      ],
+      [
+       "edar"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Recomanació: xarxa separativa amb SUDS (paviments permeables, rases d'infiltració, basses de laminació) per no augmentar els cabals al col·lector unitari",
+     "weight": 12,
+     "keywords": [
+      [
+       "separativa"
+      ],
+      [
+       "suds"
+      ],
+      [
+       "laminacio",
+       "infiltracio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Materials: formigó armat, PVC/PP corrugat, gres o fosa segons diàmetre i càrregues; pendents i velocitats mínimes i màximes; pous de registre a canvis de direcció, rasant i cada 50 m aproximadament",
+     "weight": 12,
+     "keywords": [
+      [
+       "pvc",
+       "polipropile"
+      ],
+      [
+       "formigo"
+      ],
+      [
+       "pous de registre"
+      ],
+      [
+       "pendent"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Embornals i reixes amb sifó si connecten a unitari; escomeses amb pericó i clapeta antiretorn quan hi ha risc d'entrada en càrrega",
+     "weight": 8,
+     "keywords": [
+      [
+       "embornal"
+      ],
+      [
+       "sifo"
+      ],
+      [
+       "antiretorn"
+      ]
+     ]
+    }
+   ],
+   "model": "a) En un sistema UNITARI un sol col·lector transporta aigües residuals i pluvials: és més simple i econòmic, però en pluja els cabals es multipliquen, sobrecarreguen la depuradora (EDAR) i provoquen DESCÀRREGUES DE SISTEMES UNITARIS (DSU) de barreja no tractada al medi receptor. En un sistema SEPARATIU hi ha dues xarxes independents: la de residuals, cap a l'EDAR, i la de pluvials, cap al medi receptor (amb tractament si cal): permet una depuració més eficient i elimina les DSU, però és més car, ocupa més espai i té risc de connexions creuades errònies. Hi ha també sistemes PSEUDOSEPARATIUS (pluvials de cobertes a la xarxa residual).\nb) Atès que el col·lector unitari receptor ja sobreïx, NO és recomanable afegir-hi els pluvials de 12 ha. Es recomana una XARXA SEPARATIVA en el sector, amb SISTEMES URBANS DE DRENATGE SOSTENIBLE (SUDS): paviments permeables, parterres i rases d'infiltració, cobertes verdes, BASSES O DIPÒSITS DE LAMINACIÓ, de manera que el cabal de pluvials abocat no superi el del terreny abans d'urbanitzar. Els residuals es connecten al col·lector unitari, i els pluvials a un medi receptor o laminats abans de connectar-hi.\nc) MATERIALS: formigó armat (grans diàmetres i càrregues), PVC o polipropilè corrugat de doble paret (diàmetres petits i mitjans, estanquitat), gres o fosa dúctil en casos especials. Cal assegurar PENDENTS i velocitats que evitin sedimentació (≥ 0,6 m/s) i erosió (≤ 3-5 m/s). Els POUS DE REGISTRE es col·loquen als canvis de direcció, de rasant, de diàmetre, a les connexions i a distàncies màximes d'uns 50 m per al manteniment. Els EMBORNALS i reixes han de tenir SIFÓ si connecten a la xarxa unitària per evitar olors. Les ESCOMESES dels edificis es fan amb pericó registrable i, si la xarxa pot entrar en càrrega, amb CLAPETA ANTIRETORN.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t147-inspeccio-xarxa",
+   "theme": 147,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Inspecció i rehabilitació de col·lectors",
+   "context": "Els serveis tècnics de Cornellà detecten esfondraments puntuals de calçada i inundacions de soterranis en un barri amb col·lectors de formigó en massa de 60 anys. Una inspecció amb càmera (CCTV) mostra fissures, arrels, desplaçament de juntes i sediments, i hi ha connexions d'aigua residual a la xarxa de pluvials.",
+   "prompt": "Expliqueu: a) els mètodes d'inspecció i diagnosi de la xarxa; b) les tècniques de rehabilitació sense obertura de rasa i en quins casos convé la substitució; c) com detectar i corregir les connexions errònies i les mesures per evitar inundacions dels soterranis.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Inspecció: CCTV robotitzada amb codificació de defectes (UNE-EN 13508-2), inspecció visitable, proves de fum o colorants, cabalímetres i pluviòmetres; priorització per criticitat",
+     "weight": 12,
+     "keywords": [
+      [
+       "cctv",
+       "camera"
+      ],
+      [
+       "13508"
+      ],
+      [
+       "fum",
+       "colorant"
+      ],
+      [
+       "priorit"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Rehabilitació sense rasa: mànega curada in situ (CIPP), entubació, rehabilitació de juntes amb robot, injeccions; substitució quan hi ha col·lapse o capacitat hidràulica insuficient",
+     "weight": 13,
+     "keywords": [
+      [
+       "cipp",
+       "curada in situ",
+       "manega"
+      ],
+      [
+       "entubacio"
+      ],
+      [
+       "robot"
+      ],
+      [
+       "substitucio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Connexions errònies: proves de fum o colorants i inspecció de les escomeses, requeriment als propietaris de corregir-les segons l'ordenança",
+     "weight": 10,
+     "keywords": [
+      [
+       "fum",
+       "colorant"
+      ],
+      [
+       "escomeses"
+      ],
+      [
+       "ordenanc",
+       "requeriment"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Soterranis: clapetes antiretorn, bombament de les aigües de cotes inferiors a la xarxa, i capacitat hidràulica de la xarxa",
+     "weight": 10,
+     "keywords": [
+      [
+       "antiretorn"
+      ],
+      [
+       "bombament",
+       "bombeig"
+      ],
+      [
+       "capacitat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La diagnosi es fa amb INSPECCIÓ CCTV amb robot i càmera (col·lectors no visitables), codificant els defectes estructurals i de funcionament segons la UNE-EN 13508-2 (fissures, trencaments, juntes desplaçades, arrels, sediments, connexions penetrants), INSPECCIÓ VISUAL en col·lectors visitables, PROVES DE FUM o de COLORANTS per a connexions, mesures de CABAL i PLUJA per calibrar un model hidràulic, i auscultació del terreny (georadar) on hi ha esfondraments. Amb els resultats s'assigna un índex d'estat i de criticitat que permet PRIORITZAR les actuacions en un pla director.\nb) Tècniques SENSE RASA: MÀNEGA CURADA IN SITU (CIPP), una camisa de resina que s'inverteix i es cura dins el tub i crea una canonada nova estanca; ENTUBACIÓ amb tubs de menor diàmetre; REHABILITACIÓ PUNTUAL de juntes i fissures amb ROBOT (fresat d'arrels, injeccions, maniguets); i injeccions de consolidació del terreny. Són més ràpides i amb menys afectació al trànsit. Convé la SUBSTITUCIÓ amb rasa quan hi ha COL·LAPSE, deformacions greus, pendents incorrectes o CAPACITAT HIDRÀULICA INSUFICIENT (cal augmentar el diàmetre).\nc) Les CONNEXIONS ERRÒNIES es detecten amb proves de fum o de colorants, inspecció CCTV de les escomeses i campanyes de mostreig de qualitat a la xarxa de pluvials. L'Ajuntament ha de requerir als propietaris que les corregeixin d'acord amb l'ordenança d'abocaments i sanejament, i pot executar-les subsidiàriament. Per evitar la INUNDACIÓ DELS SOTERRANIS, les instal·lacions per sota de la cota del carrer han de tenir BOMBAMENT de les aigües a la xarxa i CLAPETES ANTIRETORN (DB HS 5), i l'Ajuntament ha de millorar la capacitat de la xarxa o laminar els cabals.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c-t148-hs5-residuals",
+   "theme": 148,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Dimensionament de la xarxa de sanejament d'un equipament",
+   "context": "Cornellà projecta un centre esportiu amb dos vestidors d'ús públic, cadascun amb 8 dutxes, 4 lavabos, 3 inodors amb cisterna i 2 urinaris de pulsador, connectats a una baixant. La coberta plana de 600 m² recull aigües pluvials. La xarxa municipal és unitària.",
+   "prompt": "Expliqueu: a) el mètode de dimensionament de la xarxa d'aigües residuals del DB HS 5 per unitats de desguàs i el càlcul de les unitats; b) el dimensionament de la xarxa de pluvials (intensitat pluviomètrica i superfície); c) les condicions de ventilació, sifons i connexió a la xarxa unitària.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Unitats de desguàs en ús públic: dutxa 3, lavabo 2, inodor amb cisterna 5, urinari 4 (taula 4.1 DB HS 5)",
+     "weight": 11,
+     "keywords": [
+      [
+       "3 ud",
+       "dutxa 3"
+      ],
+      [
+       "lavabo 2"
+      ],
+      [
+       "inodor",
+       "5"
+      ],
+      [
+       "taula 4.1"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula per vestidor: 8×3 + 4×2 + 3×5 + 2×4 = 55 UD; total 110 UD a la baixant i el col·lector",
+     "weight": 13,
+     "keywords": [
+      [
+       "55"
+      ],
+      [
+       "110"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Pluvials: nombre de buneres i diàmetre de baixants i col·lectors segons superfície en projecció horitzontal i intensitat pluviomètrica de la zona (correcció f = i/100)",
+     "weight": 11,
+     "keywords": [
+      [
+       "intensitat pluviometrica"
+      ],
+      [
+       "projeccio horitzontal"
+      ],
+      [
+       "i/100",
+       "factor de correccio"
+      ],
+      [
+       "buneres"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Ventilació primària de baixants, sifons individuals o pots sifònics; xarxa separativa interior fins a la connexió única amb tancament hidràulic a l'unitària",
+     "weight": 10,
+     "keywords": [
+      [
+       "ventilacio primaria"
+      ],
+      [
+       "sifo"
+      ],
+      [
+       "separativa"
+      ],
+      [
+       "tancament hidraulic"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HS 5 dimensiona la xarxa d'aigües residuals pel mètode de les UNITATS DE DESGUÀS (UD), que assigna a cada aparell un valor segons el tipus i l'ús (privat o públic) i determina els diàmetres de derivacions, baixants i col·lectors amb les taules 4.1 a 4.5 (en funció del pendent i del nombre de plantes). En ÚS PÚBLIC: DUTXA 3 UD, LAVABO 2 UD, INODOR AMB CISTERNA 5 UD, URINARI de peu 4 UD (els valors de la taula 4.1 i el diàmetre mínim del sifó i de la derivació). Per vestidor: 8 × 3 + 4 × 2 + 3 × 5 + 2 × 4 = 24 + 8 + 15 + 8 = 55 UD; amb els dos vestidors, 110 UD a la baixant i al col·lector; amb aquest valor i el pendent (p. ex. 2 %) s'obté el diàmetre del col·lector a la taula 4.5, i els inodors exigeixen un diàmetre mínim de 100-110 mm.\nb) La xarxa de PLUVIALS es dimensiona segons la SUPERFÍCIE en PROJECCIÓ HORITZONTAL servida i la INTENSITAT PLUVIOMÈTRICA de la localitat (annex B del DB HS 5, segons la zona i la isohieta), aplicant el FACTOR DE CORRECCIÓ f = i / 100 a les superfícies de les taules (dimensionades per a 100 mm/h). El nombre mínim de BUNERES depèn de la superfície de coberta (per a 600 m², almenys 4 segons la taula 4.6), i el diàmetre de baixants, canals i col·lectors s'obté de les taules 4.7 a 4.9.\nc) Totes les baixants han de tenir VENTILACIÓ PRIMÀRIA prolongada per sobre de la coberta (i secundària en edificis alts). Cada aparell ha de tenir TANCAMENT HIDRÀULIC (sifó individual o pot sifònic) per evitar olors. Encara que la xarxa municipal sigui unitària, la xarxa interior ha de ser SEPARATIVA fins a la connexió final, que s'ha de fer amb un TANCAMENT HIDRÀULIC (arqueta sifònica) per evitar que els gasos de la xarxa pública entrin per les baixants de pluvials. Si hi ha aparells per sota de la cota de la xarxa, cal bombament i antiretorn.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t148-abocaments-industrials",
+   "theme": 148,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Control d'abocaments industrials a la xarxa municipal",
+   "context": "Una indústria alimentària d'un polígon de Cornellà aboca a la xarxa municipal aigües amb greixos, pH 5 i una DQO molt elevada. L'EDAR de l'AMB detecta problemes al procés biològic i el clavegueram del polígon té acumulacions de greixos. L'Ajuntament ha de decidir com actuar.",
+   "prompt": "Expliqueu: a) el marc competencial i normatiu dels abocaments a sistemes públics de sanejament; b) les mesures de control (permís d'abocament, arqueta de control, límits i mostreig); c) les mesures correctores que s'han d'exigir a la indústria i el règim sancionador.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Competències: l'AMB (o l'ens titular del sistema) i l'Ajuntament segons ordenança; normativa: reglament metropolità d'abocaments / Decret 130/2003 i ordenances municipals; l'abocament requereix autorització o permís",
+     "weight": 12,
+     "keywords": [
+      [
+       "amb"
+      ],
+      [
+       "130/2003",
+       "reglament"
+      ],
+      [
+       "permis",
+       "autoritzacio"
+      ],
+      [
+       "ordenanc"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Arqueta de registre i presa de mostres accessible, límits d'abocament (pH entre 6 i 10, greixos, DQO, temperatura), mostreig i declaració d'abocament",
+     "weight": 12,
+     "keywords": [
+      [
+       "arqueta"
+      ],
+      [
+       "mostres"
+      ],
+      [
+       "ph"
+      ],
+      [
+       "greixos"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures correctores: separador de greixos, neutralització de pH, homogeneïtzació, pretractament o depuració pròpia; cànon i coeficient de contaminació",
+     "weight": 12,
+     "keywords": [
+      [
+       "separador de greixos"
+      ],
+      [
+       "neutralitz"
+      ],
+      [
+       "pretractament"
+      ],
+      [
+       "canon"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Règim sancionador: requeriment, suspensió de l'abocament, sancions i repercussió dels costos de reparació de danys",
+     "weight": 9,
+     "keywords": [
+      [
+       "sancio",
+       "sancions"
+      ],
+      [
+       "suspensio"
+      ],
+      [
+       "danys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Els abocaments d'aigües residuals industrials als SISTEMES PÚBLICS DE SANEJAMENT estan regulats a Catalunya pel Decret 130/2003 (Reglament dels serveis públics de sanejament) i, a l'àrea metropolitana, pel REGLAMENT METROPOLITÀ D'ABOCAMENT d'aigües residuals de l'AMB, que és l'ens titular de les EDAR i dels col·lectors en alta; els ajuntaments gestionen la xarxa en baixa i poden tenir ORDENANCES pròpies. Els abocaments industrials requereixen PERMÍS o AUTORITZACIÓ D'ABOCAMENT, amb una declaració de les característiques de l'aigua i dels processos.\nb) La indústria ha de disposar d'una ARQUETA DE REGISTRE I PRESA DE MOSTRES accessible des de la via pública, abans de la connexió a la xarxa, i respectar els LÍMITS d'abocament del reglament: pH entre uns 6 i 10 (el pH 5 incompleix), límits de GREIXOS i olis, de DQO, de matèries en suspensió, de temperatura i de substàncies prohibides (que puguin danyar la xarxa, el procés de depuració o la seguretat). L'Administració fa INSPECCIONS i MOSTREJOS (puntuals o compostos) i pot exigir autocontrols periòdics i cabalímetres.\nc) Cal exigir: un SEPARADOR DE GREIXOS dimensionat, NEUTRALITZACIÓ del pH, HOMOGENEÏTZACIÓ de cabals i, si cal, un PRETRACTAMENT o depuració pròpia per reduir la DQO. El CÀNON DE L'AIGUA es calcula amb un coeficient de contaminació en funció de la càrrega abocada. Davant l'incompliment, es fa un REQUERIMENT amb termini d'esmena; es pot ordenar la SUSPENSIÓ DE L'ABOCAMENT i obrir un expedient SANCIONADOR, i repercutir a la indústria els costos de neteja de la xarxa i dels DANYS causats a l'EDAR.",
+   "sources": [
+    "CTE"
+   ]
   }
  ]
 }
