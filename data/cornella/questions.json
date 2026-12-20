@@ -7801,15 +7801,15 @@
    "block": 11,
    "q": "En un aparcament de 120 places d'un nou equipament de titularitat municipal, el nombre mínim d'estacions de recàrrega segons l'HE 6 és:",
    "options": [
-    "3",
+    "6",
     "12",
     "2",
-    "6"
+    "3"
    ],
    "correct": 3,
-   "explain": "L'HE 6 exigeix als edificis de TITULARITAT PÚBLICA una ESTACIÓ DE RECÀRREGA per cada 20 PLACES o fracció: 120 / 20 = 6. Si fos un edifici d'un altre ús no residencial (privat), serien 120 / 40 = 3, més la preinstal·lació en el 20 % de les places.",
+   "explain": "L'apartat 3 de l'HE 6 (RD 450/2022) exigeix als edificis d'ÚS DIFERENT DEL RESIDENCIAL PRIVAT una ESTACIÓ DE RECÀRREGA per cada 40 PLACES o fracció (120 / 40 = 3) i conducció de cables per al 20 % de les places. La ràtio més exigent d'1 per cada 20 places només s'aplica als edificis de l'ADMINISTRACIÓ GENERAL DE L'ESTAT, no als municipals.",
    "source": "CTE",
-   "article": "DB HE 6"
+   "article": "DB HE 6, ap. 3"
   },
   {
    "id": "t133q9",

@@ -2941,20 +2941,20 @@ La segona part del DB HE del CTE (RD 732/2019) regula l'eficiència de la IL·LU
 |---|---|
 | Edificis NOUS d'ús residencial privat | Preinstal·lació (conduccions) per a TOTES les places |
 | Edificis NOUS d'altres usos | 1 estació de recàrrega per cada 40 places (o fracció) i preinstal·lació en el 20 % de les places |
-| Edificis de TITULARITAT PÚBLICA | 1 estació per cada 20 places (o fracció) |
+| Edificis de l'ADMINISTRACIÓ GENERAL DE L'ESTAT | 1 estació per cada 20 places (o fracció); els municipals segueixen la regla general d'1 per cada 40 |
 | Intervencions en aparcaments | Dotacions anàlogues en els supòsits que fixa el DB |
 *Les instal·lacions de recàrrega s'executen segons la ITC-BT-52 del REBT (tema 125).*
 
 ### 5. Aplicació als equipaments municipals
 - Un poliesportiu o una piscina municipal nous han de cobrir amb renovables el 60-70 % de l'ACS i de la climatització del vas, i si superen 3.000 m², generar electricitat renovable.
-- Els aparcaments dels equipaments públics han de disposar de punts de recàrrega a raó d'1 per cada 20 places.
+- Els aparcaments dels equipaments municipals nous han de tenir 1 estació de recàrrega per cada 40 places (o fracció) i preinstal·lació en el 20 % de les places; la ràtio d'1 per cada 20 només s'exigeix als edificis de l'Administració General de l'Estat.
 - En rehabilitacions, cal analitzar l'abast de la intervenció per saber quines seccions del DB HE s'apliquen.
 
 ### Punts clau
 - **HE 3**: VEEI (W/m² per 100 lux) i potència màxima (W/m²); Control per zones, presència i llum natural
 - **HE 4**: Demanda > 100 l/dia: renovables; 70 % (60 % si < 5.000 l/dia); piscines cobertes igual; Tecnològicament neutra
 - **HE 5**: Ús no residencial privat > 3.000 m²; P = 0,01 × S kW
-- **HE 6**: Residencial: preinstal·lació a totes les places; Altres usos: 1 per 40 + preinstal·lació 20 %; Públics: 1 per 20
+- **HE 6**: Residencial: preinstal·lació a totes les places; Altres usos: 1 per 40 + preinstal·lació 20 %; Públics: 1 per 20 (només AGE)
 
 ---
 

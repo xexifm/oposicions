@@ -353,12 +353,15 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
 - Volum per tema específic: **resum + 10 preguntes** (a petició d'en Sergi des del lot 111-115). Lots de 5 temes.
   Els temes 101-110 es van fer primer només amb preguntes: els seus resums es fan en un lot de recuperació.
   Resums: `tools/check_resums.py cornella 1NN-1NN` i exportació amb `tools/export_resums.py cornella` → `docs/resums-cornella.md`.
-- **Avís de verificació**: la sessió del 19-12-2026 no tenia accés de xarxa a `www.boe.es`,
-  `portaljuridic.gencat.cat` ni `www.cornella.cat` (entorn Default; l'entorn «oposicions» sí que en té).
-  Les preguntes d'aquesta tanda s'han escrit amb fets normatius consolidats i coneguts, evitant les
-  xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
-  sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
-  BOE perquè no se n'ha pogut confirmar l'identificador.
+- **Verificació (20-12-2026)**: s'han contrastat amb el text oficial les xifres i articles dels resums i
+  les preguntes dels temes 101-172 (BOE consolidat via l'API de dades obertes, Portal Jurídic, RD 732/2019 i
+  RD 450/2022 per al CTE, i BOPB per a les normes de Cornellà). Correccions principals: temes 119 i 158
+  adaptats al RD 164/2025 (coeficient R, graus de Ci, risc mitjà fins a 3.400 MJ/m², configuracions
+  AV/AH/B/C/D), ITC-BT-28 (50/100 persones), SUA 1 (ressalts de 4 mm), HE 4 (70 % reduïble al 60 %),
+  HE 6 (1 estació per 40 places també als equipaments municipals; la d'1 per 20 només és per a l'AGE) i
+  l'article de la sanció de la ZBE. El web `www.codigotecnico.org`, `seu-e.cat` i `ajuntament.cornella.cat`
+  no són accessibles des de l'entorn: el CTE s'ha contrastat amb els RD que en publiquen els DB al BOE i
+  amb els valors consolidats coneguts. Si una norma es modifica, cal tornar a revisar els temes afectats.
 - Progrés: temari específic COMPLET (temes 101-172) amb resum i 10 preguntes cadascun (720 preguntes). Els temes 118, 121, 167-169, 171 i 172 es van redactar el 20-12-2026 a partir del text oficial: Llei 3/2010 (BOE consolidat, amb la Llei 11/2026), Decret 30/2015 (Portal Jurídic) i les normes municipals publicades al BOPB (residus 8-11-2024, deixalleria 5-4-2023, activitats 27-5-2025 i obres en domini públic 20-8-2004, Títol II de l'Ordenança general sobre la via pública). Les URL de `norms` apunten a l'anunci del BOPB perquè `seu-e.cat` (normativa de Cornellà) no és accessible des de l'entorn.
 
 ---
