@@ -409,3 +409,13 @@ footer.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);
   opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media(min-width:721px){.toast{bottom:24px}}
+
+/* Repositori de normativa */
+.normtools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;z-index:2}
+.normtools input{flex:1 1 220px;min-width:0;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#ccc);font:inherit}
+.normtools details{flex-basis:100%}
+.nidx{display:flex;flex-direction:column;gap:4px;max-height:45vh;overflow:auto;margin-top:6px;font-size:.88rem}
+.normtext p{margin:.35em 0;line-height:1.5;font-size:.95rem;overflow-wrap:anywhere}
+.normtext p.nhead{font-weight:700;margin-top:1em}
+.normtext p.ncur{outline:2px solid var(--crimson);outline-offset:3px;border-radius:4px}
+.normtext mark{background:color-mix(in srgb, var(--crimson) 25%, transparent);color:inherit;border-radius:3px}

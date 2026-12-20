@@ -6,6 +6,8 @@ qualitat de la [guia de contingut](../GUIA-CONTINGUT.md) (seccions 3 i 4).
 - **`qadd.py`** — afegeix preguntes tipus test a `data/<muni>/questions.json`.
   Rota la posició de la correcta i valida ids/enunciats únics i longituds
   equilibrades (<12% de diferència correcta vs distractors).
+- **`fetch_norma.py`** — baixa el text oficial d'una norma (BOE, Portal Jurídic o BOPB) a
+  `data/normativa/<CLAU>.txt` i l'enllaça a `norms` de totes les oposicions (vegeu la GUIA, secció 5 bis).
 - **`cadd.py`** — afegeix casos pràctics a `data/<muni>/cases.json`. Valida
   pesos dels criteris (40-50), keywords i camps obligatoris.
 

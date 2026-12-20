@@ -251,6 +251,24 @@ Per a cada **lot de 10 temes** (preguntes+resums) o **15 casos**:
   si el PIN no coincideix, no se sobreescriu res.
 - Enllaços a fonts oficials que funcionin al mòbil.
 
+## 5 bis. Repositori de normativa (`data/normativa/`)
+
+- Els textos oficials de les normes es desen en **text pla** a `data/normativa/<CLAU>.txt`, amb la mateixa
+  clau que `norms` (`L3_2010`, `LCSP`, `ORDACTCORN`…). És un repositori **compartit** entre oposicions:
+  una norma baixada una vegada serveix per a totes les que tenen la clau.
+- `norms[<CLAU>].text = "data/normativa/<CLAU>.txt"` activa el botó **«📄 Text»** a Fonts i a cada tema, i
+  la vista `#/<muni>/norma/<CLAU>` (índex d'articles, cercador sense accents, ressaltat). El service worker
+  la desa en obrir-la, de manera que després es pot llegir sense connexió.
+- Per afegir-ne: `python3 tools/fetch_norma.py <CLAU> boe BOE-A-AAAA-NNNN` (text consolidat del BOE),
+  `… pj l/2010/02/18/3` (ELI del Portal Jurídic, PDF consolidat en català), `… bopb <id anunci>` (BOPB) o
+  `… pdf <URL>`; `--from/--to` retallen butlletins amb molts anuncis. L'eina enllaça la clau a **totes**
+  les oposicions. L'identificador BOE es troba amb l'API de dades obertes
+  (`/datosabiertos/api/legislacion-consolidada?query=…numero_oficial:164/2025…`).
+- Preferència de llengua: català quan hi ha versió consolidada al Portal Jurídic (normes catalanes);
+  castellà del BOE per a les estatals. Els textos són informatius: en cas de dubte preval la publicació oficial.
+- Fes servir aquests textos per redactar i **verificar** resums i preguntes (`grep` per article o xifra) i
+  torna'ls a baixar quan la norma es modifiqui (la capçalera porta la data de descàrrega i la font).
+
 ## 6 bis. Format d'examen configurable (`temari.json`)
 
 Sense cap `format`, l'app aplica la **Base 7.7 de Montornès** (és el cas de Montornès i
