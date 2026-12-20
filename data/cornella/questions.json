@@ -5945,9 +5945,9 @@
    "block": 10,
    "q": "Segons la ITC-BT-04, una instal·lació elèctrica d'un local de pública concurrència requereix projecte:",
    "options": [
-    "Si supera 10 kW",
-    "Si supera 50 kW",
-    "Si supera 100 kW",
+    "Si supera els 10 kW",
+    "Si supera els 50 kW",
+    "Si supera els 100 kW",
     "Sense límit de potència"
    ],
    "correct": 3,
@@ -6009,8 +6009,8 @@
    "block": 10,
    "q": "Quina d'aquestes verificacions prèvies a la posada en servei ha de fer l'instal·lador segons la ITC-BT-05?",
    "options": [
-    "La mesura de la càrrega de foc de l'establiment",
-    "La prova de pressió de la xarxa de canonades",
+    "La mesura de la càrrega de foc de l'establiment i dels seus sectors",
+    "La prova de pressió de la xarxa de canonades interiors",
     "La mesura del nivell d'il·luminació d'emergència",
     "La mesura de la resistència d'aïllament de la instal·lació"
    ],
@@ -20162,6 +20162,966 @@
    "explain": "L'art. 7 de la Llei 3/2010 estableix que la COMPETÈNCIA MUNICIPAL de prevenció d'incendis inclou les funcions necessàries per garantir la seguretat al municipi, en especial les FUNCIONS NORMATIVES, DE CONTROL, D'INSPECCIÓ, D'INFORME I SANCIONADORES, sens perjudici del control superior de la Generalitat.",
    "source": "L3_2010",
    "article": "Art. 7 Llei 3/2010"
+  },
+  {
+   "id": "t119q11",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 4.2 del RSCIEI (RD 164/2025), una zona administrativa dins d'un establiment industrial ha de complir el DB SI quan supera:",
+   "options": [
+    "250 m² construïts",
+    "500 m² construïts",
+    "100 m² construïts",
+    "1.000 m² construïts"
+   ],
+   "correct": 0,
+   "explain": "L'art. 4.2 del RSCIEI (RD 164/2025) disposa que les activitats subsidiàries d'ús ADMINISTRATIU, comercial, docent, pública concurrència o alojament dins d'un establiment industrial han de complir el DB SI i ser sector independent quan superen 250 M² construïts; els aparcaments, 100 m², i els usos residencials, sempre.",
+   "source": "RD164_2025",
+   "article": "Art. 4.2 RSCIEI"
+  },
+  {
+   "id": "t119q12",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 4.2 del RSCIEI, una zona d'aparcament dins d'un establiment industrial ha de ser sector independent conforme al DB SI quan supera:",
+   "options": [
+    "250 m² construïts",
+    "100 m² construïts",
+    "500 m² construïts",
+    "50 m² construïts"
+   ],
+   "correct": 1,
+   "explain": "L'art. 4.2.g del RSCIEI (RD 164/2025) fixa per a l'ÚS APARCAMENT subsidiari dins d'un establiment industrial el límit de 100 M² construïts; per sobre, cal un sector d'incendi independent amb els requisits del DB SI, tot i que continua formant part de l'establiment.",
+   "source": "RD164_2025",
+   "article": "Art. 4.2 RSCIEI"
+  },
+  {
+   "id": "t119q13",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 10.4 del RSCIEI, el projecte es pot substituir per una memòria tècnica si l'establiment té menys de 300 m², tots els sectors de risc baix i:",
+   "options": [
+    "Té menys de deu treballadors en plantilla",
+    "No disposa d'instal·lacions de protecció activa",
+    "No aplica seguretat equivalent ni disseny prestacional",
+    "Està situat en un polígon industrial urbanitzat"
+   ],
+   "correct": 2,
+   "explain": "L'art. 10.4 del RSCIEI (RD 164/2025) permet substituir el PROJECTE per una MEMÒRIA TÈCNICA signada per tècnic competent si es compleixen tres condicions: superfície construïda inferior a 300 m², tots els sectors i àrees de RISC INTRÍNSEC BAIX i no aplicar els arts. 10.3 (seguretat equivalent o disseny prestacional) ni 5.3.",
+   "source": "RD164_2025",
+   "article": "Art. 10.4 RSCIEI"
+  },
+  {
+   "id": "t119q14",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 11.1.c del RSCIEI, cal acta d'inspecció inicial d'un organisme de control quan els sectors de risc mitjà i alt sumen almenys:",
+   "options": [
+    "300 m² construïts",
+    "2.500 m² construïts",
+    "500 m² construïts",
+    "1.000 m² construïts"
+   ],
+   "correct": 3,
+   "explain": "L'art. 11.1.c del RSCIEI (RD 164/2025) exigeix per a la posada en servei una ACTA D'INSPECCIÓ INICIAL d'un organisme de control quan la superfície construïda dels sectors i àrees de risc intrínsec MITJÀ I ALT suma 1.000 M² O MÉS, o quan s'apliquen els arts. 10.3 o 5.3.",
+   "source": "RD164_2025",
+   "article": "Art. 11.1.c RSCIEI"
+  },
+  {
+   "id": "t119q15",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 13 del RSCIEI (RD 164/2025), els titulars dels establiments industrials han de sol·licitar la inspecció periòdica a:",
+   "options": [
+    "Un organisme de control habilitat",
+    "Els serveis tècnics municipals",
+    "El Cos de Bombers de la Generalitat",
+    "L'empresa mantenidora de les instal·lacions"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13 del RSCIEI (RD 164/2025) obliga els titulars a sol·licitar la INSPECCIÓ PERIÒDICA de les seves instal·lacions a un ORGANISME DE CONTROL HABILITAT conforme al Reglament de la infraestructura per a la qualitat i la seguretat industrial, sens perjudici de la funció inspectora de la comunitat autònoma.",
+   "source": "RD164_2025",
+   "article": "Art. 13 RSCIEI"
+  },
+  {
+   "id": "t119q16",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 15.1 del RSCIEI, el termini màxim per demostrar l'aplicació de mesures correctores de deficiències significatives no pot superar:",
+   "options": [
+    "3 mesos",
+    "6 mesos",
+    "1 any",
+    "15 dies"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15.1 del RSCIEI (RD 164/2025) disposa que les DEFICIÈNCIES SIGNIFICATIVES detectades en les inspeccions s'han d'esmenar com més aviat millor, amb un termini màxim per acreditar les mesures correctores que NO HA DE SER SUPERIOR A 6 MESOS; si hi ha risc greu i imminent, el certificat és negatiu.",
+   "source": "RD164_2025",
+   "article": "Art. 15.1 RSCIEI"
+  },
+  {
+   "id": "t119q17",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 16 del RSCIEI, el titular ha de comunicar a l'òrgan competent en indústria determinats incendis en el termini màxim de:",
+   "options": [
+    "48 hores",
+    "Un mes",
+    "15 dies hàbils",
+    "10 dies naturals"
+   ],
+   "correct": 2,
+   "explain": "L'art. 16 del RSCIEI (RD 164/2025) obliga el titular a COMUNICAR en el termini màxim de 15 DIES HÀBILS els incendis amb danys personals que requereixin atenció mèdica externa, paralització total, paralització parcial de més de 14 dies o danys materials superiors a 30.000 euros.",
+   "source": "RD164_2025",
+   "article": "Art. 16 RSCIEI"
+  },
+  {
+   "id": "t119q18",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 16.d del RSCIEI, és comunicable un incendi que provoca danys materials superiors a:",
+   "options": [
+    "10.000 euros",
+    "60.000 euros",
+    "100.000 euros",
+    "30.000 euros"
+   ],
+   "correct": 3,
+   "explain": "L'art. 16 del RSCIEI (RD 164/2025) inclou entre les circumstàncies que obliguen a comunicar l'incendi els DANYS MATERIALS SUPERIORS A 30.000 EUROS, a més dels danys personals amb atenció mèdica externa i les paralitzacions totals o parcials superiors a 14 dies.",
+   "source": "RD164_2025",
+   "article": "Art. 16 RSCIEI"
+  },
+  {
+   "id": "t119q19",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 2.2 del RSCIEI (RD 164/2025), queden excloses del seu àmbit, entre d'altres:",
+   "options": [
+    "Les activitats agràries i ramaderes",
+    "Els tallers de reparació de vehicles",
+    "Els magatzems industrials",
+    "Els serveis auxiliars de la indústria"
+   ],
+   "correct": 0,
+   "explain": "L'art. 2 del RSCIEI (RD 164/2025) inclou en l'ús industrial les activitats industrials, els magatzems industrials, els TALLERS DE REPARACIÓ DE VEHICLES i els serveis auxiliars, i n'EXCLOU les instal·lacions nuclears i radioactives, l'extracció de minerals, les ACTIVITATS AGRÀRIES I RAMADERES, els usos militars i les instal·lacions de servei ferroviàries.",
+   "source": "RD164_2025",
+   "article": "Art. 2 RSCIEI"
+  },
+  {
+   "id": "t119q20",
+   "theme": 119,
+   "block": 9,
+   "q": "Segons l'art. 12.4 del RSCIEI, si després de la posada en servei es fan modificacions significatives a l'establiment, cal:",
+   "options": [
+    "Demanar una nova llicència ambiental per a tota l'activitat",
+    "Tornar a presentar projecte i documentació de la part afectada",
+    "Comunicar-ho només a l'asseguradora de l'establiment",
+    "Esperar la propera inspecció periòdica per declarar-ho"
+   ],
+   "correct": 1,
+   "explain": "L'art. 12.4 del RSCIEI (RD 164/2025) obliga, en cas de MODIFICACIONS SIGNIFICATIVES després de la posada en servei, a TORNAR A PRESENTAR els documents dels arts. 10 i 11 (projecte o memòria i certificat) per a la PART AFECTADA; si no són significatives, n'hi ha prou que el titular les documenti i justifiqui.",
+   "source": "RD164_2025",
+   "article": "Art. 12.4 RSCIEI"
+  },
+  {
+   "id": "t120q11",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 9.2 del RIPCI, els extintors poden ser col·locats pel mateix usuari quan l'establiment no supera:",
+   "options": [
+    "300 m² o és un local comercial",
+    "500 m² o té risc intrínsec baix",
+    "100 m² o és un habitatge unifamiliar",
+    "50 m² o no té ocupació permanent"
+   ],
+   "correct": 2,
+   "explain": "L'art. 9.2 del RIPCI exceptua de la necessitat d'empresa instal·ladora els EXTINTORS i les MANTES IGNÍFUGUES, que han de col·locar empreses instal·ladores o mantenidores, però que pot col·locar la PERSONA USUÀRIA quan la superfície de l'establiment NO SUPERA 100 M² o és un habitatge unifamiliar.",
+   "source": "RD513_2017",
+   "article": "Art. 9.2 RIPCI"
+  },
+  {
+   "id": "t120q12",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 17.d del RIPCI, les empreses mantenidores han de conservar la documentació de les operacions de manteniment durant almenys:",
+   "options": [
+    "Dos anys",
+    "Deu anys",
+    "Un any",
+    "Cinc anys"
+   ],
+   "correct": 3,
+   "explain": "L'art. 17 del RIPCI obliga les EMPRESES MANTENIDORES a fer el manteniment en els terminis reglamentaris, corregir avaries a petició del titular, lliurar un informe dels equips deficients, CONSERVAR DURANT ALMENYS CINC ANYS la documentació justificativa i emetre un certificat del manteniment periòdic.",
+   "source": "RD513_2017",
+   "article": "Art. 17 RIPCI"
+  },
+  {
+   "id": "t120q13",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 20.1 del RIPCI, per posar en servei les instal·lacions de protecció activa cal, a més del certificat de l'empresa instal·ladora:",
+   "options": [
+    "Tenir subscrit un contracte de manteniment amb empresa habilitada",
+    "Obtenir una llicència específica de l'ajuntament",
+    "Disposar d'un pla d'autoprotecció homologat",
+    "Fer un simulacre d'evacuació amb els bombers"
+   ],
+   "correct": 0,
+   "explain": "L'art. 20.1 del RIPCI (modificat pel RD 164/2025) exigeix per a la POSADA EN SERVEI el certificat de l'empresa instal·ladora emès per un tècnic titulat competent i TENIR SUBSCRIT UN CONTRACTE DE MANTENIMENT amb una empresa mantenidora habilitada, llevat que el titular s'habiliti com a mantenidor.",
+   "source": "RD513_2017",
+   "article": "Art. 20.1 RIPCI"
+  },
+  {
+   "id": "t120q14",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 21.2 del RIPCI, les actes de manteniment han d'estar a disposició dels serveis d'indústria durant almenys:",
+   "options": [
+    "Tres anys des de l'expedició",
+    "Cinc anys des de l'expedició",
+    "Deu anys des de l'expedició",
+    "Fins a la propera inspecció"
+   ],
+   "correct": 1,
+   "explain": "L'art. 21 del RIPCI sotmet els equips i sistemes a les revisions de MANTENIMENT de l'annex II, que fixa el temps màxim entre revisions, i disposa que les ACTES, signades pel personal qualificat, estiguin a disposició dels serveis d'indústria ALMENYS CINC ANYS des de la seva expedició.",
+   "source": "RD513_2017",
+   "article": "Art. 21 RIPCI"
+  },
+  {
+   "id": "t120q15",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 22.2 del RIPCI, queden exceptuades de la inspecció periòdica les instal·lacions dels establiments d'ús administratiu amb superfície construïda inferior a:",
+   "options": [
+    "500 m²",
+    "1.000 m²",
+    "2.000 m²",
+    "5.000 m²"
+   ],
+   "correct": 2,
+   "explain": "L'art. 22.2 del RIPCI exceptua de la INSPECCIÓ PERIÒDICA l'ús residencial habitatge, l'ADMINISTRATIU i el docent DE MENYS DE 2.000 M², i el comercial, la pública concurrència i l'aparcament de menys de 500 m², sempre que no hi hagi zones de risc especial alt ni zones d'ús magatzem.",
+   "source": "RD513_2017",
+   "article": "Art. 22.2 RIPCI"
+  },
+  {
+   "id": "t120q16",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 22.2 del RIPCI, un local de pública concurrència queda exceptuat de la inspecció periòdica de les instal·lacions de PCI si té una superfície construïda inferior a:",
+   "options": [
+    "2.000 m²",
+    "250 m²",
+    "1.000 m²",
+    "500 m²"
+   ],
+   "correct": 3,
+   "explain": "L'art. 22.2 del RIPCI exceptua de la inspecció periòdica els establiments d'ús COMERCIAL, PÚBLICA CONCURRÈNCIA i APARCAMENT amb superfície construïda INFERIOR A 500 M² (2.000 m² en administratiu i docent), sempre que no hi hagi locals de risc especial alt ni zones d'ús magatzem.",
+   "source": "RD513_2017",
+   "article": "Art. 22.2 RIPCI"
+  },
+  {
+   "id": "t120q17",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, els polsadors d'alarma s'han de situar de manera que la distància màxima a recórrer des de qualsevol origen d'evacuació no superi:",
+   "options": [
+    "25 m",
+    "15 m",
+    "50 m",
+    "30 m"
+   ],
+   "correct": 0,
+   "explain": "L'annex I, secció 1, del RIPCI exigeix que els POLSADORS D'ALARMA se situïn de manera que la DISTÀNCIA MÀXIMA A RECÓRRER des de qualsevol punt considerat origen d'evacuació NO SUPERI 25 M, amb la part superior entre 80 i 120 cm d'altura i degudament senyalitzats.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 1"
+  },
+  {
+   "id": "t120q18",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, per considerar una zona urbana protegida per hidrants, la distància de recorregut real a qualsevol hidrant ha de ser inferior a:",
+   "options": [
+    "40 m",
+    "100 m",
+    "200 m",
+    "50 m"
+   ],
+   "correct": 1,
+   "explain": "L'annex I, secció 1, del RIPCI estableix que, per considerar una zona protegida per HIDRANTS, la distància de recorregut real mesurada horitzontalment a qualsevol hidrant ha de ser INFERIOR A 100 M EN ZONES URBANES i a 40 m en la resta; almenys un hidrant ha de tenir una sortida de 100 mm.",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 1"
+  },
+  {
+   "id": "t120q19",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'annex I del RIPCI, una BIE amb mànega semirígida de 25 mm ha de proporcionar un cabal mínim de:",
+   "options": [
+    "160 litres per minut",
+    "50 litres per minut",
+    "85 litres per minut",
+    "250 litres per minut"
+   ],
+   "correct": 2,
+   "explain": "L'annex I, secció 2, del RIPCI exigeix a les BIE amb MÀNEGA SEMIRÍGIDA (25 MM) un CABAL MÍNIM DE 85 L/MIN (amb K=42, una pressió mínima de 4 bar a l'entrada) i a les de mànega plana (45 mm) 160 l/min (K=85, 3,5 bar).",
+   "source": "RD513_2017",
+   "article": "RIPCI, annex I, secc. 2"
+  },
+  {
+   "id": "t120q20",
+   "theme": 120,
+   "block": 9,
+   "q": "Segons l'art. 12.b del RIPCI, si una empresa instal·ladora detecta que els equips no compleixen les disposicions vigents, ha de:",
+   "options": [
+    "Instal·lar-los i fer-ho constar al certificat final",
+    "Comunicar-ho només a l'organisme de control",
+    "Substituir-los per altres sense avisar el comprador",
+    "Abstenir-se d'instal·lar-los i comunicar-ho per escrit"
+   ],
+   "correct": 3,
+   "explain": "L'art. 12.b del RIPCI obliga les EMPRESES INSTAL·LADORES a ABSTENIR-SE D'INSTAL·LAR equips i sistemes que no compleixin les disposicions vigents i a posar els fets en coneixement del comprador o usuari PER ESCRIT i de forma fefaent; els treballs no es reprenen fins que es corregeixen les deficiències.",
+   "source": "RD513_2017",
+   "article": "Art. 12 RIPCI"
+  },
+  {
+   "id": "t121q11",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 13.4 del Decret 30/2015, els simulacres que puguin provocar trucades al 112 s'han de comunicar a l'Administració amb una antelació mínima de:",
+   "options": [
+    "Quinze dies hàbils",
+    "Deu dies naturals",
+    "Un mes natural",
+    "Quaranta-vuit hores"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13.4 del Decret 30/2015 obliga a comunicar a l'Administració competent, a través del registre corresponent, tots els SIMULACRES que puguin provocar trucades al 112 o al CECAT amb una ANTELACIÓ MÍNIMA DE QUINZE DIES HÀBILS.",
+   "source": "D30_2015",
+   "article": "Art. 13.4 Decret 30/2015"
+  },
+  {
+   "id": "t121q12",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 13.4 del Decret 30/2015, després d'un simulacre el titular ha d'elaborar un informe d'autoavaluació signat pel cap de l'emergència en el termini de:",
+   "options": [
+    "Deu dies hàbils",
+    "Vint dies hàbils",
+    "Un mes natural",
+    "Set dies hàbils"
+   ],
+   "correct": 1,
+   "explain": "L'art. 13.4 del Decret 30/2015 obliga la persona titular o responsable de l'activitat, en el termini de VINT DIES HÀBILS des del simulacre, a elaborar un INFORME D'AUTOAVALUACIÓ signat pel cap de l'emergència, amb les accions de millora que afectin el pla o la implantació.",
+   "source": "D30_2015",
+   "article": "Art. 13.4 Decret 30/2015"
+  },
+  {
+   "id": "t121q13",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 21 del Decret 30/2015, el pla d'una activitat temporal d'interès per a la protecció civil de Catalunya s'ha de trametre:",
+   "options": [
+    "Quinze dies abans de l'inici de l'activitat",
+    "Tres mesos abans de l'inici de l'activitat",
+    "Un mes abans de l'inici de l'activitat",
+    "Sis mesos després de l'inici de l'activitat"
+   ],
+   "correct": 2,
+   "explain": "L'art. 21.a del Decret 30/2015 obliga les ACTIVITATS DE CARÀCTER TEMPORAL d'interès per a la protecció civil de Catalunya a elaborar el pla d'autoprotecció i trametre'l a la direcció general competent en el termini d'UN MES ANTERIOR A L'INICI de l'activitat.",
+   "source": "D30_2015",
+   "article": "Art. 21 Decret 30/2015"
+  },
+  {
+   "id": "t121q14",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 20 del Decret 30/2015, l'informe tècnic sobre el pla d'una activitat d'interès per a la protecció civil de Catalunya s'ha d'emetre en el termini màxim de:",
+   "options": [
+    "Dos mesos des de la recepció",
+    "Sis mesos des de la recepció",
+    "Un mes des de la recepció",
+    "Quatre mesos des de la recepció"
+   ],
+   "correct": 3,
+   "explain": "L'art. 20 del Decret 30/2015 disposa que l'INFORME TÈCNIC sobre el pla d'autoprotecció de les activitats d'interès per a la protecció civil de Catalunya s'emet en el termini màxim de QUATRE MESOS des de la recepció, directament o mitjançant entitats col·laboradores acreditades.",
+   "source": "D30_2015",
+   "article": "Art. 20 Decret 30/2015"
+  },
+  {
+   "id": "t121q15",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons els arts. 20 i 22 del Decret 30/2015, en cas d'informe desfavorable d'una activitat permanent, el titular pot presentar al·legacions o modificacions en el termini de:",
+   "options": [
+    "Quinze dies hàbils",
+    "Deu dies naturals",
+    "Un mes natural",
+    "Tres mesos"
+   ],
+   "correct": 0,
+   "explain": "Els arts. 20 i 22 del Decret 30/2015 preveuen que, si l'informe tècnic és DESFAVORABLE, es tramet a la persona titular perquè en el termini màxim de QUINZE DIES HÀBILS aporti documents, al·legacions o proves o incorpori les modificacions; després cal un nou informe en quinze dies hàbils.",
+   "source": "D30_2015",
+   "article": "Arts. 20 i 22 Decret 30/2015"
+  },
+  {
+   "id": "t121q16",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 23 del Decret 30/2015, en una activitat temporal d'interès local, l'informe tècnic sobre el pla s'ha d'elaborar en el termini màxim de:",
+   "options": [
+    "Un mes natural",
+    "Quinze dies naturals",
+    "Quatre dies hàbils",
+    "Tres mesos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 23 del Decret 30/2015 disposa que, per a les ACTIVITATS TEMPORALS D'INTERÈS LOCAL, el pla es tramet a l'ajuntament un mes abans i el personal tècnic municipal o d'entitats col·laboradores ha d'emetre l'informe en el termini màxim de QUINZE DIES NATURALS des de l'entrada al registre.",
+   "source": "D30_2015",
+   "article": "Art. 23 Decret 30/2015"
+  },
+  {
+   "id": "t121q17",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 17.f del Decret 30/2015, els ajuntaments han d'aportar a la Generalitat els plans d'interès local homologats per inscriure'ls al registre dins del termini de:",
+   "options": [
+    "Un mes des de l'homologació",
+    "Sis mesos des de l'homologació",
+    "Tres mesos des de l'homologació",
+    "Un any des de l'homologació"
+   ],
+   "correct": 2,
+   "explain": "L'art. 17 del Decret 30/2015 atribueix als AJUNTAMENTS l'informe previ dels plans d'interès local, la potestat sancionadora i l'obligació d'aportar a la direcció general, DINS DEL TERMINI DE TRES MESOS DES DE L'HOMOLOGACIÓ, els plans per inscriure'ls al registre electrònic de plans d'autoprotecció.",
+   "source": "D30_2015",
+   "article": "Art. 17.f Decret 30/2015"
+  },
+  {
+   "id": "t121q18",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 25.1 del Decret 30/2015, la condició de personal tècnic acreditat per elaborar plans d'autoprotecció es pot suspendre temporalment per un termini màxim de:",
+   "options": [
+    "Un any",
+    "Tres mesos",
+    "Dos anys",
+    "Sis mesos"
+   ],
+   "correct": 3,
+   "explain": "L'art. 25.1 del Decret 30/2015 permet al departament competent SUSPENDRE TEMPORALMENT, per un termini màxim de SIS MESOS, la condició de tècnic acreditat si elabora plans que no s'ajusten a la normativa o hi ha actuacions irregulars, mancades de rigor o de professionalitat; en casos greus, es pot revocar.",
+   "source": "D30_2015",
+   "article": "Art. 25.1 Decret 30/2015"
+  },
+  {
+   "id": "t121q19",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons la Norma bàsica d'autoprotecció (RD 393/2007), el pla d'autoprotecció té vigència indeterminada i s'ha de revisar amb una periodicitat no superior a:",
+   "options": [
+    "Tres anys",
+    "Quatre anys",
+    "Cinc anys",
+    "Dos anys"
+   ],
+   "correct": 0,
+   "explain": "L'annex I de la Norma bàsica d'autoprotecció (RD 393/2007) estableix que el pla té VIGÈNCIA INDETERMINADA, s'ha de mantenir actualitzat i s'ha de REVISAR almenys amb una periodicitat NO SUPERIOR A TRES ANYS. A Catalunya, el Decret 30/2015 fixa la revisió com a mínim cada quatre anys (art. 6.1).",
+   "source": "RD393_2007",
+   "article": "RD 393/2007, annex I"
+  },
+  {
+   "id": "t121q20",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'art. 17 del Decret 30/2015, quina d'aquestes és una funció dels ajuntaments en matèria d'autoprotecció?",
+   "options": [
+    "Acreditar el personal tècnic redactor de plans",
+    "Exercir la potestat sancionadora en els seus àmbits",
+    "Homologar els plans d'interès per a Catalunya",
+    "Aprovar el catàleg de l'annex I del Decret"
+   ],
+   "correct": 1,
+   "explain": "L'art. 17 del Decret 30/2015 atribueix als AJUNTAMENTS elaborar l'informe previ dels plans d'interès local, exigir-ne modificacions, ampliar el catàleg local, controlar-ne la implantació i EXERCIR LA POTESTAT SANCIONADORA; l'acreditació de tècnics i els plans d'interès per a Catalunya corresponen a la Generalitat.",
+   "source": "D30_2015",
+   "article": "Art. 17 Decret 30/2015"
+  },
+  {
+   "id": "t122q11",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, una instal·lació elèctrica d'un local humit necessita projecte quan la potència prevista supera:",
+   "options": [
+    "20 kW",
+    "50 kW",
+    "10 kW",
+    "5 kW"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-04, apartat 3.1, exigeix PROJECTE per a les instal·lacions de LOCALS HUMITS, polsosos o amb risc de corrosió i de bombes d'extracció o elevació d'aigua quan P > 10 KW; en indústries en general el límit és de 20 kW i en locals de pública concurrència no hi ha límit.",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.1"
+  },
+  {
+   "id": "t122q12",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, la instal·lació d'un aparcament amb ventilació forçada necessita projecte:",
+   "options": [
+    "Només quan té més de 5 places d'estacionament",
+    "Només quan la potència prevista supera els 50 kW",
+    "Només si és un local de pública concurrència",
+    "Sigui quina sigui la seva ocupació o potència"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-04, apartat 3.1, exigeix PROJECTE a les instal·lacions d'APARCAMENTS que requereixen VENTILACIÓ FORÇADA SIGUI QUINA SIGUI LA SEVA OCUPACIÓ, i a les d'aparcaments amb ventilació natural de més de 5 places d'estacionament.",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.1"
+  },
+  {
+   "id": "t122q13",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, una instal·lació temporal per alimentar maquinària d'obra necessita projecte quan la potència prevista supera:",
+   "options": [
+    "50 kW",
+    "10 kW",
+    "20 kW",
+    "100 kW"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-04, apartat 3.1, grup d, exigeix PROJECTE a les instal·lacions de CARÀCTER TEMPORAL per alimentar MAQUINÀRIA D'OBRES en construcció i les temporals en locals o emplaçaments oberts quan P > 50 KW; la resta es documenten amb memòria tècnica de disseny.",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.1"
+  },
+  {
+   "id": "t122q14",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, una instal·lació de recàrrega de vehicles elèctrics situada a l'exterior necessita projecte quan supera:",
+   "options": [
+    "50 kW",
+    "10 kW",
+    "5 kW",
+    "20 kW"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-04, apartat 3.1, grup z, exigeix PROJECTE per a les infraestructures de recàrrega del vehicle elèctric de P > 50 kW, per a les INSTAL·LACIONS DE RECÀRREGA SITUADES A L'EXTERIOR de P > 10 KW i per a totes les que incloguin estacions de mode 4, sense límit.",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.1"
+  },
+  {
+   "id": "t122q15",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, requereix projecte l'ampliació d'una instal·lació que ja en va necessitar quan, en una o diverses ampliacions, se supera:",
+   "options": [
+    "El 20 % de la potència del projecte anterior",
+    "El 10 % de la potència del projecte anterior",
+    "El 50 % de la potència del projecte anterior",
+    "El 100 % de la potència del projecte anterior"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-04, apartat 3.2.c, exigeix PROJECTE per a les AMPLIACIONS d'instal·lacions que originalment en van requerir si en una o diverses ampliacions se SUPERA EL 50 % DE LA POTÈNCIA prevista al projecte anterior, a més de les ampliacions dels tipus b, c, g, i, j, l i m.",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.2"
+  },
+  {
+   "id": "t122q16",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, quan una instal·lació està compresa en més d'un grup de l'apartat 3.1, s'hi aplica:",
+   "options": [
+    "El grup amb el límit de potència més baix",
+    "El criteri que triï lliurement l'instal·lador",
+    "El grup amb més pes econòmic en el pressupost",
+    "El criteri més exigent dels grups afectats"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-04, apartat 3.3, estableix que si una instal·lació està compresa en MÉS D'UN GRUP dels especificats a l'apartat 3.1, s'hi aplica el CRITERI MÉS EXIGENT dels establerts per a aquests grups.",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.3"
+  },
+  {
+   "id": "t122q17",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-05, una piscina necessita inspecció inicial per un organisme de control quan la potència instal·lada supera:",
+   "options": [
+    "10 kW",
+    "5 kW",
+    "25 kW",
+    "50 kW"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-05, apartat 4.1, exigeix INSPECCIÓ INICIAL per OC a les instal·lacions industrials amb projecte de més de 100 kW, pública concurrència, locals amb risc d'incendi o explosió de classe I, locals mullats de més de 25 kW, PISCINES DE MÉS DE 10 KW, quiròfans i enllumenat exterior de més de 5 kW.",
+   "source": "REBT",
+   "article": "ITC-BT-05, apt. 4.1"
+  },
+  {
+   "id": "t122q18",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-05, les instal·lacions industrials que necessiten projecte han de passar inspecció inicial quan la potència instal·lada supera:",
+   "options": [
+    "20 kW",
+    "100 kW",
+    "50 kW",
+    "250 kW"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-05, apartat 4.1.a, sotmet a INSPECCIÓ INICIAL per organisme de control les INSTAL·LACIONS INDUSTRIALS que precisen projecte amb una POTÈNCIA INSTAL·LADA SUPERIOR A 100 KW; després, s'han d'inspeccionar periòdicament cada 5 anys.",
+   "source": "REBT",
+   "article": "ITC-BT-05, apt. 4.1"
+  },
+  {
+   "id": "t122q19",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-05, en una instal·lació en servei amb defectes, el termini que fixa l'organisme de control per corregir-los no pot superar:",
+   "options": [
+    "3 mesos",
+    "1 any",
+    "6 mesos",
+    "1 mes"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-05 disposa que, si en la inspecció d'una instal·lació en servei es detecten DEFECTES GREUS, l'organisme de control fixa un TERMINI per corregir-los que NO POT SUPERAR ELS 6 MESOS; si no s'esmenen, envia el certificat negatiu a l'òrgan competent de la comunitat autònoma.",
+   "source": "REBT",
+   "article": "ITC-BT-05"
+  },
+  {
+   "id": "t122q20",
+   "theme": 122,
+   "block": 10,
+   "q": "Segons la ITC-BT-04, una instal·lació de piscines o fonts necessita projecte quan la potència prevista supera:",
+   "options": [
+    "10 kW",
+    "20 kW",
+    "50 kW",
+    "5 kW"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-04, apartat 3.1, grup n, exigeix PROJECTE per a les instal·lacions de PISCINES I FONTS quan P > 5 KW, igual que l'enllumenat exterior (grup k); en canvi, la inspecció inicial de les piscines només és obligatòria a partir de 10 kW (ITC-BT-05).",
+   "source": "REBT",
+   "article": "ITC-BT-04, apt. 3.1"
+  },
+  {
+   "id": "t123q11",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-18, la profunditat d'enterrament de les preses de terra no ha de ser mai inferior a:",
+   "options": [
+    "0,50 m",
+    "0,30 m",
+    "0,80 m",
+    "1,00 m"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-18, apartat 3.1, exigeix que el tipus i la profunditat d'enterrament de les PRESES DE TERRA evitin que la pèrdua d'humitat, el gel o altres efectes climàtics n'augmentin la resistència, i fixa que la PROFUNDITAT MAI NO SERÀ INFERIOR A 0,50 M.",
+   "source": "REBT",
+   "article": "ITC-BT-18, apt. 3.1"
+  },
+  {
+   "id": "t123q12",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la taula 1 de la ITC-BT-18, un conductor de terra de coure enterrat no protegit contra la corrosió ha de tenir una secció mínima de:",
+   "options": [
+    "16 mm²",
+    "25 mm²",
+    "50 mm²",
+    "35 mm²"
+   ],
+   "correct": 1,
+   "explain": "La taula 1 de la ITC-BT-18 fixa les seccions mínimes dels CONDUCTORS DE TERRA enterrats: protegits contra la corrosió però no mecànicament, 16 mm² de coure o acer galvanitzat; NO PROTEGITS CONTRA LA CORROSIÓ, 25 MM² DE COURE i 50 mm² de ferro.",
+   "source": "REBT",
+   "article": "ITC-BT-18, taula 1"
+  },
+  {
+   "id": "t123q13",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-18, la tensió de contacte que no ha de superar la resistència de terra en un local o emplaçament conductor és de:",
+   "options": [
+    "50 V",
+    "12 V",
+    "24 V",
+    "110 V"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-18, apartat 9, exigeix que el valor de la resistència de terra sigui tal que cap massa no pugui donar TENSIONS DE CONTACTE superiors a 24 V EN LOCAL O EMPLAÇAMENT CONDUCTOR i a 50 V en els altres casos.",
+   "source": "REBT",
+   "article": "ITC-BT-18, apt. 9"
+  },
+  {
+   "id": "t123q14",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-18, dues preses de terra es consideren independents si per una circula el corrent màxim de defecte i l'altra no supera respecte del potencial zero:",
+   "options": [
+    "24 V",
+    "12 V",
+    "230 V",
+    "50 V"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-18, apartat 10, considera INDEPENDENT una presa de terra respecte d'una altra quan una no assoleix, respecte d'un punt de potencial zero, una TENSIÓ SUPERIOR A 50 V quan per l'altra circula el corrent màxim de defecte previst.",
+   "source": "REBT",
+   "article": "ITC-BT-18, apt. 10"
+  },
+  {
+   "id": "t123q15",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-18, en tota instal·lació de posada a terra s'ha de preveure, en lloc accessible, un dispositiu per:",
+   "options": [
+    "Mesurar la resistència de la presa de terra",
+    "Desconnectar el neutre de la xarxa pública",
+    "Limitar el corrent de curtcircuit",
+    "Registrar els consums de cada circuit"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-18, apartat 3.4, exigeix preveure un BORNE PRINCIPAL DE TERRA i, sobre els conductors de terra i en lloc accessible, un DISPOSITIU QUE PERMETI MESURAR LA RESISTÈNCIA DE LA PRESA DE TERRA, desmuntable només amb eina i mecànicament segur.",
+   "source": "REBT",
+   "article": "ITC-BT-18, apt. 3.4"
+  },
+  {
+   "id": "t123q16",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-24, la protecció contra contactes directes i indirectes alhora es pot fer mitjançant:",
+   "options": [
+    "Interruptors magnetotèrmics de corba C",
+    "Molt baixa tensió de seguretat (MBTS)",
+    "Fusibles de tipus gG a cada circuit",
+    "Una presa de terra de resistència baixa"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-24, apartat 2, preveu la protecció contra els xocs elèctrics per a CONTACTES DIRECTES I INDIRECTES ALHORA mitjançant la MOLT BAIXA TENSIÓ DE SEGURETAT (MBTS), amb font d'alimentació de seguretat i circuits segons la UNE 20.460-4-41 i la ITC-BT-36.",
+   "source": "REBT",
+   "article": "ITC-BT-24, apt. 2"
+  },
+  {
+   "id": "t123q17",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-24, la protecció per allunyament està destinada només a:",
+   "options": [
+    "Protegir contra contactes indirectes en esquema TT",
+    "Substituir els diferencials de 30 mA",
+    "Impedir els contactes fortuïts amb les parts actives",
+    "Evitar les sobretensions d'origen atmosfèric"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-24, apartat 3.4, estableix que la PROTECCIÓ PER POSADA FORA D'ABAST PER ALLUNYAMENT està destinada només a IMPEDIR ELS CONTACTES FORTUÏTS amb les parts actives, situant-les fora del volum d'accessibilitat de les persones.",
+   "source": "REBT",
+   "article": "ITC-BT-24, apt. 3.4"
+  },
+  {
+   "id": "t123q18",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-19, en connectar els aparells receptors, cada receptor ha de presentar, si la seva norma no diu res més, una resistència d'aïllament d'almenys:",
+   "options": [
+    "1 MΩ",
+    "0,25 MΩ",
+    "10 MΩ",
+    "0,5 MΩ"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-19, apartat 2.9, en la verificació de l'aïllament, exigeix que, desconnectats els receptors, la instal·lació tingui la resistència que li correspon i que cada APARELL RECEPTOR presenti una RESISTÈNCIA D'AÏLLAMENT almenys igual a la de la seva norma UNE o, si no n'hi ha, de 0,5 MΩ.",
+   "source": "REBT",
+   "article": "ITC-BT-19, apt. 2.9"
+  },
+  {
+   "id": "t123q19",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-19, els dispositius de seccionament admesos per desconnectar una instal·lació inclouen els interruptors amb una separació de contactes superior a:",
+   "options": [
+    "3 mm",
+    "1 mm",
+    "5 mm",
+    "10 mm"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-19, apartat 2.6, admet com a dispositius de SEPARACIÓ DE L'ALIMENTACIÓ, que garanteixen la separació omnipolar (excepte el neutre en xarxes TN-C), els seccionadors, els INTERRUPTORS AMB SEPARACIÓ DE CONTACTES DE MÉS DE 3 MM, els fusibles i els borns de connexió en derivacions.",
+   "source": "REBT",
+   "article": "ITC-BT-19, apt. 2.6"
+  },
+  {
+   "id": "t123q20",
+   "theme": 123,
+   "block": 10,
+   "q": "Segons la ITC-BT-18, si en un punt de la instal·lació el neutre i el conductor de protecció se separen, aigües avall d'aquest punt:",
+   "options": [
+    "S'han d'unir a cada quadre secundari",
+    "No es poden tornar a connectar entre si",
+    "S'han de connectar a la presa de terra del CT",
+    "Es poden unir si la secció és igual"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-18 disposa que si, a partir d'un punt de la instal·lació, el CONDUCTOR NEUTRE i el CONDUCTOR DE PROTECCIÓ estan separats, NO ESTÀ PERMÈS CONNECTAR-LOS ENTRE SI en la continuació del circuit per darrere d'aquest punt (esquema TN-C-S).",
+   "source": "REBT",
+   "article": "ITC-BT-18"
+  },
+  {
+   "id": "t124q11",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-10, un habitatge amb grau d'electrificació elevada ha de tenir una potència prevista no inferior a:",
+   "options": [
+    "5.750 W",
+    "7.360 W",
+    "9.200 W",
+    "11.500 W"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-10, apartat 2.1, fixa per als habitatges una potència prevista no inferior a 5.750 W a 230 V en electrificació bàsica i NO INFERIOR A 9.200 W en ELECTRIFICACIÓ ELEVADA (més electrodomèstics, calefacció o aire condicionat elèctrics, etc.).",
+   "source": "REBT",
+   "article": "ITC-BT-10, apt. 2.1"
+  },
+  {
+   "id": "t124q12",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-10, la previsió de càrrega d'un garatge amb ventilació natural es calcula amb un mínim de:",
+   "options": [
+    "20 W per m² i planta",
+    "100 W per m² i planta",
+    "5 W per m² i planta",
+    "10 W per m² i planta"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-10, apartat 3.4, calcula la càrrega dels GARATGES amb un mínim de 10 W/M² i planta amb VENTILACIÓ NATURAL i 20 W/m² amb ventilació forçada, amb un mínim de 3.450 W a 230 V i coeficient de simultaneïtat 1.",
+   "source": "REBT",
+   "article": "ITC-BT-10, apt. 3.4"
+  },
+  {
+   "id": "t124q13",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-10, la previsió de càrrega d'un edifici destinat a indústries es calcula amb un mínim de:",
+   "options": [
+    "125 W per m² i planta",
+    "100 W per m² i planta",
+    "50 W per m² i planta",
+    "200 W per m² i planta"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-10, apartat 3.6, calcula la càrrega dels EDIFICIS DESTINATS A INDÚSTRIES amb un mínim de 125 W/M² i planta i un mínim per local de 10.350 W a 230 V, amb coeficient de simultaneïtat 1; per a locals comercials i oficines, 100 W/m² i mínim 3.450 W.",
+   "source": "REBT",
+   "article": "ITC-BT-10, apt. 3.6"
+  },
+  {
+   "id": "t124q14",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-14, la caiguda de tensió màxima en una línia general d'alimentació amb comptadors totalment centralitzats és:",
+   "options": [
+    "1 %",
+    "0,5 %",
+    "1,5 %",
+    "3 %"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-14, apartat 3, limita la CAIGUDA DE TENSIÓ de la LÍNIA GENERAL D'ALIMENTACIÓ al 0,5 % quan els comptadors estan TOTALMENT CENTRALITZATS i a l'1 % quan alimenta centralitzacions parcials; la secció mínima és de 10 mm² en coure o 16 mm² en alumini.",
+   "source": "REBT",
+   "article": "ITC-BT-14, apt. 3"
+  },
+  {
+   "id": "t124q15",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-14, la secció mínima dels conductors de coure d'una línia general d'alimentació és de:",
+   "options": [
+    "6 mm²",
+    "16 mm²",
+    "10 mm²",
+    "25 mm²"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-14, apartat 3, exigeix que la secció dels cables de la LÍNIA GENERAL D'ALIMENTACIÓ sigui uniforme i sense empalmaments, amb una SECCIÓ MÍNIMA DE 10 MM² EN COURE o 16 mm² en alumini, i dimensionada per caiguda de tensió i intensitat admissible.",
+   "source": "REBT",
+   "article": "ITC-BT-14, apt. 3"
+  },
+  {
+   "id": "t124q16",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-15, la caiguda de tensió màxima en una derivació individual d'un únic usuari sense línia general d'alimentació és:",
+   "options": [
+    "0,5 %",
+    "1 %",
+    "3 %",
+    "1,5 %"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-15, apartat 3, limita la CAIGUDA DE TENSIÓ de la DERIVACIÓ INDIVIDUAL al 0,5 % amb comptadors concentrats en més d'un lloc, a l'1 % amb comptadors totalment concentrats i a l'1,5 % en subministraments per a un ÚNIC USUARI SENSE LÍNIA GENERAL D'ALIMENTACIÓ.",
+   "source": "REBT",
+   "article": "ITC-BT-15, apt. 3"
+  },
+  {
+   "id": "t124q17",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-15, el fil de comandament de la derivació individual té una secció mínima d'1,5 mm² i ha de ser de color:",
+   "options": [
+    "Vermell",
+    "Blau",
+    "Gris",
+    "Negre"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-15, apartat 3, fixa una secció mínima de 6 mm² per als cables polars, neutre i protecció de la DERIVACIÓ INDIVIDUAL i d'1,5 mm² per al FIL DE COMANDAMENT, que ha de ser de COLOR VERMELL (s'utilitza per a l'aplicació de diferents tarifes).",
+   "source": "REBT",
+   "article": "ITC-BT-15, apt. 3"
+  },
+  {
+   "id": "t124q18",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-16, en una concentració de comptadors el quadrant de lectura de l'aparell situat més alt no ha de superar:",
+   "options": [
+    "1,50 m",
+    "1,80 m",
+    "2,00 m",
+    "1,20 m"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-16, apartat 2.2, disposa que la concentració de comptadors es col·loqui de manera que des de la part inferior fins al terra hi hagi com a mínim 0,25 m i que el QUADRANT DE LECTURA de l'aparell de mesura situat MÉS ALT NO SUPERI 1,80 M.",
+   "source": "REBT",
+   "article": "ITC-BT-16, apt. 2.2"
+  },
+  {
+   "id": "t124q19",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-16, el local destinat a la concentració de comptadors ha de tenir una altura mínima de:",
+   "options": [
+    "2,10 m",
+    "2,50 m",
+    "2,30 m",
+    "2,00 m"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-16, apartat 2.2.1, exigeix que el LOCAL de concentració de comptadors tingui una ALTURA MÍNIMA DE 2,30 M i una amplada mínima de 1,50 m a les parets ocupades per comptadors, amb distàncies suficients per a les operacions de lectura i manteniment.",
+   "source": "REBT",
+   "article": "ITC-BT-16, apt. 2.2.1"
+  },
+  {
+   "id": "t124q20",
+   "theme": 124,
+   "block": 10,
+   "q": "Segons la ITC-BT-17, en habitatges els dispositius generals i individuals de comandament i protecció s'han de situar a una altura entre:",
+   "options": [
+    "0,7 m i 1,8 m",
+    "1 m i 1,5 m",
+    "1,2 m i 2,2 m",
+    "1,4 m i 2 m"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-17, apartat 1.1, situa els DISPOSITIUS GENERALS I INDIVIDUALS DE COMANDAMENT I PROTECCIÓ, en HABITATGES, a una ALTURA entre 1,4 M I 2 M, junt a la porta d'entrada i mai en dormitoris o banys; en locals comercials l'altura mínima és d'1 m.",
+   "source": "REBT",
+   "article": "ITC-BT-17, apt. 1.1"
   }
  ]
 }
