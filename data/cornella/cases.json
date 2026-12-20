@@ -6253,6 +6253,1060 @@
     "RD244_2019",
     "REBT"
    ]
+  },
+  {
+   "id": "c-t137-solar-acs",
+   "theme": 137,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Instal·lació solar tèrmica per a l'ACS d'un pavelló",
+   "context": "El pavelló esportiu municipal de Cornellà té una demanda d'ACS de 6.000 litres/dia a 60 °C (aigua freda a 12 °C, ús tot l'any). Es vol una instal·lació solar tèrmica amb captadors plans que cobreixi el 60 % de la demanda anual. La producció útil estimada dels captadors és de 650 kWh/m²·any. El pavelló tanca l'agost.",
+   "prompt": "Expliqueu: a) els components d'una instal·lació solar tèrmica i la funció de cadascun; b) el càlcul de la demanda anual d'energia per a ACS i de la superfície de captació necessària; c) els riscos de sobreescalfament i les mesures de seguretat i de prevenció de la legionel·la.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Components: captadors, circuit primari amb fluid anticongelant, intercanviador, acumulador solar, circuit secundari, bomba, vas d'expansió, purgadors, regulació diferencial i sistema auxiliar",
+     "weight": 12,
+     "keywords": [
+      [
+       "captador"
+      ],
+      [
+       "intercanviador"
+      ],
+      [
+       "acumulador"
+      ],
+      [
+       "vas d'expansio"
+      ],
+      [
+       "diferencial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: Q = 6.000 × 365 × 1,163 × 48 / 1.000 ≈ 122.250 kWh/any",
+     "weight": 13,
+     "keywords": [
+      [
+       "1,163",
+       "4,18"
+      ],
+      [
+       "48"
+      ],
+      [
+       "122"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Superfície: 0,6 × 122.250 / 650 ≈ 113 m² de captació; acumulació orientativa de 50 a 180 l/m² (≈ 75 l/m²: uns 8.500 l)",
+     "weight": 10,
+     "keywords": [
+      [
+       "113"
+      ],
+      [
+       "650"
+      ],
+      [
+       "l/m"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Sobreescalfament (tancament d'agost): dissipadors, cobertes o buidatge; vàlvules de seguretat; legionel·la: acumulació ≥ 60 °C i retorn ≥ 50 °C, tractament de xoc (RD 487/2022)",
+     "weight": 10,
+     "keywords": [
+      [
+       "dissipador"
+      ],
+      [
+       "agost",
+       "sobreescalfament"
+      ],
+      [
+       "60 °c",
+       "60 ºc",
+       "60"
+      ],
+      [
+       "487/2022"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Una instal·lació solar tèrmica té: CAPTADORS SOLARS (plans o de tubs de buit) que transformen la radiació en calor; un CIRCUIT PRIMARI tancat amb fluid caloportador ANTICONGELANT, bomba de circulació, VAS D'EXPANSIÓ, purgadors i vàlvula de seguretat; un INTERCANVIADOR (de plaques o incorporat a l'acumulador) que transfereix la calor al circuit d'aigua de consum; l'ACUMULADOR SOLAR; el circuit secundari i de distribució amb recirculació; la REGULACIÓ per TERMÒSTAT DIFERENCIAL (posa en marxa la bomba quan la temperatura dels captadors supera la de l'acumulador en uns 5-7 °C); i el SISTEMA AUXILIAR (caldera o bomba de calor) per garantir la temperatura.\nb) Demanda anual: Q = V · ρ · c · ΔT = 6.000 l/d × 365 d × 1,163 Wh/(l·K) × (60 − 12) K = 122.252.000 Wh ≈ 122.250 kWh/any. Energia solar a aportar: 0,60 × 122.250 = 73.350 kWh/any. Superfície de captació: 73.350 / 650 ≈ 113 m² (uns 50-55 captadors de 2,2 m²). El volum d'acumulació se sol dimensionar entre 50 i 180 l per m² de captació (criteri clàssic del HE 4 de 2006 i del plec de l'IDAE): amb uns 75 l/m², uns 8.500 l. Cal comprovar ombres, orientació sud i inclinació propera a la latitud.\nc) Si el pavelló TANCA L'AGOST, sense consum hi ha risc de SOBREESCALFAMENT i d'estancament (vaporització, degradació del fluid): calen DISSIPADORS de calor, cobertes, buidatge automàtic (drain-back) o dimensionar amb aquest criteri; i vàlvules de seguretat i vas d'expansió dimensionats per a l'estancament. Contra la LEGIONEL·LA (RD 487/2022), l'aigua de consum acumulada s'ha de mantenir com a mínim a 60 °C (l'acumulador solar pot ser a menys temperatura si després hi ha un escalfament final), el retorn de la recirculació a ≥ 50 °C, amb possibilitat de tractament tèrmic de xoc a 70 °C i un programa de manteniment i registre.",
+   "sources": [
+    "CTE",
+    "RITE",
+    "RD487_2022"
+   ]
+  },
+  {
+   "id": "c2-t137-solar-manteniment",
+   "theme": 137,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Manteniment i rendiment d'una instal·lació solar existent",
+   "context": "La instal·lació solar tèrmica de 60 m² de la piscina municipal de Cornellà no aporta l'energia prevista. Els tècnics detecten: pressió del circuit primari de 0,5 bar (nominal 2,5), fluid amb pH àcid, un captador amb el vidre trencat, el termòstat diferencial desprogramat i absència de comptador d'energia.",
+   "prompt": "Expliqueu: a) les possibles causes de la baixa aportació i com diagnosticar-les; b) les operacions de manteniment preventiu que exigeix el RITE per a les instal·lacions solars; c) com s'ha de mesurar l'energia aportada i quan és obligatori.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Causes: pèrdua de fluid (fuites o vàlvula de seguretat), fluid degradat (pH àcid) que redueix l'anticongelació i provoca corrosió, captador trencat, control diferencial incorrecte, aire al circuit",
+     "weight": 13,
+     "keywords": [
+      [
+       "fuita",
+       "fuites"
+      ],
+      [
+       "ph"
+      ],
+      [
+       "anticongelant"
+      ],
+      [
+       "diferencial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Diagnosi: comprovar pressió i purga, densitat i pH del fluid, temperatures d'entrada i sortida, cabals, funcionament de la bomba i sondes",
+     "weight": 9,
+     "keywords": [
+      [
+       "densitat"
+      ],
+      [
+       "temperatur"
+      ],
+      [
+       "sondes"
+      ],
+      [
+       "cabal"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Manteniment RITE (IT 3): revisió del fluid, pressió, vas d'expansió, captadors (neteja, juntes), bombes, sondes i control, i aïllaments; inspeccions periòdiques",
+     "weight": 12,
+     "keywords": [
+      [
+       "it 3"
+      ],
+      [
+       "vas d'expansio"
+      ],
+      [
+       "neteja"
+      ],
+      [
+       "aillament"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesura obligatòria de l'energia en instal·lacions solars de més de 14 kW (IT 1.2.4.4) per verificar el programa de gestió energètica",
+     "weight": 11,
+     "keywords": [
+      [
+       "14 kw"
+      ],
+      [
+       "comptador d'energia",
+       "mesura de l'energia"
+      ],
+      [
+       "it 1.2.4.4"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Causes probables: la PRESSIÓ BAIXA (0,5 bar) indica PÈRDUA DE FLUID per fuites, per actuació de la vàlvula de seguretat en un estancament o per un vas d'expansió desinflat; amb poca pressió entra aire i la circulació falla. El FLUID amb pH ÀCID indica degradació del glicol per sobreescalfaments: perd capacitat anticongelant i provoca CORROSIÓ; s'ha de substituir. El CAPTADOR amb vidre trencat té pèrdues tèrmiques i entrada d'aigua; s'ha de reparar o aïllar del circuit. El TERMÒSTAT DIFERENCIAL desprogramat pot no posar en marxa la bomba quan hi ha radiació. Diagnosi: mesurar pressions i purgar, comprovar DENSITAT (anticongelació) i pH del fluid, temperatures d'entrada i sortida del camp de captadors i de l'acumulador, cabals, funcionament de bombes i SONDES.\nb) La IT 3 del RITE estableix el programa de manteniment preventiu de les instal·lacions solars: revisió del FLUID (densitat, pH) i de la pressió, comprovació del VAS D'EXPANSIÓ i de les vàlvules de seguretat, NETEJA i inspecció visual dels CAPTADORS (vidres, juntes, corrosió, deformacions), revisió de l'estructura i dels purgadors, de les BOMBES, dels intercanviadors, de les SONDES I DEL CONTROL, i de l'estat dels AÏLLAMENTS tèrmics exteriors. Ho ha de fer una empresa mantenidora habilitada amb la periodicitat del manual d'ús i manteniment (en instal·lacions grans, contracte de manteniment), deixant-ne constància al registre d'operacions.\nc) Segons la IT 1.2.4.4 del RITE, les INSTAL·LACIONS SOLARS DE MÉS DE 14 kW de potència nominal destinades a complir el DB HE 4 han de disposar d'un SISTEMA DE MESURA DE L'ENERGIA FINAL SUBMINISTRADA (comptador d'energia tèrmica amb cabalímetre i dues sondes), per verificar el programa de gestió energètica i les inspeccions periòdiques. Amb 60 m² (≈ 42 kW) és obligatori: cal instal·lar-lo i fer seguiment mensual de l'aportació.",
+   "sources": [
+    "RITE",
+    "CTE"
+   ]
+  },
+  {
+   "id": "c-t138-biomassa-dimensionat",
+   "theme": 138,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Substitució d'una caldera de gasoil per biomassa",
+   "context": "Cornellà vol substituir la caldera de gasoil d'una escola (demanda de calefacció de 250.000 kWh/any, potència de 250 kW) per una caldera de pèl·let. El rendiment estacional previst és del 88 %, el poder calorífic inferior del pèl·let és de 4,7 kWh/kg i la seva densitat aparent, de 650 kg/m³. El consum del mes més fred és el 20 % de l'anual.",
+   "prompt": "Expliqueu: a) els tipus de biocombustibles sòlids i les seves característiques (pèl·let, estella, pinyolada); b) el consum anual de pèl·let i el volum mínim del sitja segons el RITE; c) els requisits de la sala de calderes i del magatzem de biocombustible.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Pèl·let: densificat, humitat < 10 %, PCI ≈ 4,7 kWh/kg, certificació ENplus A1; estella: humitat 20-35 %, PCI ≈ 3-3,5 kWh/kg, més volum; pinyolada i closques: residus agroindustrials",
+     "weight": 11,
+     "keywords": [
+      [
+       "pel·let",
+       "pellet"
+      ],
+      [
+       "estella"
+      ],
+      [
+       "humitat"
+      ],
+      [
+       "enplus"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: 250.000 / 0,88 = 284.090 kWh; / 4,7 ≈ 60,4 t/any; ≈ 93 m³/any",
+     "weight": 13,
+     "keywords": [
+      [
+       "284"
+      ],
+      [
+       "60"
+      ],
+      [
+       "93"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Capacitat mínima per a 15 dies en edificis nous (IT 1.3.4.1.4): mes més fred 12,1 t → 15 dies ≈ 6 t ≈ 9,3 m³ útils",
+     "weight": 10,
+     "keywords": [
+      [
+       "15 dies"
+      ],
+      [
+       "9,3",
+       "9 m"
+      ],
+      [
+       "6 t",
+       "6,0"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Sala de màquines (P > 70 kW) separada del magatzem; magatzem sense instal·lació elèctrica, estanc a la humitat, resistent a la pressió, amb presa de terra en transport pneumàtic; sistema contra retrocés de flama",
+     "weight": 11,
+     "keywords": [
+      [
+       "sala de maquines"
+      ],
+      [
+       "sense instal·lacio electrica",
+       "instalaciones electricas",
+       "no estan permeses"
+      ],
+      [
+       "retroces"
+      ],
+      [
+       "presa de terra"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Els BIOCOMBUSTIBLES SÒLIDS més habituals són: el PÈL·LET, fusta densificada en cilindres petits, amb HUMITAT inferior al 10 %, PCI d'uns 4,7 kWh/kg (≈ 17 MJ/kg), densitat aparent de 600-700 kg/m³ i qualitat certificada (ENplus A1, UNE-EN ISO 17225-2), adequat per a edificis urbans; l'ESTELLA, fusta triturada, més econòmica i local, però amb humitat del 20-35 %, PCI de 3-3,5 kWh/kg i densitat baixa (250-350 kg/m³), que requereix sitges grans; i la PINYOLADA, closques de fruits secs i altres residus agroindustrials, amb bon poder calorífic però més cendres.\nb) Energia del combustible: 250.000 / 0,88 = 284.090 kWh/any. Massa: 284.090 / 4,7 ≈ 60.445 kg ≈ 60,4 t/any. Volum: 60.445 / 650 ≈ 93 m³/any. Segons la IT 1.3.4.1.4 del RITE, en EDIFICIS NOUS la capacitat mínima d'emmagatzematge ha de cobrir el consum de 15 DIES. Mes més fred: 20 % × 60,4 = 12,1 t/mes → 15 dies ≈ 6 t ≈ 9,3 m³ útils (sense comptar els volums morts del sitja, que poden suposar un 30 % més). Encara que sigui una reforma, convé aplicar aquest criteri i facilitar l'accés del camió de descàrrega.\nc) Com que la potència supera 70 kW, els generadors han d'estar en una SALA DE MÀQUINES (IT 1.3.4.1.2) amb accés restringit, ventilació, il·luminació mínima de 200 lux, interruptor d'emergència a l'exterior i, en biomassa, un dispositiu d'interrupció de la combustió per RETROCÉS de fums o de flama i un sistema que eviti la propagació al magatzem. En edificis nous, el MAGATZEM i la sala de màquines han de ser LOCALS DIFERENTS; el magatzem ha de ser estanc a la humitat, resistir la PRESSIÓ del biocombustible, tenir la resistència al foc que fixi el CTE (DB SI: local de risc especial), NO pot tenir INSTAL·LACIONS ELÈCTRIQUES a dins i, si el transport és pneumàtic, ha de tenir PRESA DE TERRA. L'accés al sitja és un espai confinat: només hi pot entrar personal format.",
+   "sources": [
+    "RITE",
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t138-biomassa-emissions",
+   "theme": 138,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Emissions i gestió de cendres d'una caldera de biomassa",
+   "context": "Una caldera de biomassa d'estella de 500 kW que abasta una xarxa de calor d'equipaments municipals de Cornellà genera queixes veïnals per fums i olor. L'Ajuntament vol saber quines limitacions d'emissions s'apliquen, com controlar-les i què fer amb les cendres. L'estella que es rep té un 40 % d'humitat.",
+   "prompt": "Expliqueu: a) els principals contaminants de la combustió de biomassa i com influeix la qualitat del combustible; b) el règim aplicable a la instal·lació en matèria d'emissions i les mesures de control; c) la gestió de les cendres i les mesures de manteniment.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Contaminants: partícules (PM10, PM2,5), CO, NOx, compostos orgànics; la humitat elevada (40 %) redueix el rendiment i augmenta partícules i CO; cal estella < 30 % i calibrada",
+     "weight": 12,
+     "keywords": [
+      [
+       "particules"
+      ],
+      [
+       "co"
+      ],
+      [
+       "nox"
+      ],
+      [
+       "humitat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Instal·lació de combustió mitjana (1-50 MW tèrmics, RD 1042/2017) o, per sota d'1 MW, catàleg APCA i normativa autonòmica; requisits de xemeneia i controls d'emissions (Llei 34/2007)",
+     "weight": 11,
+     "keywords": [
+      [
+       "34/2007"
+      ],
+      [
+       "apca"
+      ],
+      [
+       "xemeneia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures: multicicló o filtre de mànegues / electrostàtic, regulació de l'aire de combustió (sonda lambda), alçada de xemeneia adequada, manteniment i mesures periòdiques",
+     "weight": 12,
+     "keywords": [
+      [
+       "multiciclo",
+       "filtre"
+      ],
+      [
+       "sonda lambda",
+       "aire de combustio"
+      ],
+      [
+       "xemeneia"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Cendres: residu no perillós (codi LER 10 01 01 o 10 01 03), valorització com a esmena agrícola si compleix, o gestor autoritzat; neteja periòdica de cendres i circuit de fums",
+     "weight": 10,
+     "keywords": [
+      [
+       "cendres"
+      ],
+      [
+       "ler"
+      ],
+      [
+       "gestor autoritzat",
+       "valoritz"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La combustió de biomassa emet sobretot PARTÍCULES (PM10 i PM2,5), MONÒXID DE CARBONI (CO, combustió incompleta), ÒXIDS DE NITROGEN (NOx) i compostos orgànics volàtils, a més de CO₂ biogènic (considerat neutre). La QUALITAT DEL COMBUSTIBLE és determinant: una estella amb un 40 % d'HUMITAT redueix el poder calorífic i el rendiment, baixa la temperatura de la cambra de combustió i augmenta el CO, les partícules i l'olor. Cal exigir estella de classe adequada (humitat < 25-30 %, granulometria homogènia i sense terra) segons la UNE-EN ISO 17225-4 i la caldera homologada per a aquest combustible.\nb) Una caldera de 500 kW tèrmics és una activitat potencialment contaminadora de l'atmosfera (Llei 34/2007 i catàleg APCA del RD 100/2011) segons la potència i el combustible; a partir d'1 MW és una INSTAL·LACIÓ DE COMBUSTIÓ MITJANA (RD 1042/2017) amb valors límit d'emissió de partícules, NOx i CO, registre i controls periòdics. A Catalunya cal complir, a més, les condicions de la Llei 20/2009 i dels plans de qualitat de l'aire en zones de protecció especial. Mesures: equips de DEPURACIÓ de partícules (MULTICICLÓ i, si cal, filtre de mànegues o ELECTROFILTRE), regulació automàtica de l'aire primari i secundari amb SONDA LAMBDA, XEMENEIA amb alçada suficient respecte dels edificis propers (per evitar molèsties), presa de mostres i MESURES PERIÒDIQUES per entitat acreditada.\nc) Les CENDRES de la combustió de biomassa neta són un residu NO PERILLÓS (codis LER 10 01 01 cendres de fons i 10 01 03 cendres volants de biomassa) que s'ha de lliurar a un GESTOR AUTORITZAT o VALORITZAR com a esmena agrícola si compleixen els requisits de contingut de metalls (Llei 7/2022). Manteniment: extracció i NETEJA periòdica de cendres i de l'intercanviador, revisió mensual dels elements de seguretat i del circuit de fums (taula 3.1 de la IT 3 del RITE), calibratge de sondes i control de la qualitat de l'estella rebuda.",
+   "sources": [
+    "RITE",
+    "L34_2007",
+    "RD100_2011"
+   ]
+  },
+  {
+   "id": "c-t139-gas-receptora",
+   "theme": 139,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Instal·lació receptora de gas en un equipament",
+   "context": "Cornellà instal·la en un casal de gent gran dues calderes de condensació de gas natural de 60 kW cadascuna (120 kW en total) en una sala a la coberta, i una cuina amb aparells de gas de 40 kW. L'escomesa és de la xarxa de distribució a 4 bar. L'instal·lador pregunta quina documentació cal i com s'ha de posar en servei.",
+   "prompt": "Expliqueu: a) si la instal·lació receptora requereix projecte o memòria segons l'ITC-ICG 07 i quins altres reglaments hi intervenen; b) les proves i la posada en servei; c) les condicions dels locals amb aparells de gas i l'evacuació de productes de la combustió.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Projecte: instal·lacions individuals de potència útil > 70 kW (160 kW totals); la resta, memòria tècnica; RITE (sala de màquines > 70 kW) i CTE",
+     "weight": 13,
+     "keywords": [
+      [
+       "70 kw"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "memoria"
+      ],
+      [
+       "rite"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Proves d'estanquitat (UNE 60670) per l'empresa instal·ladora, certificat d'instal·lació, certificat de direcció d'obra si hi ha projecte i posada en servei per la distribuïdora amb comprovacions",
+     "weight": 12,
+     "keywords": [
+      [
+       "estanquitat"
+      ],
+      [
+       "60670"
+      ],
+      [
+       "certificat"
+      ],
+      [
+       "distribuidora"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Locals amb aparells: ventilació (entrades i sortides d'aire), aparells de tipus B prohibits en locals sense requisits, sala de calderes amb tall automàtic de gas a l'exterior i detecció",
+     "weight": 10,
+     "keywords": [
+      [
+       "ventilacio"
+      ],
+      [
+       "tipus b"
+      ],
+      [
+       "tall",
+       "electrovalvula",
+       "valvula de corte"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Evacuació general per coberta; per façana només aparells estancs o de tir forçat ≤ 70 kW amb distàncies a buits",
+     "weight": 10,
+     "keywords": [
+      [
+       "coberta"
+      ],
+      [
+       "facana"
+      ],
+      [
+       "estanc"
+      ],
+      [
+       "70 kw"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ITC-ICG 07 del RD 919/2006 exigeix PROJECTE, signat per tècnic competent, per a les instal·lacions receptores INDIVIDUALS de potència útil superior a 70 kW, les comunes de més de 2.000 kW, les escomeses interiors de més de 2.000 kW i les alimentades a més de 5 bar. Aquí, la instal·lació del casal (calderes 120 kW + cuina 40 kW = 160 kW) requereix projecte. Per sota d'aquests límits n'hi ha prou amb MEMÒRIA TÈCNICA de l'empresa instal·ladora. A més, s'apliquen el RITE (calderes > 70 kW en SALA DE MÀQUINES, rendiments, eficiència i manteniment), el CTE (DB SI: sala de calderes com a local de risc especial; DB HS 3 per a la cuina) i la UNE 60670.\nb) En acabar, l'EMPRESA INSTAL·LADORA de gas habilitada fa les PROVES D'ESTANQUITAT i les verificacions de la UNE 60670 (o UNE 60620 per a més de 5 bar), emet el CERTIFICAT D'INSTAL·LACIÓ i, com que hi ha projecte, el director d'obra emet el CERTIFICAT DE DIRECCIÓ D'OBRA. L'EMPRESA DISTRIBUÏDORA, abans de subministrar gas, fa les comprovacions de posada en servei (estanquitat, ventilació, evacuació de fums) i la instal·lació s'inscriu a l'òrgan competent de la Generalitat. Després, la instal·lació tindrà inspeccions periòdiques cada cinc anys.\nc) Els locals amb aparells de gas han de tenir ENTRADES I SORTIDES D'AIRE per a la combustió i la ventilació segons la UNE 60670-6; el RITE prohibeix instal·lar calderes de TIPUS B de fins a 70 kW llevat que se situïn en locals que compleixin els requisits de sala de màquines o exteriors. La sala de calderes ha de tenir un sistema de TALL AUTOMÀTIC DEL SUBMINISTRAMENT DE GAS (vàlvula todo-nada a l'exterior de la sala) associat a la DETECCIÓ DE FUITES i al tall d'emergència. L'EVACUACIÓ dels productes de la combustió s'ha de fer amb caràcter general PER COBERTA; per FAÇANA només s'admet excepcionalment amb aparells ESTANCS o de tir forçat de fins a 70 kW, respectant les distàncies a finestres i altres sortides.",
+   "sources": [
+    "RD919_2006",
+    "RITE"
+   ]
+  },
+  {
+   "id": "c2-t139-gas-inspeccio",
+   "theme": 139,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Inspecció periòdica d'instal·lacions receptores de gas",
+   "context": "L'Ajuntament de Cornellà rep de l'empresa distribuïdora la comunicació que toca la inspecció periòdica de les instal·lacions receptores de gas de 15 equipaments. En una de les escoles, l'inspector detecta una fuita a l'escomesa interior (anomalia principal) i, en un altre equipament, una manca d'estanquitat lleu en una clau (anomalia secundària).",
+   "prompt": "Expliqueu: a) la periodicitat i qui pot fer les inspeccions periòdiques de les instal·lacions receptores alimentades des de xarxa; b) l'actuació davant d'anomalies principals i secundàries; c) qui és responsable de corregir-les i com es torna a posar en servei la instal·lació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Inspecció periòdica cada cinc anys per la distribuïdora (o, si el titular ho vol, per una empresa instal·ladora habilitada que n'envia el certificat) (ITC-ICG 07, 4.1)",
+     "weight": 13,
+     "keywords": [
+      [
+       "cinc anys",
+       "5 anys"
+      ],
+      [
+       "distribuidora"
+      ],
+      [
+       "empresa instal·ladora",
+       "empresa instaladora"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Anomalia principal no corregible al moment: interrupció del subministrament i precinte de la part afectada",
+     "weight": 12,
+     "keywords": [
+      [
+       "anomalia principal"
+      ],
+      [
+       "interrompre",
+       "interrupcio"
+      ],
+      [
+       "precint"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Anomalia secundària (falta d'estanquitat lleu): termini de 15 dies hàbils per corregir-la; informe d'anomalies a l'usuari",
+     "weight": 12,
+     "keywords": [
+      [
+       "secundaria"
+      ],
+      [
+       "15 dies",
+       "quinze dies"
+      ],
+      [
+       "informe d'anomalies"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "El titular és responsable de la correcció amb instal·lador habilitat (diferent de l'inspector); l'instal·lador pot desprecintar i ho comunica a la distribuïdora",
+     "weight": 8,
+     "keywords": [
+      [
+       "titular"
+      ],
+      [
+       "habilitat"
+      ],
+      [
+       "desprecint"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'ITC-ICG 07 (apartat 4.1) del RD 919/2006, les instal·lacions receptores alimentades des de REDS DE DISTRIBUCIÓ s'han d'inspeccionar CADA CINC ANYS, dins de l'any natural en què venç el període. La DISTRIBUÏDORA comunica al titular la data i fa la inspecció; el titular pot optar perquè la faci una EMPRESA INSTAL·LADORA habilitada de la seva elecció, que enviarà el certificat a la distribuïdora abans de la data límit (si no, la fa la distribuïdora). La inspecció consisteix en comprovar l'ESTANQUITAT i el bon estat de la instal·lació, la ventilació i l'evacuació de fums dels aparells (UNE 60670-12 o 60620-6).\nb) Si es detecta una ANOMALIA PRINCIPAL que no es pot corregir al moment (com una fuita a l'escomesa interior), s'ha d'INTERROMPRE EL SUBMINISTRAMENT de gas i PRECINTAR la part de la instal·lació o l'aparell afectat. Les FALTES D'ESTANQUITAT considerades ANOMALIES SECUNDÀRIES tenen un termini de 15 DIES HÀBILS per corregir-les. En tots els casos es lliura a l'usuari un INFORME D'ANOMALIES amb el termini de correcció, i qui fa la inspecció no pot reparar les anomalies.\nc) El TITULAR (o l'usuari) és RESPONSABLE de corregir les anomalies, incloent-hi l'escomesa interior enterrada i els aparells, amb una EMPRESA INSTAL·LADORA HABILITADA. Un cop resoltes les anomalies principals, l'empresa instal·ladora pot DESPRECINTAR i deixar la instal·lació en funcionament, i ho ha de COMUNICAR a la distribuïdora amb el certificat corresponent. Per a l'escola, l'Ajuntament ha d'encarregar la reparació urgent i preveure calefacció provisional si cal.",
+   "sources": [
+    "RD919_2006"
+   ]
+  },
+  {
+   "id": "c-t140-rite-documentacio",
+   "theme": 140,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Documentació i tramitació d'una instal·lació tèrmica nova",
+   "context": "Cornellà construeix un centre cívic amb una bomba de calor aire-aigua de 90 kW per a calefacció i refrigeració, un recuperador de calor i fancoils. També substitueix, en una escola bressol, una caldera de gas de 45 kW per una altra de 50 kW, i instal·la splits de 4 kW en dos despatxos.",
+   "prompt": "Expliqueu: a) la documentació tècnica exigible a cada instal·lació segons l'art. 15 del RITE; b) la tramitació per a la posada en servei i els documents que s'han de lliurar al titular; c) les obligacions de manteniment de cada instal·lació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Projecte per P > 70 kW (centre cívic 90 kW); memòria tècnica entre 5 i 70 kW (escola bressol 50 kW); < 5 kW sense documentació davant l'Administració (splits de 4 kW)",
+     "weight": 14,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "70 kw"
+      ],
+      [
+       "memoria tecnica"
+      ],
+      [
+       "5 kw"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Posada en servei: proves, certificat de la instal·lació de l'empresa instal·ladora (i del director d'obra), registre a l'òrgan competent; la substitució de generadors ≤ 70 kW pot no requerir registre (art. 24.11)",
+     "weight": 12,
+     "keywords": [
+      [
+       "certificat"
+      ],
+      [
+       "registre"
+      ],
+      [
+       "substitucio",
+       "24"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Lliurament al titular: manual d'ús i manteniment, projecte o memòria, certificats i registre d'operacions",
+     "weight": 8,
+     "keywords": [
+      [
+       "manual d'us i manteniment"
+      ],
+      [
+       "titular"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Manteniment: 5-70 kW per empresa mantenidora segons el manual; > 70 kW amb contracte de manteniment; > 5.000 kW calor o 1.000 kW fred, amb director de manteniment (art. 26)",
+     "weight": 11,
+     "keywords": [
+      [
+       "contracte de manteniment"
+      ],
+      [
+       "empresa mantenidora"
+      ],
+      [
+       "director de manteniment"
+      ],
+      [
+       "5.000"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 15 del RITE exigeix PROJECTE, redactat i signat per tècnic titulat competent, quan la potència tèrmica nominal en generació de calor o fred és SUPERIOR A 70 kW: el centre cívic (90 kW). Entre 5 i 70 kW, n'hi ha prou amb una MEMÒRIA TÈCNICA elaborada per l'instal·lador o un tècnic: la nova caldera de 50 kW. Per sota de 5 kW no és preceptiu presentar documentació davant l'Administració: els splits de 4 kW (tot i que han de complir el RITE). El projecte ha de justificar les exigències de benestar i higiene (qualitat de l'aire IDA 2 per al centre cívic, recuperació de calor), d'eficiència energètica i de seguretat.\nb) En acabar, l'EMPRESA INSTAL·LADORA fa les PROVES (estanquitat, lliure dilatació, ajust i equilibrat, eficiència) i emet el CERTIFICAT DE LA INSTAL·LACIÓ (amb el certificat del DIRECTOR D'OBRA si hi ha projecte), que s'ha de REGISTRAR a l'òrgan competent de la Generalitat abans de la posada en servei (art. 24). L'art. 24.11 eximeix del registre la SUBSTITUCIÓ o reposició de generadors de fins a 70 kW de potència útil quan es compleixen les condicions previstes (mateixa ubicació i característiques, certificat de l'instal·lador). Al titular se li ha de lliurar el projecte o memòria, el certificat, les instruccions dels equips i el MANUAL D'ÚS I MANTENIMENT.\nc) L'art. 26 estableix: de 5 a 70 kW, manteniment per una EMPRESA MANTENIDORA habilitada segons el manual d'ús i manteniment (escola bressol); de més de 70 kW, el titular ha de subscriure un CONTRACTE DE MANTENIMENT (centre cívic); de més de 5.000 kW en calor o 1.000 kW en fred, a més, sota la direcció d'un DIRECTOR DE MANTENIMENT titulat. El titular pot fer el manteniment amb personal propi si presenta declaració responsable. Les instal·lacions de més de 70 kW tenen inspeccions periòdiques d'eficiència energètica cada 4 anys.",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "id": "c2-t140-rite-inspeccio",
+   "theme": 140,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Inspecció d'eficiència energètica d'una instal·lació tèrmica",
+   "context": "El sistema de calefacció de la piscina municipal de Cornellà (calderes de gas de 400 kW, instal·lades fa 17 anys) passa la inspecció periòdica d'eficiència energètica. L'inspector constata un rendiment de les calderes del 76 % a potència nominal, un defecte greu en la regulació i defectes lleus en aïllaments. L'edifici no té sistema d'automatització i control.",
+   "prompt": "Expliqueu: a) quines instal·lacions s'han d'inspeccionar, amb quina periodicitat i qui ho fa; b) el contingut de la inspecció i el requisit de rendiment; c) la qualificació de la instal·lació i les seves conseqüències.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Inspecció de sistemes de calefacció i ACS amb generadors > 70 kW cada 4 anys per agents habilitats per la comunitat autònoma (IT 4.2.1 i 4.3.1; art. 31)",
+     "weight": 13,
+     "keywords": [
+      [
+       "70 kw"
+      ],
+      [
+       "4 anys",
+       "quatre anys"
+      ],
+      [
+       "habilitat",
+       "acreditat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Inspecció de la instal·lació completa als 15 anys d'antiguitat i cada 15 anys: aquí pertoca (17 anys) (IT 4.3.3)",
+     "weight": 10,
+     "keywords": [
+      [
+       "15 anys",
+       "quinze anys"
+      ],
+      [
+       "completa"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Rendiment a potència nominal no inferior al 80 % (IT 4.2.1): 76 % incompleix; avaluació del dimensionat i recomanacions",
+     "weight": 11,
+     "keywords": [
+      [
+       "80 %",
+       "80%"
+      ],
+      [
+       "76"
+      ],
+      [
+       "dimensionat",
+       "recomanacions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Qualificació condicionada (defecte greu): esmena en 6 mesos; lleus en 3 mesos; si no, comunicació a l'òrgan competent (art. 32)",
+     "weight": 11,
+     "keywords": [
+      [
+       "condicionada"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "3 mesos",
+       "tres mesos"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 31 i la IT 4 del RITE obliguen a inspeccionar periòdicament els SISTEMES DE CALEFACCIÓ i ACS amb generadors de potència útil SUPERIOR A 70 kW (IT 4.2.1) i els d'AIRE CONDICIONAT de més de 70 kW (IT 4.2.2), CADA 4 ANYS (IT 4.3.1 i 4.3.2). A més, quan la instal·lació supera els 15 ANYS d'antiguitat, s'hi ha de fer una INSPECCIÓ DE LA INSTAL·LACIÓ TÈRMICA COMPLETA, coincidint amb la primera inspecció del generador, i després cada 15 anys (IT 4.3.3): amb 17 anys, pertoca. Les fan ENTITATS O AGENTS qualificats o acreditats per l'òrgan competent de la comunitat autònoma, triats pel titular. N'estan exempts els edificis amb sistemes d'automatització i control que compleixin la IT 1.2.4.3.5 (no és el cas) o amb contractes de rendiment energètic.\nb) La inspecció (IT 4.2.1, UNE-EN 15378-1) inclou l'avaluació del RENDIMENT i del DIMENSIONAT del generador respecte de la demanda, de les bombes de circulació, de la regulació i el control, dels aïllaments i de l'eficiència dels equips, i acaba amb un INFORME amb RECOMANACIONS de millora rendibles. El rendiment a potència útil nominal no pot ser INFERIOR AL 80 %: el 76 % mesurat NO COMPLEIX; caldrà ajustar la combustió o substituir les calderes (p. ex. per condensació o bomba de calor).\nc) Segons l'art. 32, amb almenys un DEFECTE GREU la qualificació és CONDICIONADA: en instal·lacions en servei es fixa un termini i cal acreditar-ne l'ESMENA ABANS DE 6 MESOS; si no, l'organisme remet el certificat a l'òrgan competent, que pot disposar la suspensió del subministrament d'energia. Els DEFECTES LLEUS s'han d'esmenar abans de TRES MESOS. Amb un defecte molt greu seria NEGATIVA.",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "id": "c-t141-ida-ventilacio",
+   "theme": 141,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Qualitat de l'aire interior i recuperació de calor en una escola",
+   "context": "Cornellà renova la climatització d'una escola amb 12 aules de 25 alumnes i 1 professor cadascuna. El projecte preveu una unitat de tractament d'aire amb un cabal d'aire exterior total de 3.000 m³/h, sense recuperació de calor, i filtres G4. L'escola és en una zona urbana amb trànsit intens.",
+   "prompt": "Expliqueu: a) la categoria de qualitat d'aire interior exigible i el cabal mínim d'aire exterior; b) si la proposta compleix i quins requisits de filtració i recuperació de calor s'apliquen; c) les mesures d'eficiència energètica addicionals de l'IT 1.2.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Aules d'ensenyament: IDA 2, 12,5 dm³/s per persona (taula 1.4.2.1)",
+     "weight": 11,
+     "keywords": [
+      [
+       "ida 2"
+      ],
+      [
+       "12,5"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: 12 × 26 = 312 persones × 12,5 = 3.900 dm³/s ≈ 14.040 m³/h; els 3.000 m³/h són insuficients",
+     "weight": 14,
+     "keywords": [
+      [
+       "312"
+      ],
+      [
+       "3.900"
+      ],
+      [
+       "14.040",
+       "14.000"
+      ],
+      [
+       "insuficient",
+       "no compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Filtració segons ODA (zona urbana amb trànsit: ODA alta) i IDA: filtres prèvia i final de classe superior (ISO ePM1); G4 insuficient",
+     "weight": 9,
+     "keywords": [
+      [
+       "oda"
+      ],
+      [
+       "filtre",
+       "filtres"
+      ],
+      [
+       "epm1",
+       "f7",
+       "f9"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recuperació de calor obligatòria si el cabal d'aire expulsat supera 0,5 m³/s, amb eficiència mínima; free-cooling en sistemes tot aire > 70 kW (IT 1.2.4.5)",
+     "weight": 11,
+     "keywords": [
+      [
+       "recuperacio de calor"
+      ],
+      [
+       "0,5 m"
+      ],
+      [
+       "free-cooling",
+       "refredament gratuit"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La IT 1.1.4.2 del RITE classifica les AULES D'ENSENYAMENT com a IDA 2 (aire de bona qualitat), juntament amb oficines, sales de lectura i museus (IDA 1 per a hospitals i llars d'infants). Pel mètode indirecte de cabal d'aire exterior per persona (taula 1.4.2.1), per a IDA 2 cal un mínim de 12,5 dm³/s per persona (20 per a IDA 1, 8 per a IDA 3 i 5 per a IDA 4).\nb) Ocupació: 12 aules × 26 persones = 312 persones. Cabal mínim: 312 × 12,5 = 3.900 dm³/s = 3,9 m³/s ≈ 14.040 m³/h. Els 3.000 m³/h proposats NO COMPLEIXEN (només cobreixen un 21 %). La FILTRACIÓ es determina segons la qualitat de l'aire exterior (ODA; en zona urbana amb trànsit intens, ODA elevada) i la IDA, amb filtres previ i final d'eficiència alta (classes ISO ePM10/ePM1 segons la UNE-EN ISO 16890); el filtre G4 sol no és suficient. Com que el cabal d'aire expulsat superarà 0,5 m³/s, la IT 1.2.4.5.2 obliga a instal·lar RECUPERACIÓ DE CALOR de l'aire d'extracció amb una eficiència mínima segons el cabal i les hores de funcionament, protegida amb filtres.\nc) Altres mesures de la IT 1.2: REFREDAMENT GRATUÏT per aire exterior (free-cooling) en subsistemes tot aire de més de 70 kW en refrigeració; control de la ventilació per OCUPACIÓ (sondes de CO₂ o horaris) per evitar sobreventilar; variadors de freqüència als ventiladors i limitació de la potència específica (SFP); aïllament de conductes i canonades; zonificació i control de temperatura per aula; i mesura de consums en instal·lacions de més de 70 kW.",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "id": "c2-t141-limitacio-temperatures",
+   "theme": 141,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Limitació de temperatures i eficiència en edificis municipals",
+   "context": "En un pla d'estalvi, l'Ajuntament de Cornellà vol fixar consignes de temperatura als seus edificis administratius i culturals. Els treballadors d'una oficina es queixen perquè a l'estiu la temperatura és de 23 °C i a l'hivern de 24 °C. També es vol que els vestíbuls amb portes a l'exterior tinguin tancament automàtic i que es mostri la temperatura al públic.",
+   "prompt": "Expliqueu: a) els límits de temperatura de l'IT 3.8 del RITE i els recintes on s'apliquen; b) les obligacions de tancament de portes, de visualització de temperatures i de revisió; c) altres mesures d'eficiència del RITE en el disseny i la regulació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Recintes calefactats ≤ 21 °C i refrigerats ≥ 26 °C quan s'usa energia convencional, amb humitat relativa entre 30 i 70 % (IT 3.8.2)",
+     "weight": 13,
+     "keywords": [
+      [
+       "21 °c",
+       "21 ºc",
+       "21"
+      ],
+      [
+       "26 °c",
+       "26 ºc",
+       "26"
+      ],
+      [
+       "30",
+       "70"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "S'aplica a edificis i locals administratius, comercials, culturals, d'oci i estacions de transport, entre d'altres (IT 3.8.1)",
+     "weight": 10,
+     "keywords": [
+      [
+       "administratiu"
+      ],
+      [
+       "cultural"
+      ],
+      [
+       "comercial"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Portes d'accés amb tancament automàtic o vestíbul; visualització de temperatura i humitat amb un dispositiu visible com a mínim per cada 1.000 m² (IT 3.8.3-3.8.4)",
+     "weight": 11,
+     "keywords": [
+      [
+       "tancament automatic"
+      ],
+      [
+       "visualitz",
+       "dispositiu visible"
+      ],
+      [
+       "1.000"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesures: zonificació, control per zones, sondes de temperatura, programació horària i emissors dimensionats a ≤ 60 °C",
+     "weight": 11,
+     "keywords": [
+      [
+       "zonificacio"
+      ],
+      [
+       "programacio horaria"
+      ],
+      [
+       "60 °c",
+       "60 ºc"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La IT 3.8 del RITE (limitació de temperatures) estableix que, als recintes habitables condicionats dels edificis i locals d'ÚS ADMINISTRATIU, COMERCIAL, CULTURAL, d'oci, ESTACIONS DE TRANSPORT i altres de pública concurrència (IT 3.8.1), la temperatura de l'aire als recintes CALEFACTATS NO pot ser SUPERIOR A 21 °C i als REFRIGERATS NO pot ser INFERIOR A 26 °C, quan per aconseguir-ho calgui consum d'energia convencional; la humitat relativa s'ha de mantenir entre el 30 % i el 70 %. Les consignes actuals (23 °C a l'estiu i 24 °C a l'hivern) INCOMPLEIXEN tots dos límits i comporten un sobreconsum important; cal reprogramar els sistemes, sens perjudici de les condicions de benestar del RD 486/1997 de llocs de treball.\nb) La IT 3.8 també exigeix: que la temperatura i la humitat relativa reals i les de referència es mostrin amb un DISPOSITIU VISIBLE als vestíbuls o llocs freqüentats, com a mínim UN PER CADA 1.000 M² de recinte (un únic dispositiu al vestíbul en els edificis culturals) (IT 3.8.3); que els edificis amb accés des del carrer tinguin un sistema de TANCAMENT AUTOMÀTIC de les PORTES (IT 3.8.4); i que els edificis amb contracte de manteniment verifiquin periòdicament el compliment (IT 3.8.5), amb un marge de ±1 °C en les mesures.\nc) En el disseny (IT 1.2), cal ZONIFICAR la instal·lació segons orientació i ús, dotar cada zona de CONTROL DE TEMPERATURA (sondes, termòstats programables), PROGRAMACIÓ HORÀRIA amb funció d'optimització d'arrencada, dimensionar els emissors per a temperatures d'entrada en calefacció inferiors a 60 °C (que afavoreix condensació i bombes de calor), aïllar canonades i conductes, recuperar calor i fer mesura i comptabilitat de consums en instal·lacions de més de 70 kW.",
+   "sources": [
+    "RITE"
+   ]
+  },
+  {
+   "id": "c-t142-sala-maquines",
+   "theme": 142,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Sala de calderes i seguretat de la instal·lació tèrmica",
+   "context": "En la reforma del poliesportiu municipal de Cornellà es preveu una sala de calderes de gas de 650 kW situada a la planta soterrani, comunicada amb el vestíbul mitjançant una porta normal, amb el quadre elèctric a l'interior al costat de la porta, sense detecció de gas i amb un tub de fums que passa per un fals sostre accessible als usuaris.",
+   "prompt": "Expliqueu: a) quan un local té la consideració de sala de màquines i de sala de risc alt; b) els requisits que incompleix la proposta; c) els requisits de seguretat de les xemeneies i de la protecció contra contactes amb superfícies calentes.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Sala de màquines per a generadors > 70 kW (IT 1.3.4.1.2); de risc alt quan la potència supera 600 kW o en determinats casos de combustible gasós en soterrani; local de risc especial al DB SI",
+     "weight": 12,
+     "keywords": [
+      [
+       "70 kw"
+      ],
+      [
+       "600 kw"
+      ],
+      [
+       "risc alt"
+      ],
+      [
+       "risc especial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Incompliments: accés pel vestíbul sense porta adequada (resistència al foc i obertura cap a l'exterior), quadre o interruptor general a l'exterior de la sala de risc alt, tall automàtic de gas amb detecció a l'exterior",
+     "weight": 14,
+     "keywords": [
+      [
+       "porta"
+      ],
+      [
+       "quadre",
+       "interruptor"
+      ],
+      [
+       "exterior"
+      ],
+      [
+       "deteccio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Senyalització, il·luminació ≥ 200 lux, ventilació, i prohibició d'emmagatzemar materials aliens",
+     "weight": 8,
+     "keywords": [
+      [
+       "200 lux"
+      ],
+      [
+       "ventilacio"
+      ],
+      [
+       "cartell",
+       "senyalitz"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Xemeneies: evacuació per coberta, materials adequats, registres; superfícies accessibles ≤ 60 °C (emissors exceptuats) i aïllament de conductes de fums en zones accessibles",
+     "weight": 11,
+     "keywords": [
+      [
+       "coberta"
+      ],
+      [
+       "60 °c",
+       "60 ºc"
+      ],
+      [
+       "aillament"
+      ],
+      [
+       "xemeneia"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La IT 1.3.4.1.2 del RITE defineix com a SALA DE MÀQUINES el local tècnic on hi ha equips de producció de calor o fred amb potència SUPERIOR A 70 kW; no ho són els locals amb generadors de ≤ 70 kW ni els equips autònoms de climatització. És SALA DE RISC ALT quan la potència supera 600 kW (o en els altres casos que preveu la IT, com determinades instal·lacions de gas en soterranis). Al DB SI 1, les sales de calderes de més de 600 kW són LOCALS DE RISC ESPECIAL ALT, amb sectorització, vestíbul d'independència i portes EI2 45-C5 (o superiors segons el risc).\nb) Incompliments: la sala de 650 kW és de risc alt i no pot comunicar amb el vestíbul amb una porta normal: cal una porta resistent al foc, que obri cap a l'exterior, amb tancament automàtic i VESTÍBUL D'INDEPENDÈNCIA si escau; a les sales de risc alt el QUADRE ELÈCTRIC o com a mínim l'INTERRUPTOR GENERAL i el de la ventilació s'han de situar FORA de la sala, a prop de l'accés; cal un sistema de TALL AUTOMÀTIC DEL SUBMINISTRAMENT DE GAS (vàlvula a l'exterior) actuat per DETECCIÓ DE FUITES de gas; el local ha de tenir ventilació suficient, il·luminació mínima de 200 lux, el cartell «Sala de Màquines. Prohibida l'entrada a tota persona aliena al servei», instruccions visibles i ha d'estar lliure de materials aliens.\nc) Les XEMENEIES han d'evacuar per COBERTA, amb materials resistents a la corrosió i a la temperatura dels fums, registres de neteja i dimensionament segons la UNE-EN 13384; els conductes que passen per zones accessibles han d'estar AÏLLATS i protegits. La IT 1.3.4.3 prohibeix que cap superfície amb possibilitat de contacte accidental (excepte els emissors de calor) superi 60 °C, i els conductes i canonades calents en zones accessibles s'han d'aïllar. El tub de fums pel fals sostre accessible als usuaris s'ha de reconduir o protegir amb aïllament i registres.",
+   "sources": [
+    "RITE",
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t142-seguretat-instal-lacions",
+   "theme": 142,
+   "block": 12,
+   "maxPoints": 45,
+   "title": "Seguretat de les xarxes de canonades i vasos d'expansió",
+   "context": "En la revisió del projecte de climatització d'un nou centre esportiu municipal de Cornellà es detecta: el circuit tancat de calefacció no té vas d'expansió ni vàlvula de seguretat; les canonades de PVC del circuit de calefacció a 70 °C; un sistema d'ompliment sense dispositiu antiretorn connectat a la xarxa d'aigua potable, i una torre de refrigeració a 3 m d'una presa d'aire exterior.",
+   "prompt": "Expliqueu: a) les exigències de seguretat dels circuits tancats (expansió, alleujament de pressió, ompliment i buidatge); b) els incompliments relatius a materials i a la protecció de l'aigua potable; c) els requisits de les torres de refrigeració pel que fa a la legionel·la.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Circuits tancats amb vas d'expansió i vàlvula de seguretat dimensionats; sistema d'ompliment i buidatge; purga d'aire (IT 1.3.4.2)",
+     "weight": 13,
+     "keywords": [
+      [
+       "vas d'expansio"
+      ],
+      [
+       "valvula de seguretat"
+      ],
+      [
+       "ompliment"
+      ],
+      [
+       "purga"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Materials adequats a la temperatura i la pressió (el PVC no és apte a 70 °C); dilatacions i suportació",
+     "weight": 9,
+     "keywords": [
+      [
+       "pvc"
+      ],
+      [
+       "temperatura"
+      ],
+      [
+       "dilatacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Connexió a la xarxa d'aigua potable amb dispositiu antiretorn o desconnector per evitar contaminació (CTE HS 4)",
+     "weight": 11,
+     "keywords": [
+      [
+       "antiretorn",
+       "desconnector"
+      ],
+      [
+       "aigua potable"
+      ],
+      [
+       "contaminacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Torres de refrigeració: RD 487/2022, distància a preses d'aire i finestres, separadors de gotes, registre, tractament i neteja i desinfecció periòdica",
+     "weight": 12,
+     "keywords": [
+      [
+       "487/2022"
+      ],
+      [
+       "distancia"
+      ],
+      [
+       "separador de gotes"
+      ],
+      [
+       "desinfeccio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La IT 1.3.4.2 del RITE exigeix que els circuits tancats tinguin un DISPOSITIU D'EXPANSIÓ (vas d'expansió tancat dimensionat segons el volum d'aigua i les temperatures) i VÀLVULES DE SEGURETAT o d'alleujament de pressió que evitin superar la pressió màxima de treball, amb descàrrega conduïda i visible. També cal un sistema d'OMPLIMENT (manual o automàtic, amb comptador o mesura del volum d'aigua aportat per detectar fuites) i de BUIDATGE, i purgadors d'aire als punts alts. La proposta sense vas ni vàlvula de seguretat és un defecte greu de seguretat.\nb) Les canonades han de ser de MATERIALS aptes per a la temperatura i la pressió de treball i compatibles amb el fluid: el PVC no és adequat per a circuits de calefacció a 70 °C (cal acer, coure, multicapa o polímers aptes, com PEX o PP-R per a aquesta temperatura), i cal preveure les DILATACIONS i la suportació. L'ompliment des de la XARXA D'AIGUA POTABLE ha d'incorporar un DISPOSITIU ANTIRETORN o desconnector hidràulic per evitar retorns d'aigua del circuit (amb additius) a la xarxa de consum (DB HS 4 del CTE i RITE).\nc) Les TORRES DE REFRIGERACIÓ i condensadors evaporatius han de complir el RD 487/2022 de prevenció de la legionel·losi: ubicació allunyada de PRESES D'AIRE, finestres i zones de pas (el RD 487/2022 exigeix ubicar-les tan lluny com sigui possible de les persones i de les preses d'aire de ventilació, pròpies o d'edificis adjacents), SEPARADORS DE GOTES d'alta eficiència, materials resistents a la desinfecció, notificació a l'Administració sanitària, PLA DE PREVENCIÓ i control, TRACTAMENT continu de l'aigua, NETEJA I DESINFECCIÓ periòdica (com a mínim anual i en posar-la en marxa) i analítiques de Legionella. La torre a 3 m d'una presa d'aire s'ha de reubicar.",
+   "sources": [
+    "RITE",
+    "RD487_2022",
+    "CTE"
+   ]
   }
  ]
 }
