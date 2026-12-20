@@ -8370,6 +8370,1092 @@
    "sources": [
     "CTE"
    ]
+  },
+  {
+   "id": "c-t149-antidsu-dimensionat",
+   "theme": 149,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Dipòsit anti-DSU en una conca unitària",
+   "context": "Una conca urbana de Cornellà de 40 ha amb xarxa unitària aboca al riu Llobregat per un sobreeixidor que actua unes 25 vegades l'any. L'objectiu és reduir les DSU fins a unes 15 l'any. L'estudi hidràulic proposa un dipòsit de retenció de 10.000 m³ amb buidatge cap a l'EDAR en 24 hores.",
+   "prompt": "Expliqueu: a) què són les DSU, els seus impactes i el marc normatiu que obliga a controlar-les; b) el funcionament d'un dipòsit anti-DSU (fases d'ompliment, retenció i buidatge) i el càlcul del volum específic i del cabal de buidatge; c) els elements d'explotació, manteniment i seguretat del dipòsit.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "DSU: abocament de barreja d'aigües residuals i pluvials pel sobreeiximent de la xarxa unitària; impactes de contaminació (DBO, sòlids, nutrients, microorganismes); RD 1290/2012 i Directiva 91/271 obliguen a limitar-les i a tenir elements de retenció",
+     "weight": 12,
+     "keywords": [
+      [
+       "dsu"
+      ],
+      [
+       "sobreeix"
+      ],
+      [
+       "1290/2012",
+       "91/271"
+      ],
+      [
+       "retencio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Funcionament: retenció del primer rentat (primeres aigües més contaminades), emmagatzematge durant la pluja i buidatge controlat cap a l'EDAR quan hi ha capacitat",
+     "weight": 12,
+     "keywords": [
+      [
+       "primer rentat",
+       "primeres aigues"
+      ],
+      [
+       "buidatge"
+      ],
+      [
+       "edar"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Calcula: volum específic 10.000 / 40 = 250 m³/ha impermeable; cabal de buidatge 10.000 / (24 × 3.600) ≈ 0,116 m³/s ≈ 116 l/s",
+     "weight": 13,
+     "keywords": [
+      [
+       "250"
+      ],
+      [
+       "0,116",
+       "116"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Explotació: neteja automàtica (bolcadors, ejectors), desbast, telecontrol i sensors de nivell, ventilació i control de gasos (H2S), accessos i protocol d'espais confinats",
+     "weight": 8,
+     "keywords": [
+      [
+       "neteja"
+      ],
+      [
+       "telecontrol"
+      ],
+      [
+       "h2s",
+       "gasos"
+      ],
+      [
+       "espais confinats"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les DESCÀRREGUES DE SISTEMES UNITARIS (DSU) són els abocaments al medi receptor de la barreja d'aigües residuals i pluvials que es produeix quan, en temps de pluja, el cabal supera la capacitat dels col·lectors o de l'EDAR i actuen els sobreeixidors. Són especialment contaminants al principi de la pluja (PRIMER RENTAT), perquè arrosseguen sediments de la xarxa i la contaminació de la superfície urbana: matèria orgànica (DBO, DQO), sòlids en suspensió, nutrients, hidrocarburs i microorganismes, i afecten la qualitat de rius i platges. La Directiva 91/271/CEE i el RD 1290/2012 (que modifica el Reglament del domini públic hidràulic) obliguen a limitar la contaminació de les DSU, a tenir-les inventariades i autoritzades i a disposar d'elements de retenció i de mesura.\nb) Un DIPÒSIT ANTI-DSU (de retenció o tempesta) es connecta a la xarxa unitària. En la fase d'OMPLIMENT capta les primeres aigües de pluja, les més contaminades; quan s'omple, el cabal excedent sobreïx cap al medi ja diluït; en la fase de BUIDATGE, un cop acabada la pluja i quan l'EDAR té capacitat, el contingut es retorna de manera controlada (per gravetat o bombament) cap a l'EDAR. VOLUM ESPECÍFIC: 10.000 m³ / 40 ha = 250 m³/ha. CABAL DE BUIDATGE en 24 hores: 10.000 / 86.400 ≈ 0,116 m³/s (≈ 116 l/s), que s'ha de compatibilitzar amb la capacitat del col·lector i de l'EDAR.\nc) L'explotació requereix: DESBAST i reixes a l'entrada, sistemes de NETEJA automàtica del fons (bolcadors, ejectors o pintes), bombes de buidatge, sensors de nivell i cabal integrats en el TELECONTROL de la xarxa, ventilació i desodorització, control d'atmosferes (H2S, metà) i accessos segurs per a la maquinària. Les entrades per inspecció són ESPAIS CONFINATS, amb protocol de permís de treball, mesura de gasos i equips de protecció.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t149-antidsu-gestio",
+   "theme": 149,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Gestió en temps real d'una xarxa unitària amb dipòsits",
+   "context": "Cornellà disposa de tres dipòsits anti-DSU interconnectats amb el sistema metropolità de sanejament. Després d'una tempesta curta però intensa, s'ha detectat que un dipòsit no s'ha omplert mentre un altre ha sobreeixit, i que el buidatge s'ha fet en hores de punta de l'EDAR. L'AMB proposa implantar control en temps real.",
+   "prompt": "Expliqueu: a) els components d'un sistema de gestió en temps real (telecontrol, sensors, predicció de pluja); b) les regles d'operació dels dipòsits per maximitzar la retenció i minimitzar l'impacte; c) els indicadors de seguiment i les obligacions de mesura i informació dels sobreeixidors.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Components: pluviòmetres i radar meteorològic, sensors de nivell i cabal, comportes i bombes motoritzades, SCADA i model hidràulic de predicció",
+     "weight": 12,
+     "keywords": [
+      [
+       "pluviometr",
+       "radar"
+      ],
+      [
+       "sensors"
+      ],
+      [
+       "comportes"
+      ],
+      [
+       "scada"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Regles: omplir primer els dipòsits de les conques més contaminants, coordinar comportes per aprofitar volums disponibles, buidar segons la capacitat de l'EDAR fora de puntes",
+     "weight": 12,
+     "keywords": [
+      [
+       "omplir"
+      ],
+      [
+       "comportes"
+      ],
+      [
+       "capacitat de l'edar",
+       "capacitat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indicadors: nombre i volum d'abocaments, hores d'abocament, volum retingut, càrrega contaminant evitada; comparació amb l'objectiu",
+     "weight": 10,
+     "keywords": [
+      [
+       "nombre"
+      ],
+      [
+       "volum"
+      ],
+      [
+       "indicador",
+       "indicadors"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Obligacions: inventari i autorització d'abocaments de sobreeixidors, mesura de cabals i comunicació a l'organisme de conca (RD 1290/2012)",
+     "weight": 11,
+     "keywords": [
+      [
+       "1290/2012"
+      ],
+      [
+       "sobreeixidors"
+      ],
+      [
+       "mesura"
+      ],
+      [
+       "organisme de conca",
+       "aca"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Un sistema de GESTIÓ EN TEMPS REAL (RTC) del clavegueram integra: PLUVIÒMETRES distribuïts i RADAR METEOROLÒGIC per a la predicció a curt termini (nowcasting); SENSORS de NIVELL i CABAL als col·lectors, dipòsits i sobreeixidors; elements actuables (COMPORTES motoritzades, vàlvules i BOMBES); una xarxa de comunicacions i un centre de control amb SCADA; i un MODEL HIDRÀULIC calibrat que permet simular escenaris i optimitzar les consignes.\nb) Regles d'operació: fer servir la predicció per preparar el sistema (dipòsits buits abans de la pluja); prioritzar la retenció a les conques que aboquen a medis més sensibles o amb més càrrega contaminant; coordinar les comportes per DESVIAR cabals cap als dipòsits amb volum disponible i evitar que uns sobreeixin mentre d'altres estan buits; i BUIDAR de manera escalonada segons la CAPACITAT DE L'EDAR i del col·lector, fora de les hores de punta i sense provocar nous sobreeiximents. Les regles s'han d'avaluar i ajustar després de cada episodi.\nc) Indicadors: NOMBRE d'ABOCAMENTS per sobreeixidor i any, VOLUM abocat i HORES d'abocament, VOLUM RETINGUT i enviat a l'EDAR, càrrega contaminant evitada i compliment de l'objectiu (p. ex. 15 abocaments/any). El RD 1290/2012 obliga a tenir els desbordaments INVENTARIATS i AUTORITZATS, a disposar d'elements de MESURA o estimació dels volums abocats i a informar l'administració hidràulica (a Catalunya, l'ACA); el titular ha de preveure un pla de reducció de DSU.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c-t150-rasa-serveis",
+   "theme": 150,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Coordinació de serveis en una rasa d'un carrer nou",
+   "context": "Cornellà urbanitza un carrer de 14 m d'amplada amb voreres de 3 m. Al projecte s'han de situar: xarxa d'aigua potable, baixa i mitja tensió, gas natural, telecomunicacions, enllumenat públic i clavegueram. Les companyies demanen distàncies de seguretat diferents i l'espai sota les voreres és limitat.",
+   "prompt": "Expliqueu: a) la distribució habitual dels serveis en secció transversal i els criteris d'ordre i profunditat; b) les distàncies mínimes i proteccions entre serveis (gas, electricitat, aigua); c) la coordinació amb les companyies i la galeria de serveis com a alternativa.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Distribució: serveis a les voreres (telecomunicacions i electricitat més a prop de façana, gas i aigua al centre o vorada), clavegueram a la calçada a més profunditat; aigua potable per sobre del clavegueram",
+     "weight": 12,
+     "keywords": [
+      [
+       "vorera"
+      ],
+      [
+       "calcada"
+      ],
+      [
+       "profunditat"
+      ],
+      [
+       "per sobre del clavegueram",
+       "per sobre"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Distàncies: gas a ≥ 20 cm d'altres serveis en paral·lel (≥ 10 cm en encreuaments) o amb protecció; BT a ≥ 20-25 cm d'altres serveis; cinta senyalitzadora i tubs protectors",
+     "weight": 13,
+     "keywords": [
+      [
+       "20 cm"
+      ],
+      [
+       "10 cm"
+      ],
+      [
+       "cinta"
+      ],
+      [
+       "tubs"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Profunditats: BT ≥ 0,60-0,70 m sota vorera, MT ≥ 0,80 m, gas ≥ 0,60 m en vorera; protecció mecànica en encreuaments de calçada",
+     "weight": 10,
+     "keywords": [
+      [
+       "0,60",
+       "0,6 m"
+      ],
+      [
+       "0,80",
+       "0,8 m"
+      ],
+      [
+       "encreuament"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Coordinació: plànol de serveis existents, reunió prèvia, planificació conjunta per evitar obertures successives; galeria de serveis en eixos principals",
+     "weight": 10,
+     "keywords": [
+      [
+       "coordinacio"
+      ],
+      [
+       "planol de serveis"
+      ],
+      [
+       "galeria"
+      ]
+     ]
+    }
+   ],
+   "model": "a) En una secció urbana els serveis es distribueixen sota les VORERES per facilitar-ne l'accés i no afectar la calçada: a prop de la FAÇANA es solen situar les TELECOMUNICACIONS i les xarxes ELÈCTRIQUES de baixa tensió; a la zona central o propera a la vorada, l'AIGUA POTABLE, el GAS i l'ENLLUMENAT; la mitja tensió, segons la companyia, en una banda pròpia. El CLAVEGUERAM va sota la CALÇADA, a més profunditat, i l'aigua potable sempre PER SOBRE del clavegueram per evitar contaminacions en cas de fuites. Convé reservar una banda per a cada servei de manera que siguin registrables i que les escomeses als edificis no s'encreuin innecessàriament.\nb) Distàncies orientatives de les normatives i normes de companyia: les canonades de GAS han de mantenir una distància mínima d'uns 20 cm a altres serveis en paral·lel i 10 cm en encreuaments (o interposar una protecció); els cables de BAIXA TENSIÓ, distàncies similars (ITC-BT-07) i separació de les canonades de gas i aigua; totes les xarxes han d'anar amb CINTA SENYALITZADORA i, on cal, dins de TUBS protectors. Profunditats habituals: BT ≥ 0,60-0,70 m sota vorera i ≥ 0,80 m sota calçada; MT ≥ 0,80-1,00 m; gas ≥ 0,60 m; aigua 0,60-1,00 m per protegir-la de càrregues i temperatura. Als ENCREUAMENTS de calçada calen tubs formigonats.\nc) La COORDINACIÓ comença amb la sol·licitud a les companyies de PLÀNOLS DE SERVEIS existents i de les previsions de les noves xarxes, una REUNIÓ de coordinació i un plànol de serveis únic del projecte d'urbanització, amb la programació conjunta de les obres per evitar obrir el carrer diverses vegades (ordenança d'obres a la via pública). En eixos amb molta densitat de serveis, una GALERIA DE SERVEIS visitable permet ordenar-los i mantenir-los sense obrir rases, tot i que té més cost d'inversió i requereix normes de compatibilitat (ventilació, gas fora o amb mesures especials).",
+   "sources": [
+    "ORDDPCORN",
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t150-rasa-execucio",
+   "theme": 150,
+   "block": 13,
+   "maxPoints": 45,
+   "title": "Execució i reposició de rases a la via pública",
+   "context": "Una companyia de telecomunicacions vol obrir una rasa de 300 m per una vorera i dos encreuaments de calçada a Cornellà. L'Ajuntament ha de definir les condicions d'execució: senyalització, reblert, compactació i reposició del paviment, terminis i garanties. A més, hi ha arbres a la vorera.",
+   "prompt": "Expliqueu: a) el títol habilitant i les condicions generals que imposa l'ordenança d'obres en domini públic de Cornellà; b) les condicions tècniques de la rasa (amplada, reblert, compactació, reposició de paviments); c) la protecció de l'arbrat, la senyalització i les garanties de reposició.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Llicència d'obra en domini públic (ordenança municipal), amb fiança o garantia per a la reposició, terminis d'execució i coordinació amb altres serveis",
+     "weight": 11,
+     "keywords": [
+      [
+       "llicencia"
+      ],
+      [
+       "fianca",
+       "garantia"
+      ],
+      [
+       "termini"
+      ],
+      [
+       "coordinacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Condicions tècniques: rasa amb amplada mínima, llit i protecció del servei, reblert per capes amb compactació (≥ 95-98 % Proctor modificat) i reposició del paviment amb les mateixes característiques",
+     "weight": 13,
+     "keywords": [
+      [
+       "proctor"
+      ],
+      [
+       "capes"
+      ],
+      [
+       "compactacio"
+      ],
+      [
+       "reposicio del paviment",
+       "mateixes caracteristiques"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Encreuaments de calçada per meitats per mantenir el trànsit, tubs formigonats i reposició del ferm amb aglomerat i segellat de juntes",
+     "weight": 10,
+     "keywords": [
+      [
+       "meitats"
+      ],
+      [
+       "formigon"
+      ],
+      [
+       "aglomerat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Arbrat: distància mínima al tronc, excavació manual prop de les arrels, prohibició de tallar arrels grosses; senyalització d'obra, passos de vianants i accessibilitat",
+     "weight": 11,
+     "keywords": [
+      [
+       "arbrat",
+       "arbres"
+      ],
+      [
+       "manual"
+      ],
+      [
+       "arrels"
+      ],
+      [
+       "senyalitz"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ocupació i l'obertura de rases en el DOMINI PÚBLIC requereixen el títol habilitant que estableix l'ORDENANÇA SOBRE OBRES, INSTAL·LACIONS I SERVEIS EN DOMINI PÚBLIC de Cornellà (llicència o autorització), amb un projecte o memòria de l'obra, el termini d'execució, la coordinació amb els altres serveis i una FIANÇA o garantia que respongui de la correcta REPOSICIÓ. L'Ajuntament pot imposar condicions de calendari (evitar festes o èpoques comercials), de coordinació amb altres obres i de reposició integral de les voreres afectades.\nb) Condicions tècniques: amplada i profunditat de la rasa adequades al servei; llit de sorra i protecció del servei, amb CINTA SENYALITZADORA; REBLERT per CAPES de 20-30 cm amb material seleccionat i COMPACTACIÓ fins al 95-98 % del PROCTOR MODIFICAT, amb assajos de control; reposició de la sub-base (formigó o tot-u) i del PAVIMENT amb les MATEIXES CARACTERÍSTIQUES i acabat que l'existent (peces, color, rasant), sense deixar escalons. Els ENCREUAMENTS de calçada es fan per MEITATS per mantenir el trànsit, amb tubs FORMIGONATS, i la reposició del ferm amb aglomerat, fresat dels marges i segellat de juntes.\nc) ARBRAT: s'ha de respectar una distància mínima al tronc, fer l'EXCAVACIÓ MANUAL a prop de les arrels, no tallar ARRELS gruixudes (o fer-ho amb tall net i tractament) i protegir el tronc. SENYALITZACIÓ: tanques i senyalització diürna i nocturna, passos alternatius per a vianants ACCESSIBLES (amplada mínima i sense obstacles, segons el Codi d'accessibilitat) i informació als veïns. La GARANTIA es retorna després de la recepció i del període de garantia, si la reposició és correcta; si no, l'Ajuntament pot executar-la subsidiàriament amb càrrec a la fiança.",
+   "sources": [
+    "ORDDPCORN",
+    "D209_2023"
+   ]
+  },
+  {
+   "id": "c-t151-classificacio-ambiental",
+   "theme": 151,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Classificació ambiental d'activitats i règim d'intervenció",
+   "context": "A l'oficina d'activitats de Cornellà arriben quatre sol·licituds: un taller mecànic de 450 m² amb cabina de pintura que consumeix 1,5 t/any de dissolvents; una fusteria de 300 m² amb 25 kW de potència; un supermercat de 900 m²; i una planta de fabricació de productes químics orgànics a escala industrial.",
+   "prompt": "Expliqueu: a) els règims d'intervenció de la Llei 20/2009 (annexos I, II i III) i com s'assignaria cada activitat; b) el procediment de llicència ambiental per a les activitats de l'annex II a Cornellà (més de 50.000 habitants); c) el control inicial i els controls periòdics.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Annex I: autorització ambiental (Generalitat) – química orgànica; annex II: llicència ambiental municipal – taller amb dissolvents segons llindars; annex III: comunicació – fusteria petita; supermercat sense incidència ambiental rellevant: règim de la Llei 18/2020",
+     "weight": 14,
+     "keywords": [
+      [
+       "annex i"
+      ],
+      [
+       "annex ii"
+      ],
+      [
+       "annex iii"
+      ],
+      [
+       "autoritzacio ambiental"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Procediment llicència: sol·licitud amb projecte bàsic i estudi ambiental, verificació, informació pública de 30 dies i veïnal, informes preceptius (30 dies), òrgan tècnic ambiental municipal (≥ 50.000 hab.), proposta, audiència i resolució en 6 mesos amb silenci negatiu",
+     "weight": 14,
+     "keywords": [
+      [
+       "30 dies",
+       "trenta dies"
+      ],
+      [
+       "organ tecnic ambiental"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "desestim",
+       "negatiu"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Control inicial abans de la posada en funcionament per entitat col·laboradora o tècnics municipals",
+     "weight": 8,
+     "keywords": [
+      [
+       "control inicial"
+      ],
+      [
+       "entitat col·laboradora",
+       "entitat colaboradora"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Controls periòdics: annex I.2 cada 4 anys i annex II cada 6 anys (art. 71)",
+     "weight": 9,
+     "keywords": [
+      [
+       "4 anys",
+       "quatre anys"
+      ],
+      [
+       "6 anys",
+       "sis anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 20/2009 estableix tres règims: l'ANNEX I (I.1 amb avaluació d'impacte i I.2), sotmès a AUTORITZACIÓ AMBIENTAL de la Generalitat: la FABRICACIÓ DE PRODUCTES QUÍMICS ORGÀNICS a escala industrial; l'ANNEX II, sotmès a LLICÈNCIA AMBIENTAL municipal: activitats amb incidència ambiental moderada, com el TALLER amb cabina de pintura si supera els llindars de consum de dissolvents previstos a l'annex (activitats amb emissions de COV); l'ANNEX III, sotmès a COMUNICACIÓ AMBIENTAL municipal: activitats de menor incidència, com la FUSTERIA de 300 m² i 25 kW si està dins els llindars de l'annex III. El SUPERMERCAT, sense incidència ambiental rellevant als annexos, se sotmet al règim de la Llei 18/2020 i de l'ordenança municipal d'activitats (comunicació amb certificat tècnic o projecte segons la superfície), a més de l'informe de prevenció d'incendis si escau. Cal verificar sempre els llindars concrets dels annexos.\nb) Procediment de LLICÈNCIA AMBIENTAL (arts. 37-50): sol·licitud amb PROJECTE BÀSIC i ESTUDI AMBIENTAL (i informe urbanístic previ, si s'ha demanat); VERIFICACIÓ formal i de suficiència; INFORMACIÓ PÚBLICA de 30 DIES i informació veïnal; INFORMES PRECEPTIUS (aigua, residus, atmosfera, segons l'annex VI, en 30 dies, vinculants si són desfavorables); a Cornellà, de més de 50.000 habitants, l'ÒRGAN TÈCNIC AMBIENTAL MUNICIPAL avalua l'expedient i formula la PROPOSTA DE RESOLUCIÓ provisional; AUDIÈNCIA de 15 dies; i RESOLUCIÓ de l'alcalde en un termini màxim de 6 MESOS, amb SILENCI DESESTIMATORI (art. 48).\nc) Abans d'iniciar l'activitat, cal el CONTROL INICIAL (verificació que l'activitat s'ajusta a la llicència), que fa una ENTITAT COL·LABORADORA de l'Administració ambiental o els serveis tècnics municipals, i presentar-ne l'acta. Després, CONTROLS PERIÒDICS (art. 71): les activitats de l'ANNEX I.2 CADA 4 ANYS i les de l'ANNEX II CADA 6 ANYS, més les revisions de la llicència i els controls específics d'emissions.",
+   "sources": [
+    "L20_2009",
+    "L18_2020"
+   ]
+  },
+  {
+   "id": "c2-t151-comunicacio-ambiental",
+   "theme": 151,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Comunicació ambiental i modificació d'una activitat",
+   "context": "Un taller de fusteria de Cornellà, que va presentar una comunicació ambiental de l'annex III fa sis anys, vol ampliar l'activitat amb una nova nau de 400 m² i una cabina de vernissatge. Un veí denuncia sorolls i pols. L'Ajuntament ha de decidir si la modificació és substancial i com actuar davant la denúncia.",
+   "prompt": "Expliqueu: a) la documentació de la comunicació ambiental i els seus efectes; b) quan una modificació és substancial i quin règim s'aplica; c) l'actuació municipal davant la denúncia (inspecció, requeriment i mesures).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Comunicació un cop acabades les obres, amb projecte bàsic amb memòria ambiental i certificació tècnica (i, si escau, d'entitat col·laboradora); habilita per iniciar l'activitat sota responsabilitat del titular i del tècnic (art. 52)",
+     "weight": 13,
+     "keywords": [
+      [
+       "projecte basic"
+      ],
+      [
+       "certificacio"
+      ],
+      [
+       "entitat col·laboradora",
+       "entitat colaboradora"
+      ],
+      [
+       "responsabilitat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Modificació substancial: la que pot tenir efectes negatius rellevants (augment d'emissions, de capacitat o canvi de règim); implica tramitar el règim que correspongui, que pot passar a llicència ambiental (annex II)",
+     "weight": 12,
+     "keywords": [
+      [
+       "substancial"
+      ],
+      [
+       "emissions",
+       "efectes"
+      ],
+      [
+       "annex ii",
+       "llicencia ambiental"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Modificació no substancial: comunicació a l'Ajuntament; si l'ampliació supera els llindars, nova intervenció",
+     "weight": 8,
+     "keywords": [
+      [
+       "no substancial"
+      ],
+      [
+       "comunicar",
+       "comunicacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Davant la denúncia: inspecció municipal, mesures sonomètriques, requeriment d'esmena amb termini, mesures provisionals (precinte o suspensió) si hi ha risc i expedient sancionador",
+     "weight": 12,
+     "keywords": [
+      [
+       "inspeccio"
+      ],
+      [
+       "sonometr",
+       "mesures de soroll"
+      ],
+      [
+       "requeriment"
+      ],
+      [
+       "suspensio",
+       "precinte"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'art. 52 de la Llei 20/2009, la COMUNICACIÓ AMBIENTAL es presenta UN COP ACABADES LES OBRES i instal·lacions (emparades per la llicència d'obres), amb: el PROJECTE BÀSIC amb MEMÒRIA AMBIENTAL, la CERTIFICACIÓ del tècnic competent que acredita que l'activitat s'adequa al projecte i compleix els requisits ambientals i, en els casos que determini el reglament (sorolls, emissions), una certificació d'una ENTITAT COL·LABORADORA o dels serveis tècnics municipals. Un cop presentada, l'activitat es pot iniciar sota la RESPONSABILITAT del titular i del tècnic, sens perjudici dels altres títols necessaris. L'Ajuntament pot comprovar-la en qualsevol moment.\nb) La llei distingeix les MODIFICACIONS SUBSTANCIALS, que poden tenir efectes negatius rellevants per a les persones o el medi ambient (augment significatiu d'emissions, de capacitat de producció, de superfície o incorporació de noves fonts d'emissió, com una cabina de vernissatge amb COV), de les NO SUBSTANCIALS. Una modificació substancial obliga a tramitar el RÈGIM D'INTERVENCIÓ que correspongui a l'activitat resultant: si l'ampliació (nova nau i cabina) fa superar els llindars de l'annex III, l'activitat pot passar a l'ANNEX II i requerir LLICÈNCIA AMBIENTAL. Les modificacions no substancials s'han de comunicar a l'Ajuntament.\nc) Davant la denúncia, l'Ajuntament ha de fer una INSPECCIÓ amb MESURES SONOMÈTRIQUES (Llei 16/2002 i ordenança) i de pols; si es constata un incompliment, ha de REQUERIR l'ESMENA amb un termini; pot adoptar MESURES PROVISIONALS (limitació d'horaris, SUSPENSIÓ de l'activitat o PRECINTE d'equips) si hi ha risc o molèsties greus; i pot incoar un EXPEDIENT SANCIONADOR (Llei 20/2009 i Llei 16/2002). També pot exigir la presentació d'un control per entitat col·laboradora.",
+   "sources": [
+    "L20_2009",
+    "L16_2002"
+   ]
+  },
+  {
+   "id": "c-t152-comunicacio-establiment",
+   "theme": 152,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Inici d'activitat en un establiment segons la Llei 18/2020",
+   "context": "Una empresa vol obrir a Cornellà una botiga de roba de 180 m² (activitat innòcua), un gimnàs de 600 m² i un restaurant amb cuina de 120 m² i aforament de 80 persones. Totes tres activitats estan en locals amb l'ús urbanístic admès i no requereixen intervenció ambiental.",
+   "prompt": "Expliqueu: a) el règim d'intervenció administrativa sobre establiments de la Llei 18/2020 i el paper de la Finestreta Única Empresarial; b) la documentació que cal adjuntar a la comunicació en cada cas (certificat tècnic o projecte, segons l'annex); c) els efectes de la comunicació i el control posterior per part de l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Règim de comunicació de control posterior per a establiments (art. 31), tramitat digitalment per la FUE i el portal únic; intervenció prèvia si hi ha ocupació de domini públic",
+     "weight": 12,
+     "keywords": [
+      [
+       "comunicacio"
+      ],
+      [
+       "control posterior"
+      ],
+      [
+       "fue",
+       "finestreta unica"
+      ],
+      [
+       "31"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Documentació: certificat tècnic en model normalitzat i, segons dimensió o capacitat (annex), projecte detallat signat per tècnic competent (art. 32); informe previ d'incendis si escau",
+     "weight": 13,
+     "keywords": [
+      [
+       "certificat tecnic"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "annex"
+      ],
+      [
+       "model normalitzat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Efectes: habilita immediatament l'exercici sota responsabilitat del titular i del tècnic; faculta la comprovació (art. 32.9)",
+     "weight": 10,
+     "keywords": [
+      [
+       "immediata",
+       "immediatament"
+      ],
+      [
+       "responsabilitat"
+      ],
+      [
+       "comprovacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Control posterior: comprovació formal (art. 42) i material (art. 43) amb esmena d'un mes ampliable a tres, suspensió cautelar si hi ha risc, plans d'inspecció anuals (art. 44)",
+     "weight": 10,
+     "keywords": [
+      [
+       "42"
+      ],
+      [
+       "43"
+      ],
+      [
+       "un mes",
+       "1 mes"
+      ],
+      [
+       "pla d'inspeccio",
+       "plans d'inspeccio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 18/2020 de facilitació de l'activitat econòmica estableix que el règim d'intervenció administrativa aplicable als ESTABLIMENTS on s'exerceix una activitat econòmica és la COMUNICACIÓ, de CONTROL POSTERIOR (art. 31), d'acord amb les definicions i l'ANNEX de la llei, sens perjudici del règim d'intervenció prèvia si hi ha ocupació del domini públic o si la normativa sectorial ho exigeix. La comunicació es fa DIGITALMENT a través de la FINESTRETA ÚNICA EMPRESARIAL (FUE) i del portal únic d'activitats econòmiques, amb tramitació unificada amb les altres administracions. L'Ajuntament pot desenvolupar-ho amb la seva ordenança d'activitats.\nb) El titular ha de comunicar les dades i adjuntar un CERTIFICAT TÈCNIC acreditatiu del compliment normatiu en un MODEL NORMALITZAT (art. 32.1-2). Si, segons l'ANNEX, per la DIMENSIÓ o la CAPACITAT de l'establiment, cal una descripció més precisa, s'ha d'adjuntar un PROJECTE DETALLAT signat per tècnic competent (art. 32.3). Així, la botiga petita (innòcua) es tramita amb la comunicació i el certificat (o la declaració prevista per a les activitats de risc baix), mentre que el gimnàs de 600 m² i el restaurant amb cuina, segons els llindars de l'annex, poden requerir projecte i, si superen els llindars de l'annex de la Llei 3/2010, INFORME PREVI D'INCENDIS abans de comunicar (art. 32.5).\nc) La comunicació HABILITA IMMEDIATAMENT per a l'exercici de l'activitat sota la RESPONSABILITAT del titular i del tècnic que signa la documentació, i faculta l'Administració per COMPROVAR-LA (art. 32.9). El CONTROL POSTERIOR inclou la comprovació dels requisits FORMALS (art. 42: si hi ha defectes no essencials s'atorga termini d'esmena; si són essencials, es deixa sense efecte i s'ordena el cessament) i MATERIALS (art. 43: procediment d'esmena de durada màxima de 6 mesos, termini d'UN MES ampliable a tres, SUSPENSIÓ CAUTELAR immediata si hi ha risc). Els ajuntaments han d'aprovar PLANS D'INSPECCIÓ i control anuals (art. 44).",
+   "sources": [
+    "L18_2020",
+    "L16_2015",
+    "ORDACTCORN"
+   ]
+  },
+  {
+   "id": "c2-t152-canvi-titularitat",
+   "theme": 152,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Canvi de titularitat, modificació i activitat sense comunicació",
+   "context": "En una inspecció d'un pla anual de control, l'Ajuntament de Cornellà detecta: un bar que ha canviat de titular fa sis mesos sense comunicar-ho; una botiga que ha ampliat la superfície de venda de 200 a 450 m² sense cap tràmit; i un local que exerceix l'activitat de magatzem sense haver presentat cap comunicació, amb risc per acumulació de material combustible.",
+   "prompt": "Expliqueu: a) les obligacions en cas de canvi de titularitat i de modificacions de l'establiment; b) la qualificació de cada infracció segons la Llei 18/2020 i les sancions; c) les mesures que pot adoptar l'Ajuntament (cessament, suspensió, multes coercitives).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Canvi de titularitat: comunicació a l'Administració pel nou i l'antic titular (art. 34); modificacions substancials requereixen nova comunicació (art. 35)",
+     "weight": 12,
+     "keywords": [
+      [
+       "canvi de titularitat"
+      ],
+      [
+       "34"
+      ],
+      [
+       "35"
+      ],
+      [
+       "substancial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Qualificació: no comunicar el canvi de titularitat = lleu (150-3.000 €); modificació substancial sense comunicació = greu (3.001-6.000 €); iniciar sense comunicació amb risc = molt greu (6.001-20.000 €) (arts. 47-48)",
+     "weight": 14,
+     "keywords": [
+      [
+       "lleu"
+      ],
+      [
+       "greu"
+      ],
+      [
+       "molt greu"
+      ],
+      [
+       "20.000"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Sancions no pecuniàries per greus i molt greus: suspensió temporal (fins a 6 mesos en greus, 6 mesos a 2 anys en molt greus) o impossibilitat de comunicar l'activitat fins a 2 anys",
+     "weight": 9,
+     "keywords": [
+      [
+       "suspensio temporal"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "2 anys",
+       "dos anys"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesures: suspensió cautelar immediata si hi ha risc (art. 43.4), cessament i restitució, multes coercitives de 150 a 3.000 € (art. 45)",
+     "weight": 10,
+     "keywords": [
+      [
+       "suspensio cautelar"
+      ],
+      [
+       "cessament"
+      ],
+      [
+       "multes coercitives"
+      ],
+      [
+       "150"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El CANVI DE TITULARITAT d'una activitat s'ha de COMUNICAR a l'Administració (art. 34 Llei 18/2020); fins que no es comunica, l'antic i el nou titular en responen solidàriament. Les MODIFICACIONS de l'establiment o de l'activitat (art. 35) que siguin SUBSTANCIALS requereixen presentar una nova comunicació amb la documentació tècnica corresponent; la resta, s'han de documentar. Ampliar la superfície de venda de 200 a 450 m² és una modificació substancial (afecta l'aforament, l'evacuació i la seguretat contra incendis) i pot requerir projecte.\nb) Segons l'art. 47: no comunicar el CANVI DE TITULARITAT és una infracció LLEU; fer MODIFICACIONS SUBSTANCIALS sense presentar la comunicació és una infracció GREU; INICIAR L'ACTIVITAT SENSE COMUNICACIÓ és GREU i esdevé MOLT GREU si, d'acord amb l'art. 43.4, hi ha RISC per a les persones, els béns o el medi ambient (com el magatzem amb càrrega combustible). Sancions (art. 48): lleus, de 150 a 3.000 €; greus, de 3.001 a 6.000 €; molt greus, de 6.001 a 20.000 €. Les greus i molt greus admeten també la SUSPENSIÓ TEMPORAL de l'activitat (fins a 6 mesos en greus; de 6 mesos a 2 anys en molt greus) o definitiva, o la impossibilitat de comunicar l'activitat en el mateix establiment fins a 2 anys. Prescripció: 1, 2 i 3 anys.\nc) En el magatzem, l'inici del procediment comporta la SUSPENSIÓ CAUTELAR IMMEDIATA de l'activitat per risc (art. 43.4) i, si no pot complir, el CESSAMENT i la restitució de la situació jurídica. Per a la botiga, procediment d'esmena amb termini d'un mes (ampliable). L'Ajuntament pot imposar MULTES COERCITIVES de 150 a 3.000 € (art. 45) per forçar el compliment, independents i compatibles amb les sancions. Si hi ha normativa sectorial sancionadora específica (incendis, espectacles), s'aplica aquesta.",
+   "sources": [
+    "L18_2020",
+    "ORDACTCORN"
+   ]
+  },
+  {
+   "id": "c-t153-pla-inspeccio",
+   "theme": 153,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Pla d'inspecció i control d'activitats",
+   "context": "La regidoria d'Activitats de Cornellà vol aprovar el pla anual d'inspecció i control d'activitats sotmeses a control posterior. Hi ha 3.200 establiments censats; l'any anterior es van presentar 420 comunicacions i hi va haver 95 denúncies veïnals, sobretot per sorolls de bars i tallers.",
+   "prompt": "Expliqueu: a) l'obligació i el contingut d'un pla d'inspecció i control; b) els criteris de priorització i la metodologia de les inspeccions; c) la tipologia de mesures resultants i la relació amb el règim sancionador.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Obligació d'aprovar anualment plans d'inspecció i control i publicar-los al web i al portal únic (art. 44 Llei 18/2020); col·laboració d'entitats habilitades",
+     "weight": 12,
+     "keywords": [
+      [
+       "anualment",
+       "anual"
+      ],
+      [
+       "44"
+      ],
+      [
+       "publicar"
+      ],
+      [
+       "entitats"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Priorització per risc (aforament, càrrega de foc, activitats amb incidència ambiental), denúncies, comunicacions noves i mostreig aleatori; objectius quantificats",
+     "weight": 12,
+     "keywords": [
+      [
+       "risc"
+      ],
+      [
+       "denuncies"
+      ],
+      [
+       "aleatori",
+       "mostreig"
+      ],
+      [
+       "objectius"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Metodologia: comprovació documental, visita amb acta d'inspecció, mesures (soroll, aforament), informe i notificació de deficiències",
+     "weight": 10,
+     "keywords": [
+      [
+       "acta"
+      ],
+      [
+       "comprovacio documental"
+      ],
+      [
+       "mesures"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Resultat: arxiu, requeriment d'esmena (art. 43), suspensió cautelar, cessament i sancions; procediment d'esmena independent del sancionador",
+     "weight": 11,
+     "keywords": [
+      [
+       "arxiu"
+      ],
+      [
+       "requeriment",
+       "esmena"
+      ],
+      [
+       "cessament"
+      ],
+      [
+       "independent"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 44 de la Llei 18/2020 obliga les administracions públiques a APROVAR ANUALMENT PLANS D'INSPECCIÓ I CONTROL de les activitats sotmeses al règim de control posterior i a PUBLICAR-LOS al seu web i al portal únic d'activitats econòmiques. Per executar-los, poden comptar amb la col·laboració d'altres administracions i d'ENTITATS COL·LABORADORES habilitades. El pla ha d'incloure: objectius, àmbit, criteris de selecció, nombre previst d'inspeccions, recursos, calendari, procediments i indicadors de seguiment.\nb) La PRIORITZACIÓ s'ha de basar en el RISC: activitats amb aforament elevat o pública concurrència, càrrega de foc alta, activitats amb incidència ambiental (sorolls, emissions), sectors amb més DENÚNCIES (bars i tallers), comunicacions noves no comprovades (de les 420, un percentatge o totes les de risc mitjà i alt) i un MOSTREIG ALEATORI per a la resta. La METODOLOGIA inclou la COMPROVACIÓ DOCUMENTAL (comunicació, certificat, projecte, controls), la VISITA amb ACTA D'INSPECCIÓ, mesures (SONOMETRIA amb Llei 16/2002, aforament, instal·lacions), l'informe tècnic i la notificació de les deficiències.\nc) Resultats possibles: ARXIU si compleix; procediment d'ESMENA (art. 43) amb termini d'un mes ampliable, que pot acabar en continuació condicionada, reinici o CESSAMENT; SUSPENSIÓ CAUTELAR si hi ha risc; i, en paral·lel, el procediment SANCIONADOR, que és independent i compatible amb el d'esmena (art. 43.7). Els resultats del pla s'han d'avaluar i publicar, i serveixen per ajustar el pla següent.",
+   "sources": [
+    "L18_2020",
+    "ORDACTCORN"
+   ]
+  },
+  {
+   "id": "c2-t153-mesures-provisionals",
+   "theme": 153,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Mesures provisionals i precinte d'una activitat",
+   "context": "En una inspecció nocturna a un local musical de Cornellà, la Policia Local i els tècnics municipals constaten un excés d'aforament (350 persones per a un aforament autoritzat de 200), una sortida d'emergència tancada amb clau i un nivell sonor exterior molt superior al permès. El titular s'oposa a desallotjar.",
+   "prompt": "Expliqueu: a) les mesures que es poden adoptar de manera immediata i la seva naturalesa; b) la qualificació de les infraccions segons la Llei 11/2009 i les sancions; c) les garanties del procediment (acta, audiència, ratificació de les mesures).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mesures provisionals immediates: desallotjament, suspensió de l'activitat, precinte; no tenen naturalesa sancionadora i s'han de ratificar en l'acord d'inici del procediment (art. 56 Llei 39/2015 i art. 54 Llei 11/2009)",
+     "weight": 13,
+     "keywords": [
+      [
+       "desallotjament"
+      ],
+      [
+       "precinte"
+      ],
+      [
+       "no sancionadora",
+       "sense caracter sancionador"
+      ],
+      [
+       "ratific"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Excés d'aforament amb risc i sortida tancada: falta molt greu (multa de 10.001 a 100.000 €, clausura); excés sense risc: greu (1.001-10.000 €) (arts. 47-51)",
+     "weight": 14,
+     "keywords": [
+      [
+       "molt greu"
+      ],
+      [
+       "10.001",
+       "100.000"
+      ],
+      [
+       "1.001",
+       "10.000"
+      ],
+      [
+       "aforament"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Soroll: infracció de la Llei 16/2002 i de l'ordenança, amb limitadors de so i mesures sonomètriques",
+     "weight": 8,
+     "keywords": [
+      [
+       "16/2002"
+      ],
+      [
+       "limitador"
+      ],
+      [
+       "sonometr"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Garanties: acta amb presumpció de veracitat, notificació, ratificació en 15 dies, audiència i resolució motivada; competència municipal en municipis de més de 50.000 habitants",
+     "weight": 10,
+     "keywords": [
+      [
+       "acta"
+      ],
+      [
+       "15 dies",
+       "quinze dies"
+      ],
+      [
+       "audiencia"
+      ],
+      [
+       "50.000"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Davant un risc greu per a la seguretat de les persones, l'Administració pot adoptar MESURES PROVISIONALS de manera immediata: DESALLOTJAMENT del local, SUSPENSIÓ de l'activitat i PRECINTE de l'establiment o d'instal·lacions (art. 54 Llei 11/2009, mesures sense caràcter sancionador, i art. 56 Llei 39/2015). Si el titular s'oposa, es pot fer amb l'auxili de la POLICIA LOCAL. Aquestes mesures no són sancions: s'adopten per protegir les persones i s'han de CONFIRMAR, modificar o aixecar en l'ACORD D'INICI del procediment, que s'ha d'efectuar dins dels 15 DIES següents; si no, queden sense efecte.\nb) Segons la Llei 11/2009: EXCEDIR L'AFORAMENT permès quan suposa RISC per a la seguretat és una FALTA MOLT GREU (art. 47.c) i, sense risc, GREU (art. 48.f); TANCAR una sortida d'emergència és també molt greu per l'incompliment de les condicions de seguretat. Les molt greus es sancionen amb MULTA DE 10.001 A 100.000 € (fins a 200.000 € en reincidència), CLAUSURA o suspensió de l'activitat i altres sancions accessòries (art. 50); les greus, de 1.001 a 10.000 € (art. 51). El SOROLL constitueix infracció de la Llei 16/2002 i de l'ordenança municipal (mesura sonomètrica, obligació de LIMITADOR de so).\nc) Les actuacions s'han de documentar en una ACTA d'inspecció signada pels agents, que gaudeix de presumpció de veracitat. Cal notificar les mesures, RATIFICAR-LES en l'acord d'inici en 15 dies, donar AUDIÈNCIA al titular i resoldre de manera motivada i proporcionada. A Cornellà (més de 50.000 habitants), l'Ajuntament és competent per inspeccionar i sancionar els establiments amb llicència municipal, en coordinació amb la Generalitat i els Bombers.",
+   "sources": [
+    "L11_2009",
+    "L39_2015",
+    "L16_2002"
+   ]
+  },
+  {
+   "id": "c-t154-llicencia-espectacles",
+   "theme": 154,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Llicència d'un establiment de música en directe",
+   "context": "Una empresa vol obrir a Cornellà un bar musical amb música en directe i un aforament de 300 persones en un local de 350 m², situat en planta baixa d'un edifici d'habitatges. L'activitat és permanent i no desmuntable.",
+   "prompt": "Expliqueu: a) el règim d'intervenció aplicable segons la Llei 11/2009 i qui l'atorga; b) la documentació i els informes previs necessaris (incendis, acústica); c) les condicions tècniques que haurà de complir (aïllament acústic, limitador, assegurança, personal de control d'accés).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Llicència municipal per a establiments oberts al públic de caràcter permanent no desmuntable (arts. 29 i 40); silenci negatiu (art. 33)",
+     "weight": 12,
+     "keywords": [
+      [
+       "llicencia municipal"
+      ],
+      [
+       "permanent"
+      ],
+      [
+       "40"
+      ],
+      [
+       "desestim",
+       "negatiu"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Informe previ de prevenció d'incendis si està a l'annex de la Llei 3/2010 (≥ 500 persones o segons la llei), estudi d'impacte acústic i compatibilitat urbanística",
+     "weight": 11,
+     "keywords": [
+      [
+       "informe previ"
+      ],
+      [
+       "3/2010"
+      ],
+      [
+       "acustic"
+      ],
+      [
+       "urbanistic"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aïllament acústic suficient respecte dels habitatges (Llei 16/2002 i ordenança), limitador-enregistrador de so, vestíbul acústic, horaris",
+     "weight": 12,
+     "keywords": [
+      [
+       "aillament"
+      ],
+      [
+       "limitador"
+      ],
+      [
+       "vestibul"
+      ],
+      [
+       "horari"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Assegurança de responsabilitat civil obligatòria, personal de control d'accés segons aforament, aforament màxim indicat a la llicència",
+     "weight": 10,
+     "keywords": [
+      [
+       "asseguranca"
+      ],
+      [
+       "control d'acces"
+      ],
+      [
+       "aforament"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 11/2009 sotmet l'obertura d'establiments oberts al públic per a espectacles i activitats recreatives a LLICÈNCIA o autorització prèvia (art. 29). Per a un establiment de CARÀCTER PERMANENT NO DESMUNTABLE, és una LLICÈNCIA MUNICIPAL (art. 40) que atorga l'Ajuntament, d'acord amb el Reglament de la llei (Decret 112/2010) i l'ordenança municipal. Cada establiment té una única llicència, que fixa les activitats i l'AFORAMENT. La manca de resolució en termini té efectes DESESTIMATORIS (art. 33.2).\nb) Documentació: projecte tècnic de l'activitat i de les instal·lacions signat per tècnic competent, ESTUDI D'IMPACTE ACÚSTIC, compatibilitat URBANÍSTICA (ús admès en planta baixa d'edifici d'habitatges segons el planejament i les ordenances, que poden limitar aquests usos), justificació de seguretat contra incendis (DB SI) i, si l'activitat és a l'annex de la Llei 3/2010, INFORME PREVI DE PREVENCIÓ D'INCENDIS de la Generalitat. Abans de l'obertura, cal el certificat final i el CONTROL INICIAL per una entitat col·laboradora o els serveis tècnics.\nc) Condicions: AÏLLAMENT ACÚSTIC suficient perquè als habitatges no se superin els valors d'immissió de la Llei 16/2002 i de l'ordenança (en activitats musicals, exigències d'aïllament elevades i VESTÍBUL ACÚSTIC a l'entrada), LIMITADOR-ENREGISTRADOR de so precintat, compliment dels HORARIS; ASSEGURANÇA DE RESPONSABILITAT CIVIL obligatòria (art. 25), condició per a la llicència; PERSONAL DE CONTROL D'ACCÉS segons l'aforament i el tipus d'establiment (art. 26); cartell d'aforament i de la llicència visibles; i controls periòdics de funcionament (art. 31).",
+   "sources": [
+    "L11_2009",
+    "L3_2010",
+    "L16_2002"
+   ]
+  },
+  {
+   "id": "c2-t154-festa-major",
+   "theme": 154,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Concert a l'aire lliure durant la festa major",
+   "context": "L'Ajuntament de Cornellà organitza durant la festa major un concert en una plaça pública per a 4.000 persones, amb escenari desmuntable, carpes de bar gestionades per entitats i instal·lació elèctrica temporal de 120 kW amb grup electrogen. Una entitat privada també vol fer un concert de pagament al mateix parc la setmana següent.",
+   "prompt": "Expliqueu: a) el règim d'autorització de cadascun dels dos concerts segons la Llei 11/2009; b) els requisits de seguretat (pla d'autoprotecció, estructures desmuntables, instal·lació elèctrica temporal); c) les obligacions d'assegurança, de control d'aforament i de convivència.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Concert municipal de festa major: exempt de llicència municipal (art. 29.7.b); concert privat extraordinari: llicència municipal per ser municipi > 50.000 habitants (art. 42.2) i autorització d'ús de l'espai públic",
+     "weight": 14,
+     "keywords": [
+      [
+       "29.7",
+       "exempt"
+      ],
+      [
+       "42"
+      ],
+      [
+       "50.000"
+      ],
+      [
+       "espai public",
+       "domini public"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pla d'autoprotecció segons el Decret 30/2015 (activitat en espai delimitat de 2.000 a 5.000 persones: epígraf B, homologació municipal)",
+     "weight": 11,
+     "keywords": [
+      [
+       "pla d'autoproteccio"
+      ],
+      [
+       "30/2015"
+      ],
+      [
+       "epigraf b"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Estructures desmuntables amb certificat de solidesa i muntatge; instal·lació elèctrica temporal amb projecte (P > 50 kW, ITC-BT-04) i inspecció inicial per pública concurrència",
+     "weight": 11,
+     "keywords": [
+      [
+       "estructures desmuntables",
+       "certificat de solidesa"
+      ],
+      [
+       "50 kw"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "inspeccio inicial"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Assegurança de RC, control d'aforament i accessos, serveis sanitaris i lavabos, horaris i limitació de soroll",
+     "weight": 9,
+     "keywords": [
+      [
+       "asseguranca"
+      ],
+      [
+       "aforament"
+      ],
+      [
+       "sanitar"
+      ],
+      [
+       "soroll"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 29.7.b de la Llei 11/2009 EXEMPTA de llicència municipal els espectacles i activitats recreatives de caràcter EXTRAORDINARI ORGANITZATS PEL MUNICIPI amb motiu de FESTES I REVETLLES POPULARS, llevat que les ordenances disposin el contrari: el concert de festa major no requereix llicència, però l'Ajuntament ha de complir igualment totes les condicions de seguretat. El concert PRIVAT a l'aire lliure és un espectacle EXTRAORDINARI (art. 42): com que Cornellà té MÉS DE 50.000 HABITANTS, està sotmès a LLICÈNCIA MUNICIPAL (en municipis menors, a autorització de la Generalitat), a més de l'AUTORITZACIÓ d'ús de l'ESPAI PÚBLIC (art. 42.3) i, si escau, de l'informe de prevenció d'incendis.\nb) Amb 4.000 persones en espai delimitat, segons el Decret 30/2015 (annex I.B, activitats en espais delimitats de 2.000 a 5.000 assistents) cal un PLA D'AUTOPROTECCIÓ d'interès local (epígraf B), homologat per la comissió municipal de protecció civil, amb pla d'evacuació, mitjans sanitaris i coordinació amb serveis d'emergència. L'ESCENARI i les CARPES, com a estructures desmuntables, han de tenir CERTIFICAT DE SOLIDESA i de muntatge correcte signat per tècnic. La INSTAL·LACIÓ ELÈCTRICA TEMPORAL de 120 kW requereix PROJECTE (ITC-BT-04: instal·lacions temporals en locals o emplaçaments oberts de P > 50 kW), execució per empresa instal·ladora i, en ser de pública concurrència, INSPECCIÓ INICIAL per OC abans de l'acte (ITC-BT-34 per a fires i actes temporals).\nc) Cal ASSEGURANÇA DE RESPONSABILITAT CIVIL amb el capital mínim fixat per reglament segons l'aforament (art. 25), CONTROL D'AFORAMENT i d'accessos amb personal qualificat, serveis SANITARIS i lavabos, accessibilitat, plans de mobilitat, HORARIS i limitació de SOROLL per a la convivència veïnal (Llei 16/2002 i ordenança), i neteja de l'espai.",
+   "sources": [
+    "L11_2009",
+    "D30_2015",
+    "REBT"
+   ]
   }
  ]
 }
