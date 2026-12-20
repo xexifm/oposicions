@@ -110,6 +110,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     head = (f'# {name or key}\n# Font: {src}\n# Baixat: {datetime.date.today().isoformat()} · text informatiu '
             f'extret automàticament; en cas de dubte preval la publicació oficial.\n\n')
+    text = text.replace('\u00a0', ' ').replace('\u202f', ' ')   # espais no separables → espai normal (cerques)
     with open(os.path.join(OUT, key + '.txt'), 'w', encoding='utf-8') as f:
         f.write(head + text.strip() + '\n')
     print(f'data/normativa/{key}.txt: {len(text) / 1024:.0f} KB')
