@@ -12482,6 +12482,806 @@
    "explain": "Les ordenances solen exigir que l'evacuació de fums de les cuines es faci per CONDUCTE fins per SOBRE DE LA COBERTA de l'edifici, amb FILTRES de greixos i, si cal, sistemes de depuració d'olors (carbó actiu, electrofiltres), per evitar molèsties als veïns.",
    "source": "L34_2007",
    "article": "Fums de cuines"
+  },
+  {
+   "id": "t163q1",
+   "theme": 163,
+   "block": 15,
+   "q": "La norma reglamentària que estableix la relació d'activitats potencialment contaminants del sòl i els criteris per declarar sòls contaminats és:",
+   "options": [
+    "El RD 100/2011",
+    "El RD 9/2005",
+    "El RD 105/2008",
+    "El RD 656/2017"
+   ],
+   "correct": 1,
+   "explain": "El RD 9/2005, de 14 de gener, estableix la relació d'ACTIVITATS POTENCIALMENT CONTAMINANTS DEL SÒL i els criteris i estàndards per a la declaració de SÒLS CONTAMINATS, amb els nivells genèrics de referència. El RD 105/2008 regula els RCD i el RD 100/2011 el CAPCA.",
+   "source": "RD9_2005",
+   "article": "Objecte"
+  },
+  {
+   "id": "t163q2",
+   "theme": 163,
+   "block": 15,
+   "q": "Un sòl es considera contaminat a efectes legals quan:",
+   "options": [
+    "Hi ha hagut qualsevol activitat industrial en el passat",
+    "El propietari ho comunica a l'Ajuntament per escrit",
+    "Ho declara una resolució expressa per risc inacceptable",
+    "Una analítica supera qualsevol valor de fons natural"
+   ],
+   "correct": 2,
+   "explain": "Un SÒL CONTAMINAT és el que presenta components químics d'origen humà en concentració que comporta un RISC INACCEPTABLE per a la salut o el medi ambient, i requereix una DECLARACIÓ per RESOLUCIÓ EXPRESSA de la comunitat autònoma, d'acord amb la Llei 7/2022 i el RD 9/2005.",
+   "source": "L7_2022",
+   "article": "Sòls contaminats"
+  },
+  {
+   "id": "t163q3",
+   "theme": 163,
+   "block": 15,
+   "q": "Si les concentracions d'una substància en un sòl superen els nivells genèrics de referència, cal:",
+   "options": [
+    "Declarar-lo contaminat sense més tràmit",
+    "Enderrocar les edificacions existents",
+    "Arxivar l'expedient sense actuacions",
+    "Fer una anàlisi de riscos"
+   ],
+   "correct": 3,
+   "explain": "Els NIVELLS GENÈRICS DE REFERÈNCIA (NGR) són concentracions que no comporten un risc superior al màxim acceptable; si se superen, cal fer una ANÀLISI DE RISCOS per determinar si el risc és inacceptable i, per tant, si el sòl s'ha de declarar contaminat.",
+   "source": "RD9_2005",
+   "article": "Nivells genèrics de referència"
+  },
+  {
+   "id": "t163q4",
+   "theme": 163,
+   "block": 15,
+   "q": "Els titulars d'activitats potencialment contaminants del sòl han de presentar a l'òrgan competent un:",
+   "options": [
+    "Informe preliminar de situació del sòl",
+    "Estudi de gestió de residus de construcció",
+    "Certificat d'eficiència energètica de la nau",
+    "Pla de mobilitat dels treballadors de l'empresa"
+   ],
+   "correct": 0,
+   "explain": "El RD 9/2005 obliga els titulars d'activitats potencialment contaminants a presentar un INFORME PRELIMINAR DE SITUACIÓ, amb dades de l'activitat, substàncies, residus i antecedents del sòl, i després informes periòdics i en el cessament. A Catalunya es presenten a l'Agència de Residus.",
+   "source": "RD9_2005",
+   "article": "Informe preliminar de situació"
+  },
+  {
+   "id": "t163q5",
+   "theme": 163,
+   "block": 15,
+   "q": "A Catalunya, l'òrgan competent en matèria de sòls contaminats és:",
+   "options": [
+    "L'Agència Catalana de l'Aigua",
+    "L'Agència de Residus de Catalunya",
+    "L'Institut Cartogràfic i Geològic",
+    "L'Ajuntament on hi ha el sòl"
+   ],
+   "correct": 1,
+   "explain": "L'AGÈNCIA DE RESIDUS DE CATALUNYA (ARC) és l'òrgan competent en sòls contaminats: rep els informes de situació, valora els riscos, declara els sòls contaminats i aprova les actuacions de recuperació. L'ACA és competent en aigües.",
+   "source": "DL1_2009",
+   "article": "Òrgan competent"
+  },
+  {
+   "id": "t163q6",
+   "theme": 163,
+   "block": 15,
+   "q": "Els obligats en primer lloc a fer les operacions de neteja i recuperació d'un sòl declarat contaminat són:",
+   "options": [
+    "Els veïns de les finques confrontants",
+    "L'Ajuntament on se situa el sòl",
+    "Els causants de la contaminació",
+    "Els arrendataris dels habitatges propers"
+   ],
+   "correct": 2,
+   "explain": "La Llei 7/2022 obliga en primer lloc els CAUSANTS de la contaminació (solidàriament si són diversos); SUBSIDIÀRIAMENT, i per aquest ordre, els POSSEÏDORS no causants i els PROPIETARIS no posseïdors.",
+   "source": "L7_2022",
+   "article": "Responsables"
+  },
+  {
+   "id": "t163q7",
+   "theme": 163,
+   "block": 15,
+   "q": "La declaració d'un sòl com a contaminat es fa constar al Registre de la Propietat mitjançant:",
+   "options": [
+    "Una inscripció de domini",
+    "Una anotació d'embargament",
+    "Una hipoteca legal tàcita",
+    "Una nota marginal"
+   ],
+   "correct": 3,
+   "explain": "La declaració de sòl contaminat es fa constar per NOTA MARGINAL al Registre de la Propietat, que es cancel·la quan es declara que el sòl ha deixat de ser contaminat, un cop executades les actuacions de recuperació.",
+   "source": "L7_2022",
+   "article": "Registre de la Propietat"
+  },
+  {
+   "id": "t163q8",
+   "theme": 163,
+   "block": 15,
+   "q": "Quan es transmet una finca on s'ha desenvolupat una activitat potencialment contaminant del sòl, el propietari:",
+   "options": [
+    "Ho ha de declarar en el títol de transmissió",
+    "N'ha d'ocultar la informació per no perdre valor",
+    "Ha de demanar permís a l'Ajuntament per vendre-la",
+    "Ha de descontaminar-la sempre abans de la venda"
+   ],
+   "correct": 0,
+   "explain": "La normativa de sòls contaminats obliga els propietaris de finques on s'hagi fet una activitat potencialment contaminant del sòl a DECLARAR-HO en el TÍTOL de la transmissió, per garantir que l'adquirent en tingui coneixement.",
+   "source": "L7_2022",
+   "article": "Transmissions"
+  },
+  {
+   "id": "t163q9",
+   "theme": 163,
+   "block": 15,
+   "q": "Les actuacions de descontaminació que el responsable proposa sense que hi hagi una declaració prèvia de sòl contaminat s'anomenen:",
+   "options": [
+    "Expropiació ambiental",
+    "Recuperació voluntària",
+    "Execució subsidiària",
+    "Reparcel·lació forçosa"
+   ],
+   "correct": 1,
+   "explain": "La Llei 7/2022 admet la RECUPERACIÓ VOLUNTÀRIA dels sòls: els responsables poden fer actuacions de neteja aprovades per l'administració sense necessitat de declaració prèvia de sòl contaminat, cosa que n'agilita la reutilització.",
+   "source": "L7_2022",
+   "article": "Recuperació voluntària"
+  },
+  {
+   "id": "t163q10",
+   "theme": 163,
+   "block": 15,
+   "q": "En la tramitació del canvi d'ús d'un sòl industrial a residencial, la qualitat del sòl és rellevant perquè:",
+   "options": [
+    "Els sòls residencials no tenen cap requisit de qualitat del sòl",
+    "El canvi d'ús anul·la automàticament qualsevol contaminació",
+    "Els nivells de referència per a ús residencial són més exigents",
+    "Només afecta les finques situades en sòl no urbanitzable"
+   ],
+   "correct": 2,
+   "explain": "Els NIVELLS GENÈRICS DE REFERÈNCIA depenen de l'ÚS DEL SÒL: per a ús residencial o urbà són més exigents que per a ús industrial. Per això el pas de sòl industrial a residencial requereix conèixer la qualitat del sòl i, si cal, recuperar-lo.",
+   "source": "RD9_2005",
+   "article": "Usos del sòl"
+  },
+  {
+   "id": "t164q1",
+   "theme": 164,
+   "block": 15,
+   "q": "D'acord amb la jerarquia de residus, l'opció prioritària després de la prevenció és:",
+   "options": [
+    "La valorització energètica",
+    "El dipòsit en abocador controlat",
+    "La incineració sense recuperació",
+    "La preparació per a la reutilització"
+   ],
+   "correct": 3,
+   "explain": "La JERARQUIA DE RESIDUS (Llei 7/2022) estableix aquest ordre: PREVENCIÓ, PREPARACIÓ PER A LA REUTILITZACIÓ, RECICLATGE, altres tipus de VALORITZACIÓ (inclosa l'energètica) i, en darrer lloc, ELIMINACIÓ.",
+   "source": "L7_2022",
+   "article": "Jerarquia de residus"
+  },
+  {
+   "id": "t164q2",
+   "theme": 164,
+   "block": 15,
+   "q": "En la Llista europea de residus (LER), els residus perillosos s'identifiquen perquè el seu codi:",
+   "options": [
+    "Porta un asterisc",
+    "Comença per 99",
+    "Té quatre dígits",
+    "Acaba en zero"
+   ],
+   "correct": 0,
+   "explain": "La LLISTA EUROPEA DE RESIDUS classifica els residus amb codis de SIS DÍGITS; els PERILLOSOS s'identifiquen amb un ASTERISC (*) al costat del codi.",
+   "source": "L7_2022",
+   "article": "LER"
+  },
+  {
+   "id": "t164q3",
+   "theme": 164,
+   "block": 15,
+   "q": "Amb caràcter general, el temps màxim d'emmagatzematge de residus perillosos a les instal·lacions del productor és de:",
+   "options": [
+    "Un mes",
+    "Sis mesos",
+    "Dos anys",
+    "Cinc anys"
+   ],
+   "correct": 1,
+   "explain": "La Llei 7/2022 limita l'emmagatzematge de residus en el lloc de producció: residus no perillosos fins a DOS ANYS si es destinen a valorització i UN ANY si es destinen a eliminació; residus PERILLOSOS fins a SIS MESOS.",
+   "source": "L7_2022",
+   "article": "Emmagatzematge"
+  },
+  {
+   "id": "t164q4",
+   "theme": 164,
+   "block": 15,
+   "q": "Una substància resultant d'un procés productiu que es pot utilitzar directament sense transformació addicional i compleix els requisits legals es considera:",
+   "options": [
+    "Un residu perillós",
+    "Un residu municipal",
+    "Un subproducte",
+    "Un rebuig d'abocador"
+   ],
+   "correct": 2,
+   "explain": "Un SUBPRODUCTE és una substància resultant d'un procés la finalitat del qual no és produir-la, que té un ús posterior segur, es pot utilitzar directament sense transformació addicional i compleix els requisits legals; no té la consideració de residu.",
+   "source": "L7_2022",
+   "article": "Subproductes"
+  },
+  {
+   "id": "t164q5",
+   "theme": 164,
+   "block": 15,
+   "q": "Els trasllats de residus dins de l'Estat es regulen pel:",
+   "options": [
+    "RD 105/2008",
+    "RD 9/2005",
+    "RD 110/2015",
+    "RD 553/2020"
+   ],
+   "correct": 3,
+   "explain": "El RD 553/2020 regula el TRASLLAT DE RESIDUS a l'interior de l'Estat: contracte de tractament, DOCUMENT D'IDENTIFICACIÓ que acompanya el residu i NOTIFICACIÓ PRÈVIA per als residus perillosos i altres supòsits.",
+   "source": "L7_2022",
+   "article": "Trasllats"
+  },
+  {
+   "id": "t164q6",
+   "theme": 164,
+   "block": 15,
+   "q": "Les instal·lacions on es fan operacions de tractament de residus requereixen, segons la Llei 7/2022:",
+   "options": [
+    "Autorització",
+    "Comunicació",
+    "Declaració",
+    "Cap tràmit"
+   ],
+   "correct": 0,
+   "explain": "Les instal·lacions de TRACTAMENT de residus i les persones que hi fan operacions de tractament requereixen AUTORITZACIÓ; els transportistes professionals, negociants i agents estan sotmesos a COMUNICACIÓ PRÈVIA i inscripció al registre.",
+   "source": "L7_2022",
+   "article": "Gestors"
+  },
+  {
+   "id": "t164q7",
+   "theme": 164,
+   "block": 15,
+   "q": "Entre les obligacions del productor de residus industrials perillosos hi ha:",
+   "options": [
+    "Abocar-los a la xarxa municipal de clavegueram diluïts",
+    "Separar-los, no barrejar-los, envasar-los i etiquetar-los",
+    "Barrejar-los amb residus banals per reduir la perillositat",
+    "Cremar-los a l'aire lliure dins el recinte de l'empresa"
+   ],
+   "correct": 1,
+   "explain": "El productor ha de SEPARAR els residus, NO BARREJAR els perillosos entre ells ni amb altres residus, ENVASAR-LOS i ETIQUETAR-LOS correctament, emmagatzemar-los en condicions adequades i lliurar-los a un gestor autoritzat, amb arxiu cronològic.",
+   "source": "L7_2022",
+   "article": "Obligacions del productor"
+  },
+  {
+   "id": "t164q8",
+   "theme": 164,
+   "block": 15,
+   "q": "El text refós català de la llei reguladora dels residus es va aprovar pel:",
+   "options": [
+    "Decret legislatiu 1/2010",
+    "Decret legislatiu 3/2003",
+    "Decret legislatiu 1/2009",
+    "Decret legislatiu 2/2003"
+   ],
+   "correct": 2,
+   "explain": "El DECRET LEGISLATIU 1/2009, de 21 de juliol, aprova el TEXT REFÓS DE LA LLEI REGULADORA DELS RESIDUS de Catalunya. El DL 1/2010 és el text refós de la Llei d'urbanisme, el DL 3/2003 el de la legislació en matèria d'aigües i el DL 2/2003 el de la Llei municipal.",
+   "source": "DL1_2009",
+   "article": "Objecte"
+  },
+  {
+   "id": "t164q9",
+   "theme": 164,
+   "block": 15,
+   "q": "El principi segons el qual els fabricants de determinats productes assumeixen la gestió dels residus que aquests generen s'anomena:",
+   "options": [
+    "Principi de proximitat i autosuficiència",
+    "Principi de precaució i acció preventiva",
+    "Responsabilitat patrimonial de l'administració",
+    "Responsabilitat ampliada del productor"
+   ],
+   "correct": 3,
+   "explain": "La RESPONSABILITAT AMPLIADA DEL PRODUCTOR (RAP) obliga els fabricants de productes com envasos, aparells elèctrics, piles, pneumàtics o olis a organitzar i finançar la gestió dels residus derivats, amb sistemes individuals o col·lectius.",
+   "source": "L7_2022",
+   "article": "Responsabilitat ampliada"
+  },
+  {
+   "id": "t164q10",
+   "theme": 164,
+   "block": 15,
+   "q": "Abans de traslladar residus a un gestor, l'operador del trasllat i el gestor de destinació han de tenir subscrit:",
+   "options": [
+    "Un contracte de tractament",
+    "Un conveni urbanístic",
+    "Una pòlissa d'assegurança de vida",
+    "Un contracte de lloguer de la nau"
+   ],
+   "correct": 0,
+   "explain": "El RD 553/2020 exigeix, abans del trasllat, un CONTRACTE DE TRACTAMENT entre l'operador del trasllat i el gestor de la instal·lació de destinació, que concreta els residus, les quantitats i el tractament; el trasllat va acompanyat del document d'identificació.",
+   "source": "L7_2022",
+   "article": "Contracte de tractament"
+  },
+  {
+   "id": "t165q1",
+   "theme": 165,
+   "block": 15,
+   "q": "Segons la LRBRL, el tractament de residus és un servei municipal obligatori en els municipis amb població superior a:",
+   "options": [
+    "1.000 habitants",
+    "5.000 habitants",
+    "20.000 habitants",
+    "50.000 habitants"
+   ],
+   "correct": 1,
+   "explain": "L'art. 26 LRBRL estableix la RECOLLIDA de residus com a servei obligatori a TOTS els municipis i el TRACTAMENT als de més de 5.000 HABITANTS. A l'àrea metropolitana de Barcelona, el tractament el presta l'AMB.",
+   "source": "LRBRL",
+   "article": "Art. 26"
+  },
+  {
+   "id": "t165q2",
+   "theme": 165,
+   "block": 15,
+   "q": "A l'àrea metropolitana de Barcelona, el tractament dels residus municipals de Cornellà correspon a:",
+   "options": [
+    "L'Ajuntament de Cornellà en exclusiva",
+    "El Consell Comarcal del Baix Llobregat",
+    "L'Àrea Metropolitana de Barcelona",
+    "L'Agència de Residus de Catalunya"
+   ],
+   "correct": 2,
+   "explain": "A l'àrea metropolitana, els municipis fan la RECOLLIDA dels residus i l'ÀREA METROPOLITANA DE BARCELONA (AMB) té la competència de TRACTAMENT (ecoparcs, plantes de triatge i valorització). L'ARC planifica i supervisa a escala catalana.",
+   "source": "L7_2022",
+   "article": "Competències"
+  },
+  {
+   "id": "t165q3",
+   "theme": 165,
+   "block": 15,
+   "q": "Segons la Llei 7/2022, els municipis de més de 5.000 habitants havien d'implantar la recollida separada de bioresidus abans de:",
+   "options": [
+    "El 31 de desembre de 2025",
+    "El 31 de desembre de 2030",
+    "El 30 de juny de 2035",
+    "El 30 de juny de 2022"
+   ],
+   "correct": 3,
+   "explain": "La Llei 7/2022 obliga a la RECOLLIDA SEPARADA DE BIORESIDUS abans del 30 DE JUNY DE 2022 als municipis de més de 5.000 habitants i abans del 31 de desembre de 2023 a la resta. Els tèxtils, olis de cuina, residus perillosos domèstics i voluminosos, abans del 31-12-2024.",
+   "source": "L7_2022",
+   "article": "Recollida separada"
+  },
+  {
+   "id": "t165q4",
+   "theme": 165,
+   "block": 15,
+   "q": "L'objectiu de preparació per a la reutilització i reciclatge dels residus municipals per a l'any 2035 és del:",
+   "options": [
+    "65 % en pes",
+    "40 % en pes",
+    "50 % en pes",
+    "90 % en pes"
+   ],
+   "correct": 0,
+   "explain": "Els objectius de PREPARACIÓ PER A LA REUTILITZACIÓ I RECICLATGE dels residus municipals són el 55 % el 2025, el 60 % el 2030 i el 65 % el 2035, en pes; a més, el dipòsit en abocador s'ha de limitar al 10 % el 2035.",
+   "source": "L7_2022",
+   "article": "Objectius"
+  },
+  {
+   "id": "t165q5",
+   "theme": 165,
+   "block": 15,
+   "q": "El percentatge màxim de residus municipals que es podrà dipositar en abocador l'any 2035 és del:",
+   "options": [
+    "25 %",
+    "10 %",
+    "35 %",
+    "50 %"
+   ],
+   "correct": 1,
+   "explain": "La Llei 7/2022, en línia amb la directiva d'abocadors, limita el DIPÒSIT EN ABOCADOR dels residus municipals al 10 % del total generat, en pes, l'any 2035.",
+   "source": "L7_2022",
+   "article": "Abocador"
+  },
+  {
+   "id": "t165q6",
+   "theme": 165,
+   "block": 15,
+   "q": "La Llei 7/2022 obliga les entitats locals a establir, per al servei de residus, una taxa:",
+   "options": [
+    "Única per a tota la comunitat autònoma",
+    "Voluntària i finançada amb impostos generals",
+    "Específica, diferenciada i no deficitària",
+    "Fixa per habitatge, sense cap modulació"
+   ],
+   "correct": 2,
+   "explain": "La Llei 7/2022 obliga les entitats locals a establir una TAXA o prestació patrimonial ESPECÍFICA, DIFERENCIADA i NO DEFICITÀRIA per al servei de residus, que pot incorporar sistemes de PAGAMENT PER GENERACIÓ.",
+   "source": "L7_2022",
+   "article": "Taxa de residus"
+  },
+  {
+   "id": "t165q7",
+   "theme": 165,
+   "block": 15,
+   "q": "El sistema de recollida en què cada domicili lliura les fraccions segons un calendari, amb nivells de separació alts, és:",
+   "options": [
+    "La recollida pneumàtica",
+    "El contenidor en vorera",
+    "La deixalleria mòbil",
+    "El porta a porta"
+   ],
+   "correct": 3,
+   "explain": "En el PORTA A PORTA els usuaris lliuren cada fracció a la porta del domicili segons un CALENDARI; aconsegueix nivells de separació alts. Els contenidors en vorera són més econòmics però amb resultats moderats; la recollida pneumàtica usa bústies i canonades.",
+   "source": "L7_2022",
+   "article": "Sistemes de recollida"
+  },
+  {
+   "id": "t165q8",
+   "theme": 165,
+   "block": 15,
+   "q": "La fracció orgànica dels residus municipals recollida selectivament es tracta habitualment en plantes de:",
+   "options": [
+    "Compostatge o digestió anaeròbia",
+    "Triatge d'envasos lleugers",
+    "Trituració de voluminosos",
+    "Rentat de sòls contaminats"
+   ],
+   "correct": 0,
+   "explain": "La FORM (fracció orgànica) es tracta en plantes de COMPOSTATGE o de DIGESTIÓ ANAERÒBIA (amb producció de biogàs); els envasos lleugers van a plantes de TRIATGE i el rebuig a tractament mecanicobiològic, valorització energètica o abocador.",
+   "source": "L7_2022",
+   "article": "Tractament"
+  },
+  {
+   "id": "t165q9",
+   "theme": 165,
+   "block": 15,
+   "q": "Els contenidors amb identificació d'usuari en la recollida de residus municipals permeten:",
+   "options": [
+    "Eliminar la necessitat de qualsevol taxa",
+    "Conèixer qui aporta i aplicar bonificacions",
+    "Recollir sense camions ni cap mitjà mecànic",
+    "Barrejar totes les fraccions en un sol contenidor"
+   ],
+   "correct": 1,
+   "explain": "Els contenidors amb IDENTIFICACIÓ D'USUARI (obertura amb targeta o aplicació) permeten saber qui aporta i quant, millorar la separació i aplicar BONIFICACIONS o sistemes de PAGAMENT PER GENERACIÓ.",
+   "source": "L7_2022",
+   "article": "Sistemes de recollida"
+  },
+  {
+   "id": "t165q10",
+   "theme": 165,
+   "block": 15,
+   "q": "Segons la Llei 7/2022, les fraccions de tèxtils, olis de cuina usats i residus domèstics perillosos s'havien de recollir separadament abans del:",
+   "options": [
+    "30 de juny de 2021",
+    "31 de desembre de 2030",
+    "31 de desembre de 2024",
+    "1 de gener de 2035"
+   ],
+   "correct": 2,
+   "explain": "La Llei 7/2022 estableix la recollida separada dels TÈXTILS, OLIS DE CUINA USATS, RESIDUS DOMÈSTICS PERILLOSOS i VOLUMINOSOS abans del 31 DE DESEMBRE DE 2024, després de la dels bioresidus (2022 i 2023).",
+   "source": "L7_2022",
+   "article": "Recollida separada"
+  },
+  {
+   "id": "t166q1",
+   "theme": 166,
+   "block": 15,
+   "q": "La norma estatal que regula la producció i gestió dels residus de construcció i demolició és:",
+   "options": [
+    "El RD 110/2015",
+    "El RD 265/2021",
+    "El RD 9/2005",
+    "El RD 105/2008"
+   ],
+   "correct": 3,
+   "explain": "El RD 105/2008, d'1 de febrer, regula la producció i gestió dels RESIDUS DE CONSTRUCCIÓ I DEMOLICIÓ (RCD). El RD 110/2015 tracta els RAEE, el RD 265/2021 els vehicles fora d'ús i el RD 9/2005 els sòls contaminats.",
+   "source": "RD105_2008",
+   "article": "Objecte"
+  },
+  {
+   "id": "t166q2",
+   "theme": 166,
+   "block": 15,
+   "q": "Segons el RD 105/2008, el projecte d'una obra ha d'incloure, per part del productor dels residus:",
+   "options": [
+    "Un estudi de gestió de residus de construcció i demolició",
+    "Un pla de gestió elaborat pel transportista dels residus",
+    "Un informe preliminar de situació del sòl de la parcel·la",
+    "Una autorització d'abocament a la xarxa de clavegueram"
+   ],
+   "correct": 0,
+   "explain": "El PRODUCTOR (promotor) ha d'incloure al projecte un ESTUDI DE GESTIÓ DE RESIDUS amb l'estimació de quantitats, mesures de prevenció i separació i el cost; el POSSEÏDOR (constructor) elabora el PLA DE GESTIÓ de l'obra.",
+   "source": "RD105_2008",
+   "article": "Estudi de gestió"
+  },
+  {
+   "id": "t166q3",
+   "theme": 166,
+   "block": 15,
+   "q": "El document que elabora el constructor per concretar com gestionarà els residus de construcció i demolició de l'obra és:",
+   "options": [
+    "L'estudi de seguretat i salut",
+    "El pla de gestió de residus",
+    "El llibre d'ordres de l'obra",
+    "El certificat final d'obra"
+   ],
+   "correct": 1,
+   "explain": "El POSSEÏDOR dels residus (constructor) ha d'elaborar un PLA DE GESTIÓ DE RESIDUS que concreti com aplicarà l'estudi de gestió del projecte; un cop aprovat per la direcció facultativa, forma part de la documentació de l'obra.",
+   "source": "RD105_2008",
+   "article": "Pla de gestió"
+  },
+  {
+   "id": "t166q4",
+   "theme": 166,
+   "block": 15,
+   "q": "A Catalunya, la llicència d'obres es condiciona a la constitució d'una fiança per garantir:",
+   "options": [
+    "El pagament de l'IBI de l'immoble durant els propers anys",
+    "La contractació de treballadors del municipi a l'obra",
+    "La correcta gestió dels residus de construcció i demolició",
+    "La qualitat estètica de les façanes de l'edifici nou"
+   ],
+   "correct": 2,
+   "explain": "A Catalunya, la llicència d'obres es condiciona a la constitució d'una FIANÇA que garanteix la correcta GESTIÓ DELS RCD; es retorna quan el productor acredita, amb el certificat del gestor, que els residus s'han gestionat correctament.",
+   "source": "RD105_2008",
+   "article": "Fiança"
+  },
+  {
+   "id": "t166q5",
+   "theme": 166,
+   "block": 15,
+   "q": "Els residus d'aparells elèctrics i electrònics (RAEE) es regulen pel:",
+   "options": [
+    "RD 106/2008",
+    "RD 679/2006",
+    "RD 731/2020",
+    "RD 110/2015"
+   ],
+   "correct": 3,
+   "explain": "El RD 110/2015 regula els RAEE. El RD 106/2008 tracta les piles i acumuladors, el RD 679/2006 els olis industrials usats i el RD 731/2020 els pneumàtics fora d'ús.",
+   "source": "L7_2022",
+   "article": "RAEE"
+  },
+  {
+   "id": "t166q6",
+   "theme": 166,
+   "block": 15,
+   "q": "Segons el Decret 27/1999, els residus sanitaris específics o de risc, com els infecciosos i els punxants, són del:",
+   "options": [
+    "Grup III",
+    "Grup I",
+    "Grup II",
+    "Grup IV"
+   ],
+   "correct": 0,
+   "explain": "El Decret 27/1999 classifica els residus sanitaris en GRUP I (assimilables a municipals), GRUP II (sanitaris no específics), GRUP III (sanitaris ESPECÍFICS o DE RISC: infecciosos, punxants i tallants) i GRUP IV (citostàtics i altres amb normativa específica).",
+   "source": "DL1_2009",
+   "article": "Residus sanitaris"
+  },
+  {
+   "id": "t166q7",
+   "theme": 166,
+   "block": 15,
+   "q": "Els subproductes animals no destinats al consum humà (SANDACH) es regulen pel Reglament (CE) 1069/2009, que els classifica en:",
+   "options": [
+    "Grups A, B i C segons el volum",
+    "Categories 1, 2 i 3 segons el risc",
+    "Classes I a V segons el pes",
+    "Tipus alt i baix segons l'origen"
+   ],
+   "correct": 1,
+   "explain": "El REGLAMENT (CE) 1069/2009 classifica els SANDACH en CATEGORIES 1, 2 i 3 segons el seu RISC (la categoria 1 és la de més risc), i en determina les vies de recollida, transport, tractament i ús.",
+   "source": "L7_2022",
+   "article": "SANDACH"
+  },
+  {
+   "id": "t166q8",
+   "theme": 166,
+   "block": 15,
+   "q": "La gestió dels vehicles al final de la seva vida útil (vehicles fora d'ús) la regula el:",
+   "options": [
+    "RD 105/2008",
+    "RD 1055/2022",
+    "RD 265/2021",
+    "RD 9/2005"
+   ],
+   "correct": 2,
+   "explain": "El RD 265/2021 regula els VEHICLES AL FINAL DE LA VIDA ÚTIL: lliurament a centres autoritzats de tractament (CAT), descontaminació, certificat de destrucció i objectius de reutilització i reciclatge. El RD 1055/2022 tracta els envasos.",
+   "source": "L7_2022",
+   "article": "Vehicles fora d'ús"
+  },
+  {
+   "id": "t166q9",
+   "theme": 166,
+   "block": 15,
+   "q": "Els olis de cuina usats generats a les llars s'han de gestionar:",
+   "options": [
+    "Abocant-los a l'aigüera amb aigua molt calenta",
+    "Barrejant-los amb la fracció resta del contenidor",
+    "Llençant-los al clavegueram de pluvials del carrer",
+    "Per recollida separada, sense abocar-los al desguàs"
+   ],
+   "correct": 3,
+   "explain": "Els OLIS DE CUINA usats s'han de recollir SEPARADAMENT (contenidors específics, deixalleria) i mai no s'han d'abocar a la xarxa de sanejament, on causen obstruccions i afecten les depuradores. En restauració, s'han de lliurar a un gestor autoritzat.",
+   "source": "L7_2022",
+   "article": "Olis de cuina"
+  },
+  {
+   "id": "t166q10",
+   "theme": 166,
+   "block": 15,
+   "q": "En la gestió dels residus voluminosos (mobles i estris), la Llei 7/2022 prioritza:",
+   "options": [
+    "La preparació per a la reutilització dels que estan en bon estat",
+    "L'abocament directe de tots els mobles a l'abocador controlat",
+    "La incineració de tots els voluminosos sense cap triatge previ",
+    "L'abandonament controlat a la via pública per a la seva recollida"
+   ],
+   "correct": 0,
+   "explain": "La Llei 7/2022 exigeix la recollida separada dels VOLUMINOSOS i prioritza la PREPARACIÓ PER A LA REUTILITZACIÓ dels mobles i estris en bon estat, d'acord amb la jerarquia de residus; l'abandonament a la via pública fora del servei és infracció.",
+   "source": "L7_2022",
+   "article": "Voluminosos"
+  },
+  {
+   "id": "t170q1",
+   "theme": 170,
+   "block": 16,
+   "q": "Segons la Llei 9/2003, de la mobilitat, el pla de mobilitat urbana és obligatori per als municipis que:",
+   "options": [
+    "Tenen un polígon industrial de més de 100 hectàrees",
+    "Han de prestar el servei de transport col·lectiu urbà",
+    "Formen part d'un consell comarcal de muntanya",
+    "Disposen d'una estació de ferrocarril d'alta velocitat"
+   ],
+   "correct": 1,
+   "explain": "L'art. 9 de la Llei 9/2003 fa OBLIGATORI el PLA DE MOBILITAT URBANA per als municipis que, segons la legislació de règim local, han de prestar el SERVEI DE TRANSPORT COL·LECTIU URBÀ (més de 50.000 habitants, art. 26 LRBRL), com Cornellà.",
+   "source": "L9_2003",
+   "article": "Art. 9"
+  },
+  {
+   "id": "t170q2",
+   "theme": 170,
+   "block": 16,
+   "q": "Els plans de mobilitat urbana de la Llei 9/2003 s'han de revisar cada:",
+   "options": [
+    "Dos anys",
+    "Deu anys",
+    "Sis anys",
+    "Quinze anys"
+   ],
+   "correct": 2,
+   "explain": "La Llei 9/2003 preveu la revisió dels PLANS DE MOBILITAT URBANA cada SIS ANYS, igual que les directrius nacionals de mobilitat i els plans directors de mobilitat.",
+   "source": "L9_2003",
+   "article": "Revisió"
+  },
+  {
+   "id": "t170q3",
+   "theme": 170,
+   "block": 16,
+   "q": "La Llei 7/2021, de canvi climàtic, obliga a implantar zones de baixes emissions als municipis de més de:",
+   "options": [
+    "5.000 habitants",
+    "10.000 habitants",
+    "250.000 habitants",
+    "50.000 habitants"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14.3 de la Llei 7/2021 obliga els municipis de MÉS DE 50.000 HABITANTS i els territoris insulars a adoptar PMUS amb mesures de mitigació, incloses ZONES DE BAIXES EMISSIONS; també els de més de 20.000 que superin els valors límit de qualitat de l'aire.",
+   "source": "L7_2021",
+   "article": "Art. 14.3"
+  },
+  {
+   "id": "t170q4",
+   "theme": 170,
+   "block": 16,
+   "q": "La norma estatal que fixa els requisits mínims de les zones de baixes emissions és:",
+   "options": [
+    "El RD 1052/2022",
+    "El RD 1053/2014",
+    "El RD 1367/2007",
+    "El RD 100/2011"
+   ],
+   "correct": 0,
+   "explain": "El RD 1052/2022 regula les ZONES DE BAIXES EMISSIONS: objectius, delimitació, restriccions segons la classificació ambiental dels vehicles, sistema de control, informació pública i revisió. El RD 1053/2014 va aprovar la ITC-BT-52 de recàrrega.",
+   "source": "RD1052_2022",
+   "article": "Objecte"
+  },
+  {
+   "id": "t170q5",
+   "theme": 170,
+   "block": 16,
+   "q": "L'àmbit territorial de la zona de baixes emissions regulada per l'ordenança de Cornellà és:",
+   "options": [
+    "Només el centre històric",
+    "Tot el terme municipal",
+    "Només els polígons industrials",
+    "Només l'entorn de les escoles"
+   ],
+   "correct": 1,
+   "explain": "Segons l'annex 1 de l'ordenança de la ZBE de Cornellà (BOPB 2-12-2025), l'àmbit és TOT EL TERME MUNICIPAL, dins el conjunt de les ZBE de la metròpolis.",
+   "source": "ORDZBECORN",
+   "article": "Annex 1"
+  },
+  {
+   "id": "t170q6",
+   "theme": 170,
+   "block": 16,
+   "q": "L'horari d'aplicació de les restriccions de la ZBE de Cornellà és:",
+   "options": [
+    "Tots els dies de l'any, les 24 hores del dia sense excepció",
+    "Només els caps de setmana, de 10 a 14 h i de 17 a 21 h",
+    "Dies laborables, de dilluns a divendres, de 7 a 20 h",
+    "Només els episodis de contaminació declarats a l'estiu"
+   ],
+   "correct": 2,
+   "explain": "L'art. 7 de l'ordenança de la ZBE de Cornellà fixa l'horari en DIES LABORABLES, de DILLUNS A DIVENDRES, de 7.00 a 20.00 h, coherent amb l'horari preferent del Decret 132/2024. Els episodis de contaminació tenen un règim propi.",
+   "source": "ORDZBECORN",
+   "article": "Art. 7"
+  },
+  {
+   "id": "t170q7",
+   "theme": 170,
+   "block": 16,
+   "q": "Els vehicles afectats per les restriccions de la ZBE de Cornellà són els de les categories L, M i N:",
+   "options": [
+    "Amb distintiu ambiental ECO",
+    "Amb distintiu ambiental C",
+    "Amb distintiu 0 emissions",
+    "Sense distintiu ambiental de la DGT"
+   ],
+   "correct": 3,
+   "explain": "L'annex 2 de l'ordenança considera vehicles més contaminants els de categories L, M o N SENSE DISTINTIU AMBIENTAL de la DGT (vehicles A). Els distintius 0 EMISSIONS, ECO, C i B poden circular.",
+   "source": "ORDZBECORN",
+   "article": "Annex 2"
+  },
+  {
+   "id": "t170q8",
+   "theme": 170,
+   "block": 16,
+   "q": "Circular per la ZBE de Cornellà incomplint-ne les restriccions és una infracció greu de la legislació de trànsit sancionada amb:",
+   "options": [
+    "Multa de 200 euros",
+    "Multa de 50 euros",
+    "Multa de 1.000 euros",
+    "Retirada del permís"
+   ],
+   "correct": 0,
+   "explain": "L'art. 15 de l'ordenança remet a la infracció GREU de l'art. 76.z3 del TRLSV, amb MULTA DE 200 EUROS, que s'incrementa un 30 % en cas de reincidència; els ingressos es destinen a la mobilitat sostenible.",
+   "source": "ORDZBECORN",
+   "article": "Art. 15"
+  },
+  {
+   "id": "t170q9",
+   "theme": 170,
+   "block": 16,
+   "q": "Les autoritzacions diàries per a accessos esporàdics a la ZBE de Cornellà tenen un límit de:",
+   "options": [
+    "12 al mes",
+    "24 a l'any",
+    "52 a l'any",
+    "Cap límit"
+   ],
+   "correct": 1,
+   "explain": "L'art. 11 de l'ordenança preveu AUTORITZACIONS DIÀRIES per a accessos esporàdics, amb un màxim de 24 L'ANY, que es poden sol·licitar com a molt 24 hores després de l'accés (tres dies si és una urgència mèdica).",
+   "source": "ORDZBECORN",
+   "article": "Art. 11"
+  },
+  {
+   "id": "t170q10",
+   "theme": 170,
+   "block": 16,
+   "q": "La instal·lació de punts de recàrrega per a la flota elèctrica municipal s'ha de fer d'acord amb:",
+   "options": [
+    "La ITC-BT-34 del REBT",
+    "La ITC-BT-09 del REBT",
+    "La ITC-BT-52 del REBT",
+    "El DB HS del CTE"
+   ],
+   "correct": 2,
+   "explain": "Les infraestructures de RECÀRREGA DE VEHICLES ELÈCTRICS es regulen per la ITC-BT-52 del REBT (RD 1053/2014): esquemes d'instal·lació, previsió de càrregues, protecció i sistemes de gestió. La ITC-BT-34 és de fires i la ITC-BT-09 d'enllumenat exterior.",
+   "source": "REBT",
+   "article": "ITC-BT-52"
   }
  ]
 }

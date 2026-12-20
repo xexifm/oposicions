@@ -359,7 +359,7 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
   sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
   BOE perquè no se n'ha pogut confirmar l'identificador.
-- Progrés: temes 101-117, 119, 120 i 122-162 amb resum i 10 preguntes (600 preguntes). PENDENTS per manca d'accés al text oficial: 118 (Llei 3/2010) i 121 (Decret 30/2015), que cal fer en una sessió a l'entorn «oposicions».
+- Progrés: temes 101-117, 119, 120, 122-166 i 170 amb resum i 10 preguntes (650 preguntes). PENDENTS per manca d'accés al text oficial: 118 (Llei 3/2010), 121 (Decret 30/2015) i la normativa municipal de Cornellà dels temes 167 (ordenança de residus), 168 (reglament de la deixalleria), 169 (equipaments), 171 (ordenança d'activitats) i 172 (ordenança d'obres en domini públic), que cal fer en una sessió a l'entorn «oposicions».
 
 ---
 
