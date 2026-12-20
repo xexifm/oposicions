@@ -13282,6 +13282,326 @@
    "explain": "Les infraestructures de RECÀRREGA DE VEHICLES ELÈCTRICS es regulen per la ITC-BT-52 del REBT (RD 1053/2014): esquemes d'instal·lació, previsió de càrregues, protecció i sistemes de gestió. La ITC-BT-34 és de fires i la ITC-BT-09 d'enllumenat exterior.",
    "source": "REBT",
    "article": "ITC-BT-52"
+  },
+  {
+   "id": "t118q1",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons la Llei 3/2010, en quin termini ha d'emetre la Generalitat l'informe de prevenció d'incendis del control preventiu?",
+   "options": [
+    "Dos mesos des de l'entrada de la sol·licitud",
+    "Un mes des de l'entrada de la sol·licitud",
+    "Tres mesos des de l'entrada de la sol·licitud",
+    "Sis mesos des de l'entrada de la sol·licitud"
+   ],
+   "correct": 0,
+   "explain": "L'art. 22.6 de la Llei 3/2010 obliga a emetre l'INFORME DE PREVENCIÓ en el termini de DOS MESOS des de l'entrada de la sol·licitud al registre de la direcció general; si no s'emet, l'art. 22.7 diu que s'entén FAVORABLE. L'informe és vinculant per a l'administració sol·licitant.",
+   "source": "L3_2010",
+   "article": "Art. 22.6-7"
+  },
+  {
+   "id": "t118q2",
+   "theme": 118,
+   "block": 9,
+   "q": "Quin efecte té l'informe de prevenció d'incendis emès per la Generalitat per a l'administració que tramita la llicència?",
+   "options": [
+    "És merament orientatiu i no obliga l'ajuntament",
+    "És vinculant per a l'administració sol·licitant",
+    "Només és vinculant si és favorable a l'activitat",
+    "És vinculant només per a la persona titular"
+   ],
+   "correct": 1,
+   "explain": "L'art. 22.5 de la Llei 3/2010 estableix que, com a resultat de la revisió tècnica del projecte, s'emet l'INFORME DE PREVENCIÓ, que té CARÀCTER VINCULANT per a l'administració sol·licitant (l'ajuntament que tramita la llicència o rep la comunicació).",
+   "source": "L3_2010",
+   "article": "Art. 22.5"
+  },
+  {
+   "id": "t118q3",
+   "theme": 118,
+   "block": 9,
+   "q": "Quan s'ha de demanar informe de prevenció per a una activitat recreativa esporàdica en un establiment tancat, segons la Llei 3/2010?",
+   "options": [
+    "Si l'aforament supera les 300 persones",
+    "Si l'aforament supera les 1.000 persones",
+    "Si l'aforament supera les 500 persones",
+    "Si l'aforament supera les 2.000 persones"
+   ],
+   "correct": 2,
+   "explain": "L'art. 23.2 de la Llei 3/2010 exigeix informe previ per a activitats esporàdiques amb AFORAMENT SUPERIOR A 500 PERSONES en establiments tancats i per a estructures desmuntables (carpes, envelats) de MÉS DE 1.000 PERSONES; s'ha de sol·licitar amb 15 dies hàbils d'antelació.",
+   "source": "L3_2010",
+   "article": "Art. 23.2"
+  },
+  {
+   "id": "t118q4",
+   "theme": 118,
+   "block": 9,
+   "q": "Qui expedeix el certificat de l'acte de comprovació previ a l'inici d'una activitat inclosa a l'annex 1 de la Llei 3/2010?",
+   "options": [
+    "El tècnic municipal responsable de la llicència",
+    "La persona tècnica directora de l'obra",
+    "El cap del parc de bombers més proper",
+    "Una entitat col·laboradora de l'Administració"
+   ],
+   "correct": 3,
+   "explain": "L'art. 25.2-4 de la Llei 3/2010 encarrega l'ACTE DE COMPROVACIÓ a una ENTITAT COL·LABORADORA de l'Administració en prevenció d'incendis, que expedeix el certificat digital en el termini d'UN MES; sense certificat favorable no es pot iniciar l'activitat. En infraestructures públiques el fa el Cos de Bombers (art. 25.7).",
+   "source": "L3_2010",
+   "article": "Art. 25"
+  },
+  {
+   "id": "t118q5",
+   "theme": 118,
+   "block": 9,
+   "q": "Per a una activitat NO inclosa a l'annex 1 de la Llei 3/2010, què ha d'aportar la persona titular un cop acabades les obres i abans de l'inici?",
+   "options": [
+    "Un certificat de tècnic competent sobre la seguretat",
+    "L'informe vinculant de la direcció general de bombers",
+    "El certificat d'una entitat col·laboradora autoritzada",
+    "L'acta d'inspecció favorable del Cos de Bombers"
+   ],
+   "correct": 0,
+   "explain": "L'art. 20.3-4 de la Llei 3/2010 disposa que les activitats fora de l'annex 1 NO requereixen informe previ: la verificació es fa en la llicència o la comunicació i la persona titular aporta un CERTIFICAT DE TÈCNIC COMPETENT que acrediti el compliment de les condicions de seguretat (amb la comunicació, si hi està subjecta).",
+   "source": "L3_2010",
+   "article": "Art. 20.3-4"
+  },
+  {
+   "id": "t118q6",
+   "theme": 118,
+   "block": 9,
+   "q": "A partir de quina altura d'evacuació un edifici queda sotmès al control preventiu de la Generalitat qualsevol que sigui el seu ús (annex 1 de la Llei 3/2010)?",
+   "options": [
+    "Igual o superior a 15 metres",
+    "Igual o superior a 28 metres",
+    "Igual o superior a 24 metres",
+    "Igual o superior a 50 metres"
+   ],
+   "correct": 1,
+   "explain": "L'epígraf 15 de l'ANNEX 1 de la Llei 3/2010 inclou els EDIFICIS amb una ALTURA D'EVACUACIÓ IGUAL O SUPERIOR A 28 M, independentment de l'ús. Per a l'ús docent el llindar és de més de 15 m o més de 2.000 m² construïts.",
+   "source": "L3_2010",
+   "article": "Annex 1, epígraf 15"
+  },
+  {
+   "id": "t118q7",
+   "theme": 118,
+   "block": 9,
+   "q": "Segons l'annex 1 de la Llei 3/2010, quan està sotmès a control preventiu un establiment de pública concurrència o d'activitats recreatives?",
+   "options": [
+    "Si té més de 500 m² o més de 250 persones d'ocupació",
+    "Si té més de 2.000 m² o més de 1.000 persones d'ocupació",
+    "Si té més de 1.000 m² o més de 500 persones d'ocupació",
+    "Si té més de 750 m² o més de 300 persones d'ocupació"
+   ],
+   "correct": 2,
+   "explain": "L'epígraf 17 de l'ANNEX 1 de la Llei 3/2010 inclou els establiments d'espectacles públics, activitats recreatives o pública concurrència de MÉS DE 1.000 M² construïts o amb una ocupació a l'interior de l'edifici SUPERIOR A 500 PERSONES.",
+   "source": "L3_2010",
+   "article": "Annex 1, epígraf 17"
+  },
+  {
+   "id": "t118q8",
+   "theme": 118,
+   "block": 9,
+   "q": "Quina d'aquestes conductes és una falta MOLT GREU segons l'article 33 de la Llei 3/2010?",
+   "options": [
+    "Tenir una senyalització incorrecta dels extintors",
+    "Superar el nivell de càrrega de foc autoritzat",
+    "No mantenir les instal·lacions de protecció",
+    "Bloquejar un element d'evacuació amb públic a dins"
+   ],
+   "correct": 3,
+   "explain": "L'art. 33.2.b de la Llei 3/2010 tipifica com a falta MOLT GREU el BLOQUEIG o mal funcionament de l'obertura de qualsevol element d'EVACUACIÓ durant la permanència de personal o públic. La manca de manteniment, la senyalització incorrecta i l'excés de càrrega combustible són faltes GREUS (art. 33.3).",
+   "source": "L3_2010",
+   "article": "Art. 33.2.b"
+  },
+  {
+   "id": "t118q9",
+   "theme": 118,
+   "block": 9,
+   "q": "Quina multa preveu la Llei 3/2010 per a les faltes greus en matèria de prevenció d'incendis?",
+   "options": [
+    "De 10.001 a 100.000 euros",
+    "De 3.001 a 30.000 euros",
+    "De 60.001 a 300.000 euros",
+    "De 100.001 a 1.000.000 euros"
+   ],
+   "correct": 0,
+   "explain": "L'art. 34.2 de la Llei 3/2010 sanciona les faltes GREUS amb multa de 10.001 a 100.000 euros i clausura provisional fins a 24 mesos; les molt greus, de 100.001 a 1.000.000 euros i clausura fins a 36 mesos o definitiva, i les lleus, fins a 10.000 euros.",
+   "source": "L3_2010",
+   "article": "Art. 34"
+  },
+  {
+   "id": "t118q10",
+   "theme": 118,
+   "block": 9,
+   "q": "Qui és competent per imposar les sancions per faltes molt greus de la Llei 3/2010?",
+   "options": [
+    "La persona titular de la direcció general competent",
+    "El conseller del departament competent en incendis",
+    "L'alcalde del municipi on és l'establiment",
+    "El cap de la regió d'emergències dels Bombers"
+   ],
+   "correct": 1,
+   "explain": "L'art. 38 de la Llei 3/2010 atribueix a la direcció general competent la incoació i la imposició de sancions LLEUS i GREUS, i al CONSELLER del departament competent en prevenció i extinció d'incendis les sancions per faltes MOLT GREUS. La direcció general n'informa els ajuntaments (art. 39).",
+   "source": "L3_2010",
+   "article": "Art. 38"
+  },
+  {
+   "id": "t121q1",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons el Decret 30/2015, cada quant temps s'ha de revisar com a mínim un pla d'autoprotecció?",
+   "options": [
+    "Cada dos anys",
+    "Cada tres anys",
+    "Cada quatre anys",
+    "Cada cinc anys"
+   ],
+   "correct": 2,
+   "explain": "L'art. 6.1 del Decret 30/2015 obliga a revisar el PLA D'AUTOPROTECCIÓ sempre que hi hagi una modificació substancial i, COM A MÍNIM, CADA QUATRE ANYS, seguint el mateix procediment de l'homologació inicial (excepte els establiments d'accidents greus, que segueixen la seva normativa).",
+   "source": "D30_2015",
+   "article": "Art. 6.1"
+  },
+  {
+   "id": "t121q2",
+   "theme": 121,
+   "block": 9,
+   "q": "Amb quina periodicitat mínima s'han de fer simulacres en les activitats obligades pel Decret 30/2015?",
+   "options": [
+    "Semestral",
+    "Biennal",
+    "Quadriennal",
+    "Anual"
+   ],
+   "correct": 3,
+   "explain": "L'art. 13.1 del Decret 30/2015 obliga totes les activitats incloses a fer SIMULACRES d'activació del pla d'autoprotecció amb una periodicitat mínima ANUAL, excepte les activitats temporals. Si poden generar trucades al 112 o al CECAT, s'han de comunicar amb 15 dies hàbils d'antelació.",
+   "source": "D30_2015",
+   "article": "Art. 13.1"
+  },
+  {
+   "id": "t121q3",
+   "theme": 121,
+   "block": 9,
+   "q": "Quan s'ha d'implantar el pla d'autoprotecció d'una activitat afectada pel Decret 30/2015?",
+   "options": [
+    "Durant el primer any de vigència del pla",
+    "Abans de presentar la comunicació d'activitat",
+    "Durant els sis primers mesos de vigència",
+    "En el termini de dos anys des de l'homologació"
+   ],
+   "correct": 0,
+   "explain": "Els arts. 4.1.b i 10.1 del Decret 30/2015 exigeixen que el pla estigui IMPLANTAT durant el PRIMER ANY de vigència. Abans dels dos anys s'ha d'elaborar un informe de les actuacions d'implantació signat pel cap d'emergència i, després, un informe quadriennal de manteniment.",
+   "source": "D30_2015",
+   "article": "Art. 10.1"
+  },
+  {
+   "id": "t121q4",
+   "theme": 121,
+   "block": 9,
+   "q": "Quin òrgan homologa els plans d'autoprotecció de les activitats d'interès per a la protecció civil local (annex I.B del Decret 30/2015)?",
+   "options": [
+    "La Comissió de Protecció Civil de Catalunya",
+    "La comissió municipal de protecció civil",
+    "La direcció general de protecció civil",
+    "L'Institut de Seguretat Pública de Catalunya"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15 del Decret 30/2015 atribueix a les COMISSIONS MUNICIPALS DE PROTECCIÓ CIVIL l'homologació dels plans d'interès per a la protecció civil local; la Comissió de Protecció Civil de Catalunya homologa els de l'annex I.A (art. 14.e). Sense comissió pròpia, es pot delegar en la comarcal (art. 22.2).",
+   "source": "D30_2015",
+   "article": "Art. 15"
+  },
+  {
+   "id": "t121q5",
+   "theme": 121,
+   "block": 9,
+   "q": "Segons l'annex I del Decret 30/2015, un edifici amb una capacitat d'entre 1.000 i 2.000 persones és una activitat:",
+   "options": [
+    "D'interès per a la protecció civil de Catalunya",
+    "Exclosa de l'obligació d'autoprotecció",
+    "D'interès per a la protecció civil local",
+    "Subjecta només a un protocol voluntari"
+   ],
+   "correct": 2,
+   "explain": "L'annex I.B.f del Decret 30/2015 inclou com a activitats d'INTERÈS LOCAL els edificis amb aforament SUPERIOR A 1.000 i INFERIOR A 2.000 persones; a partir de 2.000 persones o amb altura d'evacuació igual o superior a 28 m són d'interès per a Catalunya (annex I.A.j).",
+   "source": "D30_2015",
+   "article": "Annex I.B.f"
+  },
+  {
+   "id": "t121q6",
+   "theme": 121,
+   "block": 9,
+   "q": "Quants documents integren el contingut mínim d'un pla d'autoprotecció segons l'annex II del Decret 30/2015?",
+   "options": [
+    "Tres documents",
+    "Cinc documents",
+    "Sis documents",
+    "Quatre documents"
+   ],
+   "correct": 3,
+   "explain": "L'ANNEX II del Decret 30/2015 estructura el pla en QUATRE DOCUMENTS: 1) identificació de la instal·lació i anàlisi del risc; 2) mitjans i mesures d'autoprotecció; 3) MANUAL D'ACTUACIÓ; 4) implantació, manteniment i actualització. Al final s'hi afegeixen els annexos (directori, formularis, plànols i fitxes).",
+   "source": "D30_2015",
+   "article": "Annex II"
+  },
+  {
+   "id": "t121q7",
+   "theme": 121,
+   "block": 9,
+   "q": "En quin termini màxim s'ha de presentar el pla d'autoprotecció d'una nova activitat no temporal d'interès local (Decret 30/2015)?",
+   "options": [
+    "Sis mesos des de l'inici de l'activitat",
+    "Un mes abans de l'inici de l'activitat",
+    "Tres mesos des de l'inici de l'activitat",
+    "Un any des de l'inici de l'activitat"
+   ],
+   "correct": 0,
+   "explain": "L'art. 22.1.a del Decret 30/2015 fixa un termini màxim de SIS MESOS des de l'inici de l'activitat per trametre el pla a l'ajuntament (sense perjudici de l'obligació de tenir-lo des de l'inici). Per a les activitats TEMPORALS, el pla es presenta UN MES abans de l'inici (art. 23.a).",
+   "source": "D30_2015",
+   "article": "Art. 22.1.a"
+  },
+  {
+   "id": "t121q8",
+   "theme": 121,
+   "block": 9,
+   "q": "En quin termini cal enviar l'informe posterior a una emergència en què s'ha activat el pla d'autoprotecció (Decret 30/2015)?",
+   "options": [
+    "Tres dies hàbils",
+    "Set dies hàbils",
+    "Quinze dies hàbils",
+    "Vint dies hàbils"
+   ],
+   "correct": 1,
+   "explain": "L'art. 12.5 del Decret 30/2015 obliga la persona titular a elaborar i trametre, en el termini màxim de SET DIES HÀBILS, un informe amb la descripció de l'emergència, les causes, la cronologia, les mesures de protecció preses i els aspectes del pla a millorar.",
+   "source": "D30_2015",
+   "article": "Art. 12.5"
+  },
+  {
+   "id": "t121q9",
+   "theme": 121,
+   "block": 9,
+   "q": "Quin efecte té la manca de resolució expressa de la sol·licitud d'homologació d'un pla no temporal al cap de sis mesos (Decret 30/2015)?",
+   "options": [
+    "S'entén desestimada per silenci administratiu",
+    "Caduca el procediment i cal tornar a presentar-lo",
+    "S'entén estimada per silenci administratiu",
+    "Es trasllada d'ofici a la comissió de Catalunya"
+   ],
+   "correct": 2,
+   "explain": "Els arts. 20.4 i 22.3 del Decret 30/2015 permeten a la persona titular entendre ESTIMADA per SILENCI ADMINISTRATIU la sol·licitud d'homologació si, transcorreguts SIS MESOS des de la presentació, no se li ha notificat resolució expressa. Per a les activitats temporals el termini és d'un mes.",
+   "source": "D30_2015",
+   "article": "Arts. 20.4 i 22.3"
+  },
+  {
+   "id": "t121q10",
+   "theme": 121,
+   "block": 9,
+   "q": "Per acreditar-se com a personal tècnic competent per elaborar plans d'interès local (Decret 30/2015), cal:",
+   "options": [
+    "Títol de grau en enginyeria i col·legiació",
+    "Cinc anys d'experiència en protecció civil",
+    "Títol universitari i curs de formació superior",
+    "Títol universitari i curs de formació bàsica"
+   ],
+   "correct": 3,
+   "explain": "L'art. 24.1 del Decret 30/2015 exigeix TÍTOL UNIVERSITARI i superar un CURS DE FORMACIÓ BÀSICA (amb un projecte final de pla d'interès local). Per als plans d'interès per a Catalunya cal, a més, el CURS DE FORMACIÓ SUPERIOR (art. 24.2). La formació la fa l'Institut de Seguretat Pública de Catalunya.",
+   "source": "D30_2015",
+   "article": "Art. 24.1"
   }
  ]
 }
