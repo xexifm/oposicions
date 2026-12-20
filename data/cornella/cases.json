@@ -1025,6 +1025,1019 @@
    "sources": [
     "LCSP"
    ]
+  },
+  {
+   "id": "c-t107-concessio-tarifes",
+   "theme": 107,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Concessió del servei de piscina municipal",
+   "context": "Cornellà vol adjudicar la gestió d'un complex aquàtic municipal durant 20 anys: l'adjudicatari cobrarà les quotes dels abonats i farà una inversió de 2 M€ en una nova sala de fitness. El grup municipal de l'oposició pregunta si és un contracte de serveis o una concessió, qui assumeix les pèrdues si hi ha pocs abonats i com es poden actualitzar les tarifes.",
+   "prompt": "Expliqueu: a) com es qualifica el contracte i per què; b) la durada màxima admissible i la naturalesa de les tarifes; c) les facultats de l'Ajuntament si es deteriora el servei.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Qualifica el contracte com a concessió de serveis per la transferència del risc operacional al concessionari (arts. 15 i 14.4 LCSP)",
+     "weight": 14,
+     "keywords": [
+      [
+       "concessio de serveis",
+       "15"
+      ],
+      [
+       "risc operacional"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica la durada màxima de 40 anys si inclou obres i explotació o 25 anys si només explotació (art. 29.6) i que 20 anys és admissible si es justifica la recuperació de la inversió",
+     "weight": 12,
+     "keywords": [
+      [
+       "29.6"
+      ],
+      [
+       "40 anys",
+       "25 anys"
+      ],
+      [
+       "recuperacio",
+       "inversio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que les tarifes són prestacions patrimonials de caràcter públic no tributari aprovades per ordenança i que la revisió es regeix pels plecs (arts. 285 i 289)",
+     "weight": 12,
+     "keywords": [
+      [
+       "prestacio patrimonial",
+       "no tributari"
+      ],
+      [
+       "ordenanca"
+      ],
+      [
+       "revisio",
+       "285",
+       "289"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Facultats: poders de policia, segrest o intervenció, penalitats i rescat (arts. 287, 293 i 294)",
+     "weight": 7,
+     "keywords": [
+      [
+       "policia",
+       "287"
+      ],
+      [
+       "segrest",
+       "intervencio",
+       "293"
+      ],
+      [
+       "rescat",
+       "294"
+      ]
+     ]
+    }
+   ],
+   "model": "a) És una CONCESSIÓ DE SERVEIS (art. 15 LCSP): l'Ajuntament encarrega la gestió d'un servei de la seva competència i la contrapartida és el dret a EXPLOTAR-LO cobrant les quotes. El que el distingeix del contracte de serveis és la transferència del RISC OPERACIONAL al concessionari (art. 14.4): si hi ha pocs abonats, les pèrdues les assumeix ell, i no hi ha garantia de recuperar la inversió. Abans de licitar cal establir el règim jurídic del servei (art. 284.2) i fer l'estudi de viabilitat.\nb) Segons l'art. 29.6, si la concessió supera cinc anys, la durada no pot excedir el temps raonable per recuperar les inversions amb un rendiment, i com a màxim 40 ANYS si comprèn obres i explotació o 25 ANYS si només comprèn l'explotació d'un servei no sanitari. 20 anys és admissible si l'estudi econòmic ho justifica. Les TARIFES que paguen els usuaris són PRESTACIONS PATRIMONIALS DE CARÀCTER PÚBLIC NO TRIBUTARI (art. 289.2) i s'han d'aprovar per ORDENANÇA; els plecs en fixen la revisió (art. 285.1.b).\nc) L'Ajuntament conserva els PODERS DE POLICIA per assegurar la bona marxa del servei (art. 287.2), pot imposar penalitats i, si un incompliment causa una pertorbació greu, acordar el SEGREST o INTERVENCIÓ de la concessió (art. 293). També pot RESCATAR el servei per gestionar-lo directament si acredita que és més eficaç i eficient (art. 294.c), abonant les inversions pendents d'amortitzar (art. 295).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t107-equilibri-economic",
+   "theme": 107,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Restabliment de l'equilibri econòmic d'una concessió",
+   "context": "El concessionari del servei de bicicleta pública municipal de Cornellà reclama una compensació perquè l'Ajuntament li ha imposat ampliar l'horari de servei i duplicar el nombre d'estacions al barri de Fontsanta, cosa que no estava prevista al plec, i, a més, perquè el preu de l'electricitat ha pujat molt.",
+   "prompt": "Expliqueu: a) en quins casos es restableix l'equilibri econòmic d'una concessió; b) quines mesures es poden adoptar per restablir-lo; c) si escau la compensació per l'augment del preu de l'electricitat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que cal restablir l'equilibri quan l'Administració modifica les condicions del servei per raons d'interès públic (art. 290 LCSP, ius variandi)",
+     "weight": 14,
+     "keywords": [
+      [
+       "290"
+      ],
+      [
+       "equilibri economic"
+      ],
+      [
+       "modific",
+       "ius variandi",
+       "interes public"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Enumera les mesures: modificació de tarifes, reducció del termini o pròrroga fins a un 15 % de la durada inicial (arts. 290 i 29.6)",
+     "weight": 13,
+     "keywords": [
+      [
+       "tarifes"
+      ],
+      [
+       "15 %",
+       "15%"
+      ],
+      [
+       "termini",
+       "durada",
+       "prorroga"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que l'augment de costos ordinaris forma part del risc operacional del concessionari i només escau per força major o factum principis previstos (art. 290.4)",
+     "weight": 13,
+     "keywords": [
+      [
+       "risc operacional"
+      ],
+      [
+       "forca major",
+       "factum principis",
+       "no escau",
+       "no procedeix"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda la necessitat de modificar el contracte segons els arts. 203-207",
+     "weight": 5,
+     "keywords": [
+      [
+       "203",
+       "205",
+       "207",
+       "modificacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 290 LCSP preveu que l'Administració pot MODIFICAR les característiques del servei contractat per raons d'interès públic (ius variandi). Quan les modificacions afecten el règim financer, cal COMPENSAR el concessionari per mantenir l'EQUILIBRI dels supòsits econòmics considerats en l'adjudicació. També cal restablir-lo quan actuacions de l'Administració, per la seva naturalesa general (factum principis), determinin de manera directa la ruptura substancial de l'economia del contracte, o per força major. L'ampliació d'horari i d'estacions, no prevista, s'ha de tramitar com a modificació (arts. 203-207) i comporta el restabliment.\nb) Les mesures poden consistir en la MODIFICACIÓ DE LES TARIFES que paguen els usuaris, la reducció del termini o, en general, qualsevol modificació de les clàusules de contingut econòmic; en els casos en què escau, es pot AMPLIAR EL TERMINI fins a un màxim del 15 % de la durada inicial (arts. 290.5 i 29.6). També es pot fixar una aportació econòmica de l'Administració.\nc) L'augment del preu de l'electricitat és un risc de l'explotació que forma part del RISC OPERACIONAL transferit al concessionari: no dona dret a restabliment, llevat que el plec contingui una clàusula de revisió o que es tracti d'una situació de força major. Per tant, s'ha de compensar l'ampliació imposada per l'Ajuntament però no l'increment ordinari de costos.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t108-projecte-roas",
+   "theme": 108,
+   "block": 7,
+   "maxPoints": 45,
+   "title": "Documentació d'un projecte d'obres locals segons el ROAS",
+   "context": "La brigada de Cornellà ha de reformar els lavabos d'un centre cívic (pressupost d'execució material 120.000 €) i, en paral·lel, reparar unes rajoles despreses de la façana d'una escola (5.000 €). El cap de servei pregunta quina documentació tècnica cal per a cada obra i com es calcula el pressupost d'execució per contracta.",
+   "prompt": "Expliqueu: a) com es classifiquen les obres segons el ROAS i quina documentació requereix cadascuna; b) els documents mínims d'un projecte de reforma; c) el càlcul del pressupost d'execució per contracta de la reforma.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Classifica la reforma com a obra de primer establiment, reforma o gran reparació (projecte) i la reparació de rajoles com a reparació menor (pressupost) (arts. 12 i 34 ROAS)",
+     "weight": 13,
+     "keywords": [
+      [
+       "reforma",
+       "12"
+      ],
+      [
+       "reparacio menor",
+       "reparacions menors",
+       "34"
+      ],
+      [
+       "pressupost"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Enumera els documents mínims: memòria, pressupost, plec de prescripcions tècniques i plànols (art. 24 ROAS) i els addicionals com l'estudi de seguretat i salut",
+     "weight": 13,
+     "keywords": [
+      [
+       "memoria"
+      ],
+      [
+       "plec",
+       "prescripcions"
+      ],
+      [
+       "planols"
+      ],
+      [
+       "seguretat i salut",
+       "estudi"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Calcula el PEC: PEM + despeses generals 13-17 % + benefici industrial 6 % + IVA sobre PEM i DG (art. 27 ROAS)",
+     "weight": 14,
+     "keywords": [
+      [
+       "13",
+       "17"
+      ],
+      [
+       "6 %",
+       "6%",
+       "benefici industrial"
+      ],
+      [
+       "iva"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Indica l'aprovació pel mateix òrgan competent per contractar i la informació pública si escau (arts. 37-38)",
+     "weight": 5,
+     "keywords": [
+      [
+       "aprovacio",
+       "informacio publica",
+       "37",
+       "38"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El ROAS (art. 12) classifica les obres locals ordinàries en: obres de primer establiment, REFORMA o gran reparació; REPARACIONS MENORS; i conservació i manteniment. La reforma dels lavabos és una obra de REFORMA (adaptació i millora d'un immoble existent) que requereix PROJECTE. La reparació de les rajoles és una REPARACIÓ MENOR (dany accidental sense complexitat tècnica), per a la qual només és preceptiu el PRESSUPOST (art. 34), amb memòria i documentació si supera la quantia reglamentària.\nb) Els projectes de primer establiment, reforma o gran reparació han de contenir com a mínim (art. 24): una MEMÒRIA amb les necessitats i la justificació de la solució (inclosa l'accessibilitat), el PRESSUPOST amb preus unitaris i descompostos i amidaments, el PLEC DE PRESCRIPCIONS TÈCNIQUES PARTICULARS i els PLÀNOLS de conjunt i de detall. Si escau, s'hi afegeixen (art. 25) el programa de treballs, la proposta de classificació, l'ESTUDI DE SEGURETAT I SALUT, el control de qualitat, l'estudi d'accessibilitat i l'estudi de gestió de residus.\nc) El pressupost d'execució per contracta (art. 27) s'obté sumant al PEM les DESPESES GENERALS (entre el 13 % i el 17 %, a fixar per l'ens) i el BENEFICI INDUSTRIAL (6 %), i aplicant l'IVA sobre el PEM i les despeses generals. Amb un 13 %: 120.000 + 15.600 + 7.200 = 142.800 € sense IVA.",
+   "sources": [
+    "ROAS"
+   ]
+  },
+  {
+   "id": "c2-t108-modificacio-projecte",
+   "theme": 108,
+   "block": 7,
+   "maxPoints": 45,
+   "title": "Modificació d'un projecte d'obres en execució",
+   "context": "Durant l'execució de l'obra de condicionament d'un parc de Cornellà (pressupost 600.000 €), apareixen restes d'una antiga canalització que obliguen a canviar el traçat del clavegueram. La modificació representa un 12 % del pressupost. A més, un dia de tempesta el director d'obra ordena d'urgència apuntalar un mur que amenaçava de caure sobre la via pública.",
+   "prompt": "Expliqueu: a) quan es pot modificar un projecte aprovat segons el ROAS; b) el procediment de modificació; c) com es tramita l'actuació urgent ordenada pel director.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que només es pot modificar per necessitats noves o causes tècniques imprevistes sense alteració substancial (art. 42 ROAS)",
+     "weight": 12,
+     "keywords": [
+      [
+       "42"
+      ],
+      [
+       "imprevist",
+       "necessitats noves"
+      ],
+      [
+       "alteracio substancial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Descriu el procediment per variacions inferiors al 20 %: proposta del director, memòria tècnica, audiència al contractista 10 dies, fiscalització i aprovació per l'òrgan competent (art. 43)",
+     "weight": 15,
+     "keywords": [
+      [
+       "43",
+       "20 %",
+       "20%"
+      ],
+      [
+       "proposta",
+       "director"
+      ],
+      [
+       "10 dies",
+       "deu dies",
+       "audiencia"
+      ],
+      [
+       "aprovacio",
+       "fiscalitz"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que en urgència el director pot ordenar les unitats imprescindibles i donar compte immediat al president (art. 44)",
+     "weight": 13,
+     "keywords": [
+      [
+       "44",
+       "urgencia",
+       "emergencia"
+      ],
+      [
+       "imprescindibles",
+       "indispensables"
+      ],
+      [
+       "donar compte",
+       "president",
+       "alcalde"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Relaciona-ho amb el règim de modificació de la LCSP",
+     "weight": 5,
+     "keywords": [
+      [
+       "lcsp",
+       "205",
+       "242"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 42 del ROAS només permet introduir modificacions al projecte aprovat quan siguin conseqüència de NECESSITATS NOVES o de CAUSES TÈCNIQUES IMPREVISTES en el moment d'elaborar-lo, sempre que no comportin una ALTERACIÓ SUBSTANCIAL de l'objecte o de les característiques bàsiques. La troballa de la canalització antiga encaixa en les causes tècniques imprevistes.\nb) Per a modificacions que representin una variació inferior al 20 % del pressupost (art. 43): el director d'obra formula una PROPOSTA; l'autor del projecte o un altre tècnic redacta una MEMÒRIA que justifiqui les causes tècniques, amb el pressupost d'execució; si l'obra s'executa per contracte, AUDIÈNCIA AL CONTRACTISTA per DEU DIES; s'autoritza i FISCALITZA la despesa; i l'aprova l'òrgan competent per aprovar el projecte. Tot sens perjudici del règim de modificació contractual de la LCSP (arts. 205 i 242), que aquí admet un 12 % per circumstàncies imprevisibles.\nc) En cas d'URGÈNCIA o EMERGÈNCIA (art. 44), el director pot ordenar la realització de les unitats IMPRESCINDIBLES per salvaguardar la permanència de les parts executades o evitar danys immediats a tercers, com apuntalar el mur. N'ha de DONAR COMPTE IMMEDIAT al president de la corporació perquè s'instrueixin i aprovin els expedients de modificació, de contractació i de despesa corresponents.",
+   "sources": [
+    "ROAS",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t109-ess-o-ebss",
+   "theme": 109,
+   "block": 7,
+   "maxPoints": 45,
+   "title": "Estudi o estudi bàsic de seguretat i salut",
+   "context": "Cornellà projecta dues obres: A) reurbanització d'una plaça amb un pressupost d'execució per contracta de 520.000 €, 4 mesos de durada i fins a 12 treballadors simultanis; B) substitució d'una canonada de 30 m en una galeria subterrània de serveis, de 40.000 €, amb 3 treballadors durant 2 setmanes.",
+   "prompt": "Expliqueu: a) quin document de seguretat i salut requereix cada obra i per què; b) qui l'elabora i què ha de contenir; c) quan cal designar coordinador en fase de projecte i d'execució.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Aplica l'art. 4 RD 1627/1997: A requereix estudi de seguretat i salut per superar 450.759,08 €; B també, per ser una conducció subterrània",
+     "weight": 15,
+     "keywords": [
+      [
+       "450.759",
+       "4.1"
+      ],
+      [
+       "estudi de seguretat i salut"
+      ],
+      [
+       "subterrani",
+       "conduccio",
+       "galeria"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica que l'elabora el tècnic competent designat pel promotor o el coordinador en fase de projecte, amb memòria, plec, plànols, amidaments i pressupost (art. 5)",
+     "weight": 12,
+     "keywords": [
+      [
+       "tecnic competent",
+       "coordinador",
+       "5"
+      ],
+      [
+       "memoria",
+       "plec",
+       "planols",
+       "pressupost"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que cal coordinador en projecte si hi intervenen diversos projectistes i en execució si hi intervé més d'una empresa o empresa i autònoms (art. 3)",
+     "weight": 13,
+     "keywords": [
+      [
+       "3",
+       "coordinador"
+      ],
+      [
+       "diversos projectistes",
+       "mes d'un projectista",
+       "varis projectistes"
+      ],
+      [
+       "mes d'una empresa",
+       "autonoms"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Menciona que el pressupost de l'estudi s'incorpora al de l'obra com a capítol independent",
+     "weight": 5,
+     "keywords": [
+      [
+       "capitol",
+       "pressupost"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'art. 4.1 del RD 1627/1997, cal ESTUDI DE SEGURETAT I SALUT si el pressupost d'execució per contracta és igual o superior a 450.759,08 €, si la durada supera 30 dies laborables amb més de 20 treballadors simultanis, si el volum de mà d'obra supera 500 jornades o si són obres de túnels, galeries, CONDUCCIONS SUBTERRÀNIES o preses. L'obra A requereix estudi pel pressupost (520.000 €). L'obra B, tot i ser petita, també el requereix per ser una conducció en galeria subterrània. En la resta de casos n'hi ha prou amb un estudi bàsic (art. 4.2).\nb) L'estudi l'elabora el TÈCNIC COMPETENT designat pel promotor o, si n'hi ha, el COORDINADOR en fase de projecte (art. 5.1). Ha de contenir MEMÒRIA descriptiva (procediments, riscos evitables i no evitables, mesures), PLEC de condicions, PLÀNOLS, AMIDAMENTS i PRESSUPOST; el pressupost s'incorpora al de l'obra com a capítol independent (art. 5.4).\nc) El promotor ha de designar un COORDINADOR en fase de projecte quan hi intervinguin diversos projectistes (art. 3.1) i un coordinador en fase d'EXECUCIÓ quan hi intervingui més d'una empresa, o una empresa i treballadors autònoms, o diversos autònoms (art. 3.2). La designació no eximeix el promotor de les seves responsabilitats.",
+   "sources": [
+    "RD1627_1997"
+   ]
+  },
+  {
+   "id": "c2-t109-incidencies-paralitzacio",
+   "theme": 109,
+   "block": 7,
+   "maxPoints": 45,
+   "title": "Incompliment greu de mesures de seguretat en una obra",
+   "context": "El coordinador de seguretat i salut de l'obra de construcció d'una escola bressol a Cornellà detecta que una subcontracta treballa a la coberta, a 8 m d'altura, sense baranes ni línia de vida, i que un treballador autònom fa servir una bastida sense muntar correctament. El cap d'obra del contractista diu que ho arreglarà la setmana vinent.",
+   "prompt": "Expliqueu: a) quines mesures pot adoptar el coordinador davant el risc greu i imminent; b) com s'utilitza el llibre d'incidències i a qui es notifica; c) les obligacions del contractista, subcontractista i autònom.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que pot disposar la paralització dels talls o de la totalitat de l'obra davant risc greu i imminent (art. 14 RD 1627/1997)",
+     "weight": 14,
+     "keywords": [
+      [
+       "paralitz",
+       "14"
+      ],
+      [
+       "risc greu",
+       "imminent"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica l'anotació al llibre d'incidències i la notificació al contractista i als representants dels treballadors i, si cal, a la Inspecció de Treball en 24 hores (art. 13)",
+     "weight": 13,
+     "keywords": [
+      [
+       "llibre d'incidencies",
+       "13"
+      ],
+      [
+       "24 hores",
+       "vint-i-quatre"
+      ],
+      [
+       "inspeccio de treball"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Enumera les obligacions de contractistes i subcontractistes (aplicar l'art. 15 LPRL, complir el pla, annex IV) i dels autònoms (art. 11 i 12)",
+     "weight": 13,
+     "keywords": [
+      [
+       "11",
+       "12"
+      ],
+      [
+       "pla de seguretat"
+      ],
+      [
+       "annex iv",
+       "proteccio col·lectiva",
+       "baranes"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda la responsabilitat solidària del contractista respecte dels subcontractistes",
+     "weight": 5,
+     "keywords": [
+      [
+       "solidari"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Treballar a 8 m sense protecció col·lectiva és un RISC GREU I IMMINENT. Segons l'art. 14 del RD 1627/1997, quan el coordinador (o qualsevol persona de la direcció facultativa) observa un incompliment de les mesures de seguretat amb risc greu i imminent, pot DISPOSAR LA PARALITZACIÓ DELS TALLS o, si escau, de la TOTALITAT DE L'OBRA. No es pot esperar a la setmana vinent: cal aturar immediatament els treballs a la coberta i a la bastida fins que s'instal·lin baranes, línia de vida i la bastida es munti segons el pla de muntatge.\nb) L'incompliment s'anota al LLIBRE D'INCIDÈNCIES (art. 13), que ha d'estar sempre a l'obra en poder del coordinador. El coordinador ha de notificar l'anotació al CONTRACTISTA afectat i als REPRESENTANTS DELS TREBALLADORS i, si es tracta d'un incompliment ja advertit anteriorment o d'una paralització, remetre còpia a la INSPECCIÓ DE TREBALL en el termini de 24 HORES (art. 13.4 i 14.2).\nc) Els contractistes i subcontractistes han d'aplicar els principis de l'art. 15 LPRL, complir i fer complir el PLA DE SEGURETAT I SALUT, complir l'annex IV (protecció col·lectiva en treballs en altura) i atendre les instruccions del coordinador (art. 11); responen solidàriament de les conseqüències de l'incompliment del pla. Els autònoms han de complir l'annex IV, utilitzar equips de treball adequats i atendre les instruccions (art. 12).",
+   "sources": [
+    "RD1627_1997",
+    "L31_1995"
+   ]
+  },
+  {
+   "id": "c-t110-pla-aprovacio",
+   "theme": 110,
+   "block": 7,
+   "maxPoints": 45,
+   "title": "Aprovació del pla de seguretat i salut en una obra municipal",
+   "context": "Cornellà adjudica l'obra de reforma d'un mercat municipal. El contractista presenta el pla de seguretat i salut amb mesures alternatives a les de l'estudi (xarxes en lloc de baranes) i una reducció del pressupost de seguretat del 15 %. També vol subcontractar l'estructura a una empresa que, al seu torn, la subcontractarà a una tercera i aquesta a uns autònoms.",
+   "prompt": "Expliqueu: a) qui aprova el pla en una obra pública i amb quins límits per a les mesures alternatives; b) si és vàlida la reducció de pressupost; c) els límits de la cadena de subcontractació i el llibre de subcontractació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que en obres de l'Administració el pla l'aprova l'Administració amb informe del coordinador, abans de l'inici (art. 7.2 RD 1627/1997)",
+     "weight": 13,
+     "keywords": [
+      [
+       "7.2",
+       "aprova"
+      ],
+      [
+       "informe",
+       "coordinador"
+      ],
+      [
+       "administracio",
+       "ajuntament"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica que les mesures alternatives no poden disminuir els nivells de protecció ni l'import total del pressupost (art. 7.1 i 5.4)",
+     "weight": 13,
+     "keywords": [
+      [
+       "alternativ"
+      ],
+      [
+       "no poden",
+       "disminucio",
+       "reduir"
+      ],
+      [
+       "import",
+       "pressupost"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aplica la Llei 32/2006: màxim tres nivells de subcontractació després del contractista i els autònoms no poden subcontractar (art. 5)",
+     "weight": 14,
+     "keywords": [
+      [
+       "32/2006",
+       "5"
+      ],
+      [
+       "tres nivells",
+       "3 nivells",
+       "tercer"
+      ],
+      [
+       "autonom"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Esmenta el llibre de subcontractació a l'obra i la inscripció al REA (arts. 4 i 8)",
+     "weight": 5,
+     "keywords": [
+      [
+       "llibre de subcontractacio",
+       "8"
+      ],
+      [
+       "rea",
+       "empreses acreditades"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Cada contractista elabora un PLA DE SEGURETAT I SALUT que desenvolupa l'estudi segons el seu sistema d'execució (art. 7.1 RD 1627/1997). En les obres de les ADMINISTRACIONS PÚBLIQUES, el pla, amb l'INFORME del coordinador en fase d'execució, s'eleva per a la seva APROVACIÓ a l'Administració (art. 7.2), sempre ABANS DE L'INICI de l'obra. Les mesures alternatives (xarxes en lloc de baranes) s'admeten amb justificació tècnica, però NO poden implicar una disminució dels NIVELLS DE PROTECCIÓ previstos a l'estudi.\nb) La reducció del 15 % no és vàlida: quan el pla deriva d'un estudi de seguretat i salut, les mesures alternatives s'han de valorar econòmicament i NO poden implicar una disminució de l'IMPORT TOTAL del pressupost de l'estudi (arts. 5.4 i 7.1). El coordinador hauria d'informar desfavorablement el pla.\nc) La Llei 32/2006 (art. 5) admet, després del contractista, el primer i el segon subcontractista, i el TERCER nivell només pot subcontractar excepcionalment amb aprovació de la direcció facultativa. Els TREBALLADORS AUTÒNOMS no poden subcontractar. La cadena proposada (contractista → subcontracta 1 → subcontracta 2 → autònoms) és admissible si els autònoms no subcontracten més. Totes les empreses han d'estar inscrites al REA (art. 4.2) i el contractista ha de portar el LLIBRE DE SUBCONTRACTACIÓ a l'obra (art. 8).",
+   "sources": [
+    "RD1627_1997",
+    "L32_2006"
+   ]
+  },
+  {
+   "id": "c2-t110-cae-equipament",
+   "theme": 110,
+   "block": 7,
+   "maxPoints": 45,
+   "title": "Coordinació d'activitats empresarials en un poliesportiu",
+   "context": "En un poliesportiu municipal de Cornellà hi treballen simultàniament personal municipal de manteniment, una empresa de neteja, una empresa de socorrisme i, durant dues setmanes, una empresa que impermeabilitza la coberta amb tela asfàltica aplicada amb bufador. El cap de manteniment vol saber quines obligacions té l'Ajuntament com a titular del centre.",
+   "prompt": "Expliqueu: a) quines obligacions té l'Ajuntament com a empresari titular del centre segons el RD 171/2004; b) quins mitjans de coordinació es poden establir i quan és preferent designar una persona encarregada; c) quan cal la presència de recursos preventius.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que el titular ha d'informar les altres empreses dels riscos del centre, les mesures i les mesures d'emergència, i donar instruccions, per escrit si els riscos són greus (arts. 7 i 8 RD 171/2004)",
+     "weight": 14,
+     "keywords": [
+      [
+       "informar",
+       "7"
+      ],
+      [
+       "instruccions",
+       "8"
+      ],
+      [
+       "per escrit",
+       "greus"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Enumera mitjans de coordinació (reunions, intercanvi d'informació, persona encarregada) i que la designació és preferent quan concorren dues o més condicions de l'art. 13",
+     "weight": 13,
+     "keywords": [
+      [
+       "reunions",
+       "intercanvi",
+       "11"
+      ],
+      [
+       "persona encarregada",
+       "13"
+      ],
+      [
+       "dues o mes"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica la presència de recursos preventius per activitats perilloses o de risc especial (art. 32 bis LPRL), com els treballs amb flama a coberta",
+     "weight": 13,
+     "keywords": [
+      [
+       "recurs preventiu",
+       "recursos preventius",
+       "32 bis"
+      ],
+      [
+       "perillos",
+       "risc especial",
+       "flama",
+       "altura"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda el deure de vigilància de l'empresari principal si la contracta és de la pròpia activitat (art. 10)",
+     "weight": 5,
+     "keywords": [
+      [
+       "vigilancia",
+       "empresari principal",
+       "10"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ajuntament és EMPRESARI TITULAR del centre de treball. Segons l'art. 7 del RD 171/2004, ha d'INFORMAR les altres empreses concurrents dels riscos propis del centre que puguin afectar les seves activitats, de les mesures de prevenció i de les MESURES D'EMERGÈNCIA, abans de l'inici de les activitats i quan hi hagi canvis. Si els seus treballadors hi desenvolupen activitats, ha de donar INSTRUCCIONS a les altres empreses (art. 8), que han de ser PER ESCRIT quan els riscos siguin greus o molt greus. Cada empresa, alhora, ha d'informar de les seves activitats perilloses (art. 4).\nb) Els MITJANS DE COORDINACIÓ (art. 11) poden ser: intercanvi d'informació, reunions periòdiques, reunions dels comitès de seguretat, impartició d'instruccions, procediments específics, presència de recursos preventius o DESIGNACIÓ D'UNA O MÉS PERSONES ENCARREGADES de la coordinació. Aquesta designació és el mitjà PREFERENT quan concorren DUES O MÉS de les condicions de l'art. 13 (activitats perilloses, dificultat de controlar interaccions, activitats incompatibles, complexitat per nombre d'empreses).\nc) Els treballs d'impermeabilització amb bufador a la coberta comporten riscos d'incendi i de caiguda en altura: són processos considerats perillosos o amb riscos especials, cosa que exigeix la PRESÈNCIA DE RECURSOS PREVENTIUS de l'empresa (art. 32 bis LPRL), a més de permís de treball en calent i mesures contra incendis.",
+   "sources": [
+    "RD171_2004",
+    "L31_1995"
+   ]
+  },
+  {
+   "id": "c-t111-radó-hs6",
+   "theme": 111,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Protecció contra el radó en una escola nova",
+   "context": "Cornellà projecta una escola nova amb una planta soterrani destinada a gimnàs i vestidors, en contacte amb el terreny. L'arquitecte redactor pregunta si li és aplicable el DB HS 6 i quina solució ha d'adoptar. També vol saber si caldria actuar en una escola antiga del municipi on unes mesures han donat 750 Bq/m³ de mitjana anual en una aula.",
+   "prompt": "Expliqueu: a) si s'aplica el DB HS 6 a l'escola nova i quin nivell de referència es fixa; b) quina solució cal a Cornellà; c) què escau en l'escola existent amb 750 Bq/m³.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que l'HS 6 s'aplica a edificis nous en municipis de l'apèndix B i que Cornellà és zona I; nivell de referència 300 Bq/m³",
+     "weight": 14,
+     "keywords": [
+      [
+       "hs 6",
+       "apendix b"
+      ],
+      [
+       "zona i",
+       "zona 1"
+      ],
+      [
+       "300"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Solució zona I: barrera de protecció o cambra d'aire ventilada entre el terreny i els locals habitables",
+     "weight": 13,
+     "keywords": [
+      [
+       "barrera"
+      ],
+      [
+       "cambra d'aire",
+       "camera d'aire",
+       "ventilada"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "En l'edifici existent, 750 Bq/m³ supera dues vegades el nivell de referència i cal aplicar solucions de zona II (barrera + espai de contenció ventilat o despressurització)",
+     "weight": 13,
+     "keywords": [
+      [
+       "dues vegades",
+       "2 vegades",
+       "600"
+      ],
+      [
+       "zona ii",
+       "zona 2"
+      ],
+      [
+       "despressuritz",
+       "espai de contencio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Barrera làmina amb coeficient de difusió < 10^-11 m²/s i gruix mínim 2 mm, contínua i segellada",
+     "weight": 5,
+     "keywords": [
+      [
+       "2 mm"
+      ],
+      [
+       "difusio",
+       "segell",
+       "continu"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HS 6 (incorporat pel RD 732/2019) s'aplica als EDIFICIS DE NOVA CONSTRUCCIÓ i a determinades intervencions situats en els municipis de l'APÈNDIX B. CORNELLÀ DE LLOBREGAT hi figura a la ZONA I. Fixa un NIVELL DE REFERÈNCIA de 300 Bq/m³ per al promig anual de concentració de radó en els locals habitables. El gimnàs i els vestidors són locals habitables; en canvi, els locals no habitables (magatzems, sales d'instal·lacions) en queden exclosos.\nb) En municipis de ZONA I cal disposar una BARRERA DE PROTECCIÓ entre el terreny i els locals habitables que limiti el pas dels gasos o, alternativament, una CAMBRA D'AIRE VENTILADA separada dels locals per un tancament sense esquerdes. Són vàlides sense càlcul les barreres tipus làmina amb un coeficient de difusió inferior a 10⁻¹¹ m²/s i un gruix mínim de 2 mm, amb continuïtat i segellat de juntes, trobades i passos d'instal·lacions.\nc) En intervencions en edificis existents amb valors mesurats segons l'apèndix C, si superen DUES VEGADES el nivell de referència (600 Bq/m³), com els 750 Bq/m³, s'han d'adoptar les solucions de ZONA II: barrera de protecció més un ESPAI DE CONTENCIÓ VENTILAT o un sistema de DESPRESSURITZACIÓ DEL TERRENY, i garantir la ventilació interior segons la normativa de qualitat de l'aire. Seria recomanable fer-ho en la propera reforma i, mentrestant, millorar la ventilació.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t111-hs4-hs5",
+   "theme": 111,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Instal·lacions d'aigua i sanejament d'un casal",
+   "context": "En la revisió del projecte d'un casal de joves de Cornellà, el tècnic municipal observa: la pressió de la xarxa a l'escomesa és de 650 kPa; les canonades d'ACS i d'aigua freda van pel mateix pla vertical amb l'aigua freda per sobre; el punt d'ACS més allunyat és a 22 m de l'escalfador; i les baixants de fecals no tenen ventilació primària a la coberta transitable.",
+   "prompt": "Expliqueu: a) quines deficiències hi ha respecte del DB HS 4 i com s'han de corregir; b) quina deficiència hi ha respecte del DB HS 5; c) quins altres criteris de disseny de l'HS 4 i HS 5 cal comprovar.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que la pressió no pot superar 500 kPa i cal una vàlvula reductora (DB HS 4)",
+     "weight": 12,
+     "keywords": [
+      [
+       "500 kpa",
+       "500"
+      ],
+      [
+       "reductora"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica que l'aigua freda ha d'anar per sota de la calenta i separada 4 cm, i que cal xarxa de retorn si la distància és ≥ 15 m",
+     "weight": 14,
+     "keywords": [
+      [
+       "per sota"
+      ],
+      [
+       "4 cm"
+      ],
+      [
+       "retorn"
+      ],
+      [
+       "15 m"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica que la ventilació primària ha de sobresortir 2,00 m per sobre d'una coberta transitable (1,30 m si no és transitable) (DB HS 5)",
+     "weight": 13,
+     "keywords": [
+      [
+       "ventilacio primaria"
+      ],
+      [
+       "2,00",
+       "2 m"
+      ],
+      [
+       "1,30"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Altres criteris: velocitats 0,5-2 m/s en metàl·liques, pressió mínima 100/150 kPa, tancaments hidràulics, pendents de col·lectors",
+     "weight": 6,
+     "keywords": [
+      [
+       "velocitat",
+       "0,50"
+      ],
+      [
+       "100 kpa",
+       "150 kpa"
+      ],
+      [
+       "pendent",
+       "tancament hidraulic",
+       "sifo"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Deficiències de l'HS 4: 1) La PRESSIÓ en qualsevol punt de consum NO pot superar 500 kPa; amb 650 kPa a l'escomesa cal instal·lar una VÀLVULA REDUCTORA DE PRESSIÓ. 2) Quan les canonades d'aigua freda i calenta van pel mateix pla vertical, la d'AIGUA FREDA ha d'anar SEMPRE PER SOTA de la calenta i separada almenys 4 CM, per evitar escalfar-la (risc de legionel·la i pèrdua de qualitat). 3) Quan la longitud de la canonada d'anada al punt de consum més allunyat és igual o superior a 15 M cal una XARXA DE RETORN d'ACS; amb 22 m és obligatòria.\nb) Deficiència de l'HS 5: les baixants han de tenir VENTILACIÓ PRIMÀRIA prolongada per sobre de la coberta; si la coberta és TRANSITABLE, ha de sobresortir almenys 2,00 M (1,30 m si no és transitable), allunyada de les preses d'aire. Sense ventilació, els tancaments hidràulics es poden buidar per sifonament i entrar males olors.\nc) També cal comprovar: pressió mínima de 100 kPa a les aixetes i 150 kPa en fluxors i escalfadors; velocitats de càlcul entre 0,50 i 2,00 m/s en canonades metàl·liques (0,50-3,50 en termoplàstiques); dispositius antiretorn; comptadors en zones comunes; temperatura d'ACS entre 50 i 65 °C. A l'HS 5: tancaments hidràulics de 50-100 mm, pendents dels col·lectors (1 % penjats, 2 % enterrats), registres cada 15 m i dimensionament per unitats de desguàs.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c-t112-hr-activitat",
+   "theme": 112,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Aïllament acústic d'un local d'activitat sota habitatges",
+   "context": "Es vol obrir un gimnàs en un local de planta baixa d'un edifici d'habitatges nou a Cornellà. El nivell sonor mitjà previst a la sala de màquines i classes dirigides és de 78 dBA. L'enginyer del promotor proposa un aïllament entre el local i els dormitoris de l'habitatge superior de DnT,A = 52 dBA i un nivell d'impactes L'nT,w = 63 dB.",
+   "prompt": "Expliqueu: a) com es classifica el local segons el DB HR i quines exigències s'apliquen; b) si les solucions proposades compleixen; c) quines mesures complementàries recomanaríeu.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Classifica el local com a recinte d'activitat (més de 70 dBA i menys de 80 dBA) i els dormitoris com a recintes protegits",
+     "weight": 13,
+     "keywords": [
+      [
+       "recinte d'activitat",
+       "activitat"
+      ],
+      [
+       "70"
+      ],
+      [
+       "protegit"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica que cal DnT,A ≥ 55 dBA i L'nT,w ≤ 60 dB respecte de recintes d'activitat, i que la proposta no compleix",
+     "weight": 15,
+     "keywords": [
+      [
+       "55"
+      ],
+      [
+       "60"
+      ],
+      [
+       "no compleix",
+       "insuficient",
+       "no es suficient"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Proposa mesures: terra flotant, sostre suspès amb molles, suports antivibratoris, trasdossats",
+     "weight": 12,
+     "keywords": [
+      [
+       "terra flotant",
+       "sostre",
+       "trasdossat"
+      ],
+      [
+       "antivibrator",
+       "esmorteidors",
+       "molles"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda que si superés 80 dBA seria recinte sorollós regulat per la normativa d'activitats (Llei 16/2002)",
+     "weight": 5,
+     "keywords": [
+      [
+       "80",
+       "sorollos"
+      ],
+      [
+       "16/2002",
+       "ordenanca"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons el DB HR, un RECINTE D'ACTIVITAT és el d'ús diferent de residencial, sanitari, docent o administratiu amb un nivell mitjà de pressió sonora SUPERIOR A 70 DBA; si superés 80 dBA seria un RECINTE SOROLLÓS, fora de l'àmbit del DB HR i regulat per la normativa de soroll d'activitats (Llei 16/2002 i ordenances). El gimnàs, amb 78 dBA, és un recinte d'activitat. Els dormitoris de l'habitatge són RECINTES PROTEGITS.\nb) Exigències del DB HR 2.1: entre un recinte protegit i un recinte d'activitat cal un aïllament a soroll aeri DnT,A ≥ 55 DBA; la proposta (52 dBA) NO COMPLEIX. Pel que fa a impactes, el nivell L'nT,w en el recinte protegit respecte d'un recinte d'activitat ha de ser ≤ 60 DB; la proposta (63 dB) TAMPOC NO COMPLEIX (el límit de 65 dB és per a recintes d'altres unitats d'ús). En la comprovació in situ s'admet una tolerància de 3 dBA/dB, però el projecte ha de complir els valors.\nc) Mesures: TERRA FLOTANT amb làmina elàstica sota la zona de màquines i pesos; SOSTRE SUSPÈS amb esmorteïdors de MOLLES i llana mineral; TRASDOSSATS autoportants a les parets; màquines sobre bancades amb SUPORTS ANTIVIBRATORIS; portes acústiques i vestíbuls; i, a més, complir l'ordenança municipal d'activitats (limitador, horaris, nivells d'immissió a l'habitatge).",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t112-hr-escola",
+   "theme": 112,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Condicions acústiques d'una escola nova",
+   "context": "En el projecte d'una escola pública a Cornellà, situada al costat d'una avinguda amb un índex de soroll dia Ld de 68 dBA, les aules tenen un volum de 180 m³. El projecte preveu un temps de reverberació de 0,9 s a les aules buides i un aïllament de façana D2m,nT,Atr de 30 dBA. El passadís comú confronta amb les aules.",
+   "prompt": "Expliqueu: a) quins temps de reverberació exigeix el DB HR a les aules i si es compleix; b) quin aïllament de façana caldria i quin criteri s'aplica; c) quines exigències hi ha per a les zones comunes que confronten amb aules.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que les aules buides sense mobiliari de menys de 350 m³ han de tenir T ≤ 0,7 s (0,5 s amb seients) i que 0,9 s no compleix",
+     "weight": 15,
+     "keywords": [
+      [
+       "0,7"
+      ],
+      [
+       "0,5"
+      ],
+      [
+       "350"
+      ],
+      [
+       "no compleix",
+       "excedeix",
+       "supera"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica que l'aïllament de façana depèn de l'índex Ld (taula 2.1) i que amb Ld 68 dBA cal més de 30 dBA (30 dBA només per a Ld ≤ 60)",
+     "weight": 13,
+     "keywords": [
+      [
+       "taula 2.1",
+       "ld"
+      ],
+      [
+       "60"
+      ],
+      [
+       "mes de 30",
+       "superior a 30",
+       "insuficient"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Exigeix a les zones comunes una àrea d'absorció acústica d'almenys 0,2 m² per m³ de volum",
+     "weight": 12,
+     "keywords": [
+      [
+       "0,2"
+      ],
+      [
+       "absorcio",
+       "area d'absorcio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Proposa mesures de condicionament: sostres absorbents, panells, finestres d'altes prestacions",
+     "weight": 5,
+     "keywords": [
+      [
+       "absorbent",
+       "panells",
+       "fals sostre"
+      ],
+      [
+       "finestres",
+       "vidre"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HR 2.2 limita el TEMPS DE REVERBERACIÓ de les aules i sales de conferències de volum fins a 350 m³: 0,7 S si són buides sense ocupació ni mobiliari, i 0,5 S si són buides però amb el total de seients. Amb 0,9 s NO ES COMPLEIX; cal afegir materials absorbents (fals sostre acústic, panells a la paret posterior). Les aules de més de 350 m³ quedarien fora de l'àmbit i requeririen un estudi especial.\nb) L'aïllament a soroll aeri de les FAÇANES D2m,nT,Atr es fixa a la taula 2.1 del DB HR en funció de l'ÍNDEX DE SOROLL DIA Ld i de l'ús del recinte. El valor de 30 dBA només és suficient per a Ld ≤ 60 dBA; amb Ld = 68 dBA s'exigeix un valor superior a 30 dBA (la taula 2.1 l'augmenta per trams de Ld i segons l'ús del recinte; cal consultar el valor exacte per a aules), cosa que demana finestres de més aïllament (vidres laminats acústics, fusteria amb bona estanquitat) i entrades d'aire insonoritzades.\nc) Les ZONES COMUNES d'edificis d'ús docent que confronten amb recintes protegits (aules) han de tenir una ÀREA D'ABSORCIÓ ACÚSTICA EQUIVALENT A d'almenys 0,2 M² PER CADA M³ del volum del recinte (DB HR 2.2), per limitar la propagació del soroll per reverberació. A més, entre l'aula i el passadís cal l'aïllament a soroll aeri exigit entre recintes protegits i comuns, amb atenció especial a les portes.",
+   "sources": [
+    "CTE"
+   ]
   }
  ]
 }
