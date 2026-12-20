@@ -24962,6 +24962,966 @@
    "explain": "El CABAL D'AIGÜES RESIDUALS domèstiques s'estima multiplicant la POBLACIÓ per la DOTACIÓ D'ABASTAMENT per habitant i per un COEFICIENT DE RETORN (habitualment 0,8), i s'hi aplica un coeficient punta, més alt com més petita és la població.",
    "source": "CTE",
    "article": "Cabals residuals"
+  },
+  {
+   "id": "t149q11",
+   "theme": 149,
+   "block": 13,
+   "q": "Un dipòsit anti-DSU rectangular de 40 m × 25 m en planta i 5 m d'alçada útil té una capacitat de:",
+   "options": [
+    "1.000 m³",
+    "5.000 m³",
+    "500 m³",
+    "10.000 m³"
+   ],
+   "correct": 1,
+   "explain": "El VOLUM ÚTIL és superfície per alçada: 40 m × 25 m = 1.000 m² × 5 m = 5.000 m³. Aquest volum es dimensiona per retenir el primer rentat dels episodis de pluja i evitar que les descàrregues del sistema unitari arribin al medi receptor.",
+   "source": "CTE",
+   "article": "Dipòsits anti-DSU (càlcul)"
+  },
+  {
+   "id": "t149q12",
+   "theme": 149,
+   "block": 13,
+   "q": "Si un dipòsit anti-DSU de 6.000 m³ es buida cap a l'EDAR amb un cabal constant de 0,5 m³/s, el temps de buidat és de:",
+   "options": [
+    "20 minuts",
+    "12 hores i 30 minuts",
+    "3 hores i 20 minuts",
+    "1 hora i 40 minuts"
+   ],
+   "correct": 2,
+   "explain": "El TEMPS DE BUIDAT és volum dividit per cabal: 6.000 m³ / 0,5 m³/s = 12.000 s ≈ 3,33 h, és a dir, 3 HORES I 20 MINUTS. El buidat es fa de manera controlada quan la xarxa i la depuradora tenen capacitat disponible.",
+   "source": "CTE",
+   "article": "Dipòsits anti-DSU (càlcul)"
+  },
+  {
+   "id": "t149q13",
+   "theme": 149,
+   "block": 13,
+   "q": "Un dipòsit de retenció «en línia» es caracteritza perquè:",
+   "options": [
+    "Només hi entra aigua quan se supera un cabal llindar",
+    "Està sempre buit i no té connexió amb la xarxa",
+    "Rep exclusivament aigües residuals industrials",
+    "Tot el cabal hi passa i es regula a la sortida"
+   ],
+   "correct": 3,
+   "explain": "En un DIPÒSIT EN LÍNIA el col·lector hi desemboca i TOT EL CABAL HI PASSA; un element regulador a la sortida limita el cabal aigües avall i el dipòsit s'omple quan l'entrada supera aquest límit. En els dipòsits FORA DE LÍNIA l'aigua hi entra per derivació en superar un llindar.",
+   "source": "CTE",
+   "article": "Tipologia de dipòsits"
+  },
+  {
+   "id": "t149q14",
+   "theme": 149,
+   "block": 13,
+   "q": "L'abocador de seguretat (sobreeixidor) d'un dipòsit anti-DSU serveix per:",
+   "options": [
+    "Evacuar l'excés quan el dipòsit és ple",
+    "Buidar el dipòsit cap a l'EDAR de manera controlada",
+    "Ventilar l'atmosfera interior del dipòsit",
+    "Injectar aigua de neteja al fons del vas"
+   ],
+   "correct": 0,
+   "explain": "L'ABOCADOR DE SEGURETAT o sobreeixidor permet EVACUAR L'EXCÉS DE CABAL quan el DIPÒSIT ÉS PLE, cap al medi receptor o un col·lector d'alleujament, evitant entrades en càrrega i inundacions aigües amunt; és el punt on es produeixen les DSU residuals.",
+   "source": "CTE",
+   "article": "Elements de dipòsits"
+  },
+  {
+   "id": "t149q15",
+   "theme": 149,
+   "block": 13,
+   "q": "En els dipòsits anti-DSU tancats, l'atmosfera interior pot contenir gasos perillosos com:",
+   "options": [
+    "Oxigen pur i heli",
+    "Sulfur d'hidrogen i metà",
+    "Diòxid de nitrogen exclusivament",
+    "Ozó a alta concentració"
+   ],
+   "correct": 1,
+   "explain": "La descomposició anaeròbica de la matèria orgànica als dipòsits i col·lectors genera SULFUR D'HIDROGEN (H₂S), tòxic i corrosiu, i METÀ (CH₄), inflamable, a més de poder reduir l'oxigen; per això són espais confinats que requereixen ventilació, detectors i procediments de treball específics.",
+   "source": "CTE",
+   "article": "Treballs en espais confinats"
+  },
+  {
+   "id": "t149q16",
+   "theme": 149,
+   "block": 13,
+   "q": "Per mesurar el nivell d'aigua dins d'un dipòsit de retenció sense contacte s'utilitzen habitualment:",
+   "options": [
+    "Termòmetres de mercuri",
+    "Comptadors de turbina",
+    "Sensors d'ultrasons o radar",
+    "Cabalímetres electromagnètics de tub"
+   ],
+   "correct": 2,
+   "explain": "El NIVELL dels dipòsits i pous es mesura habitualment SENSE CONTACTE amb SENSORS D'ULTRASONS O RADAR situats a la coberta, i també amb sondes piezomètriques submergides; aquestes dades alimenten el telecontrol de la xarxa.",
+   "source": "CTE",
+   "article": "Telecontrol"
+  },
+  {
+   "id": "t149q17",
+   "theme": 149,
+   "block": 13,
+   "q": "En el sistema unitari, les descàrregues (DSU) es produeixen principalment quan:",
+   "options": [
+    "El consum d'aigua potable és baix a la nit",
+    "Les bombes d'elevació s'aturen per manteniment",
+    "La temperatura de l'aigua residual és alta",
+    "La pluja supera la capacitat de la xarxa o l'EDAR"
+   ],
+   "correct": 3,
+   "explain": "Les DESCÀRREGUES DE SISTEMES UNITARIS (DSU) es produeixen quan, en episodis de pluja, el CABAL SUPERA LA CAPACITAT DE LA XARXA O DE L'EDAR i els sobreeixidors aboquen al medi receptor una barreja d'aigua residual i pluvial amb càrrega contaminant.",
+   "source": "CTE",
+   "article": "DSU"
+  },
+  {
+   "id": "t149q18",
+   "theme": 149,
+   "block": 13,
+   "q": "Un dels avantatges de construir dipòsits anti-DSU soterrats sota espais públics és:",
+   "options": [
+    "Aprofitar l'espai en superfície per a altres usos",
+    "No necessiten cap mena de manteniment",
+    "Eviten totalment qualsevol abocament al medi",
+    "No requereixen bombament ni ventilació"
+   ],
+   "correct": 0,
+   "explain": "Construir els dipòsits anti-DSU SOTERRATS sota parcs, places o equipaments permet APROFITAR L'ESPAI EN SUPERFÍCIE per a usos urbans, tot i que comporta més cost i exigeix ventilació, accessos, neteja i, sovint, bombament per al buidat.",
+   "source": "CTE",
+   "article": "Dipòsits anti-DSU"
+  },
+  {
+   "id": "t149q19",
+   "theme": 149,
+   "block": 13,
+   "q": "En el disseny d'un dipòsit anti-DSU, el pendent del fons cap a una canaleta central té per objecte:",
+   "options": [
+    "Augmentar el volum útil del dipòsit",
+    "Facilitar l'evacuació dels sediments",
+    "Reduir la pressió sobre la llosa de coberta",
+    "Afavorir la infiltració al terreny"
+   ],
+   "correct": 1,
+   "explain": "El FONS AMB PENDENT cap a una canaleta o cubeta central facilita que, durant el BUIDAT, l'aigua arrossegui els SEDIMENTS cap a la sortida, i complementa els sistemes de neteja (bolquets, toveres o escombrats) per evitar acumulacions i olors.",
+   "source": "CTE",
+   "article": "Neteja de dipòsits"
+  },
+  {
+   "id": "t149q20",
+   "theme": 149,
+   "block": 13,
+   "q": "El volum d'un dipòsit anti-DSU s'expressa sovint en m³ per hectàrea de conca impermeable. Per a una conca de 50 ha impermeables i un criteri de 100 m³/ha, el volum és:",
+   "options": [
+    "500 m³",
+    "50.000 m³",
+    "5.000 m³",
+    "2.000 m³"
+   ],
+   "correct": 2,
+   "explain": "Amb un criteri de 100 M³/HA impermeable, el volum de retenció és 50 ha × 100 m³/ha = 5.000 m³. Aquests criteris específics (sovint entre 20 i 150 m³/ha) es deriven de la reducció de càrrega contaminant que es vol assolir.",
+   "source": "CTE",
+   "article": "Dipòsits anti-DSU (càlcul)"
+  },
+  {
+   "id": "t150q11",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, la distància mínima entre un cable soterrat de baixa tensió i altres cables de baixa tensió és:",
+   "options": [
+    "0,25 m",
+    "0,50 m",
+    "0,05 m",
+    "0,10 m"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-07 fixa en creuaments i paral·lelismes una DISTÀNCIA MÍNIMA de 0,10 M entre cables de baixa tensió i de 0,25 m amb cables d'alta tensió; si no es poden respectar, cal disposar el cable més recent entubat o amb separació per envans.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q12",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, la distància mínima entre un cable de baixa tensió soterrat i un d'alta tensió és:",
+   "options": [
+    "0,25 m",
+    "0,10 m",
+    "0,50 m",
+    "1,00 m"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-07 exigeix una separació mínima de 0,25 M entre els cables de BAIXA i d'ALTA TENSIÓ (i de 0,10 m entre cables de BT), i que la distància del punt de creuament als empalmaments sigui superior a 1 m.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q13",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, la separació mínima entre els cables d'energia elèctrica soterrats i els de telecomunicació és:",
+   "options": [
+    "0,10 m",
+    "0,20 m",
+    "0,50 m",
+    "0,05 m"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-07 fixa una SEPARACIÓ MÍNIMA de 0,20 M entre els cables d'energia elèctrica i els de TELECOMUNICACIÓ, i que en els creuaments la distància als empalmaments de tots dos sigui superior a 1 m.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q14",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, la distància mínima entre cables d'energia elèctrica i canalitzacions d'aigua o gas és:",
+   "options": [
+    "0,50 m",
+    "0,10 m",
+    "0,20 m",
+    "1,00 m"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-07 exigeix una DISTÀNCIA MÍNIMA de 0,20 M entre els cables d'energia i les CANALITZACIONS D'AIGUA O GAS, i que s'eviti el creuament per la vertical de les juntes o dels empalmaments, separant-los com a mínim 1 m del punt de creuament.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q15",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, sempre que sigui possible els cables elèctrics s'han d'instal·lar respecte de les canalitzacions d'aigua:",
+   "options": [
+    "Per sota",
+    "Al mateix nivell",
+    "A l'interior del mateix tub",
+    "Per sobre"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-07 disposa que, SEMPRE QUE SIGUI POSSIBLE, els cables s'instal·lin PER SOBRE de les canalitzacions d'AIGUA i del CLAVEGUERAM, per reduir el risc que una fuita o un trencament afectin la instal·lació elèctrica.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q16",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, en una galeria visitable per a instal·lacions elèctriques:",
+   "options": [
+    "No poden coexistir instal·lacions elèctriques i de gas",
+    "S'hi admet qualsevol servei sense restricció",
+    "El gas sempre s'ha de situar al nivell inferior",
+    "Les canalitzacions d'aigua han d'anar a dalt"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-07 disposa que les GALERIES VISITABLES s'usin preferentment per a instal·lacions elèctriques de potència, control i telecomunicacions i que EN CAP CAS NO HI PUGUIN COEXISTIR INSTAL·LACIONS ELÈCTRIQUES I DE GAS; l'aigua, si cal, a un nivell inferior.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q17",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, en galeries visitables amb cables elèctrics cal disposar instal·lacions fixes de detecció de gasos tòxics amb una sensibilitat mínima de:",
+   "options": [
+    "30 ppm",
+    "300 ppm",
+    "3.000 ppm",
+    "1 ppm"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-07 exigeix a les GALERIES VISITABLES, entre altres condicions, ventilació suficient, enllumenat i INSTAL·LACIONS FIXES DE DETECCIÓ DE GASOS TÒXICS amb una SENSIBILITAT MÍNIMA DE 300 PPM, i accessos que impedeixin l'entrada de persones alienes.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q18",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, quan es passen cables entubats a prop d'un dipòsit de carburant, els extrems dels tubs han de sobrepassar el dipòsit com a mínim:",
+   "options": [
+    "0,5 m per cada extrem",
+    "3 m per cada extrem",
+    "1,5 m per cada extrem",
+    "0,2 m per cada extrem"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-07 exigeix que, al costat de DIPÒSITS DE CARBURANT, els cables vagin en canalitzacions entubades a 0,20 m com a mínim del dipòsit i que els EXTREMS DELS TUBS SOBREPASSIN EL DIPÒSIT COM A MÍNIM 1,5 M PER CADA EXTREM.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q19",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, el llit de la rasa d'un cable directament soterrat ha de tenir una capa de sorra de gruix mínim de:",
+   "options": [
+    "0,30 m",
+    "0,50 m",
+    "0,01 m",
+    "0,05 m"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-07 exigeix que el LLIT DE LA RASA sigui llis i lliure d'arestes, amb una CAPA DE SORRA de mina o de riu rentada de GRUIX MÍNIM 0,05 M sota el cable, que es cobreix amb més sorra i una protecció mecànica (lloses, plaques o maons).",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t150q20",
+   "theme": 150,
+   "block": 13,
+   "q": "Segons la ITC-BT-07, respecte de les conduccions de clavegueram, els cables soterrats:",
+   "options": [
+    "No poden incidir a l'interior, però sí a la paret si no la debiliten",
+    "Es poden passar per l'interior dels col·lectors",
+    "S'han de situar sempre per sota del clavegueram",
+    "S'han de soldar a la paret de la claveguera"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-07 disposa que es procuri passar els cables PER SOBRE del CLAVEGUERAM; NO S'ADMET INCIDIR AL SEU INTERIOR, però sí a la seva paret (p. ex. instal·lant tubs) sempre que s'asseguri que no queda afeblida.",
+   "source": "REBT",
+   "article": "ITC-BT-07"
+  },
+  {
+   "id": "t151q11",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 28.2 de la Llei 20/2009, la resolució del procediment d'autorització ambiental (annexos I.1 i I.2) s'ha de dictar i notificar en el termini de:",
+   "options": [
+    "Sis mesos",
+    "Vuit mesos",
+    "Tres mesos",
+    "Un any"
+   ],
+   "correct": 1,
+   "explain": "L'art. 28.2 de la Llei 20/2009 fixa un termini de VUIT MESOS per resoldre i notificar l'AUTORITZACIÓ AMBIENTAL de les activitats dels annexos I.1 i I.2; si no es resol, el SILENCI ÉS DESESTIMATORI (art. 28.5).",
+   "source": "L20_2009",
+   "article": "Art. 28 Llei 20/2009"
+  },
+  {
+   "id": "t151q12",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 48 de la Llei 20/2009, la llicència ambiental s'ha de resoldre i notificar en un termini màxim de:",
+   "options": [
+    "Tres mesos",
+    "Vuit mesos",
+    "Sis mesos",
+    "Un mes"
+   ],
+   "correct": 2,
+   "explain": "L'art. 48 de la Llei 20/2009 fixa un termini màxim de SIS MESOS des de la presentació de la sol·licitud per dictar i notificar la LLICÈNCIA AMBIENTAL; el termini se suspèn quan es requereix esmena, i la manca de resolució permet entendre DESESTIMADA la sol·licitud.",
+   "source": "L20_2009",
+   "article": "Art. 48 Llei 20/2009"
+  },
+  {
+   "id": "t151q13",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 48.3 de la Llei 20/2009, si l'ajuntament no resol la llicència ambiental dins del termini, el silenci és:",
+   "options": [
+    "Estimatori",
+    "Positiu condicionat",
+    "Inexistent",
+    "Desestimatori"
+   ],
+   "correct": 3,
+   "explain": "L'art. 48.3 de la Llei 20/2009 estableix que la NO-RESOLUCIÓ en termini de la llicència ambiental permet al sol·licitant ENTENDRE DESESTIMADA la sol·licitud i interposar el recurs que escaigui; el mateix passa amb l'autorització ambiental (art. 28.5).",
+   "source": "L20_2009",
+   "article": "Art. 48.3 Llei 20/2009"
+  },
+  {
+   "id": "t151q14",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 61.1 de la Llei 20/2009, un cop atorgada la llicència ambiental, el titular disposa per iniciar l'activitat, llevat que s'estableixi un altre termini, de:",
+   "options": [
+    "Quatre anys",
+    "Un any",
+    "Dos anys",
+    "Sis mesos"
+   ],
+   "correct": 0,
+   "explain": "L'art. 61 de la Llei 20/2009 dona al titular un termini de QUATRE ANYS per INICIAR L'ACTIVITAT des de l'atorgament de l'autorització o llicència ambiental, llevat que aquesta en fixi un altre; es pot prorrogar justificant-ne els motius, i si no, caduca.",
+   "source": "L20_2009",
+   "article": "Art. 61 Llei 20/2009"
+  },
+  {
+   "id": "t151q15",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 71.2 de la Llei 20/2009, les activitats de l'annex II (llicència ambiental) s'han de sotmetre a controls periòdics, amb caràcter general, cada:",
+   "options": [
+    "Quatre anys",
+    "Sis anys",
+    "Dos anys",
+    "Deu anys"
+   ],
+   "correct": 1,
+   "explain": "L'art. 71.2 de la Llei 20/2009 fixa CONTROLS PERIÒDICS cada quatre anys per a les activitats de l'annex I.2 i CADA SIS ANYS per a les de l'ANNEX II; les activitats inscrites a l'EMAS en queden exemptes, llevat de controls específics d'emissions.",
+   "source": "L20_2009",
+   "article": "Art. 71.2 Llei 20/2009"
+  },
+  {
+   "id": "t151q16",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 71.3 de la Llei 20/2009, queden exemptes del control periòdic, llevat de controls específics d'emissions, les activitats inscrites:",
+   "options": [
+    "Al Registre Mercantil de la província",
+    "Al cens d'activitats econòmiques",
+    "Al registre EMAS d'ecogestió i ecoauditoria",
+    "Al registre d'empreses acreditades"
+   ],
+   "correct": 2,
+   "explain": "L'art. 71.3 de la Llei 20/2009 eximeix de CONTROL PERIÒDIC les activitats inscrites al registre del sistema comunitari d'ECOGESTIÓ I ECOAUDITORIA (EMAS), que han d'aportar la informació de compliment amb l'actualització de la declaració ambiental.",
+   "source": "L20_2009",
+   "article": "Art. 71.3 Llei 20/2009"
+  },
+  {
+   "id": "t151q17",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 60.2 de la Llei 20/2009, l'ajuntament ha de lliurar l'informe urbanístic en un termini màxim de:",
+   "options": [
+    "Deu dies",
+    "Tres mesos",
+    "Quinze dies",
+    "Un mes"
+   ],
+   "correct": 3,
+   "explain": "L'art. 60 de la Llei 20/2009 obliga l'ajuntament a lliurar l'INFORME URBANÍSTIC en el termini màxim d'UN MES; si no es lliura, el sol·licitant ho pot justificar amb una còpia de la sol·licitud, i un informe desfavorable posa fi al procediment.",
+   "source": "L20_2009",
+   "article": "Art. 60.2 Llei 20/2009"
+  },
+  {
+   "id": "t151q18",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 7.1.d de la Llei 20/2009, les ordenances municipals poden sotmetre a llicència ambiental les activitats del règim de comunicació:",
+   "options": [
+    "En cap cas",
+    "Sempre que ho aprovi el Ple",
+    "Si estan en sòl urbà residencial",
+    "Quan tinguin més de 10 treballadors"
+   ],
+   "correct": 0,
+   "explain": "L'art. 7.1.d de la Llei 20/2009 disposa que EN CAP CAS les ordenances municipals no poden sotmetre al règim de LLICÈNCIA AMBIENTAL les activitats que la llei situa en el règim de COMUNICACIÓ; en canvi, sí que poden passar a comunicació algunes de l'annex II en determinades zones urbanes.",
+   "source": "L20_2009",
+   "article": "Art. 7.1.d Llei 20/2009"
+  },
+  {
+   "id": "t151q19",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 64.4 de la Llei 20/2009, si la transmissió d'una activitat es fa sense comunicar-la, els titulars antic i nou responen:",
+   "options": [
+    "Només el titular antic",
+    "De manera solidària",
+    "Només el titular nou",
+    "De manera mancomunada al 50 %"
+   ],
+   "correct": 1,
+   "explain": "L'art. 64 de la Llei 20/2009 fa transferibles l'autorització i la llicència ambientals mitjançant COMUNICACIÓ; si la TRANSMISSIÓ es fa SENSE COMUNICAR-LA, els titulars antics i nous queden subjectes DE MANERA SOLIDÀRIA a totes les responsabilitats i obligacions.",
+   "source": "L20_2009",
+   "article": "Art. 64.4 Llei 20/2009"
+  },
+  {
+   "id": "t151q20",
+   "theme": 151,
+   "block": 14,
+   "q": "Segons l'art. 83.3 de la Llei 20/2009, les infraccions greus relatives a activitats dels annexos I.2, II i III se sancionen amb multes de:",
+   "options": [
+    "500 a 5.000 euros",
+    "50.001 a 150.000 euros",
+    "5.001 a 50.000 euros",
+    "20.001 a 200.000 euros"
+   ],
+   "correct": 2,
+   "explain": "L'art. 83.3 de la Llei 20/2009 fixa per a les infraccions de l'art. 82 (activitats dels annexos I.2, II i III): MOLT GREUS de 50.001 a 150.000 euros, GREUS DE 5.001 A 50.000 euros i LLEUS de 500 a 5.000 euros.",
+   "source": "L20_2009",
+   "article": "Art. 83.3 Llei 20/2009"
+  },
+  {
+   "id": "t152q11",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 29.3 de la Llei 18/2020, les administracions catalanes només poden exigir una llicència o autorització prèvia per a una activitat econòmica si:",
+   "options": [
+    "L'activitat té més de cinc treballadors",
+    "El local supera els 100 m² de superfície",
+    "El titular no té experiència en el sector",
+    "Ho justifiquen raons imperioses d'interès general"
+   ],
+   "correct": 3,
+   "explain": "L'art. 29.3 de la Llei 18/2020, de facilitació de l'activitat econòmica, disposa que les administracions catalanes NOMÉS poden exigir LLICÈNCIA, AUTORITZACIÓ o un altre control previ si hi ha RAONS IMPERIOSES D'INTERÈS GENERAL que ho justifiquin, de manera proporcionada; la regla general és el control posterior.",
+   "source": "L18_2020",
+   "article": "Art. 29.3 Llei 18/2020"
+  },
+  {
+   "id": "t152q12",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 31 de la Llei 18/2020, el règim d'intervenció de control posterior aplicable als establiments on s'exerceix una activitat econòmica és:",
+   "options": [
+    "La comunicació",
+    "La llicència prèvia",
+    "L'autorització ambiental",
+    "La concessió demanial"
+   ],
+   "correct": 0,
+   "explain": "L'art. 31 de la Llei 18/2020 estableix que la COMUNICACIÓ és el règim d'intervenció administrativa de CONTROL POSTERIOR aplicable als ESTABLIMENTS on s'exerceix una activitat econòmica, d'acord amb l'annex de la llei i sens perjudici dels règims sectorials.",
+   "source": "L18_2020",
+   "article": "Art. 31 Llei 18/2020"
+  },
+  {
+   "id": "t152q13",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 32.1 de la Llei 18/2020, la comunicació d'inici d'activitat en un establiment s'ha d'acompanyar de:",
+   "options": [
+    "Una llicència d'obres majors",
+    "Un certificat tècnic de compliment",
+    "Una fiança del 10 % de la inversió",
+    "Un informe favorable del veïnat"
+   ],
+   "correct": 1,
+   "explain": "L'art. 32.1 de la Llei 18/2020 obliga el titular a COMUNICAR digitalment les dades per iniciar l'activitat i a adjuntar-hi un CERTIFICAT TÈCNIC acreditatiu del compliment dels requisits normatius, en model normalitzat; per a establiments grans cal també un projecte detallat.",
+   "source": "L18_2020",
+   "article": "Art. 32.1 Llei 18/2020"
+  },
+  {
+   "id": "t152q14",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 32.9 de la Llei 18/2020, la comunicació de dades per a l'inici de l'activitat:",
+   "options": [
+    "No habilita fins que l'ajuntament la comprova",
+    "Habilita al cap d'un mes si no hi ha oposició",
+    "Habilita immediatament, sota responsabilitat del titular",
+    "Només habilita després de la inspecció inicial"
+   ],
+   "correct": 2,
+   "explain": "L'art. 32.9 de la Llei 18/2020 disposa que la COMUNICACIÓ de dades per a l'inici de l'activitat HABILITA IMMEDIATAMENT per exercir-la SOTA LA RESPONSABILITAT DEL TITULAR I DEL TÈCNIC competent que signa la documentació, i faculta l'administració per comprovar-la.",
+   "source": "L18_2020",
+   "article": "Art. 32.9 Llei 18/2020"
+  },
+  {
+   "id": "t152q15",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 36.1 de la Llei 18/2020, es pot declarar la pèrdua d'eficàcia de la comunicació si l'activitat no s'ha iniciat transcorreguts des de la presentació:",
+   "options": [
+    "Un mes",
+    "Sis mesos",
+    "Un any i mig",
+    "Tres mesos"
+   ],
+   "correct": 3,
+   "explain": "L'art. 36 de la Llei 18/2020 permet declarar, amb audiència, la PÈRDUA D'EFICÀCIA de la comunicació si l'activitat NO S'HA INICIAT TRANSCORREGUTS TRES MESOS des de la presentació o si s'INTERROMP més de sis mesos consecutius sense justificació d'estacionalitat.",
+   "source": "L18_2020",
+   "article": "Art. 36.1 Llei 18/2020"
+  },
+  {
+   "id": "t152q16",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 36.1.b de la Llei 18/2020, també es pot declarar la pèrdua d'eficàcia de la comunicació si l'activitat s'interromp, sense justificació d'estacionalitat, durant més de:",
+   "options": [
+    "Sis mesos consecutius",
+    "Tres mesos consecutius",
+    "Un any consecutiu",
+    "Un mes consecutiu"
+   ],
+   "correct": 0,
+   "explain": "L'art. 36.1.b de la Llei 18/2020 preveu la PÈRDUA D'EFICÀCIA si s'INTERROMP l'activitat de l'establiment durant MÉS DE SIS MESOS CONSECUTIUS, sempre que la inactivitat no estigui justificada per l'estacionalitat del negoci.",
+   "source": "L18_2020",
+   "article": "Art. 36.1 Llei 18/2020"
+  },
+  {
+   "id": "t152q17",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 34.1 de la Llei 18/2020, en cas de transmissió de l'activitat, el nou titular ha de:",
+   "options": [
+    "Sol·licitar una nova llicència d'activitat",
+    "Comunicar-ho i declarar que manté els requisits",
+    "Esperar l'autorització expressa de l'ajuntament",
+    "Presentar un nou projecte tècnic complet"
+   ],
+   "correct": 1,
+   "explain": "L'art. 34.1 de la Llei 18/2020 obliga qui es converteix en NOU TITULAR a COMUNICAR digitalment les dades a l'administració per mitjà de la Finestreta Única Empresarial i a MANIFESTAR EXPLÍCITAMENT que MANTÉ ELS REQUISITS i condicions de funcionament.",
+   "source": "L18_2020",
+   "article": "Art. 34.1 Llei 18/2020"
+  },
+  {
+   "id": "t152q18",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 35.2 de la Llei 18/2020, una modificació substancial de les condicions d'exercici de l'activitat requereix:",
+   "options": [
+    "Només informar-ne l'ajuntament per escrit",
+    "Cap tràmit si no hi ha obres",
+    "Comunicar de nou tota l'activitat resultant",
+    "Una autorització de la Generalitat"
+   ],
+   "correct": 2,
+   "explain": "L'art. 35 de la Llei 18/2020 distingeix la modificació NO SUBSTANCIAL, de la qual només cal informar, i la MODIFICACIÓ SUBSTANCIAL, que requereix COMUNICAR DE NOU a l'administració les dades sobre TOTA L'ACTIVITAT RESULTANT; el reglament concreta què és substancial.",
+   "source": "L18_2020",
+   "article": "Art. 35.2 Llei 18/2020"
+  },
+  {
+   "id": "t152q19",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 32.4 de la Llei 18/2020, la comunicació d'inici d'activitat en un establiment no es pot presentar fins que:",
+   "options": [
+    "Hagi passat un mes des de la compra del local",
+    "L'ajuntament hagi fet una inspecció inicial",
+    "Hagin signat els veïns de l'edifici",
+    "Acabi favorablement la intervenció prèvia sectorial"
+   ],
+   "correct": 3,
+   "explain": "L'art. 32.4 de la Llei 18/2020 disposa que NO es pot presentar la comunicació d'inici d'activitat en un establiment FINS QUE LA INTERVENCIÓ PRÈVIA establerta per la NORMATIVA SECTORIAL (p. ex. informe previ d'incendis) FINALITZI FAVORABLEMENT.",
+   "source": "L18_2020",
+   "article": "Art. 32.4 Llei 18/2020"
+  },
+  {
+   "id": "t152q20",
+   "theme": 152,
+   "block": 14,
+   "q": "Segons l'art. 36.3 de la Llei 18/2020, el cessament definitiu de l'activitat s'ha de comunicar a l'administració:",
+   "options": [
+    "A través de la Finestreta Única Empresarial",
+    "Només si hi ha deutes tributaris pendents",
+    "Per correu ordinari al Registre Mercantil",
+    "No cal comunicar-lo en cap cas"
+   ],
+   "correct": 0,
+   "explain": "L'art. 36.3 de la Llei 18/2020 obliga els titulars a COMUNICAR el CESSAMENT DEFINITIU de l'activitat a l'administració pels mitjans habilitats per la FINESTRETA ÚNICA EMPRESARIAL, cosa que permet mantenir actualitzat el directori d'establiments.",
+   "source": "L18_2020",
+   "article": "Art. 36.3 Llei 18/2020"
+  },
+  {
+   "id": "t153q11",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 45.1 de la Llei 18/2020, les multes coercitives per executar els actes dictats en aplicació de la llei tenen un import, cadascuna, de:",
+   "options": [
+    "3.001 a 6.000 euros",
+    "150 a 3.000 euros",
+    "1.000 a 10.000 euros",
+    "50 a 500 euros"
+   ],
+   "correct": 1,
+   "explain": "L'art. 45 de la Llei 18/2020 permet imposar MULTES COERCITIVES com a mitjà d'execució forçosa per un import de 150 A 3.000 EUROS cadascuna, llevat que la legislació específica en fixi d'altres; són independents de les sancions i compatibles amb elles.",
+   "source": "L18_2020",
+   "article": "Art. 45 Llei 18/2020"
+  },
+  {
+   "id": "t153q12",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 48.1 de la Llei 18/2020, les infraccions molt greus se sancionen amb multa de:",
+   "options": [
+    "3.001 a 6.000 euros",
+    "150 a 3.000 euros",
+    "6.001 a 20.000 euros",
+    "20.001 a 100.000 euros"
+   ],
+   "correct": 2,
+   "explain": "L'art. 48.1 de la Llei 18/2020 fixa les sancions pecuniàries: infraccions LLEUS de 150 a 3.000 euros, GREUS de 3.001 a 6.000 euros i MOLT GREUS DE 6.001 A 20.000 EUROS, a més de sancions no pecuniàries per a les greus i molt greus.",
+   "source": "L18_2020",
+   "article": "Art. 48.1 Llei 18/2020"
+  },
+  {
+   "id": "t153q13",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 48.2 de la Llei 18/2020, la suspensió temporal de l'activitat per una infracció greu pot ser de fins a:",
+   "options": [
+    "Dos anys",
+    "Un mes",
+    "Un any",
+    "Sis mesos"
+   ],
+   "correct": 3,
+   "explain": "L'art. 48.2 de la Llei 18/2020 preveu com a sanció no pecuniària la SUSPENSIÓ TEMPORAL de l'activitat: en INFRACCIONS GREUS FINS A SIS MESOS i en les molt greus entre sis mesos i dos anys, a més de la impossibilitat de comunicar l'activitat al mateix establiment fins a dos anys.",
+   "source": "L18_2020",
+   "article": "Art. 48.2 Llei 18/2020"
+  },
+  {
+   "id": "t153q14",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 49 de la Llei 18/2020, l'expedient sancionador caduca si no es dicta i notifica resolució expressa en el termini de:",
+   "options": [
+    "Un any des de la incoació",
+    "Sis mesos des de la incoació",
+    "Dos anys des de la incoació",
+    "Tres mesos des de la incoació"
+   ],
+   "correct": 0,
+   "explain": "L'art. 49 de la Llei 18/2020 estableix que, si transcorre UN ANY DES DE LA INCOACIÓ de l'expedient sancionador sense resolució expressa notificada, el procediment CADUCA i s'arxiven les actuacions, excloent-ne les paralitzacions no imputables a l'administració.",
+   "source": "L18_2020",
+   "article": "Art. 49 Llei 18/2020"
+  },
+  {
+   "id": "t153q15",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 48.5 de la Llei 18/2020, les sancions per infraccions greus prescriuen al cap de:",
+   "options": [
+    "Un any",
+    "Dos anys",
+    "Tres anys",
+    "Sis mesos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 48.5 de la Llei 18/2020 fixa la PRESCRIPCIÓ DE LES SANCIONS: les imposades per infraccions molt greus als tres anys, per GREUS ALS DOS ANYS i per lleus a l'any.",
+   "source": "L18_2020",
+   "article": "Art. 48.5 Llei 18/2020"
+  },
+  {
+   "id": "t153q16",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 41.1 de la Llei 18/2020, el control de les administracions sobre l'inici i l'exercici d'activitats econòmiques ha de ser:",
+   "options": [
+    "Exhaustiu i previ a qualsevol activitat",
+    "Discrecional segons el criteri tècnic",
+    "Proporcionat, no discriminatori, transparent i objectiu",
+    "Limitat a les activitats industrials"
+   ],
+   "correct": 2,
+   "explain": "L'art. 41.1 de la Llei 18/2020 exigeix que el CONTROL sobre l'inici i l'exercici d'activitats econòmiques sigui PROPORCIONAT, NO DISCRIMINATORI, TRANSPARENT I OBJECTIU i que estigui vinculat clarament i directament a l'interès general que el justifica.",
+   "source": "L18_2020",
+   "article": "Art. 41.1 Llei 18/2020"
+  },
+  {
+   "id": "t153q17",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 41.3 de la Llei 18/2020, l'administració verifica el compliment dels requisits mitjançant procediments de comprovació de requisits:",
+   "options": [
+    "Només econòmics",
+    "Exclusivament urbanístics",
+    "Únicament fiscals",
+    "Formals i materials"
+   ],
+   "correct": 3,
+   "explain": "L'art. 41.3 de la Llei 18/2020 disposa que l'administració verifica, mitjançant els procediments dels arts. 42 i 43, el compliment dels REQUISITS FORMALS de la llei (documentació de la comunicació) i dels REQUISITS MATERIALS de la normativa sectorial aplicable a l'activitat.",
+   "source": "L18_2020",
+   "article": "Art. 41.3 Llei 18/2020"
+  },
+  {
+   "id": "t153q18",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 83.1 de la Llei 20/2009, les infraccions molt greus relatives a activitats de l'annex I.1 poden comportar una multa de:",
+   "options": [
+    "200.001 a 2.000.000 d'euros",
+    "20.001 a 200.000 euros",
+    "2.000 a 20.000 euros",
+    "50.001 a 150.000 euros"
+   ],
+   "correct": 0,
+   "explain": "L'art. 83.1 de la Llei 20/2009 fixa per a les infraccions de l'art. 80 (annex I.1) multes de 200.001 A 2.000.000 D'EUROS per a les MOLT GREUS, de 20.001 a 200.000 per a les greus i de 2.000 a 20.000 per a les lleus, a més de clausures i inhabilitacions.",
+   "source": "L20_2009",
+   "article": "Art. 83.1 Llei 20/2009"
+  },
+  {
+   "id": "t153q19",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 83.4 de la Llei 20/2009, si la multa és inferior al benefici obtingut per la infracció, la sanció s'ha d'augmentar fins com a mínim:",
+   "options": [
+    "El mateix import del benefici",
+    "El doble de l'import del benefici",
+    "El triple de la multa inicial",
+    "Un 10 % del benefici obtingut"
+   ],
+   "correct": 1,
+   "explain": "L'art. 83.4 de la Llei 20/2009 disposa que, si la quantia de la multa és INFERIOR AL BENEFICI OBTINGUT per haver comès la infracció, s'ha d'augmentar la sanció COM A MÍNIM FINS AL DOBLE DE L'IMPORT amb què s'ha beneficiat l'infractor.",
+   "source": "L20_2009",
+   "article": "Art. 83.4 Llei 20/2009"
+  },
+  {
+   "id": "t153q20",
+   "theme": 153,
+   "block": 14,
+   "q": "Segons l'art. 83.5 de la Llei 20/2009, a més de la sanció, l'infractor està obligat a:",
+   "options": [
+    "Tancar l'activitat definitivament en tots els casos",
+    "Canviar de titular de l'activitat",
+    "Reposar o restaurar les coses a l'estat anterior",
+    "Traslladar l'activitat a un altre municipi"
+   ],
+   "correct": 2,
+   "explain": "L'art. 83.5 de la Llei 20/2009 obliga l'infractor, sens perjudici de la sanció, a REPOSAR O RESTAURAR LES COSES A L'ESTAT ANTERIOR a la infracció i, si escau, a indemnitzar els danys i perjudicis; si no ho fa, se li poden imposar multes coercitives (art. 83.6).",
+   "source": "L20_2009",
+   "article": "Art. 83.5 Llei 20/2009"
+  },
+  {
+   "id": "t154q11",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 50 de la Llei 11/2009, les faltes molt greus en matèria d'espectacles es poden sancionar amb multa de:",
+   "options": [
+    "1.001 a 10.000 euros",
+    "300 a 1.000 euros",
+    "100.001 a 600.000 euros",
+    "10.001 a 100.000 euros"
+   ],
+   "correct": 3,
+   "explain": "L'art. 50 de la Llei 11/2009 fixa per a les FALTES MOLT GREUS una MULTA DE 10.001 A 100.000 EUROS (fins a 200.000 en cas de reincidència), a més del tancament i precinte de l'establiment; les greus, de 1.001 a 10.000 euros, i les lleus, de 300 a 1.000 euros.",
+   "source": "L11_2009",
+   "article": "Art. 50 Llei 11/2009"
+  },
+  {
+   "id": "t154q12",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 51 de la Llei 11/2009, les faltes greus es poden sancionar amb multa de:",
+   "options": [
+    "1.001 a 10.000 euros",
+    "10.001 a 100.000 euros",
+    "300 a 1.000 euros",
+    "3.001 a 30.000 euros"
+   ],
+   "correct": 0,
+   "explain": "L'art. 51 de la Llei 11/2009 sanciona les FALTES GREUS amb MULTA DE 1.001 A 10.000 EUROS i, en cas de reincidència en faltes greus, fins a 20.000 euros, entre d'altres sancions accessòries.",
+   "source": "L11_2009",
+   "article": "Art. 51 Llei 11/2009"
+  },
+  {
+   "id": "t154q13",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 57.1 de la Llei 11/2009, les faltes lleus prescriuen al cap de:",
+   "options": [
+    "Un any",
+    "Sis mesos",
+    "Dos anys",
+    "Tres mesos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 57 de la Llei 11/2009 fixa la PRESCRIPCIÓ DE LES FALTES: molt greus als tres anys, greus als dos anys i LLEUS ALS SIS MESOS; les sancions prescriuen als tres anys, dos anys i un any, respectivament.",
+   "source": "L11_2009",
+   "article": "Art. 57.1 Llei 11/2009"
+  },
+  {
+   "id": "t154q14",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 35.1 de la Llei 11/2009, les llicències i autoritzacions dels establiments oberts al públic tenen una vigència:",
+   "options": [
+    "De cinc anys prorrogables",
+    "D'un any renovable",
+    "Indefinida, llevat que s'estableixi el contrari",
+    "De deu anys improrrogables"
+   ],
+   "correct": 2,
+   "explain": "L'art. 35.1 de la Llei 11/2009 disposa que les llicències i autoritzacions dels ESTABLIMENTS OBERTS AL PÚBLIC tenen VIGÈNCIA INDEFINIDA, llevat que un reglament o la mateixa llicència estableixin el contrari, sens perjudici dels controls periòdics.",
+   "source": "L11_2009",
+   "article": "Art. 35.1 Llei 11/2009"
+  },
+  {
+   "id": "t154q15",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 31.4 de la Llei 11/2009, les llicències o autoritzacions provisionals tenen una vigència màxima de:",
+   "options": [
+    "Sis mesos",
+    "Dos anys",
+    "Tres mesos",
+    "Un any"
+   ],
+   "correct": 3,
+   "explain": "L'art. 31 de la Llei 11/2009 permet atorgar LLICÈNCIES O AUTORITZACIONS PROVISIONALS quan l'acta de control inicial, tot i ser desfavorable, indica que les deficiències no comporten risc greu; tenen una VIGÈNCIA MÀXIMA D'UN ANY i es poden subjectar a fiança.",
+   "source": "L11_2009",
+   "article": "Art. 31.4 Llei 11/2009"
+  },
+  {
+   "id": "t154q16",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 29.4 de la Llei 11/2009, cada establiment obert al públic ha de tenir:",
+   "options": [
+    "Una única llicència o autorització, que pot cobrir diverses activitats",
+    "Una llicència diferent per a cada espectacle",
+    "Dues llicències, una municipal i una autonòmica",
+    "Cap llicència si l'aforament és inferior a 500"
+   ],
+   "correct": 0,
+   "explain": "L'art. 29.4 de la Llei 11/2009 disposa que cada ESTABLIMENT OBERT AL PÚBLIC ha de tenir UNA ÚNICA LLICÈNCIA O AUTORITZACIÓ, que pot donar cobertura a diversos espectacles públics o activitats recreatives en els termes del reglament.",
+   "source": "L11_2009",
+   "article": "Art. 29.4 Llei 11/2009"
+  },
+  {
+   "id": "t154q17",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 42.2 de la Llei 11/2009, els espectacles i activitats de caràcter extraordinari en municipis de més de 50.000 habitants requereixen autorització:",
+   "options": [
+    "De la Generalitat en tots els casos",
+    "Municipal",
+    "Del Ministeri de l'Interior",
+    "Del consell comarcal"
+   ],
+   "correct": 1,
+   "explain": "L'art. 42.2 de la Llei 11/2009 sotmet els espectacles i activitats de CARÀCTER EXTRAORDINARI a autorització de la Generalitat, LLEVAT que es facin en MUNICIPIS DE MÉS DE 50.000 HABITANTS (com Cornellà) o amb motiu de festes i revetlles populars, cas en què l'autorització és MUNICIPAL.",
+   "source": "L11_2009",
+   "article": "Art. 42.2 Llei 11/2009"
+  },
+  {
+   "id": "t154q18",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 29.5 de la Llei 11/2009, qualsevol modificació de l'establiment obert al públic per transformació, reforma o ampliació:",
+   "options": [
+    "Només s'ha de comunicar al cap d'un any",
+    "No requereix cap tràmit",
+    "Està sotmesa a llicència o autorització",
+    "Només necessita el vistiplau dels bombers"
+   ],
+   "correct": 2,
+   "explain": "L'art. 29.5 de la Llei 11/2009 sotmet a LLICÈNCIA O AUTORITZACIÓ qualsevol MODIFICACIÓ de l'establiment obert al públic per transformació, adaptació, reforma, canvi d'emplaçament, ampliació o reducció; no ho és el canvi de distribució o de mobiliari que no afecti les condicions de seguretat.",
+   "source": "L11_2009",
+   "article": "Art. 29.5 Llei 11/2009"
+  },
+  {
+   "id": "t154q19",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 43 de la Llei 11/2009, les autoritzacions d'espectacles en espais oberts al públic són independents:",
+   "options": [
+    "De les normes de seguretat contra incendis",
+    "Del pla d'autoprotecció de l'activitat",
+    "De l'horari fixat per la Generalitat",
+    "Del títol habilitant per usar l'espai, que atorga el seu titular"
+   ],
+   "correct": 3,
+   "explain": "L'art. 43 de la Llei 11/2009 disposa que les autoritzacions d'espectacles i activitats en ESPAIS OBERTS AL PÚBLIC són INDEPENDENTS DEL TÍTOL HABILITANT per utilitzar l'espai, que ha d'atorgar el titular; si és un bé públic, s'aplica la normativa de béns.",
+   "source": "L11_2009",
+   "article": "Art. 43 Llei 11/2009"
+  },
+  {
+   "id": "t154q20",
+   "theme": 154,
+   "block": 14,
+   "q": "Segons l'art. 57.3 de la Llei 11/2009, les sancions per faltes molt greus prescriuen al cap de:",
+   "options": [
+    "Tres anys",
+    "Un any",
+    "Dos anys",
+    "Cinc anys"
+   ],
+   "correct": 0,
+   "explain": "L'art. 57.3 de la Llei 11/2009 estableix que les SANCIONS per faltes MOLT GREUS prescriuen als TRES ANYS, per faltes greus als dos anys i per faltes lleus a l'any.",
+   "source": "L11_2009",
+   "article": "Art. 57.3 Llei 11/2009"
   }
  ]
 }
