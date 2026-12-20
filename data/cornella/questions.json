@@ -4863,7 +4863,7 @@
     "El 25 %"
    ],
    "correct": 3,
-   "explain": "La SUA 1 limita les DISCONTINUÏTATS dels paviments: les irregularitats no poden suposar diferències de nivell de més de 6 mm, i els desnivells de fins a 5 cm s'han de resoldre amb un PENDENT NO SUPERIOR AL 25 %. A més, el sòl no pot tenir perforacions per on passi una esfera de 1,5 cm.",
+   "explain": "La SUA 1 limita les DISCONTINUÏTATS dels paviments: les irregularitats no poden suposar diferències de nivell de més de 4 mm, i els desnivells de fins a 5 cm s'han de resoldre amb un PENDENT NO SUPERIOR AL 25 %. A més, el sòl no pot tenir perforacions per on passi una esfera de 1,5 cm.",
    "source": "CTE",
    "article": "DB SUA 1.2"
   },
@@ -5631,7 +5631,7 @@
     "B"
    ],
    "correct": 3,
-   "explain": "Configuracions del reglament d'establiments industrials: A, ocupa PARCIALMENT un edifici amb altres establiments; B, ocupa TOTALMENT un edifici ADOSSAT o a menys de 3 m d'un altre; C, ocupa totalment un edifici SEPARAT més de 3 m; D i E, ESPAIS OBERTS (parcialment coberts o sense cobrir).",
+   "explain": "Configuracions del RSCIEI (RD 164/2025, annex I): AV/AH, l'establiment ocupa PARCIALMENT un edifici amb altres establiments; B, ocupa TOTALMENT un edifici ADJACENT o a 3 m o menys d'edificis d'un altre establiment; C, edifici separat MÉS DE 3 m; D, ESPAI OBERT. Ja no hi ha configuració E.",
    "source": "RD164_2025",
    "article": "Configuració (annex I)"
   },
@@ -5663,7 +5663,7 @@
     "La distància fins al parc de bombers i l'amplada dels vials d'accés"
    ],
    "correct": 1,
-   "explain": "El NIVELL DE RISC INTRÍNSEC s'avalua a partir de la DENSITAT DE CÀRREGA DE FOC, PONDERADA I CORREGIDA (Qs), expressada en MJ/m², que té en compte la massa i el poder calorífic dels materials, el COEFICIENT DE PERILLOSITAT (Ci) i el COEFICIENT DE RISC D'ACTIVACIÓ (Ra).",
+   "explain": "El NIVELL DE RISC INTRÍNSEC de cada sector o àrea s'avalua a partir de la DENSITAT DE CÀRREGA DE FOC PONDERADA I CORREGIDA (Qs), en MJ/m² (annex I, ap. 3 del RD 164/2025), que té en compte la massa i el poder calorífic dels materials, el COEFICIENT DE PERILLOSITAT Ci i el COEFICIENT R de perillositat de l'activitat.",
    "source": "RD164_2025",
    "article": "Risc intrínsec (annex I)"
   },
@@ -5674,30 +5674,30 @@
    "q": "Els nivells de risc intrínsec dels establiments industrials s'agrupen en:",
    "options": [
     "Lleu, greu i molt greu, amb 6 subnivells",
-    "A, B, C, D i E, sense subnivells",
+    "AV, AH, B, C i D, sense subnivells",
     "Baix, mitjà i alt, amb 8 subnivells",
     "Classe I, II i III, amb 3 subnivells"
    ],
    "correct": 2,
-   "explain": "El reglament classifica el RISC INTRÍNSEC en tres nivells, BAIX, MITJÀ i ALT, subdividits en 8 subnivells (1 i 2 baix; 3, 4 i 5 mitjà; 6, 7 i 8 alt). Les lletres A-E designen la CONFIGURACIÓ de l'establiment, no el risc.",
+   "explain": "La taula 1.3.1 de l'annex I del RD 164/2025 classifica el RISC INTRÍNSEC en tres nivells, BAIX, MITJÀ i ALT, subdividits en 8 subnivells (1 i 2 baix; 3, 4 i 5 mitjà; 6, 7 i 8 alt). Les lletres AV, AH, B, C i D designen la CONFIGURACIÓ, no el risc.",
    "source": "RD164_2025",
-   "article": "Risc intrínsec (annex I)"
+   "article": "Annex I, taula 1.3.1"
   },
   {
    "id": "t119q6",
    "theme": 119,
    "block": 9,
-   "q": "En el càlcul de la càrrega de foc d'un establiment industrial, el coeficient Ra expressa:",
+   "q": "En el càlcul de la càrrega de foc del RD 164/2025, el coeficient R expressa:",
    "options": [
     "La resistència al foc de l'estructura",
     "La relació entre àrea i alçada del sector",
     "El rendiment dels sistemes d'extinció",
-    "El risc d'activació inherent a l'activitat"
+    "La perillositat inherent a l'activitat"
    ],
    "correct": 3,
-   "explain": "En la fórmula de la càrrega de foc ponderada i corregida, Ci és el COEFICIENT DE PERILLOSITAT dels combustibles (segons la seva combustibilitat) i Ra el COEFICIENT DE RISC D'ACTIVACIÓ, que depèn del perill que l'activitat iniciï un incendi (baix, mitjà o alt).",
+   "explain": "A l'annex I del RD 164/2025, Ci pondera la PERILLOSITAT PER COMBUSTIBILITAT de cada material i R CORREGEIX EL GRAU DE PERILLOSITAT INHERENT A L'ACTIVITAT (producció, reparació, emmagatzematge): 0,8, 1, 1,4 o 1,8 segons la taula 1.3.4. Substitueix l'antic coeficient d'activació Ra del RD 2267/2004.",
    "source": "RD164_2025",
-   "article": "Risc intrínsec (annex I)"
+   "article": "Annex I, ap. 3.2.1 i taula 1.3.4"
   },
   {
    "id": "t119q7",
@@ -5711,7 +5711,7 @@
     "La qualificació urbanística del sòl i l'edificabilitat de la parcel·la"
    ],
    "correct": 0,
-   "explain": "Els requisits constructius del reglament (entre ells, la SUPERFÍCIE MÀXIMA DE CADA SECTOR, l'estabilitat al foc de l'estructura i la resistència dels elements delimitadors) es fixen en funció de la CONFIGURACIÓ (A-E) i del NIVELL DE RISC INTRÍNSEC; algunes combinacions no estan permeses.",
+   "explain": "La taula 2.1.1 de l'annex II del RD 164/2025 fixa la SUPERFÍCIE MÀXIMA DE CADA SECTOR segons la CONFIGURACIÓ (AV, AH, B, C) i el NIVELL DE RISC INTRÍNSEC; també la resistència al foc dels elements delimitadors i de l'estructura (taules 2.1.2 i 2.5.1). Algunes combinacions no s'admeten, com el risc alt en configuració AV.",
    "source": "RD164_2025",
    "article": "Requisits constructius (annex II)"
   },
@@ -5751,17 +5751,17 @@
    "id": "t119q10",
    "theme": 119,
    "block": 9,
-   "q": "La configuració que, pel seu risc de propagació a tercers, és la més desfavorable dels establiments en edificis tancats és:",
+   "q": "La configuració més desfavorable del RD 164/2025, que no admet sectors de risc alt, és:",
    "options": [
     "La B",
     "La C",
-    "La E",
-    "La A"
+    "La D",
+    "La AV"
    ],
    "correct": 3,
-   "explain": "La CONFIGURACIÓ A (l'establiment ocupa una part d'un edifici on hi ha altres establiments) és la més desfavorable, perquè un incendi pot afectar directament tercers; per això limita molt les superfícies de sector i no admet nivells de risc alts. La C, amb separació de més de 3 m, és la més favorable dels edificis tancats.",
+   "explain": "La CONFIGURACIÓ AV (l'establiment ocupa part d'un edifici amb altres establiments, separats en vertical) és la més desfavorable: la taula 2.1.1 de l'annex II la limita a sectors petits i NO ADMET el risc ALT (ni el mitjà en soterrani). La C, amb més de 3 m de separació, és la més favorable dels edificis.",
    "source": "RD164_2025",
-   "article": "Configuració (annex I)"
+   "article": "Annex II, taula 2.1.1"
   },
   {
    "id": "t120q1",
@@ -6375,7 +6375,7 @@
    "id": "t124q9",
    "theme": 124,
    "block": 10,
-   "q": "Segons la ITC-BT-28, es consideren locals de pública concurrència, a més dels d'espectacles i de reunió, els locals amb una ocupació prevista de més de:",
+   "q": "Segons la ITC-BT-28, una biblioteca, un centre d'ensenyament o un gimnàs són locals de pública concurrència quan la seva ocupació prevista és de més de:",
    "options": [
     "25 persones",
     "100 persones",
@@ -6383,7 +6383,7 @@
     "200 persones"
    ],
    "correct": 2,
-   "explain": "La ITC-BT-28 s'aplica als locals d'ESPECTACLES i activitats recreatives, de REUNIÓ, treball i usos sanitaris i, en general, a qualsevol local amb una capacitat d'ocupació de MÉS DE 50 PERSONES. Aquests locals requereixen projecte i inspecció inicial i periòdica.",
+   "explain": "La ITC-BT-28 (ap. 1) inclou SEMPRE els locals d'espectacles i molts de reunió (bars, restaurants, hotels, aparcaments de més de 5 vehicles...), i, si l'OCUPACIÓ PREVISTA supera 50 PERSONES, biblioteques, centres d'ensenyament, consultoris, comerços, oficines amb públic, gimnasos, sales d'exposicions i centres culturals (1 persona per cada 0,8 m² útils). Els locals no llistats ho són a partir de 100 persones.",
    "source": "REBT",
    "article": "ITC-BT-28, ap. 1"
   },
@@ -6495,7 +6495,7 @@
     "100 kW"
    ],
    "correct": 1,
-   "explain": "La ITC-BT-52 va afegir a la taula de la ITC-BT-04 les instal·lacions de RECÀRREGA DE VEHICLES ELÈCTRICS de potència superior a 50 kW com a instal·lacions que requereixen PROJECTE signat per tècnic competent; per sota, n'hi ha prou amb la memòria tècnica de disseny.",
+   "explain": "La ITC-BT-52 va afegir a la taula de la ITC-BT-04 les instal·lacions de RECÀRREGA DE VEHICLES ELÈCTRICS de potència superior a 50 kW com a instal·lacions que requereixen PROJECTE signat per tècnic competent; també les situades a l'EXTERIOR de més de 10 kW i, sense límit, les que inclouen estacions de MODE 4; per sota, n'hi ha prou amb la memòria tècnica de disseny.",
    "source": "REBT",
    "article": "ITC-BT-04 i ITC-BT-52"
   },
@@ -7815,15 +7815,15 @@
    "id": "t133q9",
    "theme": 133,
    "block": 11,
-   "q": "La contribució renovable mínima del 70 % de la demanda d'ACS (HE 4) s'exigeix quan la demanda supera:",
+   "q": "La contribució renovable mínima per a l'ACS de l'HE 4 és del 70 %, però es pot reduir al 60 % quan la demanda d'ACS és:",
    "options": [
-    "5.000 l/dia",
-    "1.000 l/dia",
-    "2.000 l/dia",
-    "10.000 l/dia"
+    "Inferior a 5.000 l/dia",
+    "Inferior a 1.000 l/dia",
+    "Inferior a 2.000 l/dia",
+    "Inferior a 10.000 l/dia"
    ],
    "correct": 0,
-   "explain": "L'HE 4 eleva la contribució renovable mínima del 60 % al 70 % quan la DEMANDA D'ACS supera 5.000 l/dia, cas freqüent en grans equipaments (poliesportius, piscines, residències). La mateixa exigència s'aplica a la climatització de les piscines cobertes.",
+   "explain": "L'apartat 3.1 de l'HE 4 (RD 732/2019) exigeix cobrir amb renovables COM A MÍNIM EL 70 % de la demanda anual d'ACS i de climatització de piscines cobertes, i permet REDUIR-HO AL 60 % quan la demanda d'ACS és INFERIOR A 5.000 l/dia. L'HE 4 s'aplica als edificis amb una demanda superior a 100 l/dia.",
    "source": "CTE",
    "article": "DB HE 4"
   },
@@ -11695,7 +11695,7 @@
     "°C/min"
    ],
    "correct": 2,
-   "explain": "La densitat de càrrega de foc ponderada i corregida (Qs) s'expressa en MJ/m² (o Mcal/m²): és l'energia calorífica que alliberarien els combustibles del sector, ponderada per la perillositat i el risc d'activació, dividida per la superfície construïda del sector.",
+   "explain": "La densitat de càrrega de foc ponderada i corregida (Qs) s'expressa en MJ/m²: és l'energia que alliberarien els materials combustibles del sector o àrea, ponderada pel coeficient Ci i corregida pel coeficient R de l'activitat, dividida per la superfície (annex I del RD 164/2025).",
    "source": "RD164_2025",
    "article": "Càrrega de foc"
   },
@@ -11703,15 +11703,15 @@
    "id": "t158q2",
    "theme": 158,
    "block": 14,
-   "q": "En la fórmula Qs = (Σ Gi · qi · Ci / A) · Ra, el terme qi representa:",
+   "q": "En la fórmula Qs = Σ Gi · qi · Ci · R / A del RD 164/2025, el terme qi representa:",
    "options": [
     "La quantitat d'aigua d'extinció necessària",
     "La superfície ocupada per cada combustible",
-    "El coeficient de risc d'activació del sector",
+    "El coeficient de perillositat de l'activitat",
     "El poder calorífic de cada combustible"
    ],
    "correct": 3,
-   "explain": "Gi és la massa de cada combustible (kg) i qi el seu PODER CALORÍFIC (MJ/kg); el producte dona l'energia alliberada. Ci pondera la perillositat per combustibilitat, A és la superfície del sector i Ra el risc d'activació de l'activitat.",
+   "explain": "Gi és la massa de cada material combustible (kg) i qi el seu PODER CALORÍFIC (MJ/kg); el producte dona l'energia alliberada. Ci pondera la perillositat per combustibilitat, R la perillositat de l'activitat i A és la superfície del sector o àrea (annex I, ap. 3.2.1).",
    "source": "RD164_2025",
    "article": "Fórmula de càlcul"
   },
@@ -11719,33 +11719,33 @@
    "id": "t158q3",
    "theme": 158,
    "block": 14,
-   "q": "El coeficient de risc d'activació Ra d'una activitat amb risc d'activació alt pren el valor de:",
+   "q": "Quin valor pren el coeficient R (RD 164/2025) en un sector on es fan habitualment treballs amb flama oberta, sense apilaments alts?",
    "options": [
-    "3,0",
+    "1,4",
     "1,0",
-    "1,5",
-    "2,0"
+    "1,8",
+    "0,8"
    ],
    "correct": 0,
-   "explain": "El coeficient Ra expressa el risc d'activació inherent a l'activitat: 1,0 si és BAIX, 1,5 si és MITJÀ i 3,0 si és ALT. Multiplica la densitat de càrrega de foc i pot fer canviar de nivell de risc un sector amb poca càrrega però amb una activitat perillosa.",
+   "explain": "La taula 1.3.4 de l'annex I del RD 164/2025 fixa R = 0,8 per a magatzems baixos (fins a 2,5 m) i petits (menys de 50 m²), R = 1 per defecte, R = 1,4 quan augmenta la probabilitat d'ignició (treballs amb CHISPES o FLAMES) o hi ha apilaments de més de 5 m en 100 m² o més, i R = 1,8 si es donen totes dues situacions.",
    "source": "RD164_2025",
-   "article": "Coeficient Ra"
+   "article": "Annex I, taula 1.3.4"
   },
   {
    "id": "t158q4",
    "theme": 158,
    "block": 14,
-   "q": "El coeficient de perillositat per combustibilitat Ci d'un producte de perillositat alta és:",
+   "q": "Quin coeficient Ci correspon a un material no fumigen de grau de perill 1 (el més perillós) segons la taula 1.3.2 del RD 164/2025?",
    "options": [
-    "1,0",
-    "1,6",
-    "1,3",
-    "3,0"
+    "1,00",
+    "1,60",
+    "1,20",
+    "1,40"
    ],
    "correct": 1,
-   "explain": "El coeficient Ci pondera la perillositat dels combustibles segons la seva combustibilitat (per exemple, el punt d'inflamació dels líquids): 1,0 per a perillositat BAIXA, 1,3 per a MITJANA i 1,6 per a ALTA.",
+   "explain": "La taula 1.3.2 del RD 164/2025 gradua Ci segons les frases H del Reglament CLP: GRAU 1 (p. ex. explosius) 1,60; grau 2, 1,40; grau 3, 1,20; graus 4 i 5, 1,00. Si el material és fumigen, els valors augmenten (1,92, 1,68, 1,44 i 1,20). Substitueix l'antiga escala 1,0 / 1,3 / 1,6.",
    "source": "RD164_2025",
-   "article": "Coeficient Ci"
+   "article": "Annex I, taula 1.3.2"
   },
   {
    "id": "t158q5",
@@ -11759,9 +11759,9 @@
     "Potència elèctrica instal·lada a l'enllumenat interior"
    ],
    "correct": 2,
-   "explain": "En EMMAGATZEMATGE, Qs = (Σ qvi · Ci · hi · si / A) · Ra, on qvi és la càrrega de foc per m³ del producte emmagatzemat, hi l'ALTURA d'emmagatzematge i si la superfície que ocupa. Per a activitats de producció s'utilitza qsi per unitat de superfície.",
+   "explain": "En EMMAGATZEMATGE, el RD 164/2025 (annex I, ap. 3.2.3) fa servir Qs = Σ qvi · Ci · hi · Si · R / A, on qvi és la càrrega de foc per m³ (valor brut o net segons si Si inclou els passadissos), hi l'ALTURA d'emmagatzematge i Si la superfície. Per a zones de fabricació s'utilitza qsi per unitat de superfície.",
    "source": "RD164_2025",
-   "article": "Emmagatzematge"
+   "article": "Annex I, ap. 3.2.3"
   },
   {
    "id": "t158q6",
@@ -11775,25 +11775,25 @@
     "Baix"
    ],
    "correct": 3,
-   "explain": "El nivell BAIX arriba fins a 850 MJ/m² (subnivell 1 fins a 425 i subnivell 2 de 425 a 850); el MITJÀ va de 850 a 2.550 MJ/m² i l'ALT supera els 2.550 MJ/m². Amb 600 MJ/m², el sector és de risc baix, subnivell 2.",
+   "explain": "Segons la taula 1.3.1 del RD 164/2025, el nivell BAIX arriba fins a 850 MJ/m² (subnivell 1 fins a 425 i subnivell 2 de 425 a 850); el MITJÀ va de 850 a 3.400 MJ/m² i l'ALT supera els 3.400 MJ/m². Amb 600 MJ/m², el sector és de risc baix, subnivell 2.",
    "source": "RD164_2025",
-   "article": "Nivell de risc intrínsec"
+   "article": "Annex I, taula 1.3.1"
   },
   {
    "id": "t158q7",
    "theme": 158,
    "block": 14,
-   "q": "El nivell de risc intrínsec d'un establiment industrial format per diversos sectors s'obté:",
+   "q": "Segons la taula 1.3.1 del RD 164/2025, quin rang de Qs correspon al nivell de risc intrínsec mitjà?",
    "options": [
-    "Fent la mitjana dels Qs dels sectors ponderada per les seves superfícies",
-    "Prenent sempre el Qs del sector més petit de l'establiment industrial",
-    "Sumant els Qs de tots els sectors sense tenir en compte la superfície",
-    "Aplicant directament el nivell del sector on hi ha les oficines"
+    "De més de 850 fins a 3.400 MJ/m²",
+    "De més de 425 fins a 850 MJ/m²",
+    "De més de 850 fins a 2.550 MJ/m²",
+    "De més de 3.400 fins a 6.800 MJ/m²"
    ],
    "correct": 0,
-   "explain": "El risc intrínsec de l'ESTABLIMENT es calcula com Qe = Σ Qsi · Ai / Σ Ai, és a dir, la mitjana de les densitats de càrrega de foc dels sectors ponderada per les seves superfícies. Cada sector, però, conserva el seu propi nivell per fixar-ne els requisits.",
+   "explain": "El RD 164/2025 amplia el RISC MITJÀ (subnivells 3, 4 i 5) fins a 3.400 MJ/m²: 850-1.275, 1.275-1.700 i 1.700-3.400. L'antic RD 2267/2004 el limitava a 2.550 MJ/m². El risc alt va de 3.400 a 6.800 (6), de 6.800 a 13.600 (7) i més de 13.600 MJ/m² (8).",
    "source": "RD164_2025",
-   "article": "Risc de l'establiment"
+   "article": "Annex I, taula 1.3.1"
   },
   {
    "id": "t158q8",
@@ -11807,7 +11807,7 @@
     "El valor cadastral de la nau i la seva antiguitat en anys"
    ],
    "correct": 1,
-   "explain": "El reglament fixa la SUPERFÍCIE MÀXIMA de cada sector d'incendi en funció de la CONFIGURACIÓ (A, B, C, D, E) i del NIVELL DE RISC INTRÍNSEC; alguns nivells no són admissibles en determinades configuracions (per exemple, risc alt en configuració A).",
+   "explain": "La taula 2.1.1 de l'annex II del RD 164/2025 fixa la SUPERFÍCIE MÀXIMA de cada sector segons la CONFIGURACIÓ (AV, AH, B, C) i el NIVELL DE RISC INTRÍNSEC; alguns nivells no s'admeten en determinades configuracions (per exemple, el risc alt en configuració AV).",
    "source": "RD164_2025",
    "article": "Sectorització"
   },
@@ -11835,11 +11835,11 @@
    "options": [
     "Redueix la superfície útil i, per tant, la càrrega de foc",
     "Fa innecessaris els ruixadors automàtics del magatzem",
-    "Canvia la configuració de l'establiment de tipus A a tipus E",
+    "Canvia la configuració de l'establiment de tipus AV a tipus D",
     "Augmenta la càrrega de foc i pot canviar el nivell de risc"
    ],
    "correct": 3,
-   "explain": "En emmagatzematge, la càrrega de foc és proporcional al volum i a l'ALTURA d'apilament (hi); un augment pot elevar el nivell de risc intrínsec i fer exigibles noves mesures (sectorització, ruixadors, eliminació de fums). Per això cal comunicar els canvis i revisar el projecte.",
+   "explain": "En emmagatzematge, la càrrega de foc és proporcional al volum i a l'ALTURA d'apilament (hi), i els apilaments de més de 5 m en 100 m² o més poden elevar el coeficient R a 1,4 (taula 1.3.4); això pot fer pujar el nivell de risc i exigir noves mesures. Les modificacions significatives requereixen projecte (art. 10).",
    "source": "RD164_2025",
    "article": "Canvis en l'activitat"
   },
@@ -13247,9 +13247,9 @@
     "Retirada del permís"
    ],
    "correct": 0,
-   "explain": "L'art. 15 de l'ordenança remet a la infracció GREU de l'art. 76.z3 del TRLSV, amb MULTA DE 200 EUROS, que s'incrementa un 30 % en cas de reincidència; els ingressos es destinen a la mobilitat sostenible.",
+   "explain": "L'art. 14 de l'ordenança remet a la infracció GREU de l'art. 76.z3 del TRLSV, amb MULTA DE 200 EUROS, que s'incrementa un 30 % en cas de reincidència; els ingressos es destinen a la mobilitat sostenible.",
    "source": "ORDZBECORN",
-   "article": "Art. 15"
+   "article": "Art. 14"
   },
   {
    "id": "t170q9",

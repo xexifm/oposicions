@@ -1793,7 +1793,7 @@ El Document bàsic SUA (Seguretat d'utilització i accessibilitat) del CTE despl
 *Les zones interiors amb pendent igual o superior al 6 % i les escales pugen una classe.*
 
 ### 4. SUA 1: discontinuïtats i desnivells
-- Les imperfeccions o irregularitats del paviment no poden suposar una diferència de nivell de més de 6 mm.
+- Les imperfeccions o irregularitats del paviment no poden suposar una diferència de nivell de més de 4 mm.
 - Els desnivells que no excedeixin 5 cm s'han de resoldre amb un pendent que no superi el 25 %.
 - En zones de circulació, el sòl no pot tenir perforacions per on es pugui introduir una esfera de 1,5 cm de diàmetre.
 - Cal BARRERA DE PROTECCIÓ als desnivells superiors a 55 cm (llevat que la disposició constructiva faci molt improbable la caiguda).
@@ -1820,7 +1820,7 @@ El Document bàsic SUA (Seguretat d'utilització i accessibilitat) del CTE despl
 ### Punts clau
 - **SUA**: Art. 12 part I CTE: danys immediats + accessibilitat; 9 seccions: caigudes, impacte, immobilització, il·luminació, alta ocupació, ofegament, vehicles, llamp, accessibilitat
 - **Relliscositat**: Classe 1: interiors secs; 2: interiors humits; 3: exteriors, piscines i dutxes; Pendent ≥ 6 %: una classe més
-- **Desnivells**: Irregularitats ≤ 6 mm; desnivell ≤ 5 cm amb pendent ≤ 25 %; Barrera si desnivell > 55 cm; Barrera 0,90 m (fins a 6 m de cota) o 1,10 m; esfera de 10 cm
+- **Desnivells**: Irregularitats ≤ 4 mm; desnivell ≤ 5 cm amb pendent ≤ 25 %; Barrera si desnivell > 55 cm; Barrera 0,90 m (fins a 6 m de cota) o 1,10 m; esfera de 10 cm
 - **Escales i rampes**: Estesa ≥ 28 cm; contrapetja 13-17,5 cm; 54 ≤ 2C+H ≤ 70; Mínim 3 esglaons; màxim 3,20 m per tram; Rampes ≤ 12 %; accessibles 10/8/6 %
 
 ---
@@ -2110,7 +2110,7 @@ La LLEI 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d'incendi
 | Aparcament sota edifici | > 1.000 m² o dues o més plantes sota rasant |
 | Qualsevol ús | Altura d'evacuació igual o superior a 28 m |
 | Túnels de carretera i ferroviaris | A partir de 400 m de longitud |
-| Industrial i magatzems (annex 2) | Segons el tipus d'establiment i el risc intrínsec del sector (p. ex. risc alt: tipus A sempre, tipus B ≥ 150 m², tipus C ≥ 300 m²) |
+| Industrial i magatzems (annex 2) | Segons el tipus d'establiment i el risc intrínsec del sector (p. ex. risc alt: tipus AV sempre, AH ≥ 150 m², B ≥ 300 m², C ≥ 1.500 m²; tipus D mai) |
 *També hi ha els càmpings a menys de 500 m de terreny forestal, els ports i aeroports, els centres penitenciaris i les estacions de transport sota rasant o de més de 500 persones.*
 
 ### 6. Inspecció i règim sancionador (arts. 26-39)
@@ -2134,32 +2134,31 @@ La LLEI 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d'incendi
 
 Normes: **RD164_2025** (RD 164/2025, Reglament de seguretat contra incendis en els establiments industrials); **RD513_2017** (RD 513/2017, Reglament d'instal·lacions de protecció contra incendis).
 
-Els ESTABLIMENTS INDUSTRIALS (indústries, magatzems, tallers) no es regeixen pel DB SI del CTE, sinó pel REGLAMENT DE SEGURETAT CONTRA INCENDIS EN ELS ESTABLIMENTS INDUSTRIALS, aprovat pel RD 164/2025, que substitueix el RD 2267/2004. El reglament caracteritza cada establiment per la seva CONFIGURACIÓ respecte de l'entorn i pel seu NIVELL DE RISC INTRÍNSEC, i en funció d'aquests dos paràmetres fixa els requisits constructius i les instal·lacions. Per a l'enginyer d'activitats és la base dels informes de llicència d'indústries i magatzems (vegeu també el tema 158).
+Els ESTABLIMENTS INDUSTRIALS (activitats industrials, magatzems industrials, tallers de reparació de vehicles i els seus serveis auxiliars) no es regeixen pel DB SI del CTE, sinó pel REGLAMENT DE SEGURETAT CONTRA INCENDIS EN ELS ESTABLIMENTS INDUSTRIALS (RSCIEI), aprovat pel RD 164/2025, de 4 de març, que substitueix el RD 2267/2004. El nou reglament caracteritza cada edifici o espai per la seva CONFIGURACIÓ (AV, AH, B, C o D) i cada sector o àrea d'incendi pel seu NIVELL DE RISC INTRÍNSEC, amb una metodologia de càlcul renovada (coeficient R, nous graus de Ci i nous llindars). Els establiments existents no s'han d'adaptar, però sí que els afecten el manteniment, les inspeccions i el règim sancionador.
 
-### 1. Àmbit d'aplicació
-- S'aplica als ESTABLIMENTS INDUSTRIALS: activitats industrials, magatzems industrials, tallers de reparació i estacionaments de vehicles destinats al servei de transport de persones o mercaderies, i altres activitats que el reglament inclou.
-- També s'aplica a les zones d'ús industrial integrades en establiments d'altres usos quan superen els llindars del reglament.
+### 1. Àmbit d'aplicació (art. 2)
+- S'aplica als establiments d'ÚS PRINCIPAL INDUSTRIAL: activitats industrials (art. 3.1 de la Llei 21/1992, d'indústria), MAGATZEMS INDUSTRIALS, TALLERS DE REPARACIÓ DE VEHICLES i els seus serveis auxiliars o complementaris.
+- Exclosos: instal·lacions nuclears i radioactives, extracció de minerals, activitats agràries i ramaderes, usos militars i instal·lacions de servei ferroviàries.
 - Els usos no industrials (administratiu, comercial, pública concurrència) es regeixen pel DB SI del CTE.
 - Les INSTAL·LACIONS de protecció contra incendis que exigeix el reglament s'executen i mantenen segons el RD 513/2017 (RIPCI).
 
-### 2. Configuració de l'establiment
+### 2. Configuració (annex I, ap. 1)
 | Tipus | Configuració |
 |---|---|
-| A | L'establiment OCUPA PARCIALMENT un edifici on hi ha altres establiments, d'ús industrial o no |
-| B | Ocupa TOTALMENT un edifici ADOSSAT a un altre o a menys de 3 m d'un altre edifici |
-| C | Ocupa totalment un edifici SEPARAT més de 3 m de l'edifici més proper d'altres establiments |
-| D | Ocupa un ESPAI OBERT, que pot estar cobert parcialment |
-| E | Ocupa un ESPAI OBERT sense cobrir o cobert fins a un percentatge limitat |
-*La configuració A és la més desfavorable (convivència amb altres establiments); la C, la més favorable dels edificis tancats.*
+| A (AV / AH) | L'establiment OCUPA PARCIALMENT un edifici amb altres establiments; AV si la separació és en vertical i AH si és en horitzontal (si es barregen, AV) |
+| B | Ocupa TOTALMENT un edifici amb estructura i tancament independents, ADJACENT o a 3 m o menys d'edificis d'un altre establiment |
+| C | Ocupa totalment un o diversos edificis a MÉS DE 3 m de l'edifici més proper d'altres establiments, espai lliure de combustibles |
+| D | ESPAI OBERT, descobert o cobert sense tancaments laterals suficients (àrea lateral oberta mínima segons superfície i altura) |
+*Desapareix l'antiga configuració E. L'AV és la més desfavorable: no admet risc mitjà ni alt en planta soterrani i no admet risc alt.*
 
-### 3. Nivell de risc intrínsec
-- Es determina per a cada SECTOR o àrea d'incendi i per a l'establiment a partir de la DENSITAT DE CÀRREGA DE FOC, PONDERADA I CORREGIDA (Qs), en MJ/m².
-- Hi ha tres nivells, BAIX, MITJÀ i ALT, subdividits en 8 subnivells (1-2 baix, 3-5 mitjà, 6-8 alt).
-- El càlcul té en compte la massa i el poder calorífic dels combustibles, un COEFICIENT DE PERILLOSITAT segons la combustibilitat (Ci) i un COEFICIENT DE RISC D'ACTIVACIÓ (Ra) segons l'activitat.
-- En magatzems, el càlcul es fa a partir del volum emmagatzemat i de l'altura d'emmagatzematge.
+### 3. Nivell de risc intrínsec (annex I, ap. 3)
+- Es determina per a cada SECTOR (edificis) o ÀREA d'incendi (espais oberts) a partir de la DENSITAT DE CÀRREGA DE FOC PONDERADA I CORREGIDA (Qs), en MJ/m².
+- Tres nivells i 8 subnivells: BAIX 1-2 (fins a 850 MJ/m²), MITJÀ 3-5 (fins a 3.400 MJ/m²) i ALT 6-8 (més de 3.400 MJ/m²).
+- Qs = Σ Gi · qi · Ci · R / A, amb el COEFICIENT Ci de perillositat per combustibilitat (de 1,60 a 1,00 segons el grau de perill, més alt si el material és fumigen) i el COEFICIENT R de perillositat de l'activitat (0,8, 1, 1,4 o 1,8).
+- Mètodes alternatius: densitats tabulades per a zones de FABRICACIÓ (qsi) i per a zones d'EMMAGATZEMATGE (qvi per volum i altura), o combinats.
 
 ### 4. Requisits constructius
-- La SUPERFÍCIE MÀXIMA de cada sector d'incendi depèn de la configuració i del nivell de risc; certs nivells són incompatibles amb determinades configuracions (per exemple, el risc alt en configuració A).
+- La SUPERFÍCIE MÀXIMA de cada sector d'incendi depèn de la configuració i del nivell de risc; certs nivells són incompatibles amb determinades configuracions (per exemple, el risc alt en configuració AV).
 - Es fixa l'ESTABILITAT AL FOC dels elements estructurals portants i la RESISTÈNCIA AL FOC dels elements delimitadors de sectors.
 - Condicions de REACCIÓ AL FOC dels materials, d'EVACUACIÓ (ocupació, sortides, recorreguts) i de VENTILACIÓ I ELIMINACIÓ DE FUMS.
 - Les instal·lacions tècniques (elèctriques, climatització) han de complir els seus reglaments i no han d'afavorir la propagació.
@@ -2169,17 +2168,17 @@ Els ESTABLIMENTS INDUSTRIALS (indústries, magatzems, tallers) no es regeixen pe
 - ENLLUMENAT D'EMERGÈNCIA i SENYALITZACIÓ de les vies d'evacuació i dels mitjans manuals.
 - Les instal·lacions les ha de fer i mantenir una empresa habilitada, amb els equips certificats (RD 513/2017).
 
-### 6. Tramitació i inspeccions
-- L'establiment ha de presentar PROJECTE o documentació tècnica justificativa del compliment del reglament, signats per tècnic competent, davant l'òrgan competent de la comunitat autònoma, com a requisit per a la posada en marxa.
-- A Catalunya, aquesta documentació s'integra en el règim d'intervenció de l'activitat (llicència o comunicació ambiental, tema 151) i en el control de prevenció d'incendis (tema 118).
-- Els establiments estan sotmesos a INSPECCIONS PERIÒDIQUES per organismes de control, amb periodicitat més curta com més alt és el risc intrínsec.
-- El titular ha de conservar la documentació i comunicar les ampliacions o els canvis d'activitat que alterin el nivell de risc.
+### 6. Projecte, posada en servei i inspeccions (arts. 10-13)
+- Cal PROJECTE redactat i signat per tècnic titulat competent (art. 10), integrat si escau en el projecte d'edificació o en la memòria de la llicència.
+- La POSADA EN SERVEI es fa per COMUNICACIÓ a l'òrgan competent en indústria (o declaració responsable si ho estableix la comunitat autònoma), amb el projecte, el certificat del tècnic i la documentació del RIPCI (art. 11).
+- Si els sectors de risc MITJÀ i ALT sumen 1.000 m² o més, cal ACTA D'INSPECCIÓ INICIAL d'un organisme de control (art. 11.1.c).
+- INSPECCIONS PERIÒDIQUES per organisme de control com a mínim CADA 5 ANYS (art. 13). A Catalunya s'integren amb la intervenció ambiental (tema 151) i amb la Llei 3/2010 (tema 118).
 
 ### Punts clau
-- **Àmbit**: RD 164/2025 (substitueix el RD 2267/2004); Indústries, magatzems, tallers; Altres usos: DB SI del CTE
-- **Configuració**: A: part d'un edifici amb altres establiments; B: edifici adossat o a < 3 m · C: edifici a > 3 m; D i E: espais oberts
-- **Risc intrínsec**: Qs ponderada i corregida (MJ/m²); Baix (1-2), mitjà (3-5), alt (6-8); Coeficients Ci (perillositat) i Ra (activació)
-- **Requisits**: Superfície de sector segons configuració i risc; Estabilitat i resistència al foc, evacuació, fums; Instal·lacions segons RIPCI; inspeccions periòdiques
+- **Àmbit**: RD 164/2025 (substitueix el RD 2267/2004); Indústries, magatzems, tallers de vehicles; Altres usos: DB SI del CTE
+- **Configuració**: AV / AH: part d'un edifici (vertical / horitzontal); B: edifici adjacent o a ≤ 3 m · C: a > 3 m; D: espai obert (ja no hi ha E)
+- **Risc intrínsec**: Baix ≤ 850, mitjà ≤ 3.400, alt > 3.400 MJ/m²; Coeficients Ci (1,60-1,00) i R (0,8-1,8)
+- **Tràmit**: Projecte i comunicació de posada en servei; Inspecció inicial si risc mitjà/alt ≥ 1.000 m²; Inspeccions periòdiques cada 5 anys
 
 ---
 
@@ -2467,7 +2466,7 @@ Aquest tema segueix el camí de l'energia des de la xarxa de la distribuïdora f
 - L'ESQUEMA UNIFILAR representa la instal·lació amb una sola línia per circuit: proteccions, seccions, longituds, potències i caigudes de tensió.
 
 ### 5. Locals de pública concurrència (ITC-BT-28)
-- Àmbit: locals d'ESPECTACLES i activitats recreatives, de REUNIÓ, treball i usos sanitaris, i en general locals amb una ocupació prevista de MÉS DE 50 PERSONES.
+- Àmbit: locals d'ESPECTACLES i activitats recreatives, de REUNIÓ, treball i usos sanitaris; biblioteques, escoles, comerços, gimnasos i similars si l'ocupació prevista supera 50 PERSONES (1 persona/0,8 m²) i qualsevol altre local de més de 100 persones.
 - Requereixen PROJECTE i INSPECCIÓ INICIAL i periòdica (ITC-BT-04 i 05).
 - SUBMINISTRAMENTS COMPLEMENTARIS segons l'activitat: de SOCORS (com a mínim el 15 % de la potència contractada) o de RESERVA (com a mínim el 25 %).
 - ENLLUMENAT D'EMERGÈNCIA amb autonomia mínima d'1 hora: enllumenat d'EVACUACIÓ d'1 lux als recorreguts, ANTIPÀNIC de 0,5 lux i 5 lux als punts amb equips de seguretat i quadres.
@@ -2477,7 +2476,7 @@ Aquest tema segueix el camí de l'energia des de la xarxa de la distribuïdora f
 - **Previsió**: Habitatge 5.750 W (bàsica) o 9.200 W (elevada); Comercial/oficines 100 W/m², mínim 3.450 W; Garatge 10 (natural) o 20 W/m² (forçada)
 - **Enllaç**: Escomesa (distribuïdora) → CGP → LGA → comptadors → DI → DGCP; Comptadors en local si > 16; DI ≥ 6 mm² Cu
 - **Caigudes**: LGA 0,5 / 1 %; DI 1 / 0,5 / 1,5 %; Interior: habitatge 3 %; altres 3 % enllumenat i 5 % força
-- **Pública concurrència**: > 50 persones; Socors ≥ 15 %; reserva ≥ 25 %; Emergència 1 h; evacuació 1 lux; antipànic 0,5 lux; Màxim 1/3 de làmpades per circuit
+- **Pública concurrència**: Llista: > 50 persones; altres: > 100; Socors ≥ 15 %; reserva ≥ 25 %; Emergència 1 h; evacuació 1 lux; antipànic 0,5 lux; Màxim 1/3 de làmpades per circuit
 
 ---
 
@@ -2927,7 +2926,7 @@ La segona part del DB HE del CTE (RD 732/2019) regula l'eficiència de la IL·LU
 
 ### 2. HE 4: renovables per a l'ACS
 - Els edificis amb una demanda d'ACS superior a 100 l/dia han de cobrir una part mitjançant energia procedent de FONTS RENOVABLES (solar tèrmica, bomba de calor amb rendiment suficient, biomassa, recuperació de calor residual...).
-- Contribució mínima: el 60 % de la demanda anual d'ACS, i el 70 % si la demanda supera 5.000 l/dia; el mateix s'aplica a la climatització de PISCINES COBERTES.
+- Contribució mínima: el 70 % de la demanda anual d'ACS, reduïble al 60 % si la demanda és inferior a 5.000 l/dia; el mateix s'aplica a la climatització de PISCINES COBERTES.
 - La versió de 2019 és tecnològicament neutra: ja no obliga específicament a la solar tèrmica.
 - Cal justificar la contribució amb el càlcul de la demanda i del rendiment del sistema escollit.
 
@@ -2953,7 +2952,7 @@ La segona part del DB HE del CTE (RD 732/2019) regula l'eficiència de la IL·LU
 
 ### Punts clau
 - **HE 3**: VEEI (W/m² per 100 lux) i potència màxima (W/m²); Control per zones, presència i llum natural
-- **HE 4**: Demanda > 100 l/dia: renovables; 60 % (70 % si > 5.000 l/dia); piscines cobertes igual; Tecnològicament neutra
+- **HE 4**: Demanda > 100 l/dia: renovables; 70 % (60 % si < 5.000 l/dia); piscines cobertes igual; Tecnològicament neutra
 - **HE 5**: Ús no residencial privat > 3.000 m²; P = 0,01 × S kW
 - **HE 6**: Residencial: preinstal·lació a totes les places; Altres usos: 1 per 40 + preinstal·lació 20 %; Públics: 1 per 20
 
@@ -4174,7 +4173,7 @@ Per saber si una activitat es pot implantar en un local o una parcel·la, l'engi
 
 Normes: **RD164_2025** (RD 164/2025, Reglament de seguretat contra incendis en els establiments industrials); **CTE** (RD 314/2006, Codi tècnic de l'edificació).
 
-El tema és l'aplicació pràctica del reglament de seguretat contra incendis en els establiments industrials (RD 164/2025, tema 119): com es CALCULA LA CÀRREGA DE FOC, com se n'obté el NIVELL DE RISC INTRÍNSEC i com es VERIFIQUEN les condicions de seguretat d'una activitat en un informe tècnic. El reglament manté la metodologia que ja feia servir l'anterior RD 2267/2004: densitat de càrrega de foc ponderada i corregida per sectors i mitjana ponderada per a l'establiment.
+El tema és l'aplicació pràctica del REGLAMENT DE SEGURETAT CONTRA INCENDIS EN ELS ESTABLIMENTS INDUSTRIALS (RD 164/2025, tema 119): com es CALCULA LA CÀRREGA DE FOC de cada sector o àrea, com se n'obté el NIVELL DE RISC INTRÍNSEC i com es VERIFIQUEN les condicions de seguretat en un informe tècnic. Respecte de l'antic RD 2267/2004, el nou annex I substitueix el coeficient d'activació Ra pel coeficient R, gradua Ci segons les frases H del Reglament CLP, amplia el risc mitjà fins a 3.400 MJ/m² i ja no calcula un nivell de risc de l'establiment en conjunt.
 
 ### 1. Conceptes bàsics
 - CÀRREGA DE FOC: energia calorífica que alliberarien tots els materials combustibles d'un sector en cremar completament; s'expressa en MJ (o Mcal).
@@ -4182,32 +4181,32 @@ El tema és l'aplicació pràctica del reglament de seguretat contra incendis en
 - PODER CALORÍFIC (qi): energia que allibera cada kg de material (MJ/kg); per exemple, la fusta té valors molt inferiors als dels plàstics o els hidrocarburs.
 - SECTOR D'INCENDI: espai tancat per elements resistents al foc durant un temps determinat, on es calcula la càrrega de foc.
 
-### 2. Fórmula de càlcul
+### 2. Fórmula de càlcul (annex I, ap. 3.2.1)
 | Terme | Significat |
 |---|---|
-| Qs | Densitat de càrrega de foc ponderada i corregida del sector (MJ/m²) |
-| Gi · qi | Massa (kg) per poder calorífic (MJ/kg) de cada combustible |
-| Ci | Coeficient de PERILLOSITAT per combustibilitat: 1,0 (baixa), 1,3 (mitjana), 1,6 (alta) |
-| Ra | Coeficient de RISC D'ACTIVACIÓ de l'activitat: 1,0 (baix), 1,5 (mitjà), 3,0 (alt) |
-| A | Superfície construïda del sector o àrea d'incendi (m²) |
-*Qs = (Σ Gi · qi · Ci / A) · Ra. Per a activitats de producció i magatzems es poden fer servir valors tabulats per superfície (qsi) o per volum emmagatzemat (qvi) i altura.*
+| Qs | Densitat de càrrega de foc ponderada i corregida del sector o àrea (MJ/m²) |
+| Gi · qi | Massa (kg) per poder calorífic (MJ/kg) de cada material, inclosos embalatges, mobiliari i productes constructius combustibles |
+| Ci | Coeficient de perillositat per combustibilitat (taula 1.3.2): 1,60, 1,40, 1,20, 1,00 i 1,00 per als graus de perill 1 a 5; amb materials fumígens, 1,92, 1,68, 1,44 i 1,20 |
+| R | Coeficient de perillositat de l'activitat (taula 1.3.4): 0,8 (magatzems baixos i petits), 1 (per defecte), 1,4 (llames o fonts d'ignició habituals, o apilaments de més de 5 m en 100 m² o més), 1,8 (totes dues situacions) |
+| A | Superfície construïda del sector o superfície de l'àrea d'incendi (m²) |
+*Qs = Σ Gi · qi · Ci · R / A. Es poden descartar materials poc representatius si el resultat no es desvia més del 10 %.*
 
-### 3. Mètodes alternatius
-- Activitats de PRODUCCIÓ o transformació: Qs = (Σ qsi · Si · Ci / A) · Ra, amb qsi la densitat de càrrega de foc tabulada per a cada activitat i Si la superfície que ocupa.
-- EMMAGATZEMATGE: Qs = (Σ qvi · Ci · hi · si / A) · Ra, amb qvi la càrrega de foc per m³ del producte, hi l'altura i si la superfície ocupada per l'emmagatzematge.
-- Les taules del reglament donen valors de qsi, qvi i Ra per a moltes activitats (fusteries, tallers de vehicles, magatzems de paper, plàstics...).
-- Quan coexisteixen producció i emmagatzematge en un sector, se sumen les aportacions de cada zona.
+### 3. Mètodes alternatius (ap. 3.2.2-3.2.4)
+- FABRICACIÓ i processos (producció, transformació, reparació): Qs = Σ qsi · Si · Ci · R / A, amb qsi la densitat tabulada a la taula 1.3.5; la suma de les superfícies Si ha de ser igual a A i el magatzem de dia s'integra a l'activitat.
+- EMMAGATZEMATGE: Qs = Σ qvi · Ci · hi · Si · R / A, amb qvi la càrrega per m³ (valor brut si Si inclou els passadissos o net si no), hi l'altura i Si la superfície.
+- Cal sumar-hi la càrrega dels elements constructius combustibles, llevat que estiguin protegits per una capa EI 30 o que la desviació sigui inferior al 10 %.
+- Quan coexisteixen fabricació i emmagatzematge en un sector, es combinen les dues expressions; la taula 1.3.5 dona també el valor mínim de R (Rmin) per a cada activitat.
 
-### 4. Nivell de risc intrínsec
+### 4. Nivell de risc intrínsec (taula 1.3.1)
 | Nivell | Subnivell | Qs (MJ/m²) |
 |---|---|---|
 | BAIX | 1 / 2 | ≤ 425 / 425-850 |
-| MITJÀ | 3 / 4 / 5 | 850-1.275 / 1.275-1.700 / 1.700-2.550 |
-| ALT | 6 / 7 / 8 | 2.550-3.400 / 3.400-6.800 / > 6.800 |
-*El risc de l'ESTABLIMENT és la mitjana dels Qs dels sectors ponderada per les seves superfícies: Qe = Σ Qsi · Ai / Σ Ai.*
+| MITJÀ | 3 / 4 / 5 | 850-1.275 / 1.275-1.700 / 1.700-3.400 |
+| ALT | 6 / 7 / 8 | 3.400-6.800 / 6.800-13.600 / > 13.600 |
+*El nivell es determina per a cada sector o àrea; els requisits dels annexos II i III es fixen segons la configuració, el nivell de risc i la superfície de cada sector.*
 
 ### 5. Verificació de les condicions de seguretat
-- Identificar la CONFIGURACIÓ (A, B, C, D o E) i calcular el nivell de risc de cada sector i de l'establiment.
+- Identificar la CONFIGURACIÓ (AV, AH, B, C o D) i calcular el nivell de risc de cada sector o àrea d'incendi.
 - Verificar que la SUPERFÍCIE de cada sector no supera la màxima admesa per a la seva configuració i risc, i que el risc és admissible en aquella configuració.
 - Verificar l'ESTABILITAT al foc de l'estructura, la RESISTÈNCIA al foc de les parets i forjats que separen sectors, i la REACCIÓ al foc dels materials.
 - Revisar l'EVACUACIÓ (ocupació, nombre de sortides, longitud de recorreguts, amplades), la ventilació i ELIMINACIÓ DE FUMS i l'accessibilitat per als bombers.
@@ -4220,9 +4219,9 @@ El tema és l'aplicació pràctica del reglament de seguretat contra incendis en
 - En les inspeccions periòdiques es verifica que la càrrega de foc real coincideix amb la declarada (altura d'apilament, productes emmagatzemats).
 
 ### Punts clau
-- **Càlcul**: Qs = (Σ Gi · qi · Ci / A) · Ra (MJ/m²); Alternatives: qsi per superfície (producció) i qvi per volum (emmagatzematge)
-- **Coeficients**: Ci: 1,0 / 1,3 / 1,6 segons perillositat; Ra: 1,0 / 1,5 / 3,0 segons risc d'activació
-- **Nivells**: Baix ≤ 850, mitjà ≤ 2.550, alt > 2.550 MJ/m²; 8 subnivells; establiment: mitjana ponderada per superfícies
+- **Càlcul**: Qs = Σ Gi · qi · Ci · R / A (MJ/m²); Alternatives: qsi (fabricació) i qvi · hi (emmagatzematge)
+- **Coeficients**: Ci: 1,60 / 1,40 / 1,20 / 1,00 (fumígens × 1,2); R: 0,8 / 1 / 1,4 / 1,8
+- **Nivells**: Baix ≤ 850, mitjà ≤ 3.400, alt > 3.400 MJ/m²; 8 subnivells; sense nivell global de l'establiment
 - **Verificació**: Configuració i superfície de sector; Estabilitat i resistència al foc, evacuació, fums; Instal·lacions i certificats (RIPCI)
 
 ---
