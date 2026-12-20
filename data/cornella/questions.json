@@ -24002,6 +24002,966 @@
    "explain": "La IT 1.3.4.1.4 del RITE exigeix que les PARETS, el TERRA i el SOSTRE del magatzem de biocombustibles NO PERMETIN FILTRACIONS D'HUMITAT (impermeabilitzant-los si cal), perquè la humitat degrada el combustible i en redueix el poder calorífic.",
    "source": "RITE",
    "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t143q11",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la IT 2.2.2.3 del RITE, la prova preliminar d'estanquitat de les xarxes de canonades es fa:",
+   "options": [
+    "A baixa pressió, per detectar faltes de continuïtat",
+    "A la pressió de prova de resistència mecànica",
+    "Amb aire comprimit a 10 bar",
+    "Després de la prova de lliure dilatació"
+   ],
+   "correct": 0,
+   "explain": "La IT 2.2.2.3 del RITE disposa que la PROVA PRELIMINAR D'ESTANQUITAT es faci A BAIXA PRESSIÓ (normalment amb aigua a la pressió d'ompliment) per DETECTAR FALTES DE CONTINUÏTAT de la xarxa i evitar els danys que podria causar la prova de resistència mecànica posterior.",
+   "source": "RITE",
+   "article": "IT 2.2.2.3 RITE"
+  },
+  {
+   "id": "t143q12",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la IT 2.2.3 del RITE, no cal sotmetre a prova d'estanquitat la instal·lació d'unitats per elements quan es fa:",
+   "options": [
+    "Per un instal·lador amb més de cinc anys d'experiència",
+    "Amb línies precarregades pel fabricant amb certificat",
+    "En edificis d'habitatges de menys de 70 kW",
+    "Amb refrigerants de baix potencial d'escalfament"
+   ],
+   "correct": 1,
+   "explain": "La IT 2.2.3 del RITE exigeix provar els CIRCUITS FRIGORÍFICS fets en obra segons la normativa vigent, però NO CAL la prova en la instal·lació d'unitats per elements feta amb LÍNIES PRECARREGADES subministrades pel fabricant, que lliura el certificat de proves.",
+   "source": "RITE",
+   "article": "IT 2.2.3 RITE"
+  },
+  {
+   "id": "t143q13",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la IT 2.2.4 del RITE, en la prova de lliure dilatació, durant el refredament de la instal·lació s'ha de comprovar:",
+   "options": [
+    "Que el consum elèctric no supera el previst",
+    "Que la humitat relativa és del 50 %",
+    "Que no hi ha deformacions i que l'expansió ha funcionat",
+    "Que el cabal d'aire exterior és el de projecte"
+   ],
+   "correct": 2,
+   "explain": "La IT 2.2.4 del RITE disposa que, en la PROVA DE LLIURE DILATACIÓ, s'escalfi la instal·lació fins a la temperatura de tarat dels elements de seguretat i, durant el refredament, es comprovi visualment que NO HI HA DEFORMACIONS apreciables i que el SISTEMA D'EXPANSIÓ HA FUNCIONAT correctament.",
+   "source": "RITE",
+   "article": "IT 2.2.4 RITE"
+  },
+  {
+   "id": "t143q14",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la taula 3.3 de la IT 3 del RITE, la revisió del vas d'expansió s'ha de fer amb una periodicitat:",
+   "options": [
+    "Anual",
+    "Cada dos anys",
+    "Trimestral",
+    "Mensual"
+   ],
+   "correct": 3,
+   "explain": "La taula 3.3 de la IT 3 del RITE (operacions de manteniment preventiu en instal·lacions de més de 70 kW) assigna periodicitat MENSUAL (m) a la revisió del VAS D'EXPANSIÓ, de la neteja del cremador, del tarat dels elements de seguretat i de les bombes i ventiladors.",
+   "source": "RITE",
+   "article": "IT 3, taula 3.3 RITE"
+  },
+  {
+   "id": "t143q15",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la taula 3.3 de la IT 3 del RITE, la revisió i neteja dels filtres d'aire s'ha de fer:",
+   "options": [
+    "Mensualment",
+    "Una vegada per temporada",
+    "Dues vegades per temporada",
+    "Cada dos anys"
+   ],
+   "correct": 0,
+   "explain": "La taula 3.3 de la IT 3 del RITE fixa una periodicitat MENSUAL per a la REVISIÓ I NETEJA DELS FILTRES D'AIRE, i dues vegades per temporada (2t) per a la dels filtres d'aigua i dels recuperadors de calor.",
+   "source": "RITE",
+   "article": "IT 3, taula 3.3 RITE"
+  },
+  {
+   "id": "t143q16",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la taula 3.3 de la IT 3 del RITE, el drenatge, neteja i tractament del circuit de torres de refrigeració es fa:",
+   "options": [
+    "Una vegada al mes",
+    "Dues vegades per temporada",
+    "Una vegada cada dos anys",
+    "Cada setmana"
+   ],
+   "correct": 1,
+   "explain": "La taula 3.3 de la IT 3 del RITE assigna DUES VEGADES PER TEMPORADA (2t) al DRENATGE, NETEJA I TRACTAMENT del circuit de TORRES DE REFRIGERACIÓ, sens perjudici de les exigències més estrictes de la normativa de legionel·la (RD 487/2022).",
+   "source": "RITE",
+   "article": "IT 3, taula 3.3 RITE"
+  },
+  {
+   "id": "t143q17",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons la IT 3 del RITE, en instal·lacions de més de 70 kW sense Manual d'ús i manteniment, aquest manual l'ha d'elaborar:",
+   "options": [
+    "L'organisme de control",
+    "El fabricant de la caldera",
+    "L'empresa mantenidora contractada",
+    "L'ajuntament del municipi"
+   ],
+   "correct": 2,
+   "explain": "La IT 3 del RITE disposa que, en instal·lacions de potència útil superior a 70 kW sense «MANUAL D'ÚS I MANTENIMENT», l'EMPRESA MANTENIDORA CONTRACTADA l'ha d'elaborar i lliurar al titular; en les de fins a 70 kW, el manteniment es fa segons el criteri professional de la mantenidora.",
+   "source": "RITE",
+   "article": "IT 3.3 RITE"
+  },
+  {
+   "id": "t143q18",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons l'art. 28 del RITE, quan és obligatori el contracte de manteniment, l'empresa mantenidora ha de subscriure el certificat de manteniment:",
+   "options": [
+    "Cada cinc anys",
+    "Només a la posada en servei",
+    "Cada mes",
+    "Anualment"
+   ],
+   "correct": 3,
+   "explain": "L'art. 28 del RITE disposa que, quan és obligatori subscriure CONTRACTE DE MANTENIMENT, l'empresa mantenidora i, si escau, el director de manteniment han de subscriure ANUALMENT el CERTIFICAT DE MANTENIMENT, segons el model de la comunitat autònoma.",
+   "source": "RITE",
+   "article": "Art. 28 RITE"
+  },
+  {
+   "id": "t143q19",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons l'art. 26.2 del RITE, quan la mantenidora es fa càrrec del manteniment, el titular li ha de lliurar:",
+   "options": [
+    "Una còpia del Manual d'ús i manteniment",
+    "El certificat d'eficiència energètica",
+    "El projecte d'activitat de l'edifici",
+    "La llicència de primera ocupació"
+   ],
+   "correct": 0,
+   "explain": "L'art. 26.2 del RITE obliga el titular, quan l'empresa mantenidora es fa càrrec del manteniment, a lliurar-li una CÒPIA DEL «MANUAL D'ÚS I MANTENIMENT» de la instal·lació tèrmica, contingut en el Llibre de l'edifici, amb els programes de funcionament i manteniment.",
+   "source": "RITE",
+   "article": "Art. 26.2 RITE"
+  },
+  {
+   "id": "t143q20",
+   "theme": 143,
+   "block": 12,
+   "q": "Segons l'art. 31.2 del RITE, les inspeccions d'eficiència energètica les fan entitats o agents acreditats:",
+   "options": [
+    "Designats per l'empresa mantenidora",
+    "Triats lliurement pel titular de la instal·lació",
+    "Assignats per sorteig per l'ajuntament",
+    "Nomenats per l'empresa instal·ladora"
+   ],
+   "correct": 1,
+   "explain": "L'art. 31.2 del RITE disposa que les INSPECCIONS D'EFICIÈNCIA ENERGÈTICA es fan de manera independent per entitats o agents qualificats o acreditats per la comunitat autònoma, ESCOLLITS LLIUREMENT PEL TITULAR d'entre els habilitats.",
+   "source": "RITE",
+   "article": "Art. 31.2 RITE"
+  },
+  {
+   "id": "t144q11",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'annex I del RD 3/2023, el valor paramètric del nitrat en l'aigua de consum és:",
+   "options": [
+    "25 mg/l",
+    "100 mg/l",
+    "50 mg/l",
+    "10 mg/l"
+   ],
+   "correct": 2,
+   "explain": "L'annex I del RD 3/2023, de criteris tecnicosanitaris de la qualitat de l'aigua de consum, fixa per al NITRAT un VALOR PARAMÈTRIC de 50 MG/L, igual que la directiva europea; per al plom el valor és de 5 µg/l.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023, annex I"
+  },
+  {
+   "id": "t144q12",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'annex I del RD 3/2023, el valor paramètric del plom en l'aigua de consum és:",
+   "options": [
+    "10 µg/l",
+    "50 µg/l",
+    "1 µg/l",
+    "5 µg/l"
+   ],
+   "correct": 3,
+   "explain": "L'annex I del RD 3/2023 fixa per al PLOM un VALOR PARAMÈTRIC de 5,0 µG/L, més estricte que l'anterior de 10 µg/l, cosa que obliga a substituir les canonades de plom que encara hi hagi a les instal·lacions interiors.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023, annex I"
+  },
+  {
+   "id": "t144q13",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'annex I del RD 3/2023, el valor paramètric del clor lliure residual és:",
+   "options": [
+    "1,0 mg/l",
+    "0,2 mg/l",
+    "2,0 mg/l",
+    "5,0 mg/l"
+   ],
+   "correct": 0,
+   "explain": "L'annex I del RD 3/2023 fixa per al CLOR LLIURE RESIDUAL un VALOR PARAMÈTRIC d'1,0 MG/L; per garantir la desinfecció a la xarxa, també s'exigeix mantenir-ne un mínim, i en les piscines (RD 742/2013) el rang és de 0,5 a 2,0 mg/l.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023, annex I"
+  },
+  {
+   "id": "t144q14",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'annex I del RD 3/2023, el valor paramètric de la terbolesa de l'aigua de consum és:",
+   "options": [
+    "1,0 UNF",
+    "4,0 UNF",
+    "10 UNF",
+    "20 UNF"
+   ],
+   "correct": 1,
+   "explain": "L'annex I del RD 3/2023 fixa per a la TERBOLESA un VALOR PARAMÈTRIC de 4,0 UNF a l'aixeta del consumidor, mentre que en les piscines (RD 742/2013) el límit és de 5 UNF.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023, annex I"
+  },
+  {
+   "id": "t144q15",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'annex I del RD 3/2023, el valor paramètric de la Legionella spp. en les instal·lacions on s'ha de controlar és:",
+   "options": [
+    "1.000 UFC/l",
+    "10 UFC/l",
+    "100 UFC/l",
+    "0 UFC/l"
+   ],
+   "correct": 2,
+   "explain": "L'annex I del RD 3/2023 fixa per a la LEGIONELLA SPP. un valor paramètric de 100 UFC EN 1 L en els punts on s'ha de controlar (instal·lacions interiors d'edificis prioritaris, d'acord amb l'avaluació del risc).",
+   "source": "RD3_2023",
+   "article": "RD 3/2023, annex I"
+  },
+  {
+   "id": "t144q16",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'annex I del RD 3/2023, el valor paramètric d'Escherichia coli en l'aigua de consum és:",
+   "options": [
+    "10 UFC en 100 ml",
+    "100 UFC en 1 l",
+    "1 UFC en 1 ml",
+    "0 UFC en 100 ml"
+   ],
+   "correct": 3,
+   "explain": "L'annex I del RD 3/2023 fixa per a ESCHERICHIA COLI i per als ENTEROCOCS INTESTINALS un valor paramètric de 0 UFC EN 100 ML: qualsevol presència indica contaminació fecal i obliga a adoptar mesures correctores.",
+   "source": "RD3_2023",
+   "article": "RD 3/2023, annex I"
+  },
+  {
+   "id": "t144q17",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons el DB HS 4, els comptadors divisionaris d'un edifici amb diversos usuaris s'han de situar:",
+   "options": [
+    "En zones d'ús comú de l'edifici",
+    "Dins de cada habitatge o local",
+    "Soterrats a la via pública",
+    "Al terrat sense protecció"
+   ],
+   "correct": 0,
+   "explain": "El DB HS 4, apartat 3.2.1.2, exigeix que els COMPTADORS DIVISIONARIS se situïn en ZONES D'ÚS COMÚ de l'edifici, de fàcil i lliure accés, amb una presa de desguàs i, en general, agrupats en bateria en un armari o local.",
+   "source": "CTE",
+   "article": "DB HS 4, apt. 3.2.1.2"
+  },
+  {
+   "id": "t144q18",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons el DB HS 4, quan la longitud fins al punt de consum més allunyat supera 15 m, les instal·lacions d'ACS han de disposar de:",
+   "options": [
+    "Acumulador individual",
+    "Xarxa de retorn",
+    "Escalfador elèctric de suport",
+    "Vàlvula reductora a cada planta"
+   ],
+   "correct": 1,
+   "explain": "El DB HS 4, apartat 2.3, exigeix una XARXA DE RETORN d'ACS quan la longitud de la canonada d'anada fins al punt de consum més allunyat és IGUAL O SUPERIOR A 15 M, per limitar el temps d'espera i el malbaratament d'aigua i mantenir la temperatura (legionel·la).",
+   "source": "CTE",
+   "article": "DB HS 4, apt. 2.3"
+  },
+  {
+   "id": "t144q19",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons el DB HS 4, en les instal·lacions de subministrament d'aigua s'han de disposar sistemes antiretorn per evitar:",
+   "options": [
+    "L'augment de la pressió estàtica",
+    "La congelació de les canonades",
+    "La inversió del sentit del flux",
+    "La formació de cal a l'interior"
+   ],
+   "correct": 2,
+   "explain": "El DB HS 4, apartat 3.3, exigeix disposar SISTEMES ANTIRETORN (després dels comptadors, a la base de les ascendents, abans dels equips de tractament i en els grups de pressió) per evitar la INVERSIÓ DEL SENTIT DEL FLUX i la contaminació de la xarxa.",
+   "source": "CTE",
+   "article": "DB HS 4, apt. 3.3"
+  },
+  {
+   "id": "t144q20",
+   "theme": 144,
+   "block": 12,
+   "q": "Segons l'art. 16 del RD 3/2023, en els edificis prioritaris (hospitals, residències, centres educatius...) el titular ha de:",
+   "options": [
+    "Instal·lar un dipòsit propi de reserva de 48 hores",
+    "Substituir tota la instal·lació cada deu anys",
+    "Contractar el subministrament amb dues companyies",
+    "Fer el control de la qualitat de l'aigua de la instal·lació interior"
+   ],
+   "correct": 3,
+   "explain": "L'art. 16 del RD 3/2023 obliga els titulars d'EDIFICIS PRIORITARIS (centres sanitaris, residències, centres educatius, instal·lacions esportives, etc.) a fer el CONTROL DE LA QUALITAT DE L'AIGUA de la INSTAL·LACIÓ INTERIOR, basat en l'avaluació del risc, inclosos plom i Legionella.",
+   "source": "RD3_2023",
+   "article": "Art. 16 RD 3/2023"
+  },
+  {
+   "id": "t145q11",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 7 del RD 487/2022, per controlar la Legionella el titular d'una instal·lació pot optar entre:",
+   "options": [
+    "Elaborar un PPCL o un PSL",
+    "Contractar una assegurança o fer una auditoria",
+    "Clorar l'aigua o canviar-ne la temperatura",
+    "Tancar la instal·lació o notificar-la"
+   ],
+   "correct": 0,
+   "explain": "L'art. 7 del RD 487/2022 obliga el titular a controlar i prevenir la proliferació de Legionella i li permet OPTAR entre elaborar un PLA DE PREVENCIÓ I CONTROL (PPCL) o un PLA SANITARI FRONT A LA LEGIONELLA (PSL), aquest darrer basat en l'avaluació del risc.",
+   "source": "RD487_2022",
+   "article": "Art. 7 RD 487/2022"
+  },
+  {
+   "id": "t145q12",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 7.2 del RD 487/2022, un dels quatre principis de les mesures preventives és:",
+   "options": [
+    "Augmentar el consum d'aigua calenta",
+    "Minimitzar l'emissió d'aerosols",
+    "Eliminar tots els dipòsits d'aigua",
+    "Mantenir l'aigua entre 25 i 45 °C"
+   ],
+   "correct": 1,
+   "explain": "L'art. 7.2 del RD 487/2022 basa les mesures preventives en quatre principis: eliminar o reduir zones brutes i estancaments, evitar les condicions de supervivència i multiplicació (temperatura i desinfecció), MINIMITZAR L'EMISSIÓ D'AEROSOLS i aplicar mesures correctores.",
+   "source": "RD487_2022",
+   "article": "Art. 7.2 RD 487/2022"
+  },
+  {
+   "id": "t145q13",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons el RD 487/2022, les torres de refrigeració s'han de notificar a l'administració en el termini màxim des de la posada en funcionament de:",
+   "options": [
+    "Quinze dies",
+    "Tres mesos",
+    "Un mes",
+    "Una setmana"
+   ],
+   "correct": 2,
+   "explain": "El RD 487/2022 obliga a NOTIFICAR a l'administració sanitària les TORRES DE REFRIGERACIÓ i condensadors evaporatius en el termini màxim d'UN MES des de la posada en funcionament, així com les modificacions i el cessament definitiu, també en un mes.",
+   "source": "RD487_2022",
+   "article": "Art. 6 RD 487/2022"
+  },
+  {
+   "id": "t145q14",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 8.5 del RD 487/2022, la documentació i els registres del PPCL s'han de conservar com a mínim durant:",
+   "options": [
+    "Dos anys",
+    "Deu anys",
+    "Un any",
+    "Cinc anys"
+   ],
+   "correct": 3,
+   "explain": "L'art. 8.5 del RD 487/2022 exigeix que tota la DOCUMENTACIÓ I ELS REGISTRES de les operacions del PPCL estiguin a disposició de les autoritats sanitàries i es CONSERVIN durant, almenys, CINC ANYS des de la seva generació.",
+   "source": "RD487_2022",
+   "article": "Art. 8.5 RD 487/2022"
+  },
+  {
+   "id": "t145q15",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'annex del RD 487/2022, les instal·lacions s'han de netejar i desinfectar, entre d'altres casos, després d'una parada superior a:",
+   "options": [
+    "Un mes",
+    "Una setmana",
+    "Tres mesos",
+    "Un any"
+   ],
+   "correct": 0,
+   "explain": "L'annex del RD 487/2022 exigeix NETEJA I DESINFECCIÓ de les instal·lacions una vegada l'any, quan es posen en marxa per primera vegada, DESPRÉS D'UNA PARADA SUPERIOR A UN MES, després d'una reparació o modificació estructural i quan ho determini l'autoritat sanitària.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022, annex"
+  },
+  {
+   "id": "t145q16",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'annex del RD 487/2022, si més del 30 % de les mostres d'ACS són iguals o superiors a 100 UFC/l de Legionella, cal:",
+   "options": [
+    "Continuar amb el manteniment habitual",
+    "Revisar el programa, netejar i desinfectar i tornar a mostrejar",
+    "Tancar l'edifici definitivament",
+    "Esperar el control anual següent"
+   ],
+   "correct": 1,
+   "explain": "L'annex del RD 487/2022 estableix que, si MÉS DEL 30 % DE LES MOSTRES són ≥ 100 UFC/l, cal REVISAR IMMEDIATAMENT el programa, fer NETEJA I DESINFECCIÓ del sistema i prendre noves mostres; si una sola mostra supera 1.000 UFC/l també s'han d'adoptar mesures.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022, annex"
+  },
+  {
+   "id": "t145q17",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 9 del RD 487/2022, el Pla Sanitari front a la Legionella (PSL) es basa en:",
+   "options": [
+    "Un calendari fix de cloracions setmanals",
+    "La substitució anual de les canonades",
+    "L'avaluació del risc segons les recomanacions de l'OMS",
+    "Les inspeccions de l'ajuntament"
+   ],
+   "correct": 2,
+   "explain": "L'art. 9 del RD 487/2022 defineix el PSL com un pla BASAT EN L'AVALUACIÓ DEL RISC i fonamentat en les RECOMANACIONS DE L'ORGANITZACIÓ MUNDIAL DE LA SALUT, amb identificació de perills, priorització de riscos, mesures de control i verificació.",
+   "source": "RD487_2022",
+   "article": "Art. 9 RD 487/2022"
+  },
+  {
+   "id": "t145q18",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 18 del RD 487/2022, el personal que fa operacions menors com mesures de temperatura o control de biocides:",
+   "options": [
+    "No necessita cap formació",
+    "Ha de ser tècnic superior sanitari",
+    "Ha de pertànyer a l'administració sanitària",
+    "S'inclou dins del pla de formació de l'empresa titular"
+   ],
+   "correct": 3,
+   "explain": "L'art. 18 del RD 487/2022 obliga el titular a garantir la formació de tot el personal implicat; el personal que fa OPERACIONS MENORS (mesures de temperatura, nivells de biocides, pH) s'inclou DINS DEL PLA DE FORMACIÓ DE L'EMPRESA TITULAR, i el responsable tècnic ha de tenir formació específica.",
+   "source": "RD487_2022",
+   "article": "Art. 18 RD 487/2022"
+  },
+  {
+   "id": "t145q19",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons l'art. 8.2 del RD 487/2022, el PPCL ha d'incloure, entre d'altres, un diagnòstic inicial i:",
+   "options": [
+    "Un plànol o esquema de la instal·lació actualitzat",
+    "La factura energètica de l'últim any",
+    "El certificat d'eficiència energètica",
+    "La llicència d'activitat de l'edifici"
+   ],
+   "correct": 0,
+   "explain": "L'art. 8.2 del RD 487/2022 exigeix que el PPCL inclogui un DIAGNÒSTIC INICIAL amb les dades tècniques i un PLÀNOL O ESQUEMA SENYALITZAT de cada instal·lació (circuit hidràulic, punts de risc), ACTUALITZAT cada vegada que es modifica, a més dels programes de manteniment i tractament.",
+   "source": "RD487_2022",
+   "article": "Art. 8.2 RD 487/2022"
+  },
+  {
+   "id": "t145q20",
+   "theme": 145,
+   "block": 12,
+   "q": "Segons el RD 487/2022, la Legionella té més risc de multiplicar-se en aigua estancada a temperatures entre:",
+   "options": [
+    "0 °C i 10 °C",
+    "20 °C i 45 °C",
+    "60 °C i 70 °C",
+    "50 °C i 60 °C"
+   ],
+   "correct": 1,
+   "explain": "La Legionella sobreviu entre 0 i 60 °C però es MULTIPLICA sobretot entre 20 I 45 °C (òptim al voltant de 35-37 °C), especialment en aigua estancada amb biofilm i sediments; per sobre de 60 °C mor ràpidament, d'aquí les temperatures d'ACS de 60 °C a l'acumulació.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022"
+  },
+  {
+   "id": "t146q11",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, la temperatura de l'aigua dels vasos climatitzats ha d'estar entre:",
+   "options": [
+    "20 i 24 °C",
+    "28 i 36 °C",
+    "24 i 30 °C",
+    "30 i 34 °C"
+   ],
+   "correct": 2,
+   "explain": "L'annex I del RD 742/2013 fixa per als VASOS CLIMATITZATS una temperatura de l'aigua de 24 A 30 °C (≤ 36 °C en hidromassatge) i obliga a tancar el vas si se superen els 40 °C fins que es normalitzi.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q12",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, el valor màxim de terbolesa de l'aigua del vas és:",
+   "options": [
+    "1 UNF",
+    "20 UNF",
+    "10 UNF",
+    "5 UNF"
+   ],
+   "correct": 3,
+   "explain": "L'annex I del RD 742/2013 fixa una TERBOLESA ≤ 5 UNF; si supera els 20 UNF s'ha de TANCAR EL VAS fins que es normalitzi. La transparència ha de permetre veure bé el desguàs de fons.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q13",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, s'ha de tancar el vas quan el clor lliure residual és absent o supera:",
+   "options": [
+    "5 mg/l",
+    "2 mg/l",
+    "3 mg/l",
+    "10 mg/l"
+   ],
+   "correct": 0,
+   "explain": "L'annex I del RD 742/2013 fixa per al CLOR LLIURE RESIDUAL un rang de 0,5 a 2,0 mg/l i obliga a TANCAR EL VAS en cas d'ABSÈNCIA o de SUPERACIÓ DE 5 MG/L, intensificant a més la renovació de l'aire en piscines cobertes.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q14",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, el valor màxim d'àcid isocianúric quan s'utilitzen derivats del tricloroisocianúric és:",
+   "options": [
+    "150 mg/l",
+    "75 mg/l",
+    "25 mg/l",
+    "200 mg/l"
+   ],
+   "correct": 1,
+   "explain": "L'annex I del RD 742/2013 limita l'ÀCID ISOCIANÚRIC a ≤ 75 MG/L quan es fan servir derivats de l'àcid tricloroisocianúric; si supera els 150 mg/l s'ha de tancar el vas fins que es normalitzi.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q15",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, el pH de l'aigua d'una piscina obliga a tancar el vas quan és inferior a 6,0 o superior a:",
+   "options": [
+    "8,0",
+    "7,8",
+    "9,0",
+    "10,0"
+   ],
+   "correct": 2,
+   "explain": "L'annex I del RD 742/2013 fixa el pH entre 7,2 i 8,0 (si n'està fora, cal calcular l'índex de Langelier, que ha de ser entre −0,5 i +0,5) i obliga a TANCAR EL VAS quan el pH és INFERIOR A 6,0 O SUPERIOR A 9,0.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q16",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, el bromo total, quan s'utilitza com a desinfectant, ha d'estar entre:",
+   "options": [
+    "0,5 i 2 mg/l",
+    "5 i 10 mg/l",
+    "0,2 i 1 mg/l",
+    "2 i 5 mg/l"
+   ],
+   "correct": 3,
+   "explain": "L'annex I del RD 742/2013 fixa per al BROM TOTAL un rang de 2 A 5 MG/L quan s'utilitza com a desinfectant, i obliga a tancar el vas si supera els 10 mg/l.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q17",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'annex I del RD 742/2013, el potencial redox, que es mesura quan el desinfectant no és clor ni brom, ha d'estar entre:",
+   "options": [
+    "250 i 900 mV",
+    "100 i 200 mV",
+    "900 i 1.500 mV",
+    "0 i 250 mV"
+   ],
+   "correct": 0,
+   "explain": "L'annex I del RD 742/2013 fixa un POTENCIAL REDOX entre 250 I 900 MV, que s'ha de mesurar quan els desinfectants són diferents del clor, del brom i dels seus derivats.",
+   "source": "RD742_2013",
+   "article": "RD 742/2013, annex I"
+  },
+  {
+   "id": "t146q18",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'art. 11 del RD 742/2013, el control periòdic de la qualitat de l'aigua de cada vas, per comprovar el compliment dels annexos I i II, és:",
+   "options": [
+    "Diari",
+    "Mensual",
+    "Anual",
+    "Setmanal"
+   ],
+   "correct": 1,
+   "explain": "L'art. 11 del RD 742/2013 distingeix el CONTROL INICIAL (quinzena anterior a l'obertura), el CONTROL DE RUTINA (DIARI, eficàcia del tractament) i el CONTROL PERIÒDIC (MENSUAL, compliment dels annexos I i II).",
+   "source": "RD742_2013",
+   "article": "Art. 11 RD 742/2013"
+  },
+  {
+   "id": "t146q19",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'art. 11 del RD 742/2013, el control inicial s'ha de repetir, en tot cas, després de tenir el vas tancat més de:",
+   "options": [
+    "2 dies",
+    "2 mesos",
+    "2 setmanes",
+    "6 mesos"
+   ],
+   "correct": 2,
+   "explain": "L'art. 11 del RD 742/2013 exigeix el CONTROL INICIAL en la quinzena anterior a l'obertura (si l'aigua no és de xarxa) i, en tot cas, DESPRÉS DE TENIR EL VAS TANCAT MÉS DE 2 SETMANES o de tancaments temporals que puguin alterar significativament els paràmetres.",
+   "source": "RD742_2013",
+   "article": "Art. 11 RD 742/2013"
+  },
+  {
+   "id": "t146q20",
+   "theme": 146,
+   "block": 12,
+   "q": "Segons l'art. 14 del RD 742/2013, el titular ha de posar a disposició dels usuaris, en un lloc visible:",
+   "options": [
+    "Les nòmines del personal de la piscina",
+    "El pressupost anual de manteniment",
+    "Les factures dels productes químics",
+    "Els resultats dels últims controls realitzats"
+   ],
+   "correct": 3,
+   "explain": "L'art. 14 del RD 742/2013 obliga el titular a exposar en lloc visible els RESULTATS DELS ÚLTIMS CONTROLS, les situacions d'incompliment i mesures correctores, material de prevenció d'ofegaments i lesions, les substàncies químiques utilitzades i la informació sobre socorrista i centres sanitaris.",
+   "source": "RD742_2013",
+   "article": "Art. 14 RD 742/2013"
+  },
+  {
+   "id": "t147q11",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, els col·lectors enterrats han de tenir un pendent mínim del:",
+   "options": [
+    "2 %",
+    "0,5 %",
+    "1 %",
+    "5 %"
+   ],
+   "correct": 0,
+   "explain": "El DB HS 5, apartat 3.3.1.5, exigeix que els COL·LECTORS ENTERRATS tinguin un PENDENT MÍNIM DEL 2 %, i que els penjats tinguin com a mínim l'1 %; a més, cal registres en les trobades, canvis de direcció i de pendent.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.3"
+  },
+  {
+   "id": "t147q12",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, els col·lectors penjats han de tenir un pendent mínim del:",
+   "options": [
+    "2 %",
+    "1 %",
+    "0,5 %",
+    "3 %"
+   ],
+   "correct": 1,
+   "explain": "El DB HS 5, apartat 3.3.1.4, fixa per als COL·LECTORS PENJATS un PENDENT MÍNIM DE L'1 %, mentre que els enterrats han de tenir com a mínim el 2 %; no s'hi poden connectar desguassos amb el conducte per sobre si no és amb peces especials.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.3"
+  },
+  {
+   "id": "t147q13",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, en els col·lectors enterrats la distància màxima entre registres en trams rectes és de:",
+   "options": [
+    "50 m",
+    "5 m",
+    "15 m",
+    "30 m"
+   ],
+   "correct": 2,
+   "explain": "El DB HS 5, apartat 3.3.1.5, exigeix en la xarxa enterrada pericons o registres en les trobades, canvis de direcció i de pendent i en trams rectes amb una DISTÀNCIA MÀXIMA ENTRE REGISTRES DE 15 M.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.3"
+  },
+  {
+   "id": "t147q14",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, la ventilació primària de les baixants ha de sobresortir per sobre d'una coberta transitable almenys:",
+   "options": [
+    "1,30 m",
+    "0,50 m",
+    "3,00 m",
+    "2,00 m"
+   ],
+   "correct": 3,
+   "explain": "El DB HS 5, apartat 3.3.3.1, exigeix que la VENTILACIÓ PRIMÀRIA sobresurti com a mínim 1,30 m per sobre de la coberta si no és transitable i 2,00 M SI ÉS TRANSITABLE, i que la sortida quedi allunyada de les preses d'aire de ventilació.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.3.3"
+  },
+  {
+   "id": "t147q15",
+   "theme": 147,
+   "block": 13,
+   "q": "En una xarxa de clavegueram separativa:",
+   "options": [
+    "Residuals i pluvials van per conductes diferents",
+    "Totes les aigües circulen per un sol col·lector",
+    "Les pluvials s'infiltren sempre al terreny natural",
+    "Només hi ha col·lectors d'aigües pluvials"
+   ],
+   "correct": 0,
+   "explain": "En el SISTEMA SEPARATIU les AIGÜES RESIDUALS i les PLUVIALS circulen per XARXES DIFERENTS: les residuals van a l'EDAR i les pluvials al medi receptor o a sistemes de laminació, cosa que evita sobrecarregar la depuradora en episodis de pluja.",
+   "source": "CTE",
+   "article": "Tipologies de xarxa"
+  },
+  {
+   "id": "t147q16",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, en edificis amb xarxa separativa interior connectats a un clavegueram públic unitari, la connexió s'ha de fer:",
+   "options": [
+    "Directament, sense cap element intermedi",
+    "Amb un tancament hidràulic contra els gasos",
+    "Per a cada baixant de manera separada",
+    "Només mitjançant un sistema de bombament"
+   ],
+   "correct": 1,
+   "explain": "El DB HS 5, apartat 3.2, permet que un edifici amb xarxa separativa es connecti a un clavegueram públic unitari, però exigeix que la connexió de les pluvials amb les residuals es faci amb un TANCAMENT HIDRÀULIC (sifó) que impedeixi la sortida de gasos de la xarxa.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.2"
+  },
+  {
+   "id": "t147q17",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, quan la xarxa interior queda per sota de la cota de la xarxa pública cal disposar:",
+   "options": [
+    "Un dipòsit de laminació de pluvials",
+    "Un separador de greixos",
+    "Un sistema de bombament i elevació",
+    "Una vàlvula reductora de pressió"
+   ],
+   "correct": 2,
+   "explain": "El DB HS 5, apartats 3.3.2 i 4.6, exigeix un SISTEMA DE BOMBAMENT I ELEVACIÓ quan la xarxa interior o part d'ella queda per sota de la cota del punt d'abocament al clavegueram, amb dues bombes alternatives i dispositius antiretorn.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.3.2"
+  },
+  {
+   "id": "t147q18",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons el DB HS 5, cada aparell sanitari ha de disposar, en general, d'un tancament hidràulic per:",
+   "options": [
+    "Augmentar el cabal de desguàs",
+    "Reduir la pressió de l'aigua freda",
+    "Evitar la congelació de les baixants",
+    "Impedir que l'aire fètid passi als locals"
+   ],
+   "correct": 3,
+   "explain": "El DB HS 5, apartat 3.3.1.1, exigeix TANCAMENTS HIDRÀULICS (sifons individuals, pots sifònics o pericons sifònics) per IMPEDIR EL PAS DE L'AIRE FÈTID de la xarxa d'evacuació als locals ocupats, sense afectar el flux de residus.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 3.3.1"
+  },
+  {
+   "id": "t147q19",
+   "theme": 147,
+   "block": 13,
+   "q": "La rehabilitació sense rasa d'un col·lector per «pipe bursting» consisteix a:",
+   "options": [
+    "Trencar el tub vell i introduir-ne un de nou",
+    "Revestir l'interior amb una mànega de resina",
+    "Injectar formigó a pressió dins el tub",
+    "Netejar-lo amb aigua a alta pressió"
+   ],
+   "correct": 0,
+   "explain": "El «PIPE BURSTING» (esclatament) és una tècnica SENSE RASA que TRENCA LA CANONADA VELLA amb un cap expansor mentre s'hi estira una CANONADA NOVA de diàmetre igual o superior, a diferència del revestiment amb mànega curada in situ (CIPP).",
+   "source": "CTE",
+   "article": "Rehabilitació sense rasa"
+  },
+  {
+   "id": "t147q20",
+   "theme": 147,
+   "block": 13,
+   "q": "Segons l'art. 26.1.a de la LRBRL, el servei de clavegueram s'ha de prestar:",
+   "options": [
+    "Només als de més de 5.000 habitants",
+    "En tots els municipis",
+    "Només als de més de 20.000 habitants",
+    "Només a les capitals de comarca"
+   ],
+   "correct": 1,
+   "explain": "L'art. 26.1.a de la LRBRL inclou el CLAVEGUERAM entre els serveis mínims que han de prestar TOTS ELS MUNICIPIS, juntament amb l'enllumenat públic, el cementiri, la recollida de residus, la neteja viària, l'abastament d'aigua potable, l'accés als nuclis i la pavimentació.",
+   "source": "LRBRL",
+   "article": "Art. 26.1.a LRBRL"
+  },
+  {
+   "id": "t148q11",
+   "theme": 148,
+   "block": 13,
+   "q": "En el mètode racional, el cabal de pluja de càlcul d'una conca es calcula com:",
+   "options": [
+    "Q = I / (C · A)",
+    "Q = C + I + A",
+    "Q = C · I · A",
+    "Q = A / (C · I)"
+   ],
+   "correct": 2,
+   "explain": "El MÈTODE RACIONAL calcula el cabal punta de pluja com Q = C · I · A (amb el factor de conversió d'unitats corresponent), on C és el coeficient d'escolament, I la intensitat de pluja per a una durada igual al temps de concentració i A la superfície de la conca.",
+   "source": "CTE",
+   "article": "Mètode racional"
+  },
+  {
+   "id": "t148q12",
+   "theme": 148,
+   "block": 13,
+   "q": "El temps de concentració d'una conca urbana és:",
+   "options": [
+    "La durada total de l'episodi de pluja",
+    "El temps que la xarxa treballa en càrrega",
+    "El període de retorn de la pluja de projecte",
+    "El temps que triga l'aigua del punt més allunyat"
+   ],
+   "correct": 3,
+   "explain": "El TEMPS DE CONCENTRACIÓ és el temps que triga l'aigua caiguda al PUNT HIDRÀULICAMENT MÉS ALLUNYAT de la conca a ARRIBAR AL PUNT DE CÀLCUL; en el mètode racional s'agafa una pluja de durada igual a aquest temps per obtenir el cabal punta.",
+   "source": "CTE",
+   "article": "Hidrologia urbana"
+  },
+  {
+   "id": "t148q13",
+   "theme": 148,
+   "block": 13,
+   "q": "En hidrologia urbana, el període de retorn d'una pluja de projecte de 10 anys significa que:",
+   "options": [
+    "De mitjana s'assoleix un cop cada 10 anys",
+    "Plou exactament un cop cada 10 anys",
+    "No pot tornar a ploure igual en 10 anys",
+    "La vida útil de la xarxa és de 10 anys"
+   ],
+   "correct": 0,
+   "explain": "El PERÍODE DE RETORN T és l'interval mitjà entre ocurrències d'un fenomen igual o superior: una pluja de T = 10 anys té una probabilitat anual de ser igualada o superada d'1/10 (10 %). Les xarxes de drenatge urbà sovint es dimensionen per a 10 anys.",
+   "source": "CTE",
+   "article": "Hidrologia urbana"
+  },
+  {
+   "id": "t148q14",
+   "theme": 148,
+   "block": 13,
+   "q": "Un coeficient d'escolament alt (proper a 0,9) correspon a superfícies:",
+   "options": [
+    "Enjardinades amb terreny sorrenc i permeable",
+    "Impermeables, com cobertes o asfalt",
+    "Boscoses amb molta vegetació",
+    "Agrícoles llaurades i planes"
+   ],
+   "correct": 1,
+   "explain": "El COEFICIENT D'ESCOLAMENT C expressa la fracció de la pluja que escola; és ALT (0,8-0,95) en SUPERFÍCIES IMPERMEABLES com cobertes i paviments asfàltics o de formigó i baix (0,05-0,3) en zones verdes, boscos o terrenys permeables.",
+   "source": "CTE",
+   "article": "Mètode racional"
+  },
+  {
+   "id": "t148q15",
+   "theme": 148,
+   "block": 13,
+   "q": "En la fórmula de Manning, si es duplica el pendent d'un col·lector, la velocitat de l'aigua:",
+   "options": [
+    "Es duplica exactament",
+    "Es redueix a la meitat",
+    "Es multiplica per √2",
+    "No varia gens"
+   ],
+   "correct": 2,
+   "explain": "La fórmula de MANNING V = (1/n) · Rh^(2/3) · S^(1/2) mostra que la velocitat és proporcional a l'ARREL QUADRADA DEL PENDENT: duplicar el pendent multiplica la velocitat per √2 ≈ 1,41.",
+   "source": "CTE",
+   "article": "Fórmula de Manning"
+  },
+  {
+   "id": "t148q16",
+   "theme": 148,
+   "block": 13,
+   "q": "El radi hidràulic d'una secció és el quocient entre:",
+   "options": [
+    "El diàmetre i el pendent del tub",
+    "El cabal i la velocitat mitjana",
+    "El perímetre total i l'àrea total",
+    "L'àrea mullada i el perímetre mullat"
+   ],
+   "correct": 3,
+   "explain": "El RADI HIDRÀULIC Rh és el quocient entre l'ÀREA MULLADA i el PERÍMETRE MULLAT de la secció; per a una canonada circular plena és D/4. Apareix a la fórmula de Manning: a més radi hidràulic, més capacitat.",
+   "source": "CTE",
+   "article": "Fórmula de Manning"
+  },
+  {
+   "id": "t148q17",
+   "theme": 148,
+   "block": 13,
+   "q": "Segons el DB HS 5, les derivacions individuals d'aigües residuals es dimensionen segons:",
+   "options": [
+    "Les unitats de desguàs (UD) de cada aparell",
+    "La superfície de coberta en projecció horitzontal",
+    "La intensitat pluviomètrica de la zona",
+    "El nombre de plantes de l'edifici"
+   ],
+   "correct": 0,
+   "explain": "El DB HS 5, apartat 4.1, dimensiona la XARXA D'AIGÜES RESIDUALS (derivacions, ramals, baixants i col·lectors) segons les UNITATS DE DESGUÀS (UD) assignades a cada aparell sanitari, mentre que la de pluvials es dimensiona per superfície i intensitat pluviomètrica.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 4.1"
+  },
+  {
+   "id": "t148q18",
+   "theme": 148,
+   "block": 13,
+   "q": "Segons el DB HS 5, la xarxa de pluvials es dimensiona en funció de la superfície en projecció horitzontal servida i:",
+   "options": [
+    "Les unitats de desguàs dels aparells sanitaris",
+    "La intensitat pluviomètrica del lloc",
+    "El nombre d'habitatges de l'edifici",
+    "La pressió de la xarxa d'aigua freda"
+   ],
+   "correct": 1,
+   "explain": "El DB HS 5, apartat 4.2, dimensiona els embornals, canals, baixants i col·lectors de PLUVIALS en funció de la SUPERFÍCIE EN PROJECCIÓ HORITZONTAL servida i de la INTENSITAT PLUVIOMÈTRICA de la localitat (annex B), amb un factor de correcció si no és de 100 mm/h.",
+   "source": "CTE",
+   "article": "DB HS 5, apt. 4.2"
+  },
+  {
+   "id": "t148q19",
+   "theme": 148,
+   "block": 13,
+   "q": "En el disseny de col·lectors d'aigües residuals es limita la velocitat màxima principalment per:",
+   "options": [
+    "Augmentar la sedimentació de sòlids",
+    "Reduir l'oxigen dissolt de l'aigua residual",
+    "Evitar l'erosió de les parets",
+    "Afavorir la formació de biofilm a les parets"
+   ],
+   "correct": 2,
+   "explain": "En els col·lectors es fixa una VELOCITAT MÍNIMA (uns 0,6 m/s) per evitar la sedimentació i una VELOCITAT MÀXIMA (uns 3-6 m/s segons el material) per EVITAR L'EROSIÓ i l'abrasió de les parets del conducte.",
+   "source": "CTE",
+   "article": "Criteris hidràulics"
+  },
+  {
+   "id": "t148q20",
+   "theme": 148,
+   "block": 13,
+   "q": "El cabal d'aigües residuals domèstiques d'una població s'estima habitualment a partir de:",
+   "options": [
+    "La superfície impermeable total de la conca urbana",
+    "La intensitat de pluja de 10 anys",
+    "El nombre de pous de registre",
+    "La dotació per habitant i un coeficient de retorn"
+   ],
+   "correct": 3,
+   "explain": "El CABAL D'AIGÜES RESIDUALS domèstiques s'estima multiplicant la POBLACIÓ per la DOTACIÓ D'ABASTAMENT per habitant i per un COEFICIENT DE RETORN (habitualment 0,8), i s'hi aplica un coeficient punta, més alt com més petita és la població.",
+   "source": "CTE",
+   "article": "Cabals residuals"
   }
  ]
 }
