@@ -5158,6 +5158,1101 @@
    "sources": [
     "L24_2013"
    ]
+  },
+  {
+   "id": "c-t131-compra-verda",
+   "theme": 131,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Criteris ambientals en el contracte de manteniment d'equipaments",
+   "context": "Cornellà licita el manteniment integral de 60 equipaments municipals (climatització, enllumenat interior i ACS) per quatre anys. La regidoria de Transició Energètica vol que el contracte incorpori criteris d'eficiència energètica i ambientals: substitució progressiva per LED, gestió energètica, reducció de gasos fluorats i ús de vehicles elèctrics per als desplaçaments del personal.",
+   "prompt": "Expliqueu: a) on i com es poden incorporar criteris ambientals en les diferents fases del contracte segons la LCSP; b) proposeu criteris d'adjudicació i condicions especials d'execució concrets i mesurables; c) com es pot fer servir el cost del cicle de vida i les etiquetes.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Fases: definició de l'objecte i prescripcions tècniques (art. 126), solvència (gestió ambiental, art. 89-90), criteris d'adjudicació (art. 145) i condicions especials d'execució (art. 202)",
+     "weight": 13,
+     "keywords": [
+      [
+       "126"
+      ],
+      [
+       "145"
+      ],
+      [
+       "202"
+      ],
+      [
+       "solvencia"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Criteris d'adjudicació mesurables vinculats a l'objecte (estalvi garantit de kWh, % LED, refrigerants de baix PCA) i condicions especials d'execució obligatòries (mínim una de tipus social, ambiental o d'innovació)",
+     "weight": 13,
+     "keywords": [
+      [
+       "vinculat",
+       "vinculats"
+      ],
+      [
+       "estalvi"
+      ],
+      [
+       "pca",
+       "refrigerant"
+      ],
+      [
+       "almenys una",
+       "minim una"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Cost del cicle de vida (art. 148): adquisició, ús (consum energètic), manteniment, fi de vida i externalitats ambientals com emissions",
+     "weight": 10,
+     "keywords": [
+      [
+       "148"
+      ],
+      [
+       "cicle de vida"
+      ],
+      [
+       "consum",
+       "emissions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Etiquetes (art. 127): exigir etiquetes ambientals tipus I (Ecolabel, Distintiu de garantia de qualitat ambiental) admetent equivalents",
+     "weight": 9,
+     "keywords": [
+      [
+       "127"
+      ],
+      [
+       "etiqueta"
+      ],
+      [
+       "equivalent"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La LCSP permet introduir criteris ambientals en totes les fases: en la definició de l'OBJECTE i les PRESCRIPCIONS TÈCNIQUES (art. 126, que admet requisits de rendiment o exigències funcionals, incloses característiques mediambientals); en la SOLVÈNCIA TÈCNICA, amb mesures de gestió mediambiental (ISO 14001, EMAS) quan siguin pertinents (arts. 89-90 i 94); en els CRITERIS D'ADJUDICACIÓ basats en la millor relació qualitat-preu, que poden incloure característiques mediambientals vinculades a l'objecte (art. 145.2); i en les CONDICIONS ESPECIALS D'EXECUCIÓ, de les quals cal establir com a mínim UNA de tipus social, ètic, mediambiental o d'innovació (art. 202), amb penalitats o com a obligació essencial.\nb) Criteris d'adjudicació: compromís d'ESTALVI ENERGÈTIC garantit (kWh/any o % sobre la línia de base) amb mesura i verificació; percentatge d'enllumenat substituït per LED el primer any; ús de REFRIGERANTS de baix potencial d'escalfament (PCA); implantació d'un sistema de gestió energètica (ISO 50001). Condicions especials d'execució: desplaçaments del personal amb vehicles de zero emissions (etiqueta 0), gestió de residus i de gasos fluorats per gestors autoritzats, informe anual de consums i emissions, i formació en bones pràctiques. Tot ha de ser objectiu, mesurable i vinculat a l'objecte.\nc) L'art. 148 permet avaluar el COST DEL CICLE DE VIDA: costos d'adquisició, d'ÚS (consum d'energia i altres recursos), de MANTENIMENT i de FI DE VIDA (recollida i reciclatge), i els costos imputats a EXTERNALITATS MEDIAMBIENTALS (emissions de gasos d'efecte hivernacle) si es poden monetitzar i verificar, amb una metodologia indicada als plecs. L'art. 127 permet exigir ETIQUETES (EU Ecolabel, Distintiu de garantia de qualitat ambiental de la Generalitat) com a prova de les característiques mediambientals, sempre que s'acceptin etiquetes EQUIVALENTS i altres mitjans de prova adequats.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t131-ese-garantia",
+   "theme": 131,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Contracte de serveis energètics amb estalvi garantit",
+   "context": "L'Ajuntament de Cornellà vol renovar la climatització i l'enllumenat de 12 escoles amb un contracte amb una empresa de serveis energètics (ESE) que financi les inversions (1,8 M€) i es retribueixi amb els estalvis durant 12 anys. La línia de base de consum és de 2.400 MWh/any i l'empresa garanteix un estalvi del 35 %.",
+   "prompt": "Expliqueu: a) la naturalesa d'aquest contracte, les prestacions típiques (P1-P5) i el model d'estalvis garantits; b) com s'han de determinar la línia de base i la mesura i verificació dels estalvis; c) els riscos i les clàusules essencials per a l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Contracte mixt de serveis i subministrament (o concessió si l'ESE assumeix el risc operacional); prestacions P1 gestió energètica, P2 manteniment preventiu, P3 garantia total, P4 inversions d'estalvi, P5 inversions en renovables",
+     "weight": 13,
+     "keywords": [
+      [
+       "mixt"
+      ],
+      [
+       "p1"
+      ],
+      [
+       "p4"
+      ],
+      [
+       "concessio",
+       "risc operacional"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Estalvis garantits: l'ESE garanteix un estalvi mínim (35 % = 840 MWh/any) i assumeix la diferència si no s'assoleix",
+     "weight": 10,
+     "keywords": [
+      [
+       "840"
+      ],
+      [
+       "garant"
+      ],
+      [
+       "diferencia",
+       "penalit"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Línia de base ajustada per variables (graus-dia, ocupació) i mesura i verificació segons el protocol IPMVP, amb informes periòdics",
+     "weight": 12,
+     "keywords": [
+      [
+       "linia de base"
+      ],
+      [
+       "graus-dia",
+       "grau-dia"
+      ],
+      [
+       "ipmvp"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Clàusules: durada vinculada a l'amortització, propietat dels equips en finalitzar, cessió de crèdits, comptabilitat (Eurostat) i reversió",
+     "weight": 10,
+     "keywords": [
+      [
+       "durada"
+      ],
+      [
+       "propietat",
+       "reversio"
+      ],
+      [
+       "eurostat",
+       "deute",
+       "comptabil"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Un contracte amb una ESE que inclou la gestió energètica, el subministrament, el manteniment i inversions és normalment un CONTRACTE MIXT de serveis i subministrament (art. 18 LCSP), que s'adjudica segons la prestació principal; si l'ESE assumeix el RISC OPERACIONAL (la recuperació de la inversió depèn dels estalvis reals), es pot configurar com a CONCESSIÓ DE SERVEIS. El model IDAE preveu les prestacions: P1 GESTIÓ ENERGÈTICA i subministrament d'energia, P2 MANTENIMENT preventiu, P3 GARANTIA TOTAL (reparació i substitució d'equips), P4 OBRES I MILLORES d'estalvi energètic finançades per l'ESE i P5 inversions en energies RENOVABLES. En el model d'ESTALVIS GARANTITS, l'ESE garanteix un estalvi mínim: aquí el 35 % de 2.400 MWh, 840 MWh/any; si no s'assoleix, l'ESE assumeix la diferència econòmica, i els estalvis addicionals es poden compartir.\nb) La LÍNIA DE BASE es fixa amb els consums històrics (mínim 12-36 mesos) i s'AJUSTA amb les variables que l'afecten: GRAUS-DIA de calefacció i refrigeració, hores d'ocupació, superfície i canvis d'ús. La MESURA I VERIFICACIÓ dels estalvis s'ha de fer amb un protocol reconegut, com l'IPMVP (opcions A-D), amb un pla de mesura que defineixi equips, períodes i fórmules, i INFORMES periòdics revisats pel responsable del contracte.\nc) Riscos: sobrevaloració de la línia de base, manca de garanties de l'ESE, dependència tecnològica i impacte comptable (segons els criteris d'EUROSTAT, l'actiu pot computar com a deute públic si el risc no es transfereix). Clàusules essencials: DURADA justificada pel període d'amortització (art. 29 LCSP), garantia d'estalvi i penalitats, propietat dels equips i REVERSIÓ en bon estat al final, obligacions de manteniment, mecanismes d'ajust de la línia de base, accés a les dades i règim de modificació.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t132-he0-he1",
+   "theme": 132,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Justificació del DB HE 0 i HE 1 en una escola nova",
+   "context": "Cornellà projecta una escola nova (ús docent) a la zona climàtica C2 amb una càrrega interna mitjana CFI = 6 W/m². El càlcul energètic dona un consum d'energia primària no renovable Cep,nren = 76 kWh/m²·any i un consum total Cep,tot = 180 kWh/m²·any. Les façanes tenen U = 0,55 W/m²K i la coberta, U = 0,35 W/m²K.",
+   "prompt": "Expliqueu: a) els límits de consum d'energia primària no renovable i total del DB HE 0 i si l'escola els compleix; b) la verificació de la transmitància límit dels elements de l'envolvent (DB HE 1); c) altres exigències del HE 1 i mesures per corregir els incompliments.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Calcula límits zona C ús no residencial: Cep,nren,lim = 35 + 8·CFI = 83 i Cep,tot,lim = 140 + 9·CFI = 194 kWh/m²·any: compleix tots dos",
+     "weight": 15,
+     "keywords": [
+      [
+       "35 + 8",
+       "35+8"
+      ],
+      [
+       "83"
+      ],
+      [
+       "140 + 9",
+       "140+9"
+      ],
+      [
+       "194"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Ulim zona C: murs de façana 0,49 W/m²K (no compleix amb 0,55) i cobertes 0,40 W/m²K (compleix amb 0,35)",
+     "weight": 12,
+     "keywords": [
+      [
+       "0,49"
+      ],
+      [
+       "0,40"
+      ],
+      [
+       "no compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Altres exigències del HE 1: coeficient global de transmissió K, control solar qsol;jul, permeabilitat a l'aire, limitació de condensacions i descompensacions",
+     "weight": 10,
+     "keywords": [
+      [
+       "k ",
+       " k,",
+       "coeficient global"
+      ],
+      [
+       "control solar",
+       "qsol"
+      ],
+      [
+       "permeabilitat"
+      ],
+      [
+       "condensacions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesures: augmentar l'aïllament de façana (SATE), ponts tèrmics, recuperació de calor i renovables",
+     "weight": 8,
+     "keywords": [
+      [
+       "aillament",
+       "sate"
+      ],
+      [
+       "ponts termics"
+      ],
+      [
+       "recuperacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HE 0 (RD 732/2019) limita, per als edificis d'ús diferent del residencial privat, el CONSUM D'ENERGIA PRIMÀRIA NO RENOVABLE (taula 3.1.b): en zona climàtica d'hivern C, Cep,nren,lim = 35 + 8 · CFI = 35 + 48 = 83 kWh/m²·any. El CONSUM D'ENERGIA PRIMÀRIA TOTAL (taula 3.2.b): Cep,tot,lim = 140 + 9 · CFI = 140 + 54 = 194 kWh/m²·any. L'escola, amb 76 i 180 kWh/m²·any, COMPLEIX tots dos límits. (Per a habitatges nous en zona C els límits són fixos: 32 i 64 kWh/m²·any.)\nb) El DB HE 1 (taula 3.1.1.a) fixa TRANSMITÀNCIES LÍMIT dels elements de l'envolupant tèrmica: en zona C, 0,49 W/m²K per als MURS i terres en contacte amb l'aire exterior i 0,40 W/m²K per a les COBERTES. La FAÇANA, amb 0,55, NO COMPLEIX; la COBERTA, amb 0,35, COMPLEIX. Cal complir els límits element a element, encara que el consum global compleixi.\nc) El HE 1 també exigeix: el COEFICIENT GLOBAL DE TRANSMISSIÓ DE CALOR K (en funció de la compacitat V/A i de la zona), el CONTROL SOLAR (paràmetre qsol;jul amb les proteccions mòbils activades), la PERMEABILITAT A L'AIRE dels buits (i, en residencial, la relació de canvi d'aire n50), la limitació de DESCOMPENSACIONS entre unitats d'ús i de CONDENSACIONS superficials i intersticials. Mesures: augmentar el gruix d'aïllament de la façana (p. ex. SATE de 8-10 cm de llana mineral o EPS) fins a U ≤ 0,49, tractar els PONTS TÈRMICS (fronts de forjat, contorns de buits), incorporar ventilació amb RECUPERACIÓ DE CALOR, protecció solar i aportació renovable (aerotèrmia, fotovoltaica) per millorar els indicadors.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t132-reforma-envolvent",
+   "theme": 132,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Intervenció en l'envolvent d'un equipament existent",
+   "context": "L'Ajuntament de Cornellà rehabilita la façana i substitueix les finestres d'un centre cívic dels anys 80 (zona C2). La intervenció afecta el 40 % de la superfície de l'envolvent tèrmica. El projectista proposa mantenir la façana existent (U = 1,2 W/m²K) i només canviar les finestres per unes de U = 2,8 W/m²K.",
+   "prompt": "Expliqueu: a) quan s'aplica el DB HE en intervencions en edificis existents i quines exigències afecten aquesta reforma; b) si la proposta compleix els límits del HE 1 i què caldria; c) si cal certificat d'eficiència energètica i quines obligacions de difusió té l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "El DB HE s'aplica a les intervencions en edificis existents; reforma de >25 % de l'envolvent: cal complir el HE 1 en els elements intervinguts (Ulim) i el coeficient K si escau, amb criteri de no empitjorament",
+     "weight": 13,
+     "keywords": [
+      [
+       "25 %",
+       "25%"
+      ],
+      [
+       "envolvent"
+      ],
+      [
+       "no empitjor"
+      ],
+      [
+       "ulim",
+       "transmitancia limit"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Finestres: Ulim de buits en zona C 2,1 W/m²K: 2,8 no compleix; façana intervinguda ha de complir 0,49 W/m²K si s'actua sobre ella",
+     "weight": 12,
+     "keywords": [
+      [
+       "2,1"
+      ],
+      [
+       "2,8"
+      ],
+      [
+       "no compleix"
+      ],
+      [
+       "0,49"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Certificat d'eficiència energètica obligatori en intervencions >25 % de l'envolvent (art. 3.1.d RD 390/2021), validesa 10 anys (5 si G)",
+     "weight": 12,
+     "keywords": [
+      [
+       "certificat"
+      ],
+      [
+       "25 %",
+       "25%"
+      ],
+      [
+       "10 anys",
+       "deu anys"
+      ],
+      [
+       "390/2021"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Edificis d'Administració pública ocupats i freqüentats pel públic han d'exhibir l'etiqueta en un lloc destacat (art. 16 RD 390/2021)",
+     "weight": 8,
+     "keywords": [
+      [
+       "exhibir"
+      ],
+      [
+       "etiqueta"
+      ],
+      [
+       "lloc destacat",
+       "visible"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El CTE (part I, art. 2) s'aplica a les intervencions en edificis existents. El DB HE estableix, en l'apartat d'àmbit de cada secció, les exigències per a REFORMES: quan la intervenció afecta MÉS DEL 25 % DE LA SUPERFÍCIE TOTAL DE L'ENVOLUPANT TÈRMICA final, cal complir el coeficient global de transmissió K de l'edifici; en tots els casos, els ELEMENTS que se substitueixen, incorporen o modifiquen substancialment han de complir les TRANSMITÀNCIES LÍMIT (Ulim) de la taula 3.1.1.a-HE1, i s'aplica el criteri de NO EMPITJORAMENT i de flexibilitat quan no sigui tècnicament o econòmicament viable, justificant-ho.\nb) En zona C, la transmitància límit dels BUITS és de 2,1 W/m²K: les finestres proposades d'U = 2,8 NO COMPLEIXEN; cal triar fusteries amb trencament de pont tèrmic i doble vidre baix emissiu (U ≈ 1,4-1,8). Com que la intervenció supera el 25 % de l'envolupant, cal verificar el coeficient K global i, si es rehabilita la FAÇANA, la part intervinguda ha d'arribar a U ≤ 0,49 W/m²K (aïllament per l'exterior). Mantenir U = 1,2 només s'admetria si no s'hi actua i es justifica el compliment de K.\nc) El RD 390/2021 (art. 3.1.d) exigeix CERTIFICAT D'EFICIÈNCIA ENERGÈTICA en reformes que afectin MÉS DEL 25 % de l'envolupant tèrmica. El certificat té una VALIDESA MÀXIMA DE 10 ANYS (5 si la qualificació és G) (art. 13) i s'ha de registrar a l'ICAEN. A més, els edificis ocupats per una ADMINISTRACIÓ PÚBLICA de més de 250 m² útils i els d'ús administratiu, sanitari, docent, etc. de més de 500 m² freqüentats pel públic han d'EXHIBIR L'ETIQUETA en un LLOC DESTACAT i ben visible.",
+   "sources": [
+    "CTE",
+    "RD390_2021"
+   ]
+  },
+  {
+   "id": "c-t133-he3-enllumenat",
+   "theme": 133,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Enllumenat interior d'una biblioteca (DB HE 3)",
+   "context": "La nova biblioteca municipal de Cornellà té una sala de lectura de 600 m² il·luminada amb 120 lluminàries LED de 30 W (potència total amb equips), que proporcionen una il·luminància mitjana de 500 lux. També hi ha passadissos i lavabos, i grans finestrals a la façana sud.",
+   "prompt": "Expliqueu: a) el càlcul del VEEI de la sala i si compleix el límit; b) la potència instal·lada per superfície i el límit aplicable; c) els sistemes de control i aprofitament de la llum natural exigibles.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Calcula VEEI = 100·P/(S·Em) = 100 × 3.600 / (600 × 500) = 1,2 W/m² per 100 lux",
+     "weight": 13,
+     "keywords": [
+      [
+       "1,2"
+      ],
+      [
+       "3.600"
+      ],
+      [
+       "100·p",
+       "100 x p",
+       "100 · p"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Límit per a biblioteques: VEEI 5,0 (taula 3.1-HE3): compleix",
+     "weight": 10,
+     "keywords": [
+      [
+       "5,0",
+       "5"
+      ],
+      [
+       "biblioteques"
+      ],
+      [
+       "compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Potència per superfície 3.600/600 = 6 W/m² ≤ 10 W/m² (≤ 600 lux, altres usos): compleix",
+     "weight": 10,
+     "keywords": [
+      [
+       "6 w"
+      ],
+      [
+       "10 w"
+      ],
+      [
+       "600 lux"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Control: encesa manual externa al quadre i encesa horària centralitzada; detecció de presència o polsador temporitzat en passadissos i lavabos; regulació per llum natural en zones properes a façanes",
+     "weight": 12,
+     "keywords": [
+      [
+       "horari"
+      ],
+      [
+       "deteccio de presencia",
+       "presencia"
+      ],
+      [
+       "llum natural"
+      ],
+      [
+       "temporitz"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HE 3 defineix el VALOR D'EFICIÈNCIA ENERGÈTICA DE LA INSTAL·LACIÓ: VEEI = 100 · P / (S · Em) (W/m² per cada 100 lux), on P és la potència de làmpades i equips auxiliars, S la superfície il·luminada i Em la il·luminància mitjana horitzontal mantinguda. P = 120 × 30 = 3.600 W. VEEI = 100 × 3.600 / (600 × 500) = 1,2 W/m²·100 lux. La taula 3.1-HE3 fixa per a BIBLIOTEQUES, MUSEUS I GALERIES D'ART un VEEI límit de 5,0 (zones comunes 4,0; administratiu 3,0; aules 3,5): COMPLEIX àmpliament.\nb) La taula 3.2-HE3 limita la POTÈNCIA INSTAL·LADA per superfície il·luminada a 10 W/m² en altres usos amb il·luminància ≤ 600 lux (25 W/m² per sobre de 600 lux i 5 W/m² en aparcaments). Aquí, 3.600 / 600 = 6 W/m²: COMPLEIX.\nc) L'apartat 3.3 exigeix que cada zona disposi d'un sistema de control amb ENCESA I APAGADA MANUAL EXTERNA al quadre i ENCESA PER HORARI CENTRALITZAT a cada quadre. A les zones d'ÚS ESPORÀDIC (lavabos, passadissos, escales) el control horari es pot substituir per DETECCIÓ DE PRESÈNCIA temporitzada o POLSADOR TEMPORITZAT. L'apartat 3.4 obliga a instal·lar SISTEMES D'APROFITAMENT DE LA LLUM NATURAL que regulin proporcionalment i automàticament les lluminàries situades a menys de 5 m dels buits en zones amb aportació de llum natural suficient (com els finestrals sud), amb les excepcions previstes. També cal un pla de manteniment amb el factor de manteniment previst.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t133-he4-he5",
+   "theme": 133,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Renovables per a ACS i generació elèctrica en un poliesportiu",
+   "context": "Cornellà construeix un poliesportiu nou de 4.200 m² construïts, amb una coberta de 2.500 m², piscina coberta i vestidors amb una demanda d'ACS de 9.000 litres/dia. El projectista proposa una bomba de calor aerotèrmica per a l'ACS i la piscina i una instal·lació fotovoltaica de 25 kW a la coberta.",
+   "prompt": "Expliqueu: a) la contribució renovable mínima per a ACS i climatització de piscina (DB HE 4) i com pot computar la bomba de calor; b) la potència fotovoltaica mínima exigida pel DB HE 5 i si la proposta compleix; c) les exigències del RITE i del REBT per a aquestes instal·lacions.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "HE 4: contribució renovable mínima del 70 % de la demanda anual d'ACS i climatització de piscina (60 % si la demanda d'ACS és inferior a 5.000 l/d); amb 9.000 l/d, 70 %",
+     "weight": 13,
+     "keywords": [
+      [
+       "70 %",
+       "70%"
+      ],
+      [
+       "60 %",
+       "60%"
+      ],
+      [
+       "5.000"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "La bomba de calor computa com a renovable la part d'energia ambient si el seu SPF supera el mínim de la Decisió 2013/114/UE (≈ 2,5)",
+     "weight": 9,
+     "keywords": [
+      [
+       "spf",
+       "rendiment estacional"
+      ],
+      [
+       "2,5"
+      ],
+      [
+       "renovable"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "HE 5: s'aplica a edificis no residencials nous > 3.000 m²; Pmin = 0,01·S = 42 kW, sense superar Plim = 0,05·Sc = 125 kW: 25 kW no compleix",
+     "weight": 14,
+     "keywords": [
+      [
+       "3.000"
+      ],
+      [
+       "0,01"
+      ],
+      [
+       "42"
+      ],
+      [
+       "125"
+      ],
+      [
+       "no compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "RITE: projecte per potència tèrmica > 70 kW, inspecció i manteniment; REBT: projecte per generadors > 10 kW, autoconsum (RD 244/2019)",
+     "weight": 9,
+     "keywords": [
+      [
+       "70 kw"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "10 kw"
+      ],
+      [
+       "244/2019"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB HE 4 exigeix que els edificis amb demanda d'ACS superior a 100 l/d (o amb piscina coberta) cobreixin amb fonts RENOVABLES o processos de cogeneració renovable AL MENYS EL 70 % de la DEMANDA ENERGÈTICA ANUAL PER A ACS I CLIMATITZACIÓ DE PISCINA, comptant les pèrdues de distribució, acumulació i recirculació; aquesta contribució es pot reduir al 60 % quan la demanda d'ACS és inferior a 5.000 l/d. Amb 9.000 l/d, cal el 70 %. Les BOMBES DE CALOR computen com a renovable l'energia ambiental captada quan el seu rendiment mitjà estacional (SPF) supera el valor mínim de la Decisió 2013/114/UE (aproximadament 2,5 per a bombes elèctriques), d'acord amb el document reconegut corresponent.\nb) El DB HE 5 s'aplica als edificis d'ús diferent del residencial privat de NOVA CONSTRUCCIÓ o ampliacions de MÉS DE 3.000 M² construïts. La potència mínima és Pmin = 0,01 · S = 0,01 × 4.200 = 42 kW, sense superar Plim = 0,05 · SC = 0,05 × 2.500 = 125 kW. Els 25 kW proposats NO COMPLEIXEN: cal instal·lar com a mínim 42 kW (p. ex. uns 95-100 mòduls de 450 Wp), destinats a autoconsum o a la xarxa.\nc) Segons el RITE, una instal·lació tèrmica de més de 70 kW requereix PROJECTE (entre 5 i 70 kW, memòria tècnica), certificat de la instal·lació, manteniment per empresa habilitada i inspeccions periòdiques d'eficiència. Segons el REBT (ITC-BT-04, grup c), els GENERADORS de més de 10 kW requereixen projecte, i la connexió s'ha de fer amb la ITC-BT-40; la instal·lació d'AUTOCONSUM s'ha de tramitar segons el RD 244/2019 (modalitat, registre i, si escau, permís d'accés i connexió). Al ser un local de pública concurrència, cal inspecció inicial per OC.",
+   "sources": [
+    "CTE",
+    "RITE",
+    "REBT",
+    "RD244_2019"
+   ]
+  },
+  {
+   "id": "c-t134-auditoria-pla",
+   "theme": 134,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Auditoria energètica d'un edifici municipal i pla d'estalvi",
+   "context": "L'Ajuntament de Cornellà encarrega l'auditoria energètica de l'edifici consistorial (5.000 m², 600 MWh/any d'electricitat i 300 MWh/any de gas). L'auditor proposa: substitució de l'enllumenat (estalvi 90 MWh/any, inversió 70.000 €), canvi de caldera per bomba de calor (estalvi 200 MWh de gas però +70 MWh elèctrics, inversió 220.000 €) i sistema de gestió (estalvi 5 %, 25.000 €). Preus: electricitat 0,18 €/kWh i gas 0,07 €/kWh.",
+   "prompt": "Expliqueu: a) les fases i el contingut d'una auditoria energètica d'acord amb la UNE-EN 16247; b) el càlcul de l'estalvi econòmic i el retorn simple de cada mesura; c) com s'integra en un pla d'estalvi energètic municipal i quines eines de seguiment calen.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Fases UNE-EN 16247: contacte preliminar, reunió d'inici, recollida de dades, treball de camp, anàlisi, informe i reunió final; inventari, balanç energètic, línia de base i mesures",
+     "weight": 12,
+     "keywords": [
+      [
+       "16247"
+      ],
+      [
+       "treball de camp"
+      ],
+      [
+       "linia de base"
+      ],
+      [
+       "informe"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: enllumenat 90.000 × 0,18 = 16.200 €/any, retorn ≈ 4,3 anys; gestió 5 % de 900 MWh = 45 MWh",
+     "weight": 13,
+     "keywords": [
+      [
+       "16.200"
+      ],
+      [
+       "4,3"
+      ],
+      [
+       "45 mwh",
+       "45.000"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Bomba de calor: estalvi 200.000 × 0,07 = 14.000 € − 70.000 × 0,18 = 12.600 € → 1.400 €/any, retorn ≈ 157 anys; justificable per descarbonització i no per retorn",
+     "weight": 12,
+     "keywords": [
+      [
+       "14.000"
+      ],
+      [
+       "12.600"
+      ],
+      [
+       "1.400"
+      ],
+      [
+       "descarbonitz",
+       "emissions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pla d'estalvi: priorització per rendibilitat i emissions, comptabilitat energètica, indicadors (kWh/m²), ISO 50001 i seguiment anual",
+     "weight": 8,
+     "keywords": [
+      [
+       "comptabilitat energetica"
+      ],
+      [
+       "indicadors",
+       "kwh/m"
+      ],
+      [
+       "50001"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La norma UNE-EN 16247 defineix les fases d'una AUDITORIA ENERGÈTICA: contacte preliminar i REUNIÓ D'INICI (abast, objectius i dades); RECOLLIDA DE DADES (factures dels últims anys, corbes de càrrega, inventari d'equips, horaris i ocupació); TREBALL DE CAMP (inspecció i mesures, termografia, analitzadors de xarxa); ANÀLISI (balanç energètic per usos, indicadors, LÍNIA DE BASE ajustada per graus-dia, identificació d'oportunitats d'estalvi); i INFORME amb les mesures quantificades (estalvi energètic, econòmic i d'emissions, inversió, retorn) i REUNIÓ FINAL. El RD 56/2016 obliga les grans empreses a fer auditories cada quatre anys; per als ajuntaments és una eina recomanada pels plans d'acció climàtica.\nb) ENLLUMENAT: 90.000 kWh × 0,18 = 16.200 €/any; retorn simple 70.000 / 16.200 ≈ 4,3 anys. SISTEMA DE GESTIÓ: 5 % de 900 MWh = 45 MWh (30 MWh elèctrics i 15 MWh de gas ≈ 5.400 + 1.050 = 6.450 €/any); retorn ≈ 3,9 anys. BOMBA DE CALOR: estalvi de gas 200.000 × 0,07 = 14.000 € menys el sobrecost elèctric 70.000 × 0,18 = 12.600 € → 1.400 €/any; retorn ≈ 157 anys. Econòmicament no és rendible amb aquests preus, però redueix molt les EMISSIONS (elimina combustió fòssil) i permet aprofitar la fotovoltaica: es justifica per DESCARBONITZACIÓ i pot rebre subvencions.\nc) El PLA D'ESTALVI ENERGÈTIC municipal ha de recollir l'inventari d'edificis, la COMPTABILITAT ENERGÈTICA (factures i consums), la priorització de mesures segons retorn i reducció d'emissions, el calendari i el finançament (subvencions, ESE). Calen EINES DE SEGUIMENT: plataforma de gestió energètica, telemesura, INDICADORS (kWh/m²·any, kWh/usuari, CO₂), informes anuals i, opcionalment, un sistema de gestió de l'energia segons la ISO 50001. També cal registrar el CERTIFICAT D'EFICIÈNCIA ENERGÈTICA de l'edifici.",
+   "sources": [
+    "RD56_2016",
+    "RD390_2021"
+   ]
+  },
+  {
+   "id": "c2-t134-certificacio-energetica",
+   "theme": 134,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Certificació energètica dels equipaments municipals",
+   "context": "L'oficina d'energia de Cornellà fa inventari: 30 equipaments de més de 250 m² útils freqüentats pel públic no tenen certificat d'eficiència energètica; un altre té un certificat amb qualificació G de fa sis anys, i es vol llogar un local municipal a una entitat. També s'han de qualificar les escoles abans de rehabilitar-les.",
+   "prompt": "Expliqueu: a) en quins casos és obligatori el certificat d'eficiència energètica segons el RD 390/2021; b) la validesa, la renovació i l'etiqueta; c) el procediment per obtenir-lo i el seu contingut, i com s'aprofita per planificar inversions.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Obligatori en edificis nous, venda o lloguer, edificis de l'Administració pública de més de 250 m² útils, reformes rellevants (>25 % envolvent, instal·lacions tèrmiques amb projecte) i usos de >500 m² (art. 3)",
+     "weight": 13,
+     "keywords": [
+      [
+       "250 m"
+      ],
+      [
+       "lloguer",
+       "venda"
+      ],
+      [
+       "25 %",
+       "25%"
+      ],
+      [
+       "500 m"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Validesa màxima de 10 anys, 5 anys si la qualificació és G: el certificat G de sis anys ja ha caducat (art. 13)",
+     "weight": 12,
+     "keywords": [
+      [
+       "10 anys",
+       "deu anys"
+      ],
+      [
+       "5 anys",
+       "cinc anys"
+      ],
+      [
+       "caducat",
+       "no es valid"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Etiqueta exhibida en lloc destacat i visible en edificis d'Administració i usos de l'art. 3.1.e; en el lloguer cal lliurar-lo i indicar la qualificació en l'anunci",
+     "weight": 10,
+     "keywords": [
+      [
+       "etiqueta"
+      ],
+      [
+       "lloc destacat",
+       "visible"
+      ],
+      [
+       "anunci"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Procediment: tècnic competent, programes reconeguts (CE3X, HULC), visita i presa de dades, mesures de millora recomanades, registre a l'ICAEN",
+     "weight": 10,
+     "keywords": [
+      [
+       "tecnic competent"
+      ],
+      [
+       "ce3x",
+       "hulc",
+       "document reconegut"
+      ],
+      [
+       "registre"
+      ],
+      [
+       "icaen",
+       "millora"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RD 390/2021 (art. 3) obliga a disposar de CERTIFICAT D'EFICIÈNCIA ENERGÈTICA: els edificis de NOVA CONSTRUCCIÓ; els edificis o parts existents que es VENGUIN o es LLOGUIN a un nou arrendatari (el local que es vol llogar); els edificis o parts ocupats per una ADMINISTRACIÓ PÚBLICA amb una superfície útil total de MÉS DE 250 M² (els 30 equipaments); els edificis on es facin REFORMES rellevants (instal·lacions tèrmiques que requereixin projecte, intervenció en més del 25 % de l'envolupant o ampliacions de més del 10 %); i els edificis de més de 500 m² d'ús administratiu, sanitari, comercial, residencial públic, docent, cultural, etc.\nb) El certificat té una VALIDESA MÀXIMA DE DEU ANYS, excepte si la qualificació és G, que és de CINC ANYS (art. 13): el certificat G de sis anys ha CADUCAT i s'ha de renovar. El propietari el pot actualitzar voluntàriament si hi ha variacions. L'ETIQUETA s'ha d'EXHIBIR en un LLOC DESTACAT i ben visible en els edificis dels arts. 3.1.c i 3.1.e; en la venda o lloguer, la qualificació ha de constar en l'oferta i la publicitat, i el certificat s'ha de lliurar al comprador o arrendatari.\nc) L'ha d'elaborar un TÈCNIC COMPETENT, amb un procediment reconegut (CE3X, HULC, CYPETHERM), després d'una visita i presa de dades de l'envolupant i les instal·lacions. Conté la qualificació (escala A-G en emissions i en consum d'energia primària no renovable), la descripció de l'edifici i de les instal·lacions i un DOCUMENT DE RECOMANACIONS amb MESURES DE MILLORA. S'ha de presentar al REGISTRE de l'òrgan competent (ICAEN a Catalunya). Les mesures recomanades i la qualificació permeten prioritzar les inversions de rehabilitació i comparar edificis.",
+   "sources": [
+    "RD390_2021"
+   ]
+  },
+  {
+   "id": "c-t135-petjada-carboni",
+   "theme": 135,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Inventari d'emissions de l'Ajuntament i petjada de carboni",
+   "context": "L'Ajuntament de Cornellà vol calcular la petjada de carboni de la seva activitat (abast 1 i 2) per a l'any 2025: 4.500 MWh d'electricitat de xarxa, 2.200 MWh de gas natural a les calderes, 180.000 litres de gasoil de la flota i recàrregues de refrigerant R-410A de 25 kg. Usa factors: electricitat 0,250 kg CO₂/kWh, gas natural 0,182 kg CO₂/kWh, gasoil 2,70 kg CO₂/l i PCA de l'R-410A = 2.088.",
+   "prompt": "Expliqueu: a) què són els abasts 1, 2 i 3 i quines fonts s'inclouen en cada un; b) el càlcul de la petjada de carboni d'abast 1 i 2; c) com reduir-la i com s'integra en el PAESC i en els objectius de la Llei 7/2021.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Abast 1: emissions directes (combustió en calderes i flota, fuites de refrigerants); abast 2: indirectes per electricitat consumida; abast 3: altres indirectes (contractes, residus, desplaçaments)",
+     "weight": 12,
+     "keywords": [
+      [
+       "abast 1"
+      ],
+      [
+       "abast 2"
+      ],
+      [
+       "abast 3"
+      ],
+      [
+       "refrigerant",
+       "fuites"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: gas 400,4 t, gasoil 486 t, refrigerants 52,2 t (abast 1 ≈ 938,6 t); electricitat 1.125 t (abast 2); total ≈ 2.064 t CO₂e",
+     "weight": 15,
+     "keywords": [
+      [
+       "400"
+      ],
+      [
+       "486"
+      ],
+      [
+       "52"
+      ],
+      [
+       "1.125"
+      ],
+      [
+       "2.06"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Reducció: comercialitzadora amb garanties d'origen renovable (factor 0 en abast 2 amb mètode de mercat), autoconsum, electrificació de flota i calderes, refrigerants de baix PCA",
+     "weight": 9,
+     "keywords": [
+      [
+       "garanties d'origen"
+      ],
+      [
+       "autoconsum"
+      ],
+      [
+       "electrific"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "PAESC (Pacte d'Alcaldes): inventari d'emissions de referència, objectiu de reducció del 40 % (o superior) a 2030, adaptació i pobresa energètica; Llei 7/2021: −23 % el 2030 i neutralitat el 2050",
+     "weight": 9,
+     "keywords": [
+      [
+       "paesc"
+      ],
+      [
+       "pacte d'alcaldes"
+      ],
+      [
+       "2030"
+      ],
+      [
+       "23 %",
+       "23%"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons el GHG Protocol i la ISO 14064-1, l'ABAST 1 inclou les EMISSIONS DIRECTES de fonts que controla l'organització: combustió de gas a les calderes, combustible de la FLOTA i FUITES de gasos refrigerants (gasos fluorats). L'ABAST 2 inclou les emissions INDIRECTES per la generació de l'ELECTRICITAT adquirida i consumida. L'ABAST 3, les altres indirectes: béns i serveis contractats (recollida de residus, obres), desplaçaments del personal, residus, etc.\nb) Gas natural: 2.200.000 kWh × 0,182 = 400.400 kg = 400,4 t CO₂. Gasoil: 180.000 l × 2,70 = 486.000 kg = 486 t. Refrigerant: 25 kg × 2.088 = 52.200 kg = 52,2 t CO₂e. ABAST 1 ≈ 938,6 t CO₂e. Electricitat: 4.500.000 kWh × 0,250 = 1.125.000 kg = 1.125 t (ABAST 2, mètode d'ubicació). TOTAL ≈ 2.063,6 t CO₂e. L'indicador es pot expressar per habitant o per m² d'equipaments, i es pot inscriure a l'Oficina Catalana del Canvi Climàtic o al registre del MITECO.\nc) Mesures: contractar electricitat amb GARANTIES D'ORIGEN RENOVABLE (amb el mètode de mercat, factor 0), AUTOCONSUM fotovoltaic, eficiència (LED, gestió), ELECTRIFICACIÓ de calderes (bombes de calor) i de la flota, i refrigerants de baix PCA. El PAESC (PLA D'ACCIÓ PER A L'ENERGIA SOSTENIBLE I EL CLIMA) del Pacte d'Alcaldes exigeix un INVENTARI D'EMISSIONS DE REFERÈNCIA del municipi, un objectiu de reducció d'almenys el 40 % el 2030 (55 % en els compromisos més recents), una avaluació de riscos i vulnerabilitats i mesures d'ADAPTACIÓ i de pobresa energètica, amb informes de seguiment cada dos anys. La Llei 7/2021 fixa una reducció del 23 % de les emissions el 2030 respecte del 1990, un 42 % de renovables en energia final i la NEUTRALITAT CLIMÀTICA abans del 2050.",
+   "sources": [
+    "L7_2021",
+    "L16_2017"
+   ]
+  },
+  {
+   "id": "c2-t135-adaptacio-clima",
+   "theme": 135,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Refugis climàtics i adaptació a les onades de calor",
+   "context": "L'estiu passat Cornellà va patir dues onades de calor amb temperatures nocturnes superiors a 25 °C. L'Ajuntament vol adaptar equipaments com a refugis climàtics i redactar mesures d'adaptació en el PAESC: més ombra i verd urbà, superfícies fresques, gestió de la demanda elèctrica i atenció a la població vulnerable.",
+   "prompt": "Expliqueu: a) la diferència entre mitigació i adaptació i com s'avalua el risc climàtic; b) els requisits tècnics d'un equipament perquè funcioni com a refugi climàtic; c) mesures urbanes d'adaptació i la seva relació amb la planificació municipal.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mitigació redueix emissions; adaptació redueix la vulnerabilitat; risc = perill × exposició × vulnerabilitat; avaluació de riscos i vulnerabilitats del PAESC",
+     "weight": 12,
+     "keywords": [
+      [
+       "mitigacio"
+      ],
+      [
+       "adaptacio"
+      ],
+      [
+       "perill"
+      ],
+      [
+       "vulnerabilitat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Refugi: temperatura interior de confort (≈ 26-27 °C), accessibilitat, aigua potable, seients, horaris amplis, proximitat (radi de 5-10 minuts a peu) i senyalització",
+     "weight": 12,
+     "keywords": [
+      [
+       "26",
+       "27"
+      ],
+      [
+       "aigua"
+      ],
+      [
+       "accessib"
+      ],
+      [
+       "proximitat",
+       "minuts"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures: arbrat i verd, paviments i cobertes fresques o verdes, fonts i làmines d'aigua, ombres, SUDS; reducció de l'illa de calor",
+     "weight": 11,
+     "keywords": [
+      [
+       "arbrat",
+       "verd"
+      ],
+      [
+       "illa de calor"
+      ],
+      [
+       "cobertes"
+      ],
+      [
+       "suds",
+       "drenatge"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Planificació: integració en el POUM, ordenances i projectes d'urbanització; pla de sequera i pla d'emergència per onades de calor; indicadors",
+     "weight": 10,
+     "keywords": [
+      [
+       "poum",
+       "planejament"
+      ],
+      [
+       "ordenanc"
+      ],
+      [
+       "onades de calor",
+       "pla d'emergencia"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La MITIGACIÓ redueix les emissions de gasos d'efecte hivernacle (eficiència, renovables, mobilitat), mentre que l'ADAPTACIÓ redueix la VULNERABILITAT i els impactes dels canvis que ja es produeixen (calor, sequera, inundacions). El RISC CLIMÀTIC es defineix com la combinació del PERILL (freqüència i intensitat de les onades de calor), l'EXPOSICIÓ (població i béns afectats) i la VULNERABILITAT (sensibilitat i capacitat d'adaptació: gent gran, infants, persones soles, habitatges mal aïllats). El PAESC inclou una AVALUACIÓ DE RISCOS I VULNERABILITATS que identifica barris i col·lectius prioritaris.\nb) Un REFUGI CLIMÀTIC ha de garantir una TEMPERATURA INTERIOR de confort (al voltant de 26-27 °C, amb climatització eficient o ventilació i proteccions solars), ser ACCESSIBLE, disposar d'AIGUA POTABLE gratuïta, SEIENTS i lavabos, tenir HORARIS AMPLIS (incloent-hi tardes i caps de setmana), estar distribuït de manera que la població tingui un refugi a PROXIMITAT (5-10 minuts a peu) i estar SENYALITZAT i comunicat. Poden ser biblioteques, centres cívics, escoles i parcs amb ombra i aigua. Cal un protocol d'activació en coordinació amb el pla d'emergència.\nc) Mesures urbanes: augmentar l'ARBRAT i el VERD urbà (ombra i evapotranspiració), PAVIMENTS I COBERTES FRESQUES (albedo alt) o cobertes verdes, fonts i làmines d'aigua, pèrgoles, SISTEMES URBANS DE DRENATGE SOSTENIBLE (SUDS) per reduir la impermeabilització i combatre l'ILLA DE CALOR. S'han d'integrar en el PLANEJAMENT (POUM i plans de millora urbana), en les ORDENANCES i en els PROJECTES D'URBANITZACIÓ i d'edificació, i coordinar-les amb el PLA D'ACTUACIÓ PER ONADES DE CALOR (PROCICAT), el pla de sequera i els serveis socials, amb indicadors de seguiment.",
+   "sources": [
+    "L7_2021",
+    "L16_2017"
+   ]
+  },
+  {
+   "id": "c-t136-fv-dimensionat",
+   "theme": 136,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Dimensionament d'una instal·lació fotovoltaica en una escola",
+   "context": "Cornellà vol instal·lar a la coberta d'una escola (consum anual de 85.000 kWh, el 70 % en hores de sol en dies lectius) una instal·lació fotovoltaica d'autoconsum amb excedents acollida a compensació. La producció específica estimada és de 1.400 kWh/kWp·any. Es proposen mòduls de 450 Wp i un inversor trifàsic.",
+   "prompt": "Expliqueu: a) els components principals d'una instal·lació fotovoltaica connectada a xarxa i la funció de cadascun; b) el dimensionament de la potència i el nombre de mòduls per cobrir aproximadament el 60 % del consum anual; c) els tràmits i les condicions de la modalitat d'autoconsum escollida.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Components: mòduls (efecte fotovoltaic), estructura, cablejat CC, proteccions CC i CA (fusibles, seccionadors, protecció contra sobretensions), inversor amb seguiment MPPT i comptador bidireccional",
+     "weight": 12,
+     "keywords": [
+      [
+       "inversor"
+      ],
+      [
+       "mppt"
+      ],
+      [
+       "sobretensions"
+      ],
+      [
+       "bidireccional"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: 0,6 × 85.000 = 51.000 kWh; P = 51.000 / 1.400 ≈ 36,4 kWp; ≈ 81 mòduls de 450 Wp",
+     "weight": 14,
+     "keywords": [
+      [
+       "51.000"
+      ],
+      [
+       "36"
+      ],
+      [
+       "81"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Compensació d'excedents: renovable, potència ≤ 100 kW, contracte de compensació; els excedents valorats es descompten del terme d'energia mensual (RD 244/2019)",
+     "weight": 11,
+     "keywords": [
+      [
+       "compensacio"
+      ],
+      [
+       "100 kw"
+      ],
+      [
+       "excedents"
+      ],
+      [
+       "244/2019"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Tràmits: llicència o comunicació municipal, projecte (> 10 kW generadors), certificat d'instal·lació, registre d'autoconsum, accés i connexió (exempta si ≤ 15 kW en sòl urbanitzat)",
+     "weight": 8,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "registre"
+      ],
+      [
+       "15 kw"
+      ],
+      [
+       "acces i connexio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Components: els MÒDULS FOTOVOLTAICS converteixen la radiació solar en corrent continu per l'efecte fotovoltaic (cèl·lules de silici monocristal·lí, rendiments del 20-22 %); l'ESTRUCTURA de suport (inclinació i orientació òptimes, càlcul de càrregues de vent i pes sobre la coberta); el CABLEJAT de CC; les PROTECCIONS de CC (fusibles de string, seccionador, protecció contra sobretensions) i de CA (magnetotèrmic, diferencial); l'INVERSOR, que converteix la CC en CA sincronitzada amb la xarxa i fa el seguiment del punt de màxima potència (MPPT) i les proteccions anti-illa; el COMPTADOR BIDIRECCIONAL; i, opcionalment, monitoratge i bateries.\nb) Objectiu: 60 % de 85.000 kWh = 51.000 kWh/any. Potència: 51.000 / 1.400 ≈ 36,4 kWp → 36,4 / 0,45 ≈ 81 MÒDULS de 450 Wp (36,45 kWp), amb un inversor d'uns 30-33 kW (relació CC/CA ≈ 1,1-1,2). Com que el 70 % del consum és diürn i els caps de setmana i l'estiu no hi ha activitat, una part significativa serà EXCEDENT; convé estudiar la corba horària i, si escau, l'autoconsum col·lectiu amb altres equipaments propers.\nc) La modalitat AMB EXCEDENTS ACOLLIDA A COMPENSACIÓ (RD 244/2019) requereix font renovable, POTÈNCIA TOTAL ≤ 100 kW, un únic contracte de consum i un CONTRACTE DE COMPENSACIÓ amb la comercialitzadora; l'energia excedentària, valorada al preu acordat o al del mercat, es descompta del terme d'energia de la factura mensual, sense que el resultat pugui ser negatiu. Tràmits: títol habilitant urbanístic municipal (comunicació o llicència), PROJECTE (REBT ITC-BT-04: generadors de més de 10 kW) o memòria, execució per instal·lador habilitat, CERTIFICAT D'INSTAL·LACIÓ i inscripció a l'òrgan competent, REGISTRE D'AUTOCONSUM, i PERMÍS D'ACCÉS I CONNEXIÓ (exempt per a instal·lacions amb excedents de fins a 15 kW en sòl urbanitzat), i contracte de compensació.",
+   "sources": [
+    "RD244_2019",
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t136-fv-rendiment",
+   "theme": 136,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Anàlisi de rendiment i manteniment d'una instal·lació fotovoltaica",
+   "context": "La instal·lació fotovoltaica de 100 kWp de la coberta del poliesportiu de Cornellà va produir l'any passat 118.000 kWh, quan la producció prevista era de 140.000 kWh. El monitoratge mostra que dos strings tenen una producció un 30 % inferior a la resta i que l'inversor s'ha aturat diverses vegades per sobretemperatura a l'estiu.",
+   "prompt": "Expliqueu: a) els paràmetres de rendiment d'una instal·lació fotovoltaica (performance ratio, producció específica, pèrdues); b) les possibles causes de la baixa producció i com diagnosticar-les; c) el pla de manteniment preventiu i correctiu recomanat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Producció específica 118.000/100 = 1.180 kWh/kWp (vs 1.400 previstos); el PR compara la producció real amb la teòrica segons la irradiació (habitual 0,75-0,85)",
+     "weight": 12,
+     "keywords": [
+      [
+       "1.180"
+      ],
+      [
+       "performance ratio",
+       "pr"
+      ],
+      [
+       "irradiacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Pèrdues típiques: temperatura, ombres, brutícia, mismatch, cablejat, inversor i degradació anual (~0,5 %/any)",
+     "weight": 9,
+     "keywords": [
+      [
+       "temperatura"
+      ],
+      [
+       "ombres"
+      ],
+      [
+       "bruticia"
+      ],
+      [
+       "degradacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Diagnosi: termografia (punts calents), corbes I-V dels strings, inspecció visual de mòduls, connectors i fusibles, comprovació d'ombres i ventilació de l'inversor",
+     "weight": 13,
+     "keywords": [
+      [
+       "termografia"
+      ],
+      [
+       "i-v",
+       "corba"
+      ],
+      [
+       "punts calents"
+      ],
+      [
+       "ventilacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Manteniment: neteja periòdica, revisió de connexions i estructura, proteccions i aïllament, inversor (filtres, ventilació), monitoratge amb alarmes",
+     "weight": 11,
+     "keywords": [
+      [
+       "neteja"
+      ],
+      [
+       "connexions"
+      ],
+      [
+       "aillament"
+      ],
+      [
+       "alarmes",
+       "monitoratge"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La PRODUCCIÓ ESPECÍFICA (yield) és l'energia produïda per kWp instal·lat: 118.000 / 100 = 1.180 kWh/kWp·any, enfront dels 1.400 previstos (un 16 % menys). El PERFORMANCE RATIO (PR) és el quocient entre la producció real i la teòrica que correspondria a la irradiació rebuda sobre el pla dels mòduls amb rendiment nominal; en instal·lacions ben mantingudes se situa entre 0,75 i 0,85. Recull les PÈRDUES per temperatura dels mòduls (≈ −0,35 %/°C), ombres, BRUTÍCIA, dispersió entre mòduls (mismatch), cablejat, rendiment de l'inversor, disponibilitat i DEGRADACIÓ anual (≈ 0,5 %/any).\nb) Causes possibles: als dos STRINGS amb un 30 % menys de producció, mòduls amb PUNTS CALENTS o díodes de bypass avariats, ombres noves (equips de climatització, arbres), connectors MC4 deteriorats, fusibles foses o un MPPT mal configurat. Diagnosi: TERMOGRAFIA amb irradiació alta, traçat de CORBES I-V per string, inspecció visual (microfissures, delaminació, brutícia), mesura d'aïllament i comprovació de l'estudi d'ombres. Les aturades de l'INVERSOR per SOBRETEMPERATURA indiquen una VENTILACIÓ insuficient (ubicació exposada al sol, filtres bruts) que provoca pèrdues de producció i envelliment: cal reubicar-lo o protegir-lo.\nc) Manteniment PREVENTIU: NETEJA dels mòduls (1-2 vegades l'any o segons la brutícia), inspecció visual i termogràfica anual, revisió de CONNEXIONS, apretat i estat de l'ESTRUCTURA i de l'estanquitat de la coberta, comprovació de PROTECCIONS i resistència d'AÏLLAMENT, revisió de l'inversor (filtres, ventiladors, actualitzacions). Manteniment CORRECTIU amb temps de resposta definits i un sistema de MONITORATGE amb ALARMES per baixa producció per string. Es poden contractar indicadors de disponibilitat i PR mínim garantit.",
+   "sources": [
+    "RD244_2019",
+    "REBT"
+   ]
   }
  ]
 }
