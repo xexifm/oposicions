@@ -1,1 +1,1030 @@
-{"_meta": {"info": "Temari en preparació"}, "cases": []}
+{
+ "_meta": {
+  "info": "Temari en preparació"
+ },
+ "cases": [
+  {
+   "id": "c-t101-tipus-contracte",
+   "theme": 101,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Qualificació i tramitació d'un contracte de manteniment",
+   "context": "L'Ajuntament de Cornellà vol contractar durant dos anys el manteniment preventiu i correctiu de les instal·lacions de climatització de deu equipaments municipals, amb un valor estimat de 180.000 € (IVA exclòs). El servei de compres planteja si es pot fer per contracte menor anual, i la regidoria pregunta si es pot tramitar per urgència perquè el contracte vigent venç d'aquí a dos mesos.",
+   "prompt": "Expliqueu: a) quin tipus de contracte és i si es pot fer com a contracte menor; b) qui és l'òrgan de contractació i quina durada màxima pot tenir; c) si és possible la tramitació urgent i quins efectes té.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Qualifica el contracte com de serveis (art. 17 LCSP) i descarta el menor perquè supera 15.000 € i duraria més d'un any (arts. 118 i 29.8)",
+     "weight": 14,
+     "keywords": [
+      [
+       "servei",
+       "art. 17",
+       "17"
+      ],
+      [
+       "menor",
+       "15.000",
+       "118"
+      ],
+      [
+       "un any",
+       "29.8",
+       "fraccion"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Òrgan de contractació segons la DA 2a (alcalde si no supera el 10 % dels recursos ordinaris ni 6 M€; o Junta de Govern en gran població) i durada màxima de 5 anys amb pròrrogues (art. 29.4)",
+     "weight": 14,
+     "keywords": [
+      [
+       "alcalde",
+       "junta de govern",
+       "da 2",
+       "disposicio addicional"
+      ],
+      [
+       "5 anys",
+       "cinc anys",
+       "29.4"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tramitació urgent per necessitat inajornable declarada i motivada per l'òrgan de contractació, amb reducció de terminis a la meitat (art. 119)",
+     "weight": 12,
+     "keywords": [
+      [
+       "urgen",
+       "119"
+      ],
+      [
+       "meitat",
+       "reduc"
+      ],
+      [
+       "motiv",
+       "inajornable",
+       "necessitat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Proposa alternatives: preveure la pròrroga del vigent o la continuïtat de l'art. 29.4 fins a 9 mesos",
+     "weight": 5,
+     "keywords": [
+      [
+       "prorroga",
+       "9 mesos",
+       "nou mesos",
+       "continuitat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) És un contracte de SERVEIS (art. 17 LCSP): prestacions de fer consistents en el manteniment d'instal·lacions. No es pot tramitar com a contracte menor: el límit en serveis és de 15.000 € de valor estimat (art. 118.1) i, a més, els menors no poden durar més d'un any ni prorrogar-se (art. 29.8). Partir-lo en contractes anuals seria un FRACCIONAMENT prohibit per l'art. 99.2. Cal un procediment obert (o obert simplificat si el valor és inferior al llindar harmonitzat i els criteris de judici de valor no superen el 25 %) i preferentment dividit en lots (art. 99.3).\nb) L'òrgan de contractació és l'alcalde si el valor estimat no supera el 10 % dels recursos ordinaris del pressupost ni 6 milions d'euros i la durada no supera quatre anys (DA 2a.1); en municipis de gran població ho és la Junta de Govern Local (DA 2a.4). La durada màxima dels serveis de prestació successiva és de cinc anys, pròrrogues incloses (art. 29.4), i la pròrroga és obligatòria per al contractista si es preavisa amb dos mesos (art. 29.2).\nc) L'art. 119 permet la tramitació urgent quan hi ha una necessitat inajornable o raons d'interès públic, declarada motivadament per l'òrgan de contractació. Els terminis de licitació, adjudicació i formalització es redueixen a la meitat (amb excepcions) i l'execució ha de començar en un mes. Si no s'arriba a temps, l'art. 29.4 permet prorrogar el contracte vigent fins a nou mesos mentre es licita el nou, si l'anunci es publica amb tres mesos d'antelació.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t101-emergencia",
+   "theme": 101,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Contractació d'emergència per un enfonsament",
+   "context": "Un dissabte a la nit s'enfonsa part del forjat de la coberta d'un pavelló esportiu municipal de Cornellà després d'una tempesta. L'arquitecte municipal adverteix que hi ha risc de col·lapse de la resta de l'estructura i que cal apuntalar i desmuntar elements immediatament. L'empresa que pot actuar demana saber com es formalitzarà l'encàrrec.",
+   "prompt": "Expliqueu: a) si escau la tramitació d'emergència i amb quins requisits; b) com s'ordena l'execució i quins tràmits posteriors cal fer; c) què passa si l'execució no s'inicia dins el termini legal.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Identifica l'emergència de l'art. 120 LCSP per un perill greu (esdeveniments catastròfics, situacions de greu perill)",
+     "weight": 12,
+     "keywords": [
+      [
+       "emergencia",
+       "120"
+      ],
+      [
+       "greu perill",
+       "catastrof",
+       "perill"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica que l'òrgan de contractació pot ordenar l'execució sense expedient ni crèdit previ i que cal donar compte i tramitar després la despesa",
+     "weight": 14,
+     "keywords": [
+      [
+       "sense expedient",
+       "sense tramitar",
+       "sense existencia de credit",
+       "credit"
+      ],
+      [
+       "donar compte",
+       "ple",
+       "consell"
+      ],
+      [
+       "ordenar",
+       "encarreg"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica que l'execució ha de començar en el termini màxim d'un mes; si no, cal tramitar el procediment ordinari",
+     "weight": 12,
+     "keywords": [
+      [
+       "un mes",
+       "1 mes"
+      ],
+      [
+       "ordinari",
+       "procediment ordinari",
+       "tramitacio ordinaria"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Limita l'emergència a allò estrictament indispensable; la resta (rehabilitació definitiva) per procediment ordinari",
+     "weight": 7,
+     "keywords": [
+      [
+       "estrictament",
+       "indispensable",
+       "necessari"
+      ],
+      [
+       "resta",
+       "definitiv",
+       "rehabilitacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Escau la TRAMITACIÓ D'EMERGÈNCIA de l'art. 120 LCSP, prevista quan l'Administració ha d'actuar de manera immediata a causa d'esdeveniments catastròfics, de situacions que suposin un greu perill o de necessitats que afectin la defensa nacional. El risc de col·lapse d'un equipament públic encaixa en el supòsit de greu perill per a les persones i els béns.\nb) L'òrgan de contractació, sense obligació de tramitar expedient de contractació, pot ordenar l'execució del que sigui necessari per remeiar l'esdeveniment produït o satisfer la necessitat sobrevinguda, o contractar-ho lliurement en tot o en part, fins i tot sense crèdit suficient. Després cal donar compte de l'acord al Ple en el termini legal (30 dies), tramitar el reconeixement de la despesa i, si no hi ha crèdit, l'expedient de modificació pressupostària. Convé deixar constància documental (informe tècnic de l'arquitecte, ordre escrita, valoració, actes).\nc) El termini per iniciar l'execució no pot ser superior a un mes des de l'acord; si s'excedeix, la contractació de les prestacions requereix la tramitació d'un procediment ordinari (art. 120.1.c). A més, l'emergència només cobreix les actuacions ESTRICTAMENT INDISPENSABLES (apuntalament, desmuntatge, seguretat); la reparació definitiva de la coberta s'ha de contractar pel procediment ordinari que correspongui (obert, simplificat, etc.).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t102-expedient",
+   "theme": 102,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Preparació de l'expedient d'un contracte d'obres",
+   "context": "El servei de manteniment de Cornellà ha de licitar la renovació de l'enllumenat interior LED de tres escoles, amb un pressupost d'execució per contracta de 320.000 € (IVA exclòs) i execució a l'estiu de l'any vinent. L'interventor demana quina documentació ha de tenir l'expedient abans d'aprovar-lo i si es pot iniciar ja aquest any.",
+   "prompt": "Expliqueu: a) quins documents ha d'incloure l'expedient de contractació; b) si cal dividir en lots i com es justifica; c) si es pot tramitar anticipadament i amb quina condició.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Enumera l'informe de necessitat, plecs de clàusules administratives i prescripcions tècniques, certificat de crèdit i fiscalització (art. 116 LCSP) i el projecte supervisat i replantejat",
+     "weight": 14,
+     "keywords": [
+      [
+       "necessitat",
+       "116"
+      ],
+      [
+       "plec",
+       "clausules",
+       "prescripcions"
+      ],
+      [
+       "credit",
+       "fiscalitz",
+       "intervencio"
+      ],
+      [
+       "projecte",
+       "replanteig"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica que la divisió en lots és la regla general (art. 99.3) i que si no es fa cal justificar-ho a l'expedient (art. 116.4.g)",
+     "weight": 13,
+     "keywords": [
+      [
+       "lots",
+       "99.3"
+      ],
+      [
+       "justific",
+       "motiu"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica que es pot tramitar anticipadament fins a l'adjudicació i formalització si l'execució comença l'exercici següent, condicionant-ho a l'existència de crèdit (art. 117.2)",
+     "weight": 13,
+     "keywords": [
+      [
+       "anticipad",
+       "117"
+      ],
+      [
+       "exercici seguent",
+       "any vinent"
+      ],
+      [
+       "credit adequat",
+       "condicio suspensiva",
+       "condicionat",
+       "existencia de credit"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Assenyala la justificació del procediment i dels criteris d'adjudicació i el càlcul del valor estimat",
+     "weight": 5,
+     "keywords": [
+      [
+       "criteris",
+       "procediment"
+      ],
+      [
+       "valor estimat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'expedient s'inicia amb l'acord motivat de l'òrgan de contractació sobre la NECESSITAT del contracte (arts. 28 i 116.1 LCSP) i ha d'incloure els PLECS de clàusules administratives particulars i de prescripcions tècniques, el certificat d'existència de crèdit o document equivalent i la FISCALITZACIÓ prèvia de la intervenció (art. 116.3). També cal justificar el procediment, els criteris de solvència i d'adjudicació, el valor estimat i el seu càlcul, i la decisió de no dividir en lots (art. 116.4). Com que és un contracte d'obres, cal el PROJECTE aprovat, supervisat si escau (és obligatori a partir de 500.000 € o si afecta l'estabilitat) i REPLANTEJAT abans d'aprovar l'expedient (arts. 231, 235 i 236).\nb) La divisió en lots és la REGLA GENERAL (art. 99.3): aquí es pot fer un lot per escola, cosa que afavoreix la concurrència de pimes. Només es pot no dividir per motius vàlids (dificultat tècnica de coordinació, risc per a l'execució) que s'han de justificar a l'expedient.\nc) L'art. 117.2 permet tramitar ANTICIPADAMENT l'expedient i arribar a l'adjudicació i la formalització, encara que l'execució comenci en l'exercici següent, sempre que se sotmeti l'adjudicació a la condició suspensiva d'existència de crèdit adequat i suficient en el pressupost de l'any vinent. Així es pot tenir el contractista a punt per executar l'obra a l'estiu.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t102-plecs-marca",
+   "theme": 102,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Prescripcions tècniques amb referència a marques",
+   "context": "En el plec de prescripcions tècniques per subministrar sis bombes de calor per a un CAP municipal, el tècnic redactor ha escrit: «Bomba de calor marca X, model Y, o similar». Una empresa licitadora presenta una consulta al·legant que el plec la discrimina, i la mesa vol revisar el plec abans de l'obertura d'ofertes.",
+   "prompt": "Expliqueu: a) quina funció té el plec de prescripcions tècniques i què ha de contenir; b) si és vàlida la redacció amb marca i com s'hauria de redactar; c) com es pot modificar el plec un cop aprovat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Defineix el PPT com el document que fixa les característiques tècniques de la prestació (arts. 124-126 LCSP), preferentment en termes de rendiment o exigències funcionals",
+     "weight": 12,
+     "keywords": [
+      [
+       "prescripcions tecniques",
+       "124",
+       "125",
+       "126"
+      ],
+      [
+       "rendiment",
+       "funcional",
+       "caracteristiques"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica que no es pot fer referència a marques llevat que sigui indispensable i aleshores amb la menció «o equivalent» (art. 126.6)",
+     "weight": 14,
+     "keywords": [
+      [
+       "marca",
+       "126.6"
+      ],
+      [
+       "equivalent"
+      ],
+      [
+       "indispensable",
+       "excepcional",
+       "justific"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica que un cop aprovat el plec només es pot modificar per errors materials, de fet o aritmètics; altrament cal retrotreure i obrir nou termini (art. 122.1)",
+     "weight": 13,
+     "keywords": [
+      [
+       "error material",
+       "aritmetic",
+       "de fet"
+      ],
+      [
+       "retrotra",
+       "nou termini",
+       "nova convocatoria"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Proposa redactar paràmetres objectius (potència, SCOP/SEER, refrigerant, soroll)",
+     "weight": 6,
+     "keywords": [
+      [
+       "scop",
+       "seer",
+       "potencia",
+       "refrigerant",
+       "soroll",
+       "eficiencia"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El PLEC DE PRESCRIPCIONS TÈCNIQUES (arts. 124-126 LCSP) defineix les qualitats i característiques tècniques de la prestació. S'han de formular preferentment en termes de RENDIMENT o d'EXIGÈNCIES FUNCIONALS, o per referència a normes, especificacions tècniques comunes o avaluacions tècniques europees, permetent l'accés en igualtat de condicions i sense crear obstacles injustificats a la competència; també poden incloure criteris d'accessibilitat i sostenibilitat.\nb) La redacció «marca X, model Y, o similar» no és correcta. L'art. 126.6 prohibeix fer referència a una fabricació o procedència determinada o a marques, patents o tipus que afavoreixin o descartin empreses, llevat que ho justifiqui l'objecte del contracte; i, excepcionalment, quan no es pugui descriure l'objecte de manera prou precisa i intel·ligible, s'admet la referència acompanyada de la menció «O EQUIVALENT». Seria millor definir paràmetres objectius: potència calorífica i frigorífica, SCOP i SEER mínims, tipus de refrigerant i PCA, nivell de potència sonora, tensió d'alimentació, etc.\nc) Segons l'art. 122.1, un cop aprovats, els plecs només es poden modificar per ERROR MATERIAL, DE FET O ARITMÈTIC. Qualsevol altra modificació obliga a retrotraure les actuacions, aprovar el plec nou i obrir un nou termini de presentació de proposicions, publicant-ho al perfil de contractant.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t103-criteris-garanties",
+   "theme": 103,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Valoració d'ofertes i garanties",
+   "context": "En un procediment obert per a les obres de reforma dels vestidors d'un camp de futbol municipal (pressupost base de licitació 400.000 € IVA exclòs), els criteris són: preu (60 punts) i millores tècniques avaluables per judici de valor (40 punts). L'empresa A ofereix 310.000 € i treu la millor puntuació global. Un regidor pregunta quines garanties cal exigir i en quin ordre s'han d'obrir els sobres.",
+   "prompt": "Expliqueu: a) en quin ordre s'avaluen els criteris i qui els valora; b) quina garantia definitiva ha de constituir l'empresa A i en quin termini; c) què passa si no aporta la documentació requerida.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica que primer es valoren els criteris de judici de valor i després els automàtics (art. 146.2.b), i que si el judici de valor pesa més cal comitè d'experts (art. 146.2.a)",
+     "weight": 13,
+     "keywords": [
+      [
+       "judici de valor",
+       "146"
+      ],
+      [
+       "abans",
+       "primer",
+       "despres"
+      ],
+      [
+       "comite",
+       "experts"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula la garantia definitiva del 5 % del preu ofert sense IVA: 15.500 € (art. 107.1)",
+     "weight": 14,
+     "keywords": [
+      [
+       "5 %",
+       "5%",
+       "cinc per cent",
+       "107"
+      ],
+      [
+       "15.500",
+       "15500"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica el termini de 10 dies hàbils per aportar la documentació i la garantia (art. 150.2)",
+     "weight": 10,
+     "keywords": [
+      [
+       "10 dies",
+       "deu dies"
+      ],
+      [
+       "150.2",
+       "habils"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Si no ho aporta, s'entén retirada l'oferta, es reclama el 3 % del pressupost com a penalitat i es requereix el següent licitador",
+     "weight": 8,
+     "keywords": [
+      [
+       "retirad"
+      ],
+      [
+       "3 %",
+       "3%",
+       "penalitat"
+      ],
+      [
+       "seguent",
+       "segon licitador"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Quan hi ha criteris automàtics i de JUDICI DE VALOR, s'han d'avaluar PRIMER els de judici de valor i després els avaluables mitjançant fórmules (art. 146.2.b LCSP), cosa que obliga a presentar la documentació en sobres separats. Aquí els criteris de judici de valor (40) pesen menys que els automàtics (60), de manera que els pot valorar la mesa amb l'assistència dels serveis tècnics; si pesessin més, caldria un comitè d'experts d'almenys tres membres o un organisme tècnic especialitzat (art. 146.2.a). Cal també verificar si l'oferta de A és anormalment baixa (art. 149).\nb) La GARANTIA DEFINITIVA és del 5 % del preu final ofert, IVA exclòs (art. 107.1): 5 % × 310.000 € = 15.500 €. No s'exigeix garantia provisional llevat de justificació excepcional (art. 106).\nc) La mesa requereix el millor licitador perquè en 10 DIES HÀBILS presenti la documentació justificativa de capacitat i solvència i la garantia definitiva (art. 150.2). Si no ho fa adequadament, s'entén que ha retirat l'oferta, se li exigeix l'import del 3 % del pressupost base de licitació (IVA exclòs) en concepte de penalitat i es demana la documentació al licitador següent per l'ordre de classificació. Rebuda la documentació, l'adjudicació s'ha de fer en els 5 dies hàbils següents (art. 150.3).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t103-simplificat",
+   "theme": 103,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Elecció del procediment per a un contracte petit",
+   "context": "Cornellà ha de contractar l'obra de substitució de la caldera de gas d'una escola bressol per una bomba de calor, amb un valor estimat de 70.000 € (IVA exclòs). Tots els criteris d'adjudicació seran automàtics (preu i termini de garantia). El tècnic vol fer servir el procediment més àgil possible i saber si hi haurà mesa i quan es podrà signar el contracte.",
+   "prompt": "Expliqueu: a) quin procediment és el més adequat i per què; b) terminis i especialitats de tramitació; c) quan es pot formalitzar el contracte i si cal esperar el termini del recurs especial.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Proposa el procediment obert simplificat abreujat de l'art. 159.6 LCSP (obres de valor estimat inferior a 80.000 €)",
+     "weight": 14,
+     "keywords": [
+      [
+       "simplificat",
+       "159"
+      ],
+      [
+       "abreujat",
+       "sumari",
+       "supersimplificat",
+       "159.6"
+      ],
+      [
+       "80.000"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica el termini mínim de 10 dies hàbils de presentació (5 en béns corrents), que la mesa és potestativa i l'exempció de solvència i garantia",
+     "weight": 13,
+     "keywords": [
+      [
+       "10 dies",
+       "deu dies"
+      ],
+      [
+       "mesa",
+       "potestativ"
+      ],
+      [
+       "solvencia",
+       "garantia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que no és susceptible de recurs especial (obres per sota de 3 M€, art. 44) i es pot formalitzar sense esperar 15 dies hàbils",
+     "weight": 12,
+     "keywords": [
+      [
+       "recurs especial",
+       "44"
+      ],
+      [
+       "3.000.000",
+       "tres milions",
+       "3 milions"
+      ],
+      [
+       "formalitz"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Descarta el contracte menor perquè supera els 40.000 € (art. 118)",
+     "weight": 6,
+     "keywords": [
+      [
+       "menor",
+       "40.000",
+       "118"
+      ]
+     ]
+    }
+   ],
+   "model": "a) No es pot fer contracte menor perquè les obres superen els 40.000 € de valor estimat (art. 118.1 LCSP). El procediment més àgil és l'OBERT SIMPLIFICAT ABREUJAT de l'art. 159.6, aplicable a obres de valor estimat inferior a 80.000 € (60.000 € en serveis i subministraments) quan no hi ha prestacions intel·lectuals. Com que tots els criteris són automàtics, encaixa plenament.\nb) Especialitats: el termini de presentació de proposicions no pot ser inferior a DEU DIES HÀBILS des de la publicació de l'anunci al perfil de contractant (cinc dies en béns corrents); s'eximeix els licitadors d'acreditar solvència, no s'exigeix garantia definitiva i les ofertes es presenten en un únic sobre i s'avaluen d'acord amb els criteris automàtics; la constitució de la MESA és POTESTATIVA (art. 326.1); la valoració pot fer-se amb eines electròniques.\nc) Com que és una obra de menys de tres milions d'euros, NO és susceptible de RECURS ESPECIAL (art. 44.1.a), sinó dels recursos administratius ordinaris. Per tant, no s'aplica l'espera de 15 dies hàbils de l'art. 153.3 i el contracte es formalitza dins dels quinze dies hàbils següents a la notificació de l'adjudicació (art. 153.3, segon paràgraf); en el simplificat abreujat, la formalització es pot fer amb la signatura d'acceptació de la resolució d'adjudicació pel contractista.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t104-modificacio-obra",
+   "theme": 104,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Excés d'amidaments i modificació d'una obra",
+   "context": "En l'obra de reurbanització d'un carrer de Cornellà (preu del contracte 900.000 € IVA exclòs), la direcció facultativa detecta que les unitats de paviment executades superen els amidaments del projecte en 60.000 € i, a més, cal fer una nova canalització de pluvials no prevista per valor de 120.000 €, a causa d'un col·lector en mal estat que no constava als plànols.",
+   "prompt": "Expliqueu: a) com es tracta l'excés d'amidaments; b) si es pot fer la modificació per la canalització nova i amb quins límits; c) quin procediment cal seguir i quins efectes té sobre la garantia.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica que l'excés d'amidaments fins al 10 % del preu inicial no és modificació i s'inclou a la certificació final (art. 242.4 LCSP): 60.000 € < 90.000 €",
+     "weight": 14,
+     "keywords": [
+      [
+       "10 %",
+       "10%",
+       "242.4"
+      ],
+      [
+       "certificacio final"
+      ],
+      [
+       "90.000",
+       "no te la consideracio de modificacio",
+       "no es modificacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Analitza la modificació no prevista per circumstàncies imprevisibles (art. 205.2.b) amb límit del 50 % del preu inicial; 120.000 € (13,3 %) és inferior al 20 % i és obligatòria per al contractista (art. 206)",
+     "weight": 14,
+     "keywords": [
+      [
+       "205",
+       "imprevisib"
+      ],
+      [
+       "50 %",
+       "50%"
+      ],
+      [
+       "20 %",
+       "20%",
+       "206",
+       "obligatori"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Descriu el procediment: proposta de la direcció, audiència al contractista, informes, aprovació per l'òrgan de contractació i reajustament de la garantia (arts. 242 i 109.3)",
+     "weight": 12,
+     "keywords": [
+      [
+       "audiencia",
+       "proposta"
+      ],
+      [
+       "aprovacio",
+       "organ de contractacio"
+      ],
+      [
+       "garantia",
+       "109",
+       "reajust"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Menciona els preus contradictoris per a unitats noves",
+     "weight": 5,
+     "keywords": [
+      [
+       "preus contradictoris",
+       "preu contradictori",
+       "preus nous"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 242.4 LCSP disposa que NO tenen la consideració de modificació l'EXCÉS D'AMIDAMENTS (variació en el nombre d'unitats realment executades sobre les del projecte) sempre que no superi el 10 % del preu del contracte inicial. Aquí el límit és 90.000 € i l'excés és de 60.000 €: es pot recollir a la CERTIFICACIÓ FINAL sense expedient de modificació, tot i que cal la consignació pressupostària.\nb) La canalització de pluvials és una prestació nova no prevista al plec. Es pot justificar com a modificació no prevista de l'art. 205.2.b per CIRCUMSTÀNCIES SOBREVINGUDES I IMPREVISIBLES en el moment de licitar (col·lector en mal estat no detectable), sempre que no alteri la naturalesa global del contracte i no superi el 50 % del preu inicial. 120.000 € representa un 13,3 % del preu, per sota del 20 %, de manera que és OBLIGATÒRIA per al contractista (art. 206.1).\nc) Procediment (art. 242.2): proposta tècnica de la direcció facultativa amb els preus contradictoris de les unitats noves, AUDIÈNCIA al contractista (3 dies) i a l'autor del projecte, informes jurídic i de fiscalització, aprovació de la despesa i acord de l'òrgan de contractació, formalització i publicació al perfil (art. 207). El contractista ha de reajustar la GARANTIA DEFINITIVA perquè guardi la proporció del 5 % amb el nou preu en el termini de 15 dies (art. 109.3).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t104-recepcio-vicis",
+   "theme": 104,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Recepció, garantia i vicis ocults d'una obra",
+   "context": "L'obra de construcció d'un casal de gent gran a Cornellà s'acaba el 15 de març. En l'acte de recepció el tècnic municipal detecta que falten remats de fusteria i que la impermeabilització de la coberta té una butllofa. Cinc anys després apareixen filtracions greus per un defecte d'execució de la impermeabilització que no es podia veure en la recepció.",
+   "prompt": "Expliqueu: a) com s'ha de fer la recepció i què es fa si hi ha defectes; b) terminis de certificació final, garantia i liquidació; c) la responsabilitat del contractista pels vicis ocults apareguts cinc anys després.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica la recepció amb facultatiu de l'Administració, director i contractista; si hi ha defectes es fa constar a l'acta i es dona termini per esmenar-los (art. 243 LCSP)",
+     "weight": 13,
+     "keywords": [
+      [
+       "acta",
+       "243"
+      ],
+      [
+       "defectes",
+       "esmen",
+       "termini"
+      ],
+      [
+       "facultatiu",
+       "director"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica certificació final en 3 mesos, garantia mínima d'1 any i informe del director 15 dies abans per liquidar en 60 dies",
+     "weight": 14,
+     "keywords": [
+      [
+       "3 mesos",
+       "tres mesos"
+      ],
+      [
+       "1 any",
+       "un any"
+      ],
+      [
+       "15 dies",
+       "quinze dies"
+      ],
+      [
+       "60 dies",
+       "seixanta"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aplica la responsabilitat per vicis ocults de l'art. 244: 15 anys des de la recepció per ruïna deguda a incompliment del contractista",
+     "weight": 13,
+     "keywords": [
+      [
+       "244",
+       "vicis ocults"
+      ],
+      [
+       "15 anys",
+       "quinze anys"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Distingeix la responsabilitat de la LOE (danys d'impermeabilització 3 anys / estructurals 10 anys)",
+     "weight": 5,
+     "keywords": [
+      [
+       "loe",
+       "edificacio",
+       "3 anys",
+       "10 anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) A la recepció hi concorren un facultatiu designat per l'Administració, el director de l'obra i el contractista (art. 243.1 LCSP). Si les obres estan en bon estat, es reben i comença el termini de garantia. Si no hi estan (remats de fusteria, butllofa), es fa constar a l'ACTA, el director assenyala els defectes i dona instruccions i un TERMINI per esmenar-los; si no es compleix, es pot concedir un nou termini improrrogable o resoldre el contracte (art. 243.2).\nb) L'òrgan de contractació ha d'aprovar la CERTIFICACIÓ FINAL en el termini de TRES MESOS des de la recepció (art. 243.1). El termini de GARANTIA el fixa el plec i no pot ser inferior a UN ANY, llevat de casos especials (art. 243.3). Dins dels QUINZE DIES anteriors al seu compliment, el director redacta un informe sobre l'estat de les obres; si és favorable, es retorna la garantia, es liquida el contracte i es paguen les obligacions pendents en SEIXANTA DIES.\nc) Si l'obra s'arruïna amb posterioritat a l'expiració del termini de garantia per VICIS OCULTS de la construcció deguts a l'incompliment del contracte per part del contractista, aquest respon dels danys i perjudicis durant QUINZE ANYS a comptar de la recepció (art. 244). Les filtracions per un defecte d'execució de la impermeabilització, invisible a la recepció, poden fonamentar la reclamació. A més, la LOE preveu la responsabilitat dels agents per defectes d'habitabilitat (3 anys) i estructurals (10 anys).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t105-subministrament",
+   "theme": 105,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Subministrament de vehicles elèctrics per a la brigada",
+   "context": "Cornellà adquireix quatre furgonetes elèctriques per a la brigada d'obres per 160.000 € (IVA exclòs), amb lliurament en tres mesos i pagament contra lliurament. El proveïdor proposa lliurar dues furgonetes del model anterior perquè el nou arriba tard, i una de les furgonetes rebudes presenta, al cap de sis mesos, una avaria de bateria que el fabricant atribueix a un defecte de fàbrica.",
+   "prompt": "Expliqueu: a) el règim del lliurament i de la recepció en el contracte de subministrament; b) si es pot acceptar el canvi de model i com es tracta la demora; c) els drets de l'Administració durant el termini de garantia.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica que el contractista ha de lliurar en el temps i el lloc fixats i no té dret a indemnització per pèrdues abans del lliurament (art. 300 LCSP) i que el pagament procedeix dels béns lliurats i rebuts (art. 301)",
+     "weight": 13,
+     "keywords": [
+      [
+       "lliurament",
+       "300"
+      ],
+      [
+       "recepcio",
+       "rebuts",
+       "301"
+      ],
+      [
+       "perdues",
+       "avaries",
+       "indemnitzacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica que canviar el model és una modificació que només procedeix si està prevista o justificada (arts. 204-205) i que la demora genera penalitats (art. 193) o resolució",
+     "weight": 13,
+     "keywords": [
+      [
+       "modificacio",
+       "204",
+       "205"
+      ],
+      [
+       "demora",
+       "193",
+       "penalitat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Durant la garantia l'Administració pot exigir reposició o reparació i rebutjar els béns si no són aptes (art. 305)",
+     "weight": 14,
+     "keywords": [
+      [
+       "garantia",
+       "305"
+      ],
+      [
+       "reposicio",
+       "reparacio"
+      ],
+      [
+       "rebutjar",
+       "rebuig"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Assenyala la recepció formal dins el mes següent i el pagament en 30 dies (arts. 210 i 198)",
+     "weight": 5,
+     "keywords": [
+      [
+       "un mes",
+       "30 dies",
+       "trenta dies",
+       "198",
+       "210"
+      ]
+     ]
+    }
+   ],
+   "model": "a) En el contracte de SUBMINISTRAMENT, el contractista ha de lliurar els béns en el temps i el lloc fixats al contracte i de conformitat amb les prescripcions tècniques (art. 300.1 LCSP). No té dret a indemnització per pèrdues, avaries o perjudicis abans del lliurament, llevat de mora de l'Administració (art. 300.2). La recepció ha de ser un acte formal i positiu dins del mes següent al lliurament (art. 210.2) i l'adjudicatari té dret al pagament dels béns efectivament lliurats i formalment rebuts (art. 301.1), dins dels trenta dies següents a l'aprovació de la conformitat (art. 198.4).\nb) Lliurar un model diferent és alterar l'objecte: només és admissible si la modificació estava prevista al plec (art. 204) o si es dona algun supòsit de l'art. 205 (p. ex. millora tecnològica sense cost), i amb informe tècnic favorable. Si no, el contractista està en DEMORA: s'hi poden imposar penalitats diàries de 0,60 € per cada 1.000 € del preu (art. 193.3) o resoldre el contracte si la demora ho justifica (art. 211.1.d).\nc) Durant el TERMINI DE GARANTIA, si s'acrediten vicis o defectes, l'Administració té dret a reclamar al contractista la REPOSICIÓ dels béns inadequats o la seva REPARACIÓ (art. 305.1); si els béns no són aptes per al fi i la reparació no n'hi ha prou, els pot REBUTJAR abans d'acabar el termini, quedant exempta de pagament o recuperant el preu (art. 305.3). La bateria defectuosa s'ha de reparar o substituir a càrrec del contractista.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t105-acord-marc",
+   "theme": 105,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Acord marc de subministrament de material elèctric",
+   "context": "Per abastir la brigada de material elèctric (cable, lluminàries, mecanismes) amb necessitats imprevisibles durant l'any, el cap de manteniment proposa fer un contracte menor amb una ferreteria cada vegada que calgui material. La despesa anual estimada és de 90.000 €. L'interventor ho desaconsella.",
+   "prompt": "Expliqueu: a) per què no és adequat fer contractes menors successius; b) quina alternativa de racionalització es pot fer servir i amb quina durada; c) com es poden concretar les comandes i com es determina el preu.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica que fer menors successius per una necessitat recurrent és un fraccionament prohibit (art. 99.2) i que els menors no poden superar 15.000 € ni durar més d'un any (arts. 118 i 29.8)",
+     "weight": 14,
+     "keywords": [
+      [
+       "fraccion",
+       "99.2"
+      ],
+      [
+       "15.000",
+       "118"
+      ],
+      [
+       "un any",
+       "29.8",
+       "recurrent"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Proposa un acord marc (art. 219 LCSP) amb una durada màxima de 4 anys",
+     "weight": 13,
+     "keywords": [
+      [
+       "acord marc",
+       "219"
+      ],
+      [
+       "4 anys",
+       "quatre anys"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica els contractes basats o un subministrament per preus unitaris amb pressupost màxim i quantitats indeterminades (art. 16.3.a)",
+     "weight": 13,
+     "keywords": [
+      [
+       "basat",
+       "comandes"
+      ],
+      [
+       "preus unitaris",
+       "16.3"
+      ],
+      [
+       "pressupost maxim",
+       "import maxim"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Esmenta la possibilitat d'incrementar unitats fins al 10 % sense modificació (art. 301.2)",
+     "weight": 5,
+     "keywords": [
+      [
+       "10 %",
+       "10%",
+       "301"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Una necessitat recurrent i previsible en el seu conjunt (90.000 € anuals) no es pot cobrir amb CONTRACTES MENORS successius: seria un FRACCIONAMENT de l'objecte per eludir la publicitat i el procediment (art. 99.2 LCSP). A més, els menors de subministrament no poden superar 15.000 € de valor estimat (art. 118.1) ni durar més d'un any (art. 29.8), i l'informe de necessitat ha de justificar que no s'altera l'objecte (art. 118.2).\nb) La solució és un ACORD MARC (arts. 219-222) amb un o diversos empresaris, que fixa les condicions (preus, terminis, qualitats) dels contractes que s'hi basin. La durada màxima és de QUATRE ANYS, llevat de casos excepcionals justificats (art. 219.2). Alternativament, es pot licitar un contracte de subministrament de LLIURAMENT SUCCESSIU i per PREUS UNITARIS sense quantitat total definida (art. 16.3.a), amb un pressupost màxim i un catàleg de preus.\nc) En l'acord marc, cada necessitat es concreta amb un CONTRACTE BASAT (comanda) adjudicat d'acord amb els termes de l'acord, directament si està tot definit o amb una petita licitació entre les empreses adherides; no cal formalització (art. 153.1). El preu és el preu unitari ofert multiplicat per les unitats lliurades; si el plec ho preveu, el nombre d'unitats es pot incrementar fins al 10 % del preu sense tramitar modificació (art. 301.2).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t106-penalitats",
+   "theme": 106,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Compliment defectuós d'un contracte de neteja",
+   "context": "L'empresa que neteja els equipaments esportius municipals de Cornellà (preu anual 300.000 € IVA exclòs, durada 2 anys) acumula incidències: dies sense netejar vestidors, absència de personal i un retard de 20 dies en la posada en marxa d'un pavelló nou inclòs al contracte. El responsable del contracte proposa sancionar-la.",
+   "prompt": "Expliqueu: a) quines penalitats es poden imposar per compliment defectuós i amb quins límits; b) com es calculen les penalitats per demora; c) quan es pot resoldre el contracte i el procediment per imposar penalitats.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que les penalitats per compliment defectuós han d'estar al plec, ser proporcionals i no superar el 10 % del preu per penalitat ni el 50 % en total (art. 192 LCSP)",
+     "weight": 14,
+     "keywords": [
+      [
+       "192",
+       "plec"
+      ],
+      [
+       "10 %",
+       "10%"
+      ],
+      [
+       "50 %",
+       "50%"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula la penalitat per demora de 0,60 € per cada 1.000 €: 0,60 × 600 = 360 € diaris; 20 dies = 7.200 € (art. 193.3)",
+     "weight": 13,
+     "keywords": [
+      [
+       "0,60",
+       "0.60",
+       "193"
+      ],
+      [
+       "360"
+      ],
+      [
+       "7.200",
+       "7200"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que cada vegada que les penalitats per demora arriben a un múltiple del 5 % del preu es pot resoldre o continuar amb noves penalitats, i que l'incompliment de l'obligació principal és causa de resolució (art. 211)",
+     "weight": 12,
+     "keywords": [
+      [
+       "5 %",
+       "5%",
+       "multiple"
+      ],
+      [
+       "resol",
+       "211"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Procediment: proposta del responsable del contracte, audiència i acord de l'òrgan de contractació; es deduiran de les factures o de la garantia",
+     "weight": 6,
+     "keywords": [
+      [
+       "audiencia",
+       "responsable del contracte"
+      ],
+      [
+       "factur",
+       "garantia",
+       "deduc"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les PENALITATS per compliment defectuós o per incompliment de condicions especials d'execució han d'estar PREVISTES AL PLEC, han de ser PROPORCIONALS a la gravetat de l'incompliment i cadascuna no pot superar el 10 % del preu del contracte (IVA exclòs), ni el total pot superar el 50 % del preu (art. 192.1 LCSP). Els dies sense neteja i l'absència de personal es poden penalitzar segons la graduació del plec.\nb) En la DEMORA respecte del termini, si el plec no fixa altres penalitats, s'imposen penalitats diàries de 0,60 € per cada 1.000 € del preu del contracte, IVA exclòs (art. 193.3). Si prenem el preu total de 600.000 €: 0,60 × 600 = 360 €/dia; per 20 dies, 7.200 €. (Si el plec es refereix a l'anualitat, 180 €/dia i 3.600 €.)\nc) Cada vegada que les penalitats per demora assoleixen un MÚLTIPLE DEL 5 % del preu, l'òrgan de contractació pot RESOLDRE el contracte o acordar-ne la continuïtat amb noves penalitats (art. 193.4). També és causa de resolució l'incompliment de l'obligació principal o de les obligacions essencials qualificades al plec (art. 211.1.f). Les penalitats s'imposen per acord de l'òrgan de contractació, a proposta del RESPONSABLE DEL CONTRACTE i amb AUDIÈNCIA del contractista, i es fan efectives deduint-les de les factures o, si no n'hi ha prou, de la garantia definitiva, que s'ha de reposar en 15 dies (art. 109.2).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t106-fi-contracte",
+   "theme": 106,
+   "block": 6,
+   "maxPoints": 45,
+   "title": "Final d'un contracte de serveis i subrogació de personal",
+   "context": "El contracte de manteniment de l'enllumenat públic de Cornellà venç el 31 de desembre i el nou procediment de licitació s'ha retardat per un recurs. L'empresa sortint té sis treballadors adscrits i el conveni del sector obliga a subrogar-los. A més, un regidor proposa que, quan acabi, aquests treballadors passin a la plantilla municipal.",
+   "prompt": "Expliqueu: a) com es pot garantir la continuïtat del servei; b) quina informació sobre el personal cal incloure als plecs del nou contracte; c) si el personal de l'empresa pot passar a ser personal de l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Proposa la continuïtat del contracte vigent fins a 9 mesos per esdeveniments imprevisibles si l'anunci es va publicar 3 mesos abans (art. 29.4 LCSP)",
+     "weight": 14,
+     "keywords": [
+      [
+       "29.4"
+      ],
+      [
+       "9 mesos",
+       "nou mesos"
+      ],
+      [
+       "3 mesos",
+       "tres mesos",
+       "imprevisib"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica l'obligació de facilitar als plecs la informació sobre les condicions dels treballadors a subrogar (art. 130)",
+     "weight": 13,
+     "keywords": [
+      [
+       "130",
+       "subroga"
+      ],
+      [
+       "informacio",
+       "condicions",
+       "plecs"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica que en cap cas no es pot consolidar el personal de l'empresa com a personal de l'Administració (art. 308.2)",
+     "weight": 13,
+     "keywords": [
+      [
+       "308",
+       "consolid"
+      ],
+      [
+       "en cap cas",
+       "no pot",
+       "prohib"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recomana evitar actes que impliquin cessió il·legal (instruccions directes al personal) i canalitzar-ho pel responsable del contracte",
+     "weight": 5,
+     "keywords": [
+      [
+       "cessio illegal",
+       "instruccions",
+       "responsable del contracte"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 29.4 LCSP permet, quan en vèncer un contracte no s'ha formalitzat el nou per ESDEVENIMENTS IMPREVISIBLES per a l'òrgan de contractació, prorrogar el contracte originari fins que comenci l'execució del nou, per un període màxim de NOU MESOS, sense modificar-ne les condicions, sempre que l'anunci de licitació del nou contracte s'hagi publicat amb una antelació mínima de TRES MESOS respecte de la finalització de l'anterior. Un recurs especial pot justificar aquest supòsit.\nb) Quan una norma, un conveni o un acord de negociació col·lectiva imposa al nou adjudicatari la SUBROGACIÓ dels treballadors, l'òrgan de contractació ha de facilitar als plecs la INFORMACIÓ sobre les condicions dels contractes dels treballadors afectats (categoria, antiguitat, jornada, retribucions, tipus de contracte) que sigui necessària per avaluar els costos laborals (art. 130.1); l'empresa sortint està obligada a proporcionar-la.\nc) No. L'art. 308.2 LCSP disposa que, a l'extinció dels contractes de serveis, EN CAP CAS no es pot produir la CONSOLIDACIÓ de les persones que han fet els treballs com a personal de l'ens contractant. Per evitar riscos de cessió il·legal, l'Ajuntament no ha de donar instruccions directes al personal de l'empresa sinó a través del responsable del contracte i de l'interlocutor de l'empresa. La internalització del servei exigiria convocar places per procediments de selecció amb igualtat, mèrit i capacitat.",
+   "sources": [
+    "LCSP"
+   ]
+  }
+ ]
+}
