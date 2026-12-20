@@ -485,7 +485,7 @@ const routes = {
   'historial': historial, 'fonts': fonts,
   'quiz': quizRoute, 'errades': erradesRoute,
   'casquiz': casquizRoute, 'temahist': temahistView,
-  'sim': simRoute,
+  'sim': simRoute, 'norma': normaView,
 };
 let examState = null;
 
@@ -533,7 +533,7 @@ async function render(){
   const fn = routes[route] || estudi;
   view.innerHTML = '';
   // Municipi sense temari carregat encara: les vistes de contingut mostren "en preparació".
-  const needsContent = ['','estudi','tema','examen','fonts','quiz','errades','casquiz','temahist','sim'].includes(route);
+  const needsContent = ['','estudi','tema','examen','fonts','quiz','errades','casquiz','temahist','sim','norma'].includes(route);
   if (needsContent && !contentReady()) prepView();
   else fn(param);
   // navegació: prefixa l'oposició als enllaços i marca l'actiu
@@ -1048,7 +1048,7 @@ function temaView(num){
   const dueInfo = studied ? studiedDueInfo(num) : null;
   const srcChips = (tema.sources||[]).map(k=>{
     const n = normRef(k);
-    return `<a class="srcchip" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.name)} ↗</a>`;
+    return `<a class="srcchip" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.name)} ↗</a>` + normTextChip(k);
   }).join('');
 
   let body;
@@ -2319,11 +2319,14 @@ function fonts(){
   const norms = DATA.temari.norms, m = muniConf();
   const items = Object.keys(norms).map(k=>{
     const n=norms[k];
-    return `<a class="srcchip" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.name)} ↗</a>`;
+    return `<a class="srcchip" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">${esc(n.name)} ↗</a>` + normTextChip(k);
   }).join('');
+  const nText = Object.keys(norms).filter(k=>norms[k].text).length;
   view.innerHTML = `
     <a class="backlink" href="#/">← Inici</a>
     <h1>Fonts oficials del temari</h1>
+    ${nText ? `<p class="lead">📄 <b>Repositori de normativa:</b> ${nText} normes tenen el text desat dins l'app (botó «📄 Text»),
+    amb índex d'articles i cercador; un cop obert, també es pot consultar sense connexió.</p>` : ''}
     <p class="lead">Tota la normativa del temari amb enllaços als textos consolidats. S'obren en una
     pestanya nova; al mòbil, manté premut per obrir-los en una finestra nova si cal.</p>
     <div class="card"><div class="srclist">${items}</div></div>
@@ -2340,6 +2343,76 @@ function fonts(){
     Decret llei 2/2025, vigents des del 31-12-2025. Contrasta sempre amb el text consolidat del Portal Jurídic.</div>` : ''}
     <footer class="foot">Material d'estudi no oficial${m.footnote ? ' · ' + esc(m.footnote) : ''}
     Verifica sempre el contingut amb la normativa vigent.</footer>`;
+}
+
+/* ---- Repositori de normativa: text desat a data/normativa/<CLAU>.txt (camp "text" de norms) ---- */
+function normTextChip(k){
+  const n = DATA.temari && DATA.temari.norms && DATA.temari.norms[k];
+  return n && n.text ? `<a class="srcchip" href="#/${store.muni()}/norma/${encodeURIComponent(k)}" title="Text desat a l'app">📄 Text</a>` : '';
+}
+const _normCache = {};
+async function normaView(key){
+  key = decodeURIComponent(key || '');
+  const n = DATA.temari.norms && DATA.temari.norms[key];
+  const back = `<a class="backlink" href="#/${store.muni()}/fonts">← Fonts</a>`;
+  if (!n || !n.text){ view.innerHTML = back + `<p>Aquesta norma no té text desat.</p>`; return; }
+  view.innerHTML = back + `<h1>${esc(n.name)}</h1><p class="lead">Carregant el text…</p>`;
+  let txt = _normCache[n.text];
+  if (!txt){
+    try { const r = await fetch(n.text); if (!r.ok) throw new Error(r.status); txt = _normCache[n.text] = await r.text(); }
+    catch(e){ view.innerHTML = back + `<h1>${esc(n.name)}</h1><p>No s'ha pogut carregar el text (cal connexió la primera vegada).</p>`; return; }
+  }
+  const lines = txt.split('\n');
+  const meta = [], body = [];
+  lines.forEach(l => { if (/^# /.test(l)) meta.push(l.slice(2)); else if (l.trim()) body.push(l); });
+  const isHead = l => /^(Article|Artículo|Disposici[óo]|DISPOSICI|Annex|ANNEX|Anexo|ANEXO|TÍTOL|Títol|TÍTULO|CAPÍTOL|Capítol|CAPÍTULO)\b/.test(l) && l.length < 180;
+  const idx = [];
+  const html = body.map((l,i) => {
+    const h = isHead(l);
+    if (h && /^(Article|Artículo|Annex|ANNEX|Anexo|ANEXO|Disposici|DISPOSICI)/.test(l)) idx.push(`<a href="#" data-l="${i}">${esc(l.slice(0,90))}</a>`);
+    return `<p id="nl${i}" class="${h ? 'nhead' : ''}">${esc(l)}</p>`;
+  }).join('');
+  const src = meta.find(m => /^Font:/.test(m));
+  view.innerHTML = back + `
+    <h1>${esc(n.name)}</h1>
+    <p class="lead">${src ? `${esc(src)} · ` : ''}<a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">Text oficial ↗</a><br>
+    <small>${esc(meta.filter(m => !/^Font:/.test(m) && m !== n.name).join(' · '))}</small></p>
+    <div class="card normtools">
+      <input type="search" id="nq" placeholder="Cerca dins la norma (p. ex. «termini», «article 22»)" autocomplete="off">
+      <button class="btn" id="nprev" type="button">↑</button><button class="btn" id="nnext" type="button">↓</button>
+      <span id="ncount" class="muted"></span>
+      ${idx.length ? `<details><summary>Índex (${idx.length})</summary><div class="nidx">${idx.join('')}</div></details>` : ''}
+    </div>
+    <div class="card normtext" id="ntext">${html}</div>`;
+  const box = document.getElementById('ntext');
+  const go = i => { const el = document.getElementById('nl' + i); if (el) el.scrollIntoView({ block:'center' }); };
+  view.querySelectorAll('.nidx a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); go(a.dataset.l); }));
+  let hits = [], cur = -1;
+  const paint = () => {
+    const q = document.getElementById('nq').value.trim();
+    box.querySelectorAll('p.nhit').forEach(p => { p.classList.remove('nhit', 'ncur'); p.innerHTML = esc(body[+p.id.slice(2)]); });
+    hits = []; cur = -1;
+    const cnt = document.getElementById('ncount');
+    if (q.length < 3){ cnt.textContent = ''; return; }
+    const norm = x => x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const nq = norm(q);
+    body.forEach((l,i) => { if (norm(l).includes(nq)) hits.push(i); });
+    const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    hits.forEach(i => { const p = document.getElementById('nl' + i); p.classList.add('nhit'); p.innerHTML = esc(body[i]).replace(re, m => `<mark>${m}</mark>`); });
+    cnt.textContent = hits.length ? `${hits.length} paràgrafs` : 'Cap coincidència';
+    if (hits.length) step(1);
+  };
+  const step = d => {
+    if (!hits.length) return;
+    if (cur >= 0) document.getElementById('nl' + hits[cur]).classList.remove('ncur');
+    cur = (cur + d + hits.length) % hits.length;
+    const el = document.getElementById('nl' + hits[cur]); el.classList.add('ncur'); go(hits[cur]);
+    document.getElementById('ncount').textContent = `${cur + 1} / ${hits.length} paràgrafs`;
+  };
+  let t; document.getElementById('nq').addEventListener('input', () => { clearTimeout(t); t = setTimeout(paint, 250); });
+  document.getElementById('nq').addEventListener('keydown', e => { if (e.key === 'Enter'){ e.preventDefault(); step(e.shiftKey ? -1 : 1); } });
+  document.getElementById('nnext').addEventListener('click', () => step(1));
+  document.getElementById('nprev').addEventListener('click', () => step(-1));
 }
 
 /* ---- mini markdown per a respostes model ---- */

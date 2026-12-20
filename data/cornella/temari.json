@@ -964,7 +964,8 @@
   },
   "LRBRL": {
    "name": "Llei 7/1985 reguladora de les bases del règim local",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392",
+   "text": "data/normativa/LRBRL.txt"
   },
   "TRRL": {
    "name": "RDL 781/1986 (TR disposicions règim local)",
@@ -972,7 +973,8 @@
   },
   "DL2_2003": {
    "name": "DL 2/2003 (TR Llei municipal i de règim local de Catalunya)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2003/04/28/2"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2003/04/28/2",
+   "text": "data/normativa/DL2_2003.txt"
   },
   "CEAL": {
    "name": "Carta europea de l'autonomia local (1985)",
@@ -984,11 +986,13 @@
   },
   "L39_2015": {
    "name": "Llei 39/2015 del procediment administratiu comú",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+   "text": "data/normativa/L39_2015.txt"
   },
   "L40_2015": {
    "name": "Llei 40/2015 de règim jurídic del sector públic",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566",
+   "text": "data/normativa/L40_2015.txt"
   },
   "LJCA": {
    "name": "Llei 29/1998 de la jurisdicció contenciosa administrativa",
@@ -996,7 +1000,8 @@
   },
   "LCSP": {
    "name": "Llei 9/2017 de contractes del sector públic",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+   "text": "data/normativa/LCSP.txt"
   },
   "L38_2003": {
    "name": "Llei 38/2003 general de subvencions",
@@ -1004,7 +1009,8 @@
   },
   "ROAS": {
    "name": "Decret 179/1995 (Reglament d'obres, activitats i serveis ens locals)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1995/06/13/179"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1995/06/13/179",
+   "text": "data/normativa/ROAS.txt"
   },
   "L33_2003": {
    "name": "Llei 33/2003 del patrimoni de les administracions públiques",
@@ -1016,7 +1022,8 @@
   },
   "D336_1988": {
    "name": "Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1988/10/17/336"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/1988/10/17/336",
+   "text": "data/normativa/D336_1988.txt"
   },
   "TREBEP": {
    "name": "RDL 5/2015 (TR Estatut bàsic de l'empleat públic)",
@@ -1048,11 +1055,13 @@
   },
   "L13_2014": {
    "name": "Llei 13/2014, del 30 d'octubre, d'accessibilitat",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2014/10/30/13"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2014/10/30/13",
+   "text": "data/normativa/L13_2014.txt"
   },
   "D209_2023": {
    "name": "Decret 209/2023, de 28 de novembre, Codi d'accessibilitat de Catalunya",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2023/11/28/209"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2023/11/28/209",
+   "text": "data/normativa/D209_2023.txt"
   },
   "TMA851_2021": {
    "name": "Ordre TMA/851/2021, de 23 de juliol, condicions bàsiques d'accessibilitat dels espais públics urbanitzats",
@@ -1068,11 +1077,13 @@
   },
   "RD164_2025": {
    "name": "RD 164/2025, Reglament de seguretat contra incendis en els establiments industrials",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-7190"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-7190",
+   "text": "data/normativa/RD164_2025.txt"
   },
   "L3_2010": {
    "name": "Llei 3/2010, de 18 de febrer, de prevenció i seguretat en matèria d'incendis",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2010/02/18/3"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2010/02/18/3",
+   "text": "data/normativa/L3_2010.txt"
   },
   "RD513_2017": {
    "name": "RD 513/2017, Reglament d'instal·lacions de protecció contra incendis",
@@ -1080,7 +1091,8 @@
   },
   "D30_2015": {
    "name": "Decret 30/2015, de 3 de març, catàleg d'activitats obligades a autoprotecció",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2015/03/03/30"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/d/2015/03/03/30",
+   "text": "data/normativa/D30_2015.txt"
   },
   "RD393_2007": {
    "name": "RD 393/2007, Norma bàsica d'autoprotecció",
@@ -1160,7 +1172,8 @@
   },
   "L20_2009": {
    "name": "Llei 20/2009, de 4 de desembre, de prevenció i control ambiental de les activitats",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2009/12/04/20"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2009/12/04/20",
+   "text": "data/normativa/L20_2009.txt"
   },
   "L16_2015": {
    "name": "Llei 16/2015, del 21 de juliol, de simplificació de l'activitat administrativa",
@@ -1184,11 +1197,13 @@
   },
   "TRLUC": {
    "name": "DL 1/2010, text refós de la Llei d'urbanisme de Catalunya",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2010/08/03/1"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/dlegis/2010/08/03/1",
+   "text": "data/normativa/TRLUC.txt"
   },
   "L16_2002": {
    "name": "Llei 16/2002, de protecció contra la contaminació acústica (Catalunya)",
-   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2002/06/28/16"
+   "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2002/06/28/16",
+   "text": "data/normativa/L16_2002.txt"
   },
   "D176_2009": {
    "name": "Decret 176/2009, de 10 de novembre, Reglament de la Llei 16/2002",
@@ -1224,7 +1239,8 @@
   },
   "L7_2022": {
    "name": "Llei 7/2022, de residus i sòls contaminats per a una economia circular",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-5809",
+   "text": "data/normativa/L7_2022.txt"
   },
   "DL1_2009": {
    "name": "DL 1/2009, de 21 de juliol, text refós de la Llei reguladora dels residus (Catalunya)",
@@ -1240,27 +1256,33 @@
   },
   "RD1052_2022": {
    "name": "RD 1052/2022, pel qual es regulen les zones de baixes emissions",
-   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22689"
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22689",
+   "text": "data/normativa/RD1052_2022.txt"
   },
   "ORDZBECORN": {
    "name": "Ordenança de restricció de vehicles per la qualitat de l'aire (ZBE) de Cornellà de Llobregat (BOPB 2-12-2025)",
-   "url": "https://bop.diba.cat/anunci/3868490"
+   "url": "https://bop.diba.cat/anunci/3868490",
+   "text": "data/normativa/ORDZBECORN.txt"
   },
   "ORDRESCORN": {
    "name": "Ordenança reguladora de la gestió de residus municipals de Cornellà de Llobregat (BOPB 8-11-2024)",
-   "url": "https://bop.diba.cat/anunci/3695032"
+   "url": "https://bop.diba.cat/anunci/3695032",
+   "text": "data/normativa/ORDRESCORN.txt"
   },
   "DEIXCORN": {
    "name": "Reglament del servei municipal de deixalleria de Cornellà de Llobregat (BOPB 5-4-2023)",
-   "url": "https://bop.diba.cat/anunci/3414953"
+   "url": "https://bop.diba.cat/anunci/3414953",
+   "text": "data/normativa/DEIXCORN.txt"
   },
   "ORDACTCORN": {
    "name": "Ordenança reguladora de la intervenció administrativa municipal en les activitats de Cornellà de Llobregat (BOPB 27-5-2025)",
-   "url": "https://bop.diba.cat/anunci/3774883"
+   "url": "https://bop.diba.cat/anunci/3774883",
+   "text": "data/normativa/ORDACTCORN.txt"
   },
   "ORDDPCORN": {
    "name": "Ordenança sobre obres, instal·lacions i serveis en el domini públic municipal de Cornellà de Llobregat (Títol II de l'Ordenança general sobre la via pública, BOPB 20-8-2004)",
-   "url": "https://bop.diba.cat/anunci/128423"
+   "url": "https://bop.diba.cat/anunci/128423",
+   "text": "data/normativa/ORDDPCORN.txt"
   },
   "L32_2006": {
    "name": "Llei 32/2006, reguladora de la subcontractació en el sector de la construcció",
