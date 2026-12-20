@@ -4641,6 +4641,181 @@ A més dels residus municipals i industrials ordinaris, hi ha FLUXOS DE RESIDUS 
 
 ---
 
+## Tema 167. Ordenança reguladora de la gestió dels residus municipals de Cornellà de Llobregat.
+*Bloc 16 · Específic · Cornellà: residus, equipaments, ZBE i ordenances*
+
+Normes: **ORDRESCORN** (Ordenança reguladora de la gestió de residus municipals de Cornellà de Llobregat (BOPB 8-11-2024)); **L7_2022** (Llei 7/2022, de residus i sòls contaminats per a una economia circular).
+
+L'ORDENANÇA REGULADORA DE LA GESTIÓ DE RESIDUS MUNICIPALS de Cornellà de Llobregat es va publicar definitivament al BOPB el 8 de novembre de 2024 (CVE 202410173349). Regula la PREVENCIÓ, la RECOLLIDA i el TRANSPORT dels residus municipals dins del terme, en el marc de la LLEI 7/2022, de residus i sòls contaminats per a una economia circular, i del Decret legislatiu 1/2009. La recollida la presta l'Ajuntament i el TRACTAMENT el fa l'ÀREA METROPOLITANA DE BARCELONA per delegació. Té 66 articles en tres títols i un annex d'infraccions.
+
+### 1. Objecte, àmbit i competències (arts. 1-6)
+- Objecte (art. 1): prevenció, recollida i transport dels RESIDUS MUNICIPALS; obliga totes les persones físiques o jurídiques que en generin al terme municipal.
+- Residus EXCLOSOS (art. 3): runes d'OBRA MAJOR, residus industrials propis de l'activitat, vehicles fora d'ús, residus perillosos no domèstics, residus agrícoles i ramaders, animals no domèstics morts i RCD excepte els d'OBRES MENORS domiciliàries, entre d'altres.
+- Objectius (art. 4): reduir quantitat i perillositat, augmentar la RECOLLIDA SEPARADA i la preparació per a la reutilització, reduir els reciclables a la fracció resta i els impropis a les reciclables, limitar la disposició de la resta i millorar l'espai públic.
+- Competències (art. 6): servei obligatori de recollida, transport i tractament dels residus domèstics; inspecció i sanció; gestió dels residus comercials adherits; TRACTAMENT delegat a l'AMB (Llei 31/2010); aprovació d'un PROGRAMA DE GESTIÓ DE RESIDUS.
+- Els comerços poden gestionar els seus residus amb GESTOR PRIVAT (art. 9): han d'informar l'Ajuntament abans i presentar pre-contracte amb gestor autoritzat, codis LER, quantitats i tractament final.
+
+### 2. Fraccions i colors (art. 12)
+| Fracció | Color de referència |
+|---|---|
+| Orgànica | Marró |
+| Paper i cartró | Blau |
+| Envasos lleugers | Groc |
+| Vidre | Verd |
+| Resta | Gris |
+*També s'han de separar la fracció vegetal (la poda va a la deixalleria), l'oli de cuina, el tèxtil, els voluminosos, piles i bateries, RAEE, residus sanitaris dels grups I i II, RCD d'obres menors i residus perillosos.*
+
+### 3. Modalitats de recollida i lliurament (arts. 14-29)
+- Modalitats (art. 14): PORTA A PORTA a zones comercials i grans generadors; CONTENIDORS a la via pública (oberts o amb IDENTIFICACIÓ i tancament mitjançant targeta, clauer o aplicació); AUTOCOMPOSTATGE; recollida concertada de VOLUMINOSOS (només habitatges); punts d'oli; DEIXALLERIA fixa, mòbil i de barri (RE-PARADES).
+- Porta a porta comercial (art. 15): bujols identificats de 80, 120, 240 o 360 litres, gratuïts, amb una reposició anual per establiment amb denúncia prèvia.
+- Orgànica i resta en BOSSA TANCADA; cartró PLEGAT; vidre SENSE BOSSA ni taps i prohibit el dipòsit NOCTURN; mai residus al costat dels contenidors (arts. 19-23).
+- Voluminosos i RAEE (art. 24): servei concertat per a particulars, sense buidatge d'habitatges; les activitats econòmiques no s'hi poden adherir; els RAEE nous es tornen preferentment al venedor.
+- Bateries de liti de VMP (art. 26): no van als punts de piles, sinó al punt de venda o reparació. Oli: prohibit abocar-lo al clavegueram; restaurants amb gestor registrat a l'ARC (art. 28). Medicaments: punts SIGRE (art. 29).
+
+### 4. Grans generadors, esdeveniments i deixalleria (arts. 30-47)
+- PETITS generadors: recollida domiciliària; GRANS generadors i generadors SINGULARS: recollida segregada, comunicant abans de l'inici la generació prevista; orgànica i resta sempre pel mateix servei (art. 31).
+- A les zones comercials i grans generadors adherits és obligatori el porta a porta i no poden usar els contenidors de carrer (art. 32).
+- Esdeveniments públics (art. 41): COMUNICACIÓ PRÈVIA obligatòria; l'organitzador és responsable de la separació i ha de prioritzar parament REUTILITZABLE o, si no, compostable.
+- Autocompostatge (arts. 38-39): via complementària, amb assessorament i possibles bonificacions; mai a l'espai públic.
+- DEIXALLERIA FIXA (art. 43) al carrer PROGRÉS, 18-20, regulada pel seu reglament; ús preferent per a particulars i preus públics per als no domèstics (art. 44).
+
+### 5. Titularitat, prohibicions i inspecció (arts. 49-58)
+- Quan els residus es dipositen correctament, l'Ajuntament n'adquireix la POSSESSIÓ; ningú no els pot recollir o aprofitar sense autorització (art. 50).
+- Prohibicions (art. 52): usar el servei d'un altre municipi, abandonar residus, posar bosses a les PAPERERES, no recollir excrements, barrejar fraccions, lliurar líquids, animals morts o materials encesos i abocar residus al clavegueram.
+- L'Ajuntament pot fer NETEJA SUBSIDIÀRIA i repercutir-ne el cost (arts. 16 i 49).
+- Els inspectors poden accedir sense avís previ als espais necessaris i els usuaris han de COL·LABORAR (arts. 57-58).
+
+### 6. Infraccions i sancions (arts. 59-66 i annex I)
+| Aspecte | Regulació |
+|---|---|
+| Multes (art. 63) | Lleus de 850 a 2.000 €; greus de 2.001 a 5.000 €; molt greus de 5.001 a 10.000 € |
+| Prescripció (art. 60) | Lleus 1 any; greus 3 anys; molt greus 5 anys |
+| Reincidència (art. 62) | Segona infracció de la mateixa naturalesa en 12 MESOS des de la fermesa |
+| Exemples greus (annex I.B) | No separar fraccions, abandonar residus no perillosos a la via pública, bosses a papereres, usar la identificació d'un altre habitatge |
+| Exemples molt greus (annex I.C) | Abandonar residus perillosos, transportar en elements no estancs, reincidir en dues greus |
+| Mesures (arts. 64-66) | Advertiment previ en les lleus; hores en BENEFICI DEL MUNICIPI per a lleus i greus sense reincidència; coercitives fins a 1/3 de la multa; 2 ANYS sense poder contractar amb l'Ajuntament si hi ha greu o molt greu |
+*Resol l'alcalde o alcaldessa; si la multa supera la competència municipal, s'eleva a la Generalitat (art. 64.2).*
+
+### Punts clau
+- **Marc**: BOPB 8-11-2024; Llei 7/2022 i DL 1/2009; Recollida municipal; tractament AMB
+- **Recollida**: Colors: marró, blau, groc, verd i gris; Porta a porta comercial; contenidors amb identificació; Vidre sense bossa i no de nit; voluminosos concertats
+- **Deixalleria**: Progrés, 18-20; reglament propi; Preus públics per als no domèstics
+- **Sancions**: 850-2.000 / 2.001-5.000 / 5.001-10.000 €; Prescripció 1, 3 i 5 anys; reincidència 12 mesos
+
+---
+
+## Tema 168. Reglament d'ús de la deixalleria municipal de Cornellà de Llobregat.
+*Bloc 16 · Específic · Cornellà: residus, equipaments, ZBE i ordenances*
+
+Normes: **DEIXCORN** (Reglament del servei municipal de deixalleria de Cornellà de Llobregat (BOPB 5-4-2023)); **L7_2022** (Llei 7/2022, de residus i sòls contaminats per a una economia circular).
+
+El REGLAMENT DEL SERVEI MUNICIPAL DE DEIXALLERIA de Cornellà de Llobregat (reglament d'ús i normativa interna de les instal·lacions de la Deixalleria i la Deixalleria de Barri) es va publicar definitivament al BOPB el 5 d'abril de 2023 (CVE 202310056504). Regula les condicions del servei, la gestió i el funcionament de la DEIXALLERIA FIXA, la DEIXALLERIA MÒBIL i les RE-PARADES, l'espai de REUTILITZACIÓ i els drets i obligacions dels usuaris. El marc legal és la Llei 7/2022, de residus i sòls contaminats, i el Decret legislatiu 1/2009.
+
+### 1. Objectius i instal·lacions (arts. 1-2)
+- Objectius: facilitar la RECUPERACIÓ i VALORITZACIÓ dels residus municipals que no tenen recollida selectiva al carrer, PREVENIR ABOCAMENTS incontrolats en zones periurbanes, promoure la REUTILITZACIÓ, fomentar l'educació ambiental i oferir espais propers i horaris suficients.
+- Deixalleria FIXA: deixalleria de TIPUS B de 2.114 m² al carrer PROGRÉS, 18-20.
+- Deixalleria MÒBIL: modalitat carrossada petita, un vehicle de MENYS DE 3,5 TONES amb contenidors per a diverses fraccions.
+- RE-PARADES: antics QUIOSCOS DE PREMSA reconvertits en punts de recollida de residus habituals, promoció de la reparació i informació ambiental; els buida la deixalleria mòbil.
+- ESPAI DE REUTILITZACIÓ: dins la deixalleria fixa, per a objectes en bon estat (la Llei 3/2015 amplia la definició de deixalleria a la reutilització).
+
+### 2. Competències i usuaris (arts. 4-6)
+- L'AJUNTAMENT actua com a OPERADOR LOCAL: gestió, funcionament i manteniment de la deixalleria, la mòbil i les Re-Parades (art. 4).
+- L'ÀREA METROPOLITANA DE BARCELONA és l'OPERADOR LOGÍSTIC: recollida i transport del rebuig fins a la disposició final i gestió dels subproductes (art. 5).
+- Usuaris (art. 6): particulars, comerços, oficines, serveis i petites activitats industrials. GRATUÏT només per als PARTICULARS (amb límits); la resta paga PREUS PÚBLICS.
+- Les activitats han d'acreditar que són del municipi (llicència o document equivalent); les d'altres municipis necessiten AUTORITZACIÓ EXPRESSA i escrita de l'Ajuntament.
+
+### 3. Residus admesos i exclosos (art. 7)
+| Grup | Exemples |
+|---|---|
+| Materials recuperables | Paper, cartró, poda, vidre (pla i d'envàs), plàstics, porexpan, llaunes, metalls, tèxtil, brics, oli vegetal, radiografies |
+| Parcialment recuperables i voluminosos | Fustes, mobles, electrodomèstics sense substàncies perilloses, aparells electrònics, cables, runa |
+| Residus especials | Fluorescents, pneumàtics, bateries, pintures, dissolvents, aerosols, fitosanitaris, piles, frigorífics amb CFC, olis minerals, tòners, objectes amb mercuri |
+| NO admesos | Radioactius, sanitaris o explosius; residus BARREJATS; restes de menjar; residus de decomís; residus industrials que superin els límits o de fora del municipi |
+*La deixalleria mòbil i les Re-Parades accepten fluorescents, pneumàtics, bateries, petits electrodomèstics, olis, pintures, tèxtil, vidre, metalls, plàstics i piles.*
+
+### 4. Horaris i funcionament (arts. 8-10)
+- Deixalleria fixa: de dilluns a divendres de 9 a 14 h i de 16 a 19.30 h; dissabtes i diumenges de 10 a 14 h; FESTIUS TANCAT.
+- Deixalleria mòbil: feiners de 9.30 a 13 h i de 16.30 a 19.30 h. Re-Parades: feiners de 10.30 a 13 h i de 17 a 19.30 h.
+- A l'entrada, l'usuari s'IDENTIFICA i informa l'encarregat, que accepta o rebutja els residus i els registra; els residus especials es lliuren a l'encarregat (excepte fluorescents, piles, olis minerals i tòners).
+- Límits (art. 9.2): no s'admeten vehicles de MÉS DE 3.500 kg (càrrega + tara) ni MÉS D'UN VEHICLE PER DIA; no s'accepta REBUIG.
+- Velocitat màxima dins del recinte: 20 km/h (art. 10). Hi ha servei de TRITURADORA de documents per als usuaris.
+
+### 5. Gestió del servei i espai de reutilització (arts. 12-16)
+- L'Ajuntament pot triar qualsevol forma de GESTIÓ DIRECTA o INDIRECTA; amb gestió indirecta regeixen el plec i el contracte (art. 12).
+- L'empresa gestora lliura els materials només a transportistes i GESTORS AUTORITZATS per l'Agència de Residus de Catalunya, porta un registre diari d'entrades i sortides i lliura un INFORME MENSUAL abans del dia 5 del mes següent (arts. 9 i 15).
+- Obligacions del gestor: obrir i tancar, informar, mantenir i netejar, controlar plagues, prevenció d'incendis (prohibit fer foc i FUMAR), assegurança de responsabilitat civil.
+- Espai de reutilització (art. 16): durant QUATRE MESOS els objectes són només per a SERVEIS SOCIALS, Creu Roja i Càritas; després qualsevol ciutadà en pot reservar UN AL MES a l'aparador virtual i té CINC DIES per recollir-lo.
+
+### 6. Règim sancionador (art. 17)
+| Infracció | Conductes | Multa |
+|---|---|---|
+| Lleu | Incorrecció amb el personal; inobservança de les normes de lliurament | Fins a 750 € |
+| Greu | Dipositar residus en un lloc diferent de l'indicat; danys intencionats; abocar residus no declarats | Fins a 1.500 € |
+| Molt greu | Ocultar o alterar dades de l'usuari o dels residus; negar-se a separar els residus | Fins a 3.000 € |
+*El risc per a la salut o la seguretat de la instal·lació comporta la sanció en grau màxim. Procediment: Decret 278/1993. Avaluació normativa com a mínim cada 5 anys.*
+
+### Punts clau
+- **Instal·lacions**: Fixa tipus B de 2.114 m² (Progrés, 18-20); Mòbil < 3,5 t; Re-Parades en antics quioscos
+- **Ús**: Gratuït per a particulars; preus públics per a activitats; Màxim 3.500 kg i un vehicle per dia; 20 km/h
+- **Reutilització**: 4 mesos per a serveis socials; Després un objecte al mes; 5 dies per recollir-lo
+- **Sancions**: Lleus 750 €, greus 1.500 €, molt greus 3.000 €
+
+---
+
+## Tema 169. Equipaments i espais públics de l'Ajuntament de Cornellà de Llobregat.
+*Bloc 16 · Específic · Cornellà: residus, equipaments, ZBE i ordenances*
+
+Normes: **CORN** (Ajuntament de Cornellà de Llobregat); **D336_1988** (Decret 336/1988 (Reglament patrimoni ens locals de Catalunya)).
+
+Els EQUIPAMENTS I ESPAIS PÚBLICS de l'Ajuntament de Cornellà de Llobregat són béns de DOMINI PÚBLIC: els carrers, places i parcs són béns d'ÚS PÚBLIC i els edificis on es presten serveis (escoles, poliesportius, piscines, centres cívics, biblioteques, mercats) són béns de SERVEI PÚBLIC, d'acord amb el REGLAMENT DEL PATRIMONI DELS ENS LOCALS (Decret 336/1988). Per a un enginyer de manteniment i d'activitats, el tema abasta el seu inventari i tipologia, el règim d'ús, la intervenció administrativa sobre les activitats municipals i les obligacions de manteniment i seguretat de les instal·lacions.
+
+### 1. Classificació dels béns locals (Decret 336/1988)
+| Categoria | Definició i exemples |
+|---|---|
+| Domini públic d'ÚS PÚBLIC (art. 4) | Destinats a ser utilitzats directament pels particulars: carrers, places, parcs, fonts, camins |
+| Domini públic de SERVEI PÚBLIC (art. 5) | Adequats essencialment al fi del servei: escorxadors, mercats, hospitals, museus, escoles, cementiris i camps d'esport |
+| Seu i serveis (art. 3.2) | Els immobles on té la seu la corporació i s'allotgen els seus òrgans i serveis són sempre de domini públic |
+| Béns comunals (art. 6) | Aprofitament del comú dels veïns |
+| Béns patrimonials | Els que no són de domini públic ni comunals; es poden alienar, permutar o cedir (arts. 47-50) |
+*Els béns de domini públic són inalienables, imprescriptibles i inembargables, i s'han d'inscriure a l'inventari municipal.*
+
+### 2. Equipaments municipals de Cornellà
+- ESPORTIUS: pavellons, complexos esportius, estadi i camps de futbol, piscines, pistes de petanca, espais esportius a l'aire lliure i espais saludables; serveis destacats com el PARC ESPORTIU LLOBREGAT, el COMPLEX AQUÀTIC I ESPORTIU CAN MERCADER, el Parc Ciclista del Llobregat i el Centre Internacional de Tennis.
+- CULTURALS: equipaments escènics, sales d'exposicions, centres cívics i culturals, biblioteques, l'ESCOLA MUNICIPAL DE MÚSICA ROSER CABANAS i el museu del PALAU MERCADER.
+- CENTRES CÍVICS: la Gavarra, Sant Ildefons i el centre cívic del PELL (dins del Parc Esportiu Llobregat), amb cursos, tallers i cessió d'espais a entitats.
+- SERVEIS AMBIENTALS: la DEIXALLERIA (Progrés, 18-20) i les Re-Parades; EDUCATIUS: escoles públiques, amb el programa PATIS OBERTS (patis escolars oberts el cap de setmana de 10 a 15 h).
+- L'ús dels equipaments esportius per entitats es regula amb bases anuals d'horaris i un procediment de reserva.
+
+### 3. Règim d'ús del domini públic (arts. 53-59 Decret 336/1988)
+| Modalitat | Títol habilitant |
+|---|---|
+| Ús comú GENERAL | Lliure, per a qualsevol ciutadà, d'acord amb la naturalesa del bé |
+| Ús comú ESPECIAL (perillositat, intensitat) | LLICÈNCIA, revocable; resolució en 2 mesos (silenci desestimatori) |
+| Ús PRIVATIU sense transformació | LLICÈNCIA d'ocupació temporal (possessió precària); 2 mesos |
+| Ús privatiu amb transformació o inherent a l'afectació | CONCESSIÓ administrativa; resolució en 6 mesos |
+*L'ús dels béns de SERVEI PÚBLIC es regeix per les normes de serveis (reglaments de cada equipament) i supletòriament pel Reglament de patrimoni (art. 54). Els usos especials i privatius poden generar preus públics (art. 58).*
+
+### 4. Activitats en equipaments municipals
+- L'Ordenança municipal d'activitats (art. 14) estableix que, si l'activitat és de TITULARITAT MUNICIPAL i es gestiona per GESTIÓ DIRECTA (art. 188 ROAS), no cal comunicació ni llicència: queda SUBSUMIDA en l'aprovació del PROJECTE TÈCNIC D'OBRES, que ha d'incloure la documentació sectorial d'activitats.
+- Els equipaments amb aforament elevat poden necessitar PLA D'AUTOPROTECCIÓ (Decret 30/2015: edificis de més de 1.000 persones, interès local) i informe de prevenció d'incendis (Llei 3/2010, annex 1).
+- Als esdeveniments en equipaments municipals cal comunicació prèvia per a la recollida separada de residus i prioritzar parament reutilitzable (Ordenança de residus, art. 41).
+- Els espais públics oberts (patis, parcs) tenen normes d'ús: sense animals ni vehicles de motor, espais sense fum i begudes sense alcohol als Patis Oberts.
+
+### 5. Manteniment i seguretat de les instal·lacions
+- Manteniment PREVENTIU, CORRECTIU i TÈCNIC-LEGAL de les instal·lacions dels edificis: baixa tensió (REBT), tèrmiques (RITE), protecció contra incendis (RIPCI), ascensors i gas, amb inspeccions periòdiques per organismes de control i inscripció al RITSIC.
+- PISCINES i instal·lacions de risc: prevenció de la LEGIONEL·LA (RD 487/2022) i control de la qualitat de l'aigua (RD 742/2013).
+- Eficiència energètica: certificats energètics, auditories, fotovoltaica d'autoconsum i telegestió dels edificis municipals.
+- Accessibilitat (Llei 13/2014) i manteniment de l'espai públic: enllumenat, paviments, mobiliari urbà i jocs infantils.
+- Els contractes de manteniment es tramiten d'acord amb la LCSP, amb indicadors de servei i control per part dels tècnics municipals.
+
+### Punts clau
+- **Béns**: Ús públic: carrers, places i parcs (art. 4); Servei públic: escoles, mercats, camps d'esport (art. 5)
+- **Ús**: Comú general lliure; especial i privatiu amb llicència (2 mesos); Privatiu amb transformació: concessió (6 mesos)
+- **Cornellà**: Parc Esportiu Llobregat, Can Mercader, centres cívics; Deixalleria, Patis Oberts, Escola de Música
+- **Activitats municipals**: Gestió directa: subsumida en el projecte d'obres (Ordenança d'activitats, art. 14)
+
+---
+
 ## Tema 170. Mobilitat urbana sostenible. Plans de mobilitat urbana sostenible (PMUS), zones de baixes emissions (ZBE) i electrificació de flotes municipals. Marc normatiu (Llei 9/2003, RD 1052/2022) i Ordenança reguladora de la Zona de Baixes Emissions (ZBE) de Cornellà de Llobregat.
 *Bloc 16 · Específic · Cornellà: residus, equipaments, ZBE i ordenances*
 
