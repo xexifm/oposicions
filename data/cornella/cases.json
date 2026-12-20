@@ -2038,6 +2038,1033 @@
    "sources": [
     "CTE"
    ]
+  },
+  {
+   "id": "c-t113-escala-rampa",
+   "theme": 113,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Escala i rampa d'accés a un centre cívic",
+   "context": "En la reforma integral d'un centre cívic de Cornellà, el projecte preveu: una escala d'ús públic de trams de 2,40 m d'alçada amb graons de 18 cm de contrapetja i 26 cm d'estesa; una rampa de 7 m de llargada amb un pendent del 9 % que forma part de l'itinerari accessible; i una barana de 0,90 m en un desnivell de 3,5 m.",
+   "prompt": "Expliqueu: a) les deficiències de l'escala segons el DB SUA 1; b) si la rampa compleix com a part de l'itinerari accessible; c) l'altura i les condicions exigibles a la barana.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Escala: estesa mínima 28 cm, contrapetja 13-17,5 cm, 54 ≤ 2C+H ≤ 70 cm i tram màxim 2,25 m en ús públic: incompleix",
+     "weight": 15,
+     "keywords": [
+      [
+       "28 cm",
+       "28"
+      ],
+      [
+       "17,5"
+      ],
+      [
+       "2,25"
+      ],
+      [
+       "54",
+       "70"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Rampa d'itinerari accessible: pendent màxim 10 % fins a 3 m, 8 % fins a 6 m i 6 % per a més llargada: amb 7 m el 9 % no compleix",
+     "weight": 14,
+     "keywords": [
+      [
+       "10 %",
+       "10%"
+      ],
+      [
+       "8 %",
+       "8%"
+      ],
+      [
+       "6 %",
+       "6%"
+      ],
+      [
+       "no compleix",
+       "excedeix",
+       "supera"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Barana: 0,90 m si el desnivell és inferior a 6 m (compleix) i 1,10 m en la resta; no escalable i sense obertures que deixin passar una esfera de 10 cm",
+     "weight": 11,
+     "keywords": [
+      [
+       "0,90"
+      ],
+      [
+       "1,10"
+      ],
+      [
+       "10 cm"
+      ],
+      [
+       "escalable"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Proposa solucions: allargar l'escala amb replà, redistribuir graons, allargar la rampa o ascensor",
+     "weight": 5,
+     "keywords": [
+      [
+       "repla",
+       "ascensor",
+       "redistribu"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Escala d'ús general (DB SUA 1, apartat 4.2): l'ESTESA mínima és de 28 cm (no compleix amb 26) i la CONTRAPETJA ha d'estar entre 13 i 17,5 cm (no compleix amb 18). A més, s'ha de complir 54 cm ≤ 2C + H ≤ 70 cm (2·18 + 26 = 62, compleix). L'ALTURA MÀXIMA d'un tram en zones d'ÚS PÚBLIC és de 2,25 m (3,20 m en altres casos), de manera que els trams de 2,40 m no compleixen i cal intercalar replans. Cada tram ha de tenir com a mínim 3 graons i les escales d'itineraris accessibles no poden tenir graons sense contrapetja.\nb) Les rampes d'un ITINERARI ACCESSIBLE tenen un pendent màxim del 10 % si la longitud és inferior a 3 m, del 8 % si és inferior a 6 m i del 6 % en la resta (DB SUA 1, apartat 4.3). Amb 7 m de llargada, el màxim és el 6 %: el 9 % NO COMPLEIX. Cal allargar-la amb trams i replans o substituir-la per un ascensor accessible.\nc) Les BARRERES DE PROTECCIÓ han de tenir una altura mínima de 0,90 m quan la diferència de cota no excedeix 6 m i d'1,10 m en la resta de casos (apartat 3.2.1); amb 3,5 m de desnivell, 0,90 m és suficient. A més, en zones amb possible presència d'infants han de ser NO ESCALABLES i no tenir obertures que puguin ser travessades per una ESFERA DE 10 CM, i han de resistir les forces horitzontals del DB SE-AE.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t113-enllumenat-llamp",
+   "theme": 113,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Enllumenat normal, d'emergència i protecció contra el llamp",
+   "context": "Cornellà construeix un pavelló esportiu amb aparcament interior. L'enginyer de manteniment ha de revisar el projecte d'enllumenat i decidir si cal un parallamps. El càlcul del DB SUA 8 dona una freqüència esperada d'impactes Ne = 0,012 i un risc admissible Na = 0,005.",
+   "prompt": "Expliqueu: a) els nivells d'enllumenat normal exigits a l'aparcament, als vestidors i a l'exterior; b) les condicions de l'enllumenat d'emergència; c) si cal instal·lació de protecció contra el llamp.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Enllumenat normal: 20 lux a l'exterior, 100 lux a l'interior i 50 lux en aparcaments interiors, uniformitat mínima del 40 % (DB SUA 4)",
+     "weight": 13,
+     "keywords": [
+      [
+       "20 lux"
+      ],
+      [
+       "100 lux"
+      ],
+      [
+       "50 lux"
+      ],
+      [
+       "40 %",
+       "40%"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Emergència: 1 lux a l'eix dels recorreguts, 5 lux en equips de seguretat i quadres, autonomia d'1 hora i entrada en funcionament en fallar l'alimentació",
+     "weight": 14,
+     "keywords": [
+      [
+       "1 lux"
+      ],
+      [
+       "5 lux"
+      ],
+      [
+       "1 hora",
+       "una hora"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Llamp: cal instal·lació perquè Ne > Na (DB SUA 8) i es determina el nivell de protecció segons l'eficiència E = 1 − Na/Ne",
+     "weight": 13,
+     "keywords": [
+      [
+       "ne",
+       "na"
+      ],
+      [
+       "ne > na",
+       "superior",
+       "supera"
+      ],
+      [
+       "eficiencia",
+       "1 - na/ne",
+       "nivell de proteccio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Calcula E = 1 − 0,005/0,012 ≈ 0,58",
+     "weight": 5,
+     "keywords": [
+      [
+       "0,58",
+       "0.58",
+       "58"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB SUA 4, apartat 1, exigeix una il·luminància mínima mesurada a nivell del terra de 20 LUX en ZONES EXTERIORS i 100 LUX en ZONES INTERIORS (vestidors, circulacions), excepte en els APARCAMENTS INTERIORS, on n'hi ha prou amb 50 LUX, amb un factor d'uniformitat mitjana mínim del 40 %.\nb) Cal ENLLUMENAT D'EMERGÈNCIA en recorreguts d'evacuació, aparcaments, locals de risc especial, lavabos generals, quadres i equips de protecció contra incendis (apartat 2). Ha d'entrar en funcionament quan falli l'alimentació normal (caiguda per sota del 70 %), arribar al 50 % en 5 s i al 100 % en 60 s, amb autonomia d'1 HORA. A l'eix dels recorreguts d'evacuació, almenys 1 LUX (i 0,5 lux a la banda central); als punts on hi ha EQUIPS DE SEGURETAT, instal·lacions de protecció contra incendis manuals i quadres, almenys 5 LUX.\nc) El DB SUA 8 exigeix instal·lació de protecció contra el llamp quan la FREQÜÈNCIA ESPERADA D'IMPACTES Ne és SUPERIOR al RISC ADMISSIBLE Na. Aquí Ne = 0,012 > Na = 0,005: CAL instal·lació. L'eficiència requerida és E = 1 − Na/Ne = 1 − 0,005/0,012 ≈ 0,58, que correspon al nivell de protecció més baix de la taula (nivell 4 per a 0 ≤ E < 0,80), amb sistema externe (captadors, baixants, presa de terra) i protecció interna contra sobretensions.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c-t114-aparcament-accessible",
+   "theme": 114,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Places d'aparcament accessibles i obres a la via pública",
+   "context": "Cornellà reurbanitza un carrer amb 64 places d'aparcament en superfície i crea un pàrquing públic a l'aire lliure de 250 places. Mentre duren les obres, l'empresa vol deixar la runa a la vorera. Un veí amb mobilitat reduïda es queixa que el pas és insuficient.",
+   "prompt": "Expliqueu: a) quantes places accessibles cal reservar al carrer i al pàrquing segons el Codi d'accessibilitat (Decret 209/2023); b) quines condicions cal respectar si la runa s'ubica a la vorera; c) qui pot sancionar l'ús fraudulent de la targeta d'aparcament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Calcula 1 plaça cada 30 a la via pública: 64/30 → 3 places (art. 19.1)",
+     "weight": 13,
+     "keywords": [
+      [
+       "30"
+      ],
+      [
+       "3 places",
+       "tres places"
+      ],
+      [
+       "19"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula al pàrquing de 201-1.000 places: 6 + 1 per cada 100 o fracció que superin 200: 250 → 7 places (art. 20.2)",
+     "weight": 14,
+     "keywords": [
+      [
+       "6"
+      ],
+      [
+       "100"
+      ],
+      [
+       "7 places",
+       "set places"
+      ],
+      [
+       "20"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Runa a la vorera només si és imprescindible, deixant pas lliure de 0,90 m i 1,20 m davant dels accessos, senyalitzada i protegida (art. 25)",
+     "weight": 13,
+     "keywords": [
+      [
+       "0,90"
+      ],
+      [
+       "1,20"
+      ],
+      [
+       "senyalitz",
+       "protegi"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Sanció per ús fraudulent de la targeta: alcalde del municipi on es comet (art. 75 Llei 13/2014), lleus de 301 a 6.000 €",
+     "weight": 5,
+     "keywords": [
+      [
+       "alcalde"
+      ],
+      [
+       "301",
+       "6.000",
+       "lleu"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'art. 19.1 del Decret 209/2023, les zones d'aparcament a la VIA PÚBLICA han de reservar una plaça accessible per cada 30 PLACES o fracció (sense comptar les reserves individuals): 64/30 = 2,13 → 3 PLACES, distribuïdes homogèniament i amb les dimensions de l'annex 2a. Als PÀRQUINGS PÚBLICS a l'aire lliure (art. 20.2): fins a 200 places, 1 cada 33; de 201 a 1.000, 6 PLACES més 1 per cada 100 places o fracció que superin les 200. Amb 250 places: 6 + 1 = 7 PLACES accessibles.\nb) L'art. 25 del Decret 209/2023 (rases i obres a la via pública) disposa que el material i la runa s'ubiquin a la calçada sempre que sigui possible sense obstaculitzar la circulació. Si és imprescindible deixar-los a la VORERA, cal deixar un PAS LLIURE DE 0,90 M i respectar una distància d'1,20 M davant de qualsevol accés, i han d'estar degudament SENYALITZATS i PROTEGITS. A més, cal mantenir itineraris alternatius accessibles i senyalització perceptible per a persones amb discapacitat visual.\nc) L'ús fraudulent de la targeta d'aparcament per a persones amb discapacitat és una infracció LLEU (301 a 6.000 €, art. 68 Llei 13/2014) i la sanciona l'ALCALDE DEL MUNICIPI ON TÉ LLOC LA INFRACCIÓ (art. 75.1.a); l'alcalde del municipi que va expedir la targeta pot imposar la sanció accessòria de retirada.",
+   "sources": [
+    "D209_2023",
+    "L13_2014"
+   ]
+  },
+  {
+   "id": "c2-t114-pla-accessibilitat",
+   "theme": 114,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Pla d'accessibilitat i inspecció d'obres",
+   "context": "La regidoria d'Accessibilitat de Cornellà vol actualitzar el pla municipal d'accessibilitat. Alhora, la inspecció municipal detecta que una promotora està construint un local comercial amb un graó de 15 cm a l'entrada i un lavabo d'ús públic que no és accessible, incomplint el Codi d'accessibilitat.",
+   "prompt": "Expliqueu: a) l'objecte i l'obligació del pla municipal d'accessibilitat segons la Llei 13/2014; b) quines actuacions pot fer l'Ajuntament davant les obres que incompleixen; c) quin règim sancionador s'aplica.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica que els ajuntaments han d'elaborar, aprovar i executar plans d'accessibilitat per adaptar espais, edificis, transport i comunicació (art. 5 Llei 13/2014)",
+     "weight": 12,
+     "keywords": [
+      [
+       "pla",
+       "5"
+      ],
+      [
+       "elaborar",
+       "aprovar",
+       "executar"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica que l'ajuntament pot ordenar la suspensió de les obres que incompleixen el Codi (art. 4.2 Decret 209/2023) i exigir-ne la legalització",
+     "weight": 14,
+     "keywords": [
+      [
+       "suspensio",
+       "suspendre"
+      ],
+      [
+       "4.2",
+       "4"
+      ],
+      [
+       "legalitz",
+       "adequar"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica el règim sancionador de la Llei 13/2014: lleus 301-6.000 €, greus 6.001-30.000 €, molt greus 30.001-300.000 € (art. 68)",
+     "weight": 14,
+     "keywords": [
+      [
+       "6.001",
+       "30.000"
+      ],
+      [
+       "300.000"
+      ],
+      [
+       "68"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda que els projectes han d'incloure la justificació de compliment d'accessibilitat (art. 7.2)",
+     "weight": 5,
+     "keywords": [
+      [
+       "justific",
+       "7.2",
+       "projecte"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 13/2014 (art. 5) obliga els ens locals a ELABORAR, APROVAR i EXECUTAR PLANS D'ACCESSIBILITAT que prevegin les actuacions per adaptar progressivament els espais d'ús públic, els edificis, el transport i la comunicació a les condicions d'accessibilitat, amb una programació i un pressupost; s'han de revisar periòdicament i integrar en la planificació municipal.\nb) L'art. 4 del Decret 209/2023 encomana als ens locals el control del compliment del Codi d'accessibilitat en l'atorgament de llicències i en les comunicacions. Si en una inspecció es detecta que unes obres l'incompleixen, l'Ajuntament pot ORDENAR LA SUSPENSIÓ DE LES OBRES (art. 4.2) i requerir que es legalitzin adequant-les: eliminar el graó amb una rampa o enrasant el paviment i adaptar el lavabo d'ús públic a l'annex corresponent. A més, els projectes han d'incloure un apartat que justifiqui el compliment de la normativa d'accessibilitat (art. 7.2 Llei 13/2014).\nc) L'incompliment de les condicions d'accessibilitat constitueix infracció segons la Llei 13/2014, que fixa multes (art. 68) de 301 a 6.000 € per a les lleus, de 6.001 a 30.000 € per a les greus i de 30.001 a 300.000 € per a les molt greus. Abans d'incoar el procediment per manca d'accessibilitat, es pot requerir l'esmena. La competència per a greus i molt greus correspon a la Generalitat (art. 75), sens perjudici de les ordenances i de la disciplina urbanística municipal.",
+   "sources": [
+    "L13_2014",
+    "D209_2023"
+   ]
+  },
+  {
+   "id": "c-t115-ascensor-inspeccio",
+   "theme": 115,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Inspecció periòdica desfavorable d'un ascensor municipal",
+   "context": "L'ascensor de la biblioteca central de Cornellà (local de pública concurrència) passa la inspecció periòdica i l'organisme de control hi detecta un defecte greu en els dispositius de bloqueig de portes i dos defectes lleus. La conservadora proposa esmenar-ho tot en vuit mesos.",
+   "prompt": "Expliqueu: a) amb quina periodicitat s'ha d'inspeccionar aquest ascensor i cada quan s'ha de fer el manteniment; b) la qualificació de la inspecció i els terminis d'esmena; c) què hauria passat si el defecte fos molt greu.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica inspecció cada 2 anys en pública concurrència i manteniment mensual entre 20 i 45 dies (ITC AEM 1, arts. 11.4 i 5.4)",
+     "weight": 14,
+     "keywords": [
+      [
+       "2 anys",
+       "dos anys"
+      ],
+      [
+       "mensual",
+       "cada mes"
+      ],
+      [
+       "20",
+       "45"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Qualificació desfavorable per defecte greu amb termini màxim de 6 mesos, etiqueta «condicionada»; lleus també en 6 mesos (art. 11.9)",
+     "weight": 14,
+     "keywords": [
+      [
+       "desfavorable"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "condicionada"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Defecte molt greu: fora de servei immediat, comunicació a la CA en 24 h i nova inspecció completa",
+     "weight": 12,
+     "keywords": [
+      [
+       "fora de servei"
+      ],
+      [
+       "24 hores",
+       "24 h"
+      ],
+      [
+       "nova inspeccio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Rebutja els 8 mesos proposats perquè superen el màxim legal",
+     "weight": 5,
+     "keywords": [
+      [
+       "8 mesos",
+       "vuit mesos",
+       "no es pot",
+       "excedeix"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons la ITC AEM 1 (RD 355/2024), els ascensors d'edificis d'ús industrial o de PÚBLICA CONCURRÈNCIA (com una biblioteca) s'han d'inspeccionar CADA DOS ANYS per un organisme de control (art. 11.4); els d'edificis de més de 20 habitatges o més de 4 plantes, cada quatre anys, i la resta, cada sis. El MANTENIMENT preventiu presencial l'ha de fer l'empresa conservadora CADA MES, amb un mínim de 20 i un màxim de 45 dies entre revisions (art. 5.4), i ha de lliurar un butlletí en 10 dies.\nb) Amb un DEFECTE GREU, la inspecció és DESFAVORABLE (art. 11.9.b): l'inspector fixa un termini d'esmena que en cap cas pot superar SIS MESOS, i a la cabina es col·loca l'etiqueta «CONDICIONADA». En vèncer el termini, l'OC torna a inspeccionar (o abans, en 30 dies, si se'n comunica l'esmena). Els DEFECTES LLEUS també s'han d'esmenar abans de sis mesos, acreditant-ho amb un certificat de la conservadora. Per tant, els VUIT MESOS proposats NO són admissibles.\nc) Si el defecte fos MOLT GREU (risc imminent), la conservadora, a instàncies de l'OC, hauria de deixar l'ascensor FORA DE SERVEI immediatament, l'OC remetria el certificat a la comunitat autònoma en 24 HORES i es col·locaria l'etiqueta «fora de servei» a la cabina i a la planta baixa; per tornar-lo a posar en servei caldria una NOVA INSPECCIÓ periòdica completa, sense nous terminis.",
+   "sources": [
+    "RD355_2024"
+   ]
+  },
+  {
+   "id": "c2-t115-ascensor-titular",
+   "theme": 115,
+   "block": 8,
+   "maxPoints": 45,
+   "title": "Obligacions del titular i parada prolongada d'un ascensor",
+   "context": "Un ascensor d'un casal municipal de Cornellà ha estat parat cinc mesos per obres de reforma de l'edifici. L'Ajuntament vol tornar-lo a posar en servei i, a més, canviar d'empresa conservadora perquè la vigent incompleix les revisions. També es planteja que la nova conservadora subcontracti tot el manteniment a una altra empresa.",
+   "prompt": "Expliqueu: a) què cal fer abans de tornar a posar en servei l'ascensor parat; b) com es fa el canvi de conservadora i quines obligacions té la conservadora respecte de la inspecció; c) si és admissible la subcontractació proposada.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Indica que si ha estat parat més de 3 mesos cal una revisió amb l'abast d'una revisió anual (UNE 58720) (art. 4 ITC AEM 1)",
+     "weight": 14,
+     "keywords": [
+      [
+       "3 mesos",
+       "tres mesos"
+      ],
+      [
+       "revisio anual",
+       "58720"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Explica el canvi de conservadora amb comunicació fefaent a l'anterior i lliurament del registre de manteniment, i que la conservadora ha de notificar la inspecció amb 3 mesos d'antelació (art. 7.6)",
+     "weight": 13,
+     "keywords": [
+      [
+       "comunicacio",
+       "fefaent"
+      ],
+      [
+       "registre de manteniment"
+      ],
+      [
+       "3 mesos",
+       "tres mesos"
+      ],
+      [
+       "notificar",
+       "inspeccio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Indica que només es pot subcontractar amb una altra conservadora i per a part del parc, no la totalitat (art. 7.14)",
+     "weight": 13,
+     "keywords": [
+      [
+       "subcontract"
+      ],
+      [
+       "altra conservadora"
+      ],
+      [
+       "no la totalitat",
+       "part del parc",
+       "totalitat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda les obligacions del titular: contractar el manteniment i fer les inspeccions (art. 4)",
+     "weight": 5,
+     "keywords": [
+      [
+       "titular"
+      ],
+      [
+       "contractar",
+       "inspeccions"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC AEM 1 (art. 4) estableix que, si un ascensor porta PARAT UN PERÍODE SUPERIOR A TRES MESOS, abans de tornar-lo a utilitzar s'ha de fer una REVISIÓ DE MANTENIMENT amb l'abast d'una REVISIÓ ANUAL segons la norma UNE 58720. Aquest període no altera els terminis de les inspeccions periòdiques. Amb cinc mesos de parada, cal aquesta revisió.\nb) El titular ha de tenir contractat el manteniment amb una empresa conservadora habilitada i facilitar les inspeccions. En el CANVI DE CONSERVADORA, el titular o la nova empresa comunica a l'anterior, de forma fefaent i amb antelació, la data en què se'n farà càrrec, i la sortint ha de lliurar el REGISTRE DE MANTENIMENT. La conservadora ha de NOTIFICAR al titular, amb una antelació mínima de TRES MESOS, la data de la propera inspecció periòdica, advertint que, si no es fa, deixarà l'ascensor fora de servei (art. 7.6).\nc) La conservadora només pot SUBCONTRACTAR el manteniment amb UNA ALTRA EMPRESA CONSERVADORA i per a PART del parc d'ascensors amb contracte, però NO per a la TOTALITAT (art. 7.14). Subcontractar tot el manteniment no és admissible.",
+   "sources": [
+    "RD355_2024"
+   ]
+  },
+  {
+   "id": "c-t116-sectoritzacio-ocupacio",
+   "theme": 116,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Sectorització i evacuació d'un edifici administratiu",
+   "context": "Cornellà projecta un edifici d'oficines municipals de 3 plantes de 1.800 m² construïts cadascuna, amb un aparcament soterrani de 1.200 m² i una sala d'actes de 250 m² útils amb 220 butaques a la planta baixa. Les plantes tenen una sola escala i el recorregut d'evacuació més llarg és de 32 m. No hi ha ruixadors.",
+   "prompt": "Expliqueu: a) la sectorització exigible segons el DB SI 1; b) el càlcul de l'ocupació de les plantes d'oficines i de la sala d'actes; c) si n'hi ha prou amb una sola sortida de planta.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Sectorització: sector màxim de 2.500 m² en administratiu (cada planta pot ser un sector) i l'aparcament ha de ser sector independent per superar 100 m², amb vestíbuls d'independència (taula 1.1)",
+     "weight": 13,
+     "keywords": [
+      [
+       "2.500"
+      ],
+      [
+       "aparcament"
+      ],
+      [
+       "100 m"
+      ],
+      [
+       "vestibul d'independencia"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Ocupació: 10 m²/persona en oficines (180 persones per planta) i 1 persona per seient en la sala d'actes (220) (taula 2.1 SI 3)",
+     "weight": 14,
+     "keywords": [
+      [
+       "10 m"
+      ],
+      [
+       "180"
+      ],
+      [
+       "220",
+       "seient",
+       "butaques"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Una sola sortida només si l'ocupació no supera 100 persones i el recorregut no supera 25 m: cal més d'una sortida (taula 3.1 SI 3)",
+     "weight": 13,
+     "keywords": [
+      [
+       "100 persones",
+       "100"
+      ],
+      [
+       "25 m"
+      ],
+      [
+       "dues sortides",
+       "mes d'una sortida",
+       "segona"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Amb més d'una sortida, el recorregut màxim és de 50 m (62,5 m amb ruixadors)",
+     "weight": 5,
+     "keywords": [
+      [
+       "50 m"
+      ],
+      [
+       "62,5",
+       "25 %"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La taula 1.1 del DB SI 1 limita els SECTORS D'INCENDI d'ús ADMINISTRATIU a 2.500 m² construïts (ampliable si hi ha extinció automàtica), de manera que cada planta de 1.800 m² pot ser un sector (o se'n poden agrupar si no se supera el límit). L'APARCAMENT ha de constituir un SECTOR DIFERENT perquè supera 100 m², i qualsevol comunicació amb altres usos s'ha de fer amb VESTÍBULS D'INDEPENDÈNCIA. La sala d'actes, d'ús pública concurrència subsidiari, no ha de ser sector propi si l'ocupació no excedeix 500 persones.\nb) Segons la taula 2.1 del DB SI 3, la densitat d'ocupació de les plantes d'OFICINES és de 10 m² per persona: 1.800 m² (de superfície útil, aproximadament) / 10 = 180 PERSONES per planta. A la SALA D'ACTES amb seients definits, l'ocupació és d'1 PERSONA PER SEIENT: 220 persones.\nc) La taula 3.1 del DB SI 3 admet UNA SOLA SORTIDA de planta només si l'ocupació no excedeix 100 persones i el recorregut fins a la sortida no supera 25 m (50 m en determinats casos). Amb 180 persones i 32 m, cal MÉS D'UNA SORTIDA: una segona escala o sortida alternativa. Amb més d'una sortida, el recorregut màxim fins a alguna sortida de planta és de 50 m, ampliable un 25 % (62,5 m) amb ruixadors. A més, cal dimensionar portes, passadissos (A ≥ P/200 ≥ 1,00 m) i escales.",
+   "sources": [
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t116-canvis-rd164",
+   "theme": 116,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Aplicació dels canvis del DB SI introduïts pel RD 164/2025",
+   "context": "Una empresa vol instal·lar a Cornellà un establiment de lloguer de trasters de 900 m² amb una altura d'emmagatzematge de 2,5 m, amb una oficina de 300 m² integrada. En un altre projecte, un restaurant municipal concessionat vol instal·lar a la cuina fregidores de 40 litres en total i aparells amb una potència de 35 kW.",
+   "prompt": "Expliqueu: a) com es classifica l'establiment de trasters i quina normativa d'incendis s'aplica; b) si l'oficina ha de constituir sector diferent; c) com es calcula la potència de la cuina i quines exigències en deriven.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Explica que el lloguer de trasters és ús magatzem i es caracteritza amb els annexos del RSCIEI, amb NRI mitjà subnivell 5 si l'altura és ≤ 3 m (DB SI modificat pel RD 164/2025)",
+     "weight": 14,
+     "keywords": [
+      [
+       "magatzem"
+      ],
+      [
+       "rsciei",
+       "164/2025"
+      ],
+      [
+       "mitja 5",
+       "nivell 5",
+       "subnivell 5"
+      ],
+      [
+       "3 m"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indica que en ús principal magatzem la zona administrativa de més de 250 m² ha de ser sector diferent",
+     "weight": 12,
+     "keywords": [
+      [
+       "250"
+      ],
+      [
+       "sector diferent",
+       "sector independent"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Calcula la potència: fregidores 1 kW/litre → 40 + 35 = 75 kW; supera 50 kW i requereix sistema automàtic d'extinció a la campana, i és local de risc especial",
+     "weight": 14,
+     "keywords": [
+      [
+       "1 kw",
+       "per litre"
+      ],
+      [
+       "75"
+      ],
+      [
+       "50 kw"
+      ],
+      [
+       "extincio automatica"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Condicions d'extracció: campanes a 50 cm de materials no A1, conductes exclusius, ventiladors F400 90",
+     "weight": 5,
+     "keywords": [
+      [
+       "50 cm"
+      ],
+      [
+       "f400",
+       "f 400"
+      ],
+      [
+       "conducte"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RD 164/2025 va modificar el DB SI: els establiments de LLOGUER DE TRASTERS es consideren d'ÚS MAGATZEM, i la seva seguretat contra incendis es justifica amb la taula 1.1 del SI 1 i la caracterització i els requisits dels ANNEXOS I a IV del RSCIEI; l'ocupació es calcula amb la taula 2.1 del SI 3 (arxius i magatzems). Els seus sectors es classifiquen com a NIVELL DE RISC INTRÍNSEC MITJÀ, SUBNIVELL 5, si l'altura d'emmagatzematge és igual o inferior a 3 m (2,5 m en aquest cas).\nb) Segons la taula 1.1 del SI 1 modificada, en edificis o establiments d'ÚS PRINCIPAL MAGATZEM, les zones d'ús administratiu, comercial o docent subsidiàries han de constituir SECTOR DIFERENT quan superen 250 M² construïts (en lloc dels 500 m² generals). L'oficina de 300 m² ha de ser un sector independent.\nc) Per calcular la POTÈNCIA INSTAL·LADA de la cuina (nota a la taula 2.1 del SI 1), només es consideren els aparells de preparació d'aliments susceptibles d'ignició i les FREGIDORES es computen a 1 KW PER LITRE: 40 kW + 35 kW = 75 kW. Supera els 50 kW, de manera que cal un SISTEMA AUTOMÀTIC D'EXTINCIÓ a la campana (SI 4) i la cuina és local de risc especial (fora dels usos hospitalari i residencial públic, l'extinció automàtica permet no considerar-la de risc especial, però l'extracció ha de complir igualment): campanes separades 50 cm de materials no A1, conductes independents i registrables i ventiladors F400 90.",
+   "sources": [
+    "CTE",
+    "RD164_2025"
+   ]
+  },
+  {
+   "id": "c-t117-dotacio-pci",
+   "theme": 117,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Dotació d'instal·lacions de protecció contra incendis",
+   "context": "En un centre cívic de Cornellà de 2.200 m² en dues plantes, amb una altura d'evacuació de 5 m, s'han d'instal·lar extintors i boques d'incendi equipades. El projectista proposa extintors penjats a 1,60 m d'altura cada 25 m de recorregut i BIE de 25 mm separades 60 m entre si, la més propera a 9 m de la sortida de sector.",
+   "prompt": "Expliqueu: a) les condicions de distribució i col·locació dels extintors; b) les condicions de les BIE i si la proposta compleix; c) les obligacions de manteniment i inspecció d'aquestes instal·lacions.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Extintors: recorregut màxim de 15 m des de qualsevol origen d'evacuació i part superior entre 80 i 120 cm (annex I RIPCI / DB SI 4): la proposta no compleix",
+     "weight": 14,
+     "keywords": [
+      [
+       "15 m"
+      ],
+      [
+       "80"
+      ],
+      [
+       "120"
+      ],
+      [
+       "no compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "BIE: una a menys de 5 m de cada sortida de sector, separació màxima de 50 m i radi d'acció = mànega + 5 m; cabal 85 l/min en les de 25 mm",
+     "weight": 14,
+     "keywords": [
+      [
+       "5 m"
+      ],
+      [
+       "50 m"
+      ],
+      [
+       "85"
+      ],
+      [
+       "radi d'accio",
+       "manega"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Manteniment per empresa mantenidora habilitada segons l'annex II (trimestral/semestral pel titular, anual i quinquennal), retimbrat d'extintors i inspecció per OC cada 10 anys si no està exempt",
+     "weight": 12,
+     "keywords": [
+      [
+       "mantenidora"
+      ],
+      [
+       "annex ii"
+      ],
+      [
+       "10 anys",
+       "deu anys"
+      ],
+      [
+       "retimbr",
+       "5 anys"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Assenyala l'excepció d'inspecció de l'art. 22.2 per a determinats usos",
+     "weight": 5,
+     "keywords": [
+      [
+       "22.2",
+       "exempt",
+       "excepcio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons el RIPCI (annex I, secció 1) i el DB SI 4, els EXTINTORS s'han de distribuir de manera que el RECORREGUT màxim horitzontal des de qualsevol origen d'evacuació fins a un extintor no superi 15 M, i s'han de col·locar preferentment sobre suports verticals amb la PART SUPERIOR entre 80 I 120 CM sobre el terra, visibles, accessibles i propers a les sortides. La proposta (1,60 m i 25 m) NO COMPLEIX.\nb) Si són exigibles BIE, s'ha de situar sempre una BIE a una distància màxima de 5 M de cada SORTIDA DE SECTOR, la SEPARACIÓ màxima entre BIE és de 50 M i tota la superfície ha de quedar coberta pel RADI D'ACCIÓ (longitud de la mànega, màxim 30 m en les semirígides, més 5 m). Les BIE de 25 mm han de donar 85 l/min (4 bar amb K=42) i la xarxa ha de garantir durant una hora el cabal de les dues més desfavorables. La proposta (60 m i 9 m) NO COMPLEIX.\nc) Les instal·lacions s'han de mantenir segons l'ANNEX II del RIPCI: operacions trimestrals i semestrals (que pot fer el titular), anuals i quinquennals per una EMPRESA MANTENIDORA habilitada; els extintors s'han de RETIMBRAR cada 5 anys (fins a tres vegades) i les mànegues de BIE substituir com a màxim cada 20 anys. A més, cal una INSPECCIÓ periòdica per organisme de control CADA 10 ANYS (art. 22), llevat de les exempcions de l'art. 22.2 (p. ex. administratiu i docent de menys de 2.000 m²; aquest centre, de 2.200 m², hi està obligat). Les actes s'han de conservar cinc anys.",
+   "sources": [
+    "RD513_2017",
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t117-deteccio-alarma",
+   "theme": 117,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Sistema de detecció i alarma i posada en servei",
+   "context": "Cornellà amplia una escola amb un edifici nou de 3 plantes i 3.500 m² que disposarà de detecció automàtica d'incendis i polsadors d'alarma. L'empresa instal·ladora pregunta com distribuir els polsadors i què ha de lliurar per a la posada en servei, i el director de l'escola pregunta qui ha de fer les revisions.",
+   "prompt": "Expliqueu: a) la distribució i col·locació dels polsadors d'alarma; b) els requisits de posada en servei de les instal·lacions de protecció activa; c) la vida útil dels detectors i les obligacions de manteniment.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Polsadors: recorregut màxim de 25 m des de qualsevol origen d'evacuació, part superior entre 80 i 120 cm i senyalitzats (annex I RIPCI)",
+     "weight": 14,
+     "keywords": [
+      [
+       "25 m"
+      ],
+      [
+       "80"
+      ],
+      [
+       "120"
+      ],
+      [
+       "senyalitz"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Posada en servei: certificat de l'empresa instal·ladora emès per tècnic titulat i contracte de manteniment amb empresa mantenidora habilitada (art. 20 RIPCI)",
+     "weight": 14,
+     "keywords": [
+      [
+       "certificat"
+      ],
+      [
+       "instal·ladora",
+       "instaladora"
+      ],
+      [
+       "contracte de manteniment",
+       "mantenidora"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Vida útil dels detectors de 10 anys si el fabricant no la fixa; manteniment segons l'annex II; conservació d'actes 5 anys",
+     "weight": 12,
+     "keywords": [
+      [
+       "10 anys",
+       "deu anys"
+      ],
+      [
+       "annex ii"
+      ],
+      [
+       "5 anys",
+       "cinc anys"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Equip de control i indicació amb marcat CE (EN 54-2) i identificació de zones",
+     "weight": 5,
+     "keywords": [
+      [
+       "54-2",
+       "eci",
+       "equip de control"
+      ],
+      [
+       "zona"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'annex I del RIPCI, els POLSADORS D'ALARMA s'han de situar de manera que la DISTÀNCIA MÀXIMA A RECÓRRER des de qualsevol punt considerat origen d'evacuació fins a un polsador NO SUPERI 25 M; la PART SUPERIOR ha de quedar entre 80 I 120 CM d'altura i han d'estar SENYALITZATS. L'equip de control i indicació ha de tenir marcat CE (EN 54-2) i ha de permetre identificar fàcilment la ZONA on s'ha activat un polsador o detector.\nb) Per a la POSADA EN SERVEI de les instal·lacions de protecció activa (art. 20 RIPCI, modificat pel RD 164/2025) cal el CERTIFICAT DE L'EMPRESA INSTAL·LADORA emès per un tècnic titulat competent, que acrediti que la instal·lació s'ha fet d'acord amb el reglament i el projecte, i TENIR SUBSCRIT UN CONTRACTE DE MANTENIMENT amb una empresa mantenidora habilitada (llevat que el titular s'habiliti com a mantenidor). En edificis amb CTE, s'apliquen aquestes condicions juntament amb el DB SI 4.\nc) La VIDA ÚTIL DELS DETECTORS és la que fixi el fabricant i, si no la fixa, es considera de 10 ANYS des de la posada en servei; després s'han de substituir llevat que se'n verifiqui el funcionament. El manteniment s'ha de fer segons l'annex II (proves trimestrals de polsadors i detectors, revisions anuals per l'empresa mantenidora). Titular i mantenidora han de conservar la documentació dels manteniments almenys CINC ANYS (arts. 17 i 21).",
+   "sources": [
+    "RD513_2017"
+   ]
+  },
+  {
+   "id": "c-t118-llicencia-incendis",
+   "theme": 118,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Intervenció de prevenció d'incendis en una sala de concerts",
+   "context": "Una empresa vol obrir a Cornellà una sala de concerts de 1.400 m² amb un aforament de 900 persones, sotmesa a l'annex 1 de la Llei 3/2010. Paral·lelament, una entitat vol organitzar un concert esporàdic en una carpa a l'aire lliure per a 1.500 persones durant la festa major.",
+   "prompt": "Expliqueu: a) quina intervenció de prevenció d'incendis requereix la sala de concerts i qui la fa; b) què cal per a la carpa del concert esporàdic i en quins terminis; c) com intervé l'Ajuntament en tots dos casos.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Sala inclosa a l'annex 1: informe previ de prevenció de la Generalitat (vinculant) i acte de comprovació per entitat col·laboradora abans de l'inici (arts. 22 i 25 Llei 3/2010)",
+     "weight": 14,
+     "keywords": [
+      [
+       "informe previ",
+       "22"
+      ],
+      [
+       "vinculant"
+      ],
+      [
+       "acte de comprovacio",
+       "25"
+      ],
+      [
+       "entitat col·laboradora",
+       "entitat colaboradora"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Carpa de més de 1.000 persones: informe de prevenció de la direcció general, sol·licitat 15 dies hàbils abans, amb silenci favorable (art. 23)",
+     "weight": 14,
+     "keywords": [
+      [
+       "23"
+      ],
+      [
+       "1.000"
+      ],
+      [
+       "15 dies",
+       "quinze dies"
+      ],
+      [
+       "favorable"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "L'Ajuntament verifica que la documentació coincideix amb la de l'informe, rep el certificat de l'acte de comprovació per la FUE i pot inspeccionar i sancionar (art. 20)",
+     "weight": 12,
+     "keywords": [
+      [
+       "20"
+      ],
+      [
+       "verific"
+      ],
+      [
+       "finestreta unica",
+       "fue"
+      ],
+      [
+       "inspecc"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Recorda que l'informe s'ha d'emetre en 2 mesos",
+     "weight": 5,
+     "keywords": [
+      [
+       "2 mesos",
+       "dos mesos"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La sala està inclosa a l'ANNEX 1 de la Llei 3/2010, de manera que, abans d'obtenir el títol habilitant, cal l'INFORME PREVI DE PREVENCIÓ D'INCENDIS de la direcció general competent de la Generalitat (art. 22), que s'ha d'emetre en DOS MESOS i és VINCULANT si és desfavorable o imposa condicions. Un cop acabades les obres i abans de l'inici de l'activitat, cal l'ACTE DE COMPROVACIÓ (art. 25), que fa una ENTITAT COL·LABORADORA de l'Administració, i el certificat corresponent.\nb) Per als espectacles i activitats recreatives de caràcter esporàdic de risc important, l'art. 23 exigeix INFORME DE PREVENCIÓ de la direcció general en activitats esporàdiques de més de 500 persones en establiments tancats i en ESTRUCTURES DESMUNTABLES (carpes, envelats) DE MÉS DE 1.000 PERSONES. El titular l'ha de sol·licitar amb un mínim de 15 DIES HÀBILS d'antelació, amb el projecte tècnic; si no s'emet dins del termini, s'entén FAVORABLE. A més, cal l'autorització municipal de l'activitat extraordinària (Llei 11/2009, art. 42: municipal en municipis de més de 50.000 habitants).\nc) L'Ajuntament (art. 20) verifica que la documentació tècnica presentada amb la llicència o comunicació es correspon amb la que va servir per a l'informe previ, rep el certificat de l'acte de comprovació a través de la FINESTRETA ÚNICA EMPRESARIAL i, després, pot exercir la INSPECCIÓ i el règim sancionador i establir plans d'inspecció.",
+   "sources": [
+    "L3_2010",
+    "L11_2009"
+   ]
+  },
+  {
+   "id": "c2-t118-inspeccio-sancio",
+   "theme": 118,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Inspecció i sanció per bloqueig de sortides d'evacuació",
+   "context": "En una inspecció dels Bombers de la Generalitat en un centre comercial de Cornellà en horari d'obertura, es constata que dues sortides d'emergència estan bloquejades amb palets de mercaderia i que l'enllumenat d'emergència d'una zona no funciona. El titular al·lega que era una situació puntual.",
+   "prompt": "Expliqueu: a) quines mesures es poden adoptar immediatament i quin caràcter tenen; b) com es qualifiquen les infraccions i quines sancions corresponen; c) qui és competent per imposar-les i què passa si no es corregeixen.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mesures cautelars davant risc important (clausura temporal, precinte) motivades i proporcionades, que no tenen caràcter de sanció (art. 30 Llei 3/2010)",
+     "weight": 13,
+     "keywords": [
+      [
+       "mesures cautelars",
+       "30"
+      ],
+      [
+       "no tenen caracter de sancio",
+       "no son sancio"
+      ],
+      [
+       "clausura",
+       "precinte"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Bloquejar un element d'evacuació amb públic és falta molt greu: multa de 100.001 a 1.000.000 € i clausura provisional fins a 36 mesos (arts. 33 i 34)",
+     "weight": 14,
+     "keywords": [
+      [
+       "molt greu"
+      ],
+      [
+       "100.001",
+       "1.000.000"
+      ],
+      [
+       "36 mesos"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Competència: la direcció general incoa i sanciona lleus i greus; el conseller, les molt greus (art. 38)",
+     "weight": 12,
+     "keywords": [
+      [
+       "direccio general"
+      ],
+      [
+       "conseller"
+      ],
+      [
+       "38"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Multes coercitives si no es corregeix: un terç de la sanció en molt greus, un cinquè en greus (art. 36)",
+     "weight": 6,
+     "keywords": [
+      [
+       "coercitiv"
+      ],
+      [
+       "tercera part",
+       "un terc"
+      ],
+      [
+       "cinquena",
+       "un cinque"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Si de la inspecció en resulta un RISC IMPORTANT per a la seguretat de les persones, es poden adoptar directament MESURES CAUTELARS (art. 30.2 Llei 3/2010) motivades i proporcionades, com la retirada immediata dels obstacles, la CLAUSURA TEMPORAL total o parcial o el PRECINTE d'instal·lacions. Aquestes mesures NO TENEN CARÀCTER DE SANCIÓ i duren el temps concedit per corregir l'incompliment (art. 30.3). Si no consta a l'acta, el termini d'esmena s'ha de comunicar en un mes.\nb) L'art. 33 qualifica de FALTA MOLT GREU bloquejar els elements d'evacuació quan hi ha públic, cosa que posa en risc greu les persones; el mal funcionament de l'enllumenat d'emergència pot ser falta greu. L'art. 34 sanciona les MOLT GREUS amb multa de 100.001 A 1.000.000 € i/o clausura definitiva o provisional de fins a 36 MESOS; les greus, amb multa de 10.001 a 100.000 € i clausura provisional de fins a 24 mesos; les lleus, fins a 10.000 €. Que sigui «puntual» pot influir en la graduació però no elimina la infracció.\nc) Segons l'art. 38, la persona titular de la DIRECCIÓ GENERAL competent incoa els procediments i imposa les sancions per faltes lleus i greus; el CONSELLER, les molt greus. La resolució ha de concedir un termini de correcció i, si no es compleix, es poden imposar MULTES COERCITIVES periòdiques: una tercera part de la sanció en les molt greus, una cinquena en les greus i una desena en les lleus (art. 36).",
+   "sources": [
+    "L3_2010"
+   ]
   }
  ]
 }
