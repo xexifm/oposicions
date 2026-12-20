@@ -9190,7 +9190,7 @@
    "criteria": [
     {
      "id": "c1",
-     "label": "Mesures provisionals immediates: desallotjament, suspensió de l'activitat, precinte; no tenen naturalesa sancionadora i s'han de ratificar en l'acord d'inici del procediment (art. 56 Llei 39/2015 i art. 54 Llei 11/2009)",
+     "label": "Mesures provisionals immediates (art. 65 Llei 11/2009): desallotjament, suspensió de l'activitat i precinte; no tenen naturalesa sancionadora; comunicació en 48 hores i confirmació en 5 dies per l'òrgan competent",
      "weight": 13,
      "keywords": [
       [
@@ -9204,7 +9204,9 @@
        "sense caracter sancionador"
       ],
       [
-       "ratific"
+       "48 hores",
+       "cinc dies",
+       "5 dies"
       ]
      ]
     },
@@ -9247,15 +9249,15 @@
     },
     {
      "id": "c4",
-     "label": "Garanties: acta amb presumpció de veracitat, notificació, ratificació en 15 dies, audiència i resolució motivada; competència municipal en municipis de més de 50.000 habitants",
+     "label": "Garanties: acta amb presumpció de veracitat, notificació, confirmació o ratificació de les mesures, audiència i resolució motivada; competència municipal en municipis de més de 50.000 habitants",
      "weight": 10,
      "keywords": [
       [
        "acta"
       ],
       [
-       "15 dies",
-       "quinze dies"
+       "confirm",
+       "ratific"
       ],
       [
        "audiencia"
@@ -9266,7 +9268,7 @@
      ]
     }
    ],
-   "model": "a) Davant un risc greu per a la seguretat de les persones, l'Administració pot adoptar MESURES PROVISIONALS de manera immediata: DESALLOTJAMENT del local, SUSPENSIÓ de l'activitat i PRECINTE de l'establiment o d'instal·lacions (art. 54 Llei 11/2009, mesures sense caràcter sancionador, i art. 56 Llei 39/2015). Si el titular s'oposa, es pot fer amb l'auxili de la POLICIA LOCAL. Aquestes mesures no són sancions: s'adopten per protegir les persones i s'han de CONFIRMAR, modificar o aixecar en l'ACORD D'INICI del procediment, que s'ha d'efectuar dins dels 15 DIES següents; si no, queden sense efecte.\nb) Segons la Llei 11/2009: EXCEDIR L'AFORAMENT permès quan suposa RISC per a la seguretat és una FALTA MOLT GREU (art. 47.c) i, sense risc, GREU (art. 48.f); TANCAR una sortida d'emergència és també molt greu per l'incompliment de les condicions de seguretat. Les molt greus es sancionen amb MULTA DE 10.001 A 100.000 € (fins a 200.000 € en reincidència), CLAUSURA o suspensió de l'activitat i altres sancions accessòries (art. 50); les greus, de 1.001 a 10.000 € (art. 51). El SOROLL constitueix infracció de la Llei 16/2002 i de l'ordenança municipal (mesura sonomètrica, obligació de LIMITADOR de so).\nc) Les actuacions s'han de documentar en una ACTA d'inspecció signada pels agents, que gaudeix de presumpció de veracitat. Cal notificar les mesures, RATIFICAR-LES en l'acord d'inici en 15 dies, donar AUDIÈNCIA al titular i resoldre de manera motivada i proporcionada. A Cornellà (més de 50.000 habitants), l'Ajuntament és competent per inspeccionar i sancionar els establiments amb llicència municipal, en coordinació amb la Generalitat i els Bombers.",
+   "model": "a) Davant un risc greu per a la seguretat de les persones, l'Administració pot adoptar MESURES PROVISIONALS IMMEDIATES (art. 65 Llei 11/2009): en casos d'urgència absoluta i risc greu, els agents de POLICIA poden acordar la SUSPENSIÓ immediata de l'activitat i el PRECINTE de l'establiment o d'instal·lacions, i el DESALLOTJAMENT quan el nombre d'assistents posa en perill greu i concret la seguretat. Aquestes mesures no són sancions: s'han de COMUNICAR en 48 HORES a l'òrgan competent, que les ha de CONFIRMAR, modificar o revocar en el termini de CINC DIES; després es poden mantenir com a mesures provisionals del procediment (arts. 61-64 i art. 56 Llei 39/2015).\nb) Segons la Llei 11/2009: EXCEDIR L'AFORAMENT permès quan suposa RISC per a la seguretat és una FALTA MOLT GREU (art. 47.c) i, sense risc, GREU (art. 48.f); TANCAR una sortida d'emergència és també molt greu per l'incompliment de les condicions de seguretat. Les molt greus es sancionen amb MULTA DE 10.001 A 100.000 € (fins a 200.000 € en reincidència), CLAUSURA o suspensió de l'activitat i altres sancions accessòries (art. 50); les greus, de 1.001 a 10.000 € (art. 51). El SOROLL constitueix infracció de la Llei 16/2002 i de l'ordenança municipal (mesura sonomètrica, obligació de LIMITADOR de so).\nc) Les actuacions s'han de documentar en una ACTA d'inspecció signada pels agents, que gaudeix de presumpció de veracitat. Cal notificar les mesures, CONFIRMAR-LES en el termini legal i, si escau, ratificar-les en l'acord d'inici del procediment sancionador, donar AUDIÈNCIA al titular i resoldre de manera motivada i proporcionada. A Cornellà (més de 50.000 habitants), l'Ajuntament és competent per inspeccionar i sancionar els establiments amb llicència municipal, en coordinació amb la Generalitat i els Bombers.",
    "sources": [
     "L11_2009",
     "L39_2015",
@@ -9357,7 +9359,7 @@
      ]
     }
    ],
-   "model": "a) La Llei 11/2009 sotmet l'obertura d'establiments oberts al públic per a espectacles i activitats recreatives a LLICÈNCIA o autorització prèvia (art. 29). Per a un establiment de CARÀCTER PERMANENT NO DESMUNTABLE, és una LLICÈNCIA MUNICIPAL (art. 40) que atorga l'Ajuntament, d'acord amb el Reglament de la llei (Decret 112/2010) i l'ordenança municipal. Cada establiment té una única llicència, que fixa les activitats i l'AFORAMENT. La manca de resolució en termini té efectes DESESTIMATORIS (art. 33.2).\nb) Documentació: projecte tècnic de l'activitat i de les instal·lacions signat per tècnic competent, ESTUDI D'IMPACTE ACÚSTIC, compatibilitat URBANÍSTICA (ús admès en planta baixa d'edifici d'habitatges segons el planejament i les ordenances, que poden limitar aquests usos), justificació de seguretat contra incendis (DB SI) i, si l'activitat és a l'annex de la Llei 3/2010, INFORME PREVI DE PREVENCIÓ D'INCENDIS de la Generalitat. Abans de l'obertura, cal el certificat final i el CONTROL INICIAL per una entitat col·laboradora o els serveis tècnics.\nc) Condicions: AÏLLAMENT ACÚSTIC suficient perquè als habitatges no se superin els valors d'immissió de la Llei 16/2002 i de l'ordenança (en activitats musicals, exigències d'aïllament elevades i VESTÍBUL ACÚSTIC a l'entrada), LIMITADOR-ENREGISTRADOR de so precintat, compliment dels HORARIS; ASSEGURANÇA DE RESPONSABILITAT CIVIL obligatòria (art. 25), condició per a la llicència; PERSONAL DE CONTROL D'ACCÉS segons l'aforament i el tipus d'establiment (art. 26); cartell d'aforament i de la llicència visibles; i controls periòdics de funcionament (art. 31).",
+   "model": "a) La Llei 11/2009 sotmet l'obertura d'establiments oberts al públic per a espectacles i activitats recreatives a LLICÈNCIA o autorització prèvia (art. 29). Per a un establiment de CARÀCTER PERMANENT NO DESMUNTABLE, és una LLICÈNCIA MUNICIPAL (art. 40) que atorga l'Ajuntament, d'acord amb el Reglament de la llei (Decret 112/2010) i l'ordenança municipal. Cada establiment té una única llicència, que fixa les activitats i l'AFORAMENT. La manca de resolució en termini té efectes DESESTIMATORIS (art. 33.2).\nb) Documentació: projecte tècnic de l'activitat i de les instal·lacions signat per tècnic competent, ESTUDI D'IMPACTE ACÚSTIC, compatibilitat URBANÍSTICA (ús admès en planta baixa d'edifici d'habitatges segons el planejament i les ordenances, que poden limitar aquests usos), justificació de seguretat contra incendis (DB SI) i, si l'activitat és a l'annex de la Llei 3/2010, INFORME PREVI DE PREVENCIÓ D'INCENDIS de la Generalitat. Abans de l'obertura, cal el certificat final i el CONTROL INICIAL per una entitat col·laboradora o els serveis tècnics.\nc) Condicions: AÏLLAMENT ACÚSTIC suficient perquè als habitatges no se superin els valors d'immissió de la Llei 16/2002 i de l'ordenança (en activitats musicals, exigències d'aïllament elevades i VESTÍBUL ACÚSTIC a l'entrada), LIMITADOR-ENREGISTRADOR de so precintat, compliment dels HORARIS; ASSEGURANÇA DE RESPONSABILITAT CIVIL obligatòria (art. 23), condició per a la llicència; CONTROL D'ACCÉS i d'aforament i PERSONAL DE VIGILÀNCIA segons l'aforament i el tipus d'establiment (arts. 24 i 25); cartell d'aforament i de la llicència visibles; i controls periòdics de funcionament (art. 31).",
    "sources": [
     "L11_2009",
     "L3_2010",
@@ -9450,7 +9452,7 @@
      ]
     }
    ],
-   "model": "a) L'art. 29.7.b de la Llei 11/2009 EXEMPTA de llicència municipal els espectacles i activitats recreatives de caràcter EXTRAORDINARI ORGANITZATS PEL MUNICIPI amb motiu de FESTES I REVETLLES POPULARS, llevat que les ordenances disposin el contrari: el concert de festa major no requereix llicència, però l'Ajuntament ha de complir igualment totes les condicions de seguretat. El concert PRIVAT a l'aire lliure és un espectacle EXTRAORDINARI (art. 42): com que Cornellà té MÉS DE 50.000 HABITANTS, està sotmès a LLICÈNCIA MUNICIPAL (en municipis menors, a autorització de la Generalitat), a més de l'AUTORITZACIÓ d'ús de l'ESPAI PÚBLIC (art. 42.3) i, si escau, de l'informe de prevenció d'incendis.\nb) Amb 4.000 persones en espai delimitat, segons el Decret 30/2015 (annex I.B, activitats en espais delimitats de 2.000 a 5.000 assistents) cal un PLA D'AUTOPROTECCIÓ d'interès local (epígraf B), homologat per la comissió municipal de protecció civil, amb pla d'evacuació, mitjans sanitaris i coordinació amb serveis d'emergència. L'ESCENARI i les CARPES, com a estructures desmuntables, han de tenir CERTIFICAT DE SOLIDESA i de muntatge correcte signat per tècnic. La INSTAL·LACIÓ ELÈCTRICA TEMPORAL de 120 kW requereix PROJECTE (ITC-BT-04: instal·lacions temporals en locals o emplaçaments oberts de P > 50 kW), execució per empresa instal·ladora i, en ser de pública concurrència, INSPECCIÓ INICIAL per OC abans de l'acte (ITC-BT-34 per a fires i actes temporals).\nc) Cal ASSEGURANÇA DE RESPONSABILITAT CIVIL amb el capital mínim fixat per reglament segons l'aforament (art. 25), CONTROL D'AFORAMENT i d'accessos amb personal qualificat, serveis SANITARIS i lavabos, accessibilitat, plans de mobilitat, HORARIS i limitació de SOROLL per a la convivència veïnal (Llei 16/2002 i ordenança), i neteja de l'espai.",
+   "model": "a) L'art. 29.7.b de la Llei 11/2009 EXEMPTA de llicència municipal els espectacles i activitats recreatives de caràcter EXTRAORDINARI ORGANITZATS PEL MUNICIPI amb motiu de FESTES I REVETLLES POPULARS, llevat que les ordenances disposin el contrari: el concert de festa major no requereix llicència, però l'Ajuntament ha de complir igualment totes les condicions de seguretat. El concert PRIVAT a l'aire lliure és un espectacle EXTRAORDINARI (art. 42): com que Cornellà té MÉS DE 50.000 HABITANTS, està sotmès a LLICÈNCIA MUNICIPAL (en municipis menors, a autorització de la Generalitat), a més de l'AUTORITZACIÓ d'ús de l'ESPAI PÚBLIC (art. 42.3) i, si escau, de l'informe de prevenció d'incendis.\nb) Amb 4.000 persones en espai delimitat, segons el Decret 30/2015 (annex I.B, activitats en espais delimitats de 2.000 a 5.000 assistents) cal un PLA D'AUTOPROTECCIÓ d'interès local (epígraf B), homologat per la comissió municipal de protecció civil, amb pla d'evacuació, mitjans sanitaris i coordinació amb serveis d'emergència. L'ESCENARI i les CARPES, com a estructures desmuntables, han de tenir CERTIFICAT DE SOLIDESA i de muntatge correcte signat per tècnic. La INSTAL·LACIÓ ELÈCTRICA TEMPORAL de 120 kW requereix PROJECTE (ITC-BT-04: instal·lacions temporals en locals o emplaçaments oberts de P > 50 kW), execució per empresa instal·ladora i, en ser de pública concurrència, INSPECCIÓ INICIAL per OC abans de l'acte (ITC-BT-34 per a fires i actes temporals).\nc) Cal ASSEGURANÇA DE RESPONSABILITAT CIVIL amb el capital mínim fixat per reglament segons l'aforament (art. 23), CONTROL D'AFORAMENT i d'accessos amb personal qualificat, serveis SANITARIS i lavabos, accessibilitat, plans de mobilitat, HORARIS i limitació de SOROLL per a la convivència veïnal (Llei 16/2002 i ordenança), i neteja de l'espai.",
    "sources": [
     "L11_2009",
     "D30_2015",
