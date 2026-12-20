@@ -3065,6 +3065,1041 @@
    "sources": [
     "L3_2010"
    ]
+  },
+  {
+   "id": "c-t119-carrega-foc",
+   "theme": 119,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Càlcul del risc intrínsec d'un magatzem industrial",
+   "context": "Una empresa de logística sol·licita a Cornellà la llicència per a una nau aïllada a 2 m d'una altra empresa (configuració tipus B) amb un únic sector de 1.500 m² construïts. Emmagatzemarà 40.000 kg de fusta (qi = 18 MJ/kg, Ci = 1,0) i 15.000 kg de plàstics (qi = 40 MJ/kg, Ci = 1,3) en prestatgeries de gran alçada, per la qual cosa el projectista adopta R = 1,4.",
+   "prompt": "Expliqueu: a) el càlcul de la densitat de càrrega de foc ponderada i corregida i el nivell de risc intrínsec segons el RSCIEI (RD 164/2025); b) si el sector compleix la superfície màxima admissible i com podria ampliar-se; c) quina documentació i quines inspeccions calen per a la posada en servei.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Calcula Qs = Σ(qi·Gi·Ci)·R/A = (720.000 + 780.000)·1,4/1.500 = 1.400 MJ/m²",
+     "weight": 14,
+     "keywords": [
+      [
+       "1.400",
+       "1400"
+      ],
+      [
+       "qs"
+      ],
+      [
+       "1,4"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Classifica com a risc intrínsec MITJÀ nivell 4 (1.275 < Qs ≤ 1.700) segons la taula 1.3.1",
+     "weight": 10,
+     "keywords": [
+      [
+       "mitja"
+      ],
+      [
+       "4",
+       "nivell 4"
+      ],
+      [
+       "1.275",
+       "1.700"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Superfície màxima tipus B medi 4: 6.000 m² (taula 2.1.1); compleix; increments ×1,25 per fatxana accessible ≥50 % i ×2 per ruixadors",
+     "weight": 12,
+     "keywords": [
+      [
+       "6.000"
+      ],
+      [
+       "compleix"
+      ],
+      [
+       "1,25"
+      ],
+      [
+       "ruixadors",
+       "x2",
+       "per 2"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Posada en servei: projecte (no memòria, perquè > 300 m² i no risc baix), certificat del tècnic i acta d'inspecció inicial d'OC per sumar ≥1.000 m² de risc mitjà/alt; inspeccions periòdiques cada 5 anys",
+     "weight": 9,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "inspeccio inicial",
+       "acta"
+      ],
+      [
+       "1.000"
+      ],
+      [
+       "5 anys",
+       "cinc anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Pel mètode de l'apartat 3.2.1 de l'annex I del RSCIEI (RD 164/2025): Qs = Σ(qi·Gi·Ci)·R / A. Fusta: 18 × 40.000 × 1,0 = 720.000 MJ. Plàstics: 40 × 15.000 × 1,3 = 780.000 MJ. Suma: 1.500.000 MJ; × R 1,4 = 2.100.000 MJ; / 1.500 m² = 1.400 MJ/m². Segons la taula 1.3.1 (vuit nivells), 1.275 < Qs ≤ 1.700 correspon a RISC INTRÍNSEC MITJÀ, NIVELL 4. R = 1,4 s'aplica quan hi ha una probabilitat d'inici augmentada o una distribució que afavoreix la propagació ràpida (emmagatzematge en alçada), cosa que cal justificar.\nb) La taula 2.1.1 fixa la màxima superfície construïda admissible d'un sector: en configuració TIPUS B i risc MITJÀ 4, 6.000 m². Els 1.500 m² COMPLEIXEN. Si es volgués ampliar, la superfície màxima es pot multiplicar per 1,25 si la fatxana accessible és ≥ 50 % del perímetre (nota 2) i per 2 si s'instal·len RUIXADORS automàtics a tot el sector (nota 3); totes dues alhora, per 2,5. En tipus A_H el límit seria 3.000 m² i en A_V, 400 m².\nc) Cal PROJECTE signat per tècnic competent (art. 10): la memòria tècnica només s'admet per a establiments de menys de 300 m² amb tots els sectors de risc baix. Per a la posada en servei (art. 11) es presenta comunicació a l'òrgan d'indústria amb el projecte, el CERTIFICAT del tècnic (sectors, risc intrínsec i comprovacions) i, com que la superfície de risc mitjà o alt suma 1.000 m² o més, l'ACTA D'INSPECCIÓ INICIAL d'un organisme de control, a més de la documentació de l'art. 20 del RIPCI. Després, INSPECCIONS PERIÒDIQUES per OC almenys CADA 5 ANYS (art. 13), amb un termini màxim de 6 mesos per esmenar deficiències (art. 15).",
+   "sources": [
+    "RD164_2025"
+   ]
+  },
+  {
+   "id": "c2-t119-modificacio-inspeccio",
+   "theme": 119,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Ampliació d'una indústria i inspecció periòdica desfavorable",
+   "context": "Una indústria de Cornellà amb un sector de risc mitjà 3 vol ampliar la zona de producció i passar de 2.000 a 2.600 m², sense canviar el risc intrínsec. Mesos després, en la inspecció periòdica, l'organisme de control constata que una porta tallafoc EI2 60 està bloquejada oberta amb un falca i que el sistema de detecció no ha passat les revisions de manteniment.",
+   "prompt": "Expliqueu: a) si l'ampliació és una modificació significativa i quins tràmits comporta; b) què es verifica a la inspecció periòdica i amb quina periodicitat; c) les conseqüències de les deficiències detectades.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Ampliació amb augment de superfície = modificació significativa: cal tornar a presentar projecte i documentació de posada en servei per a la part afectada (arts. 3.h i 12.4)",
+     "weight": 14,
+     "keywords": [
+      [
+       "modificacio significativa"
+      ],
+      [
+       "augment de superficie",
+       "superficie"
+      ],
+      [
+       "12.4",
+       "tornar a presentar"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Si no fos significativa, n'hi hauria prou que el titular ho documentés i justifiqués",
+     "weight": 6,
+     "keywords": [
+      [
+       "documentar",
+       "justificar",
+       "a disposicio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Inspecció periòdica per OC com a mínim cada 5 anys: activitat, tipologia, sectors i NRI, instal·lacions i estat de protecció passiva i activa, manteniment del RIPCI (art. 13)",
+     "weight": 13,
+     "keywords": [
+      [
+       "5 anys",
+       "cinc anys"
+      ],
+      [
+       "organisme de control"
+      ],
+      [
+       "passiva"
+      ],
+      [
+       "manteniment"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Deficiències significatives: esmena en un termini màxim de 6 mesos; si no, certificat negatiu a l'òrgan competent; risc greu i imminent: qualificació negativa immediata (art. 15)",
+     "weight": 12,
+     "keywords": [
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "negatiu",
+       "negativa"
+      ],
+      [
+       "greu i imminent"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RSCIEI (RD 164/2025, art. 3.h) defineix com a MODIFICACIONS SIGNIFICATIVES les ampliacions o reformes que comporten un AUGMENT DE LA SUPERFÍCIE o del nivell de risc intrínsec dels sectors o àrees d'incendi. Passar de 2.000 a 2.600 m² ho és, encara que el risc no canviï. Per tant, segons l'art. 12.4, s'han de tornar a presentar els documents dels arts. 10 i 11 (projecte, certificat del tècnic i, si escau, acta d'inspecció inicial) per a la part afectada, i comprovar que el sector continua dins la superfície màxima de la taula 2.1.1. Si la modificació no fos significativa, n'hi hauria prou que el titular la DOCUMENTÉS i JUSTIFIQUÉS, tenint-ho a disposició de l'Administració i de l'OC.\nb) L'art. 13 obliga el titular a sol·licitar a un ORGANISME DE CONTROL una inspecció periòdica COM A MÍNIM CADA 5 ANYS. S'hi comprova que no hi ha hagut canvis d'activitat no conformes, que es mantenen la tipologia, els sectors i el seu nivell de risc intrínsec, que les instal·lacions de protecció són les del projecte, que la protecció PASSIVA i ACTIVA està en bon estat i que les instal·lacions del RIPCI han superat les revisions de MANTENIMENT (seguint la UNE 192005-1). Se n'aixeca acta signada per l'inspector i el titular.\nc) Una porta tallafoc bloquejada oberta anul·la la sectorització, i la manca de manteniment de la detecció incompleix l'art. 12.2. Són DEFICIÈNCIES SIGNIFICATIVES: s'han d'esmenar com més aviat millor, en un termini màxim que NO pot superar 6 MESOS (art. 15.1). Si no s'esmenen, l'OC remet el certificat amb QUALIFICACIÓ NEGATIVA a l'òrgan competent de la comunitat autònoma. Si se'n derivés un RISC GREU I IMMINENT, l'OC emetria directament el certificat negatiu i el remetria a l'òrgan competent (art. 15.2).",
+   "sources": [
+    "RD164_2025",
+    "RD513_2017"
+   ]
+  },
+  {
+   "id": "c-t120-empreses-habilitades",
+   "theme": 120,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Contractació d'empreses instal·ladores i mantenidores de PCI",
+   "context": "L'Ajuntament de Cornellà licita el manteniment de les instal·lacions de protecció contra incendis de 40 equipaments (extintors, BIE, detecció, ruixadors i extinció per gas en un CPD). Una empresa licitadora acaba de començar l'activitat, encara no té el sistema de qualitat certificat i té una assegurança de responsabilitat civil de 600.000 €. També proposa que la brigada municipal es faci càrrec dels extintors.",
+   "prompt": "Expliqueu: a) els requisits que ha de complir una empresa mantenidora de PCI i com s'habilita; b) si l'empresa licitadora els compleix; c) si l'Ajuntament pot mantenir ell mateix els extintors.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Habilitació per declaració responsable davant l'òrgan competent de la comunitat autònoma, per als equips o sistemes que vulgui mantenir (arts. 14 i 16 RIPCI)",
+     "weight": 12,
+     "keywords": [
+      [
+       "declaracio responsable"
+      ],
+      [
+       "comunitat autonoma",
+       "generalitat"
+      ],
+      [
+       "equips o sistemes",
+       "sistemes"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Requisits: mitjans humans de l'annex III, mitjans tècnics, assegurança de RC de 800.000 € per sinistre i certificat de sistema de gestió de la qualitat (art. 15)",
+     "weight": 14,
+     "keywords": [
+      [
+       "800.000"
+      ],
+      [
+       "annex iii"
+      ],
+      [
+       "qualitat"
+      ],
+      [
+       "responsabilitat civil"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "L'assegurança de 600.000 € no compleix; el certificat de qualitat es pot substituir durant un any màxim acreditant-ne la contractació; gasos fluorats requereixen certificats de qualificació",
+     "weight": 12,
+     "keywords": [
+      [
+       "600.000",
+       "no compleix",
+       "insuficient"
+      ],
+      [
+       "un any",
+       "1 any"
+      ],
+      [
+       "fluorat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Un usuari amb mitjans tècnics i humans i assegurança de RC pot ser mantenidor dels seus equips presentant declaració responsable (art. 14.2)",
+     "weight": 7,
+     "keywords": [
+      [
+       "14.2"
+      ],
+      [
+       "usuari"
+      ],
+      [
+       "declaracio responsable",
+       "mitjans"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons el RIPCI (RD 513/2017), el manteniment dels equips i sistemes l'han de fer EMPRESES MANTENIDORES habilitades davant l'òrgan competent de la COMUNITAT AUTÒNOMA per als equips o sistemes concrets que mantindran (art. 14.1). L'habilitació es fa mitjançant una DECLARACIÓ RESPONSABLE (art. 16), amb validesa a tot l'Estat. L'art. 15 exigeix: documentació identificativa; MITJANS HUMANS mínims de l'ANNEX III (tècnic titulat competent i operaris qualificats); mitjans materials, utillatge i recanvis; ASSEGURANÇA DE RESPONSABILITAT CIVIL professional o garantia equivalent de com a mínim 800.000 € PER SINISTRE; i CERTIFICAT DEL SISTEMA DE GESTIÓ DE LA QUALITAT emès per una entitat acreditada, que esmenti explícitament els equips i sistemes (per a extintors, amb els requisits de la UNE 23120). Per als sistemes d'extinció per AGENTS GASOSOS FLUORATS calen els certificats de qualificació del Reglament (UE) 517/2014 i del RD 115/2017.\nb) L'assegurança de 600.000 € NO COMPLEIX el mínim. Pel que fa a la qualitat, a l'INICI DE L'ACTIVITAT i durant UN ANY com a màxim es considera complert el requisit si s'acredita que s'ha contractat la implantació del sistema. Si no té personal amb certificat de gasos fluorats, no pot mantenir l'extinció del CPD. Els plecs poden exigir aquests requisits com a solvència i condicions d'execució.\nc) L'art. 14.2 permet que l'USUARI dels equips que disposi de MITJANS TÈCNICS I HUMANS suficients i d'una assegurança de RC adquireixi la condició de mantenidor dels seus equips presentant la declaració responsable. L'Ajuntament ho podria fer amb la brigada si compleix aquests requisits; si no, ha de contractar una empresa habilitada. Les operacions trimestrals i semestrals de l'annex II sí que les pot fer personal del titular.",
+   "sources": [
+    "RD513_2017"
+   ]
+  },
+  {
+   "id": "c2-t120-inspeccio-ruixadors",
+   "theme": 120,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Inspecció periòdica de PCI i manteniment de ruixadors",
+   "context": "L'Ajuntament de Cornellà gestiona un poliesportiu de 3.200 m² (pública concurrència) amb instal·lació de ruixadors automàtics i un centre de dia de gent gran de 1.200 m². El responsable de manteniment no té clar si cal inspecció periòdica per organisme de control en tots dos edificis ni quines revisions especials requereixen els ruixadors.",
+   "prompt": "Expliqueu: a) l'obligació d'inspecció periòdica per OC i les excepcions de l'art. 22 del RIPCI; b) si s'aplica a cadascun dels dos edificis; c) les revisions periòdiques específiques dels ruixadors i d'altres components segons l'annex II modificat pel RD 164/2025.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Inspecció per OC almenys cada 10 anys quan no hi ha reglamentació específica, segons la UNE 192005-2 (art. 22.1)",
+     "weight": 13,
+     "keywords": [
+      [
+       "10 anys",
+       "deu anys"
+      ],
+      [
+       "organisme de control"
+      ],
+      [
+       "192005"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Excepcions: residencial habitatge, administratiu i docent de menys de 2.000 m² i altres usos de l'art. 22.2",
+     "weight": 10,
+     "keywords": [
+      [
+       "2.000"
+      ],
+      [
+       "habitatge"
+      ],
+      [
+       "administratiu",
+       "docent"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aplica: el poliesportiu (pública concurrència de 3.200 m²) sí; el centre de dia s'ha d'analitzar segons l'art. 22.2 (no és administratiu ni docent)",
+     "weight": 9,
+     "keywords": [
+      [
+       "poliesportiu"
+      ],
+      [
+       "centre de dia"
+      ],
+      [
+       "si",
+       "obligat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Ruixadors: inspeccions cada 3, 10 i 25 anys segons la UNE-EN 12845; mànegues de BIE cada 20 anys; detectors 10 anys de vida útil",
+     "weight": 13,
+     "keywords": [
+      [
+       "3 anys"
+      ],
+      [
+       "10 anys"
+      ],
+      [
+       "25 anys"
+      ],
+      [
+       "12845"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 22.1 del RIPCI obliga els titulars d'instal·lacions de protecció activa contra incendis, quan la inspecció no estigui regulada per reglamentació específica (com la del RSCIEI, cada 5 anys), a sol·licitar com a mínim CADA DEU ANYS una INSPECCIÓ a un ORGANISME DE CONTROL acreditat, seguint la norma UNE 192005-2 o el protocol equivalent de la comunitat autònoma. L'art. 22.2 n'exceptua les instal·lacions dels establiments d'ÚS RESIDENCIAL HABITATGE, d'ÚS ADMINISTRATIU de menys de 2.000 m² construïts, d'ÚS DOCENT de menys de 2.000 m² i els altres supòsits que s'hi enumeren.\nb) El POLIESPORTIU (pública concurrència, 3.200 m²) no és en cap excepció: hi ha obligació d'inspecció decennal. En el CENTRE DE DIA (residencial públic o sanitari, segons el cas) cal comprovar si encaixa en algun supòsit de l'art. 22.2; com que no és administratiu ni docent, en principi està obligat. A més, tots dos han de tenir el manteniment de l'annex II per empresa mantenidora i, si escau, pla d'autoprotecció.\nc) L'annex II, modificat pel RD 164/2025, estableix per als SISTEMES DE RUIXADORS AUTOMÀTICS inspeccions CADA 3 ANYS («programa cada 3 anys» de la UNE-EN 12845), CADA 10 ANYS («programa de 10 anys») i CADA 25 ANYS (annex K de la UNE-EN 12845), a més de les revisions trimestrals, semestrals i anuals; els components a pressió han de complir el Reglament d'equips a pressió. Altres terminis: les MÀNEGUES de BIE s'han de substituir com a mínim cada 20 ANYS; la VIDA ÚTIL DELS DETECTORS és la del fabricant o, si no en fixa, 10 ANYS; i els senyals fotoluminescents, als 20 anys de la fabricació, llevat que se'n justifiqui la luminància.",
+   "sources": [
+    "RD513_2017",
+    "RD164_2025"
+   ]
+  },
+  {
+   "id": "c-t121-cataleg-homologacio",
+   "theme": 121,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Classificació d'activitats en el catàleg d'autoprotecció",
+   "context": "La regidoria de Protecció Civil de Cornellà revisa quins centres i activitats han de tenir pla d'autoprotecció: un institut de 1.300 alumnes i professors, una llar d'infants de 120 alumnes, un concert a l'Auditori (edifici amb aforament de 2.200 persones) i una cursa popular per la ciutat amb 12.000 participants i assistents previstos en espai no delimitat.",
+   "prompt": "Expliqueu: a) en quin epígraf del catàleg del Decret 30/2015 s'inclou cada activitat; b) qui homologa el pla en cada cas; c) qui l'ha d'elaborar i quines obligacions té el titular.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Institut de 1.300 (docent 1.000-2.000) i llar d'infants >100 alumnes: epígraf B (interès local) d)2",
+     "weight": 12,
+     "keywords": [
+      [
+       "epigraf b"
+      ],
+      [
+       "1.000"
+      ],
+      [
+       "100 alumnes"
+      ],
+      [
+       "local"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Auditori ≥2.000 persones: epígraf A (interès per a Catalunya) j)1; cursa en espai no delimitat de 10.000-20.000: epígraf B f)2",
+     "weight": 13,
+     "keywords": [
+      [
+       "epigraf a"
+      ],
+      [
+       "2.000"
+      ],
+      [
+       "10.000",
+       "20.000"
+      ],
+      [
+       "no delimitat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Homologació: plans de l'epígraf A per la Comissió de Protecció Civil de Catalunya amb informe de la DG; plans de l'epígraf B per la comissió municipal de protecció civil amb informe tècnic municipal (arts. 15-17)",
+     "weight": 12,
+     "keywords": [
+      [
+       "comissio de proteccio civil de catalunya"
+      ],
+      [
+       "comissio municipal"
+      ],
+      [
+       "informe"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pla elaborat i signat per personal tècnic competent acreditat i subscrit pel titular, implantat durant el primer any, amb dades a l'annex IV al registre electrònic (arts. 4 i 24)",
+     "weight": 8,
+     "keywords": [
+      [
+       "tecnic competent"
+      ],
+      [
+       "primer any"
+      ],
+      [
+       "registre"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'annex I del Decret 30/2015: l'INSTITUT de 1.300 persones és un establiment d'ús docent amb una ocupació superior a 1.000 i inferior a 2.000 persones, i la LLAR D'INFANTS té més de 100 alumnes: tots dos són a l'EPÍGRAF B (activitats d'interès per a la protecció civil LOCAL), lletra d)2. L'AUDITORI, edifici amb aforament igual o superior a 2.000 persones, és a l'EPÍGRAF A (interès per a la protecció civil de CATALUNYA), lletra j)1. La CURSA en espai no delimitat amb entre 10.000 i 20.000 assistents i participants és a l'EPÍGRAF B, lletra f)2 (a partir de 20.000 seria epígraf A). L'Ajuntament pot ampliar, mitjançant ordenança o en el seu pla de protecció civil, el catàleg d'activitats d'interès local, perquè els llindars de l'annex I.B tenen caràcter de mínims.\nb) Els plans de l'epígraf A els HOMOLOGA la COMISSIÓ DE PROTECCIÓ CIVIL DE CATALUNYA, amb l'informe tècnic previ preceptiu de la direcció general competent en protecció civil (art. 16). Els de l'epígraf B, la COMISSIÓ MUNICIPAL DE PROTECCIÓ CIVIL (art. 15), amb l'informe tècnic previ preceptiu de l'ajuntament (art. 17).\nc) El pla l'ha d'ELABORAR i SIGNAR PERSONAL TÈCNIC COMPETENT acreditat (títol universitari i curs de formació, art. 24) i l'ha de subscriure el titular. El titular (art. 4) l'ha de comunicar i elaborar des de l'inici de l'activitat, presentar-lo a homologació, incorporar-hi les modificacions requerides, trametre les dades de l'annex IV al REGISTRE electrònic de plans d'autoprotecció i IMPLANTAR-LO DURANT EL PRIMER ANY. També ha de disposar dels mitjans mínims de l'annex III (p. ex. DEA i primers interventors en determinats casos).",
+   "sources": [
+    "D30_2015",
+    "RD393_2007"
+   ]
+  },
+  {
+   "id": "c2-t121-implantacio-simulacres",
+   "theme": 121,
+   "block": 9,
+   "maxPoints": 45,
+   "title": "Implantació, simulacres i revisió d'un pla d'autoprotecció",
+   "context": "El pla d'autoprotecció d'un centre esportiu municipal de Cornellà es va homologar fa tres anys. No s'ha fet cap simulacre des de llavors, el cap d'emergència es va jubilar i s'ha ampliat l'edifici amb una piscina coberta. Ara es vol fer un simulacre d'evacuació amb participació dels Bombers.",
+   "prompt": "Expliqueu: a) les obligacions d'implantació i manteniment del pla; b) els requisits dels simulacres i la seva comunicació; c) quan s'ha de revisar el pla i quins incompliments s'hi detecten.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Implantació durant el primer any: formació, informació als usuaris, simulacres; informe d'implantació abans dels dos anys signat pel cap d'emergència (art. 10)",
+     "weight": 12,
+     "keywords": [
+      [
+       "primer any"
+      ],
+      [
+       "formacio"
+      ],
+      [
+       "dos anys"
+      ],
+      [
+       "informe"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Simulacres amb periodicitat mínima anual; comunicació amb 15 dies hàbils d'antelació si poden generar trucades al 112; informe d'autoavaluació en 20 dies hàbils (art. 13)",
+     "weight": 14,
+     "keywords": [
+      [
+       "anual"
+      ],
+      [
+       "15 dies",
+       "quinze dies"
+      ],
+      [
+       "20 dies",
+       "vint dies"
+      ],
+      [
+       "112"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Revisió sempre que hi hagi una modificació substancial i com a mínim cada quatre anys; actualització permanent de dades (art. 6)",
+     "weight": 12,
+     "keywords": [
+      [
+       "quatre anys",
+       "4 anys"
+      ],
+      [
+       "modificacio substancial"
+      ],
+      [
+       "actualitz"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Cal designar un nou cap d'emergència i revisar el pla per l'ampliació; l'absència de simulacres és un incompliment",
+     "weight": 7,
+     "keywords": [
+      [
+       "cap d'emergencia"
+      ],
+      [
+       "incompliment",
+       "sancio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 10 del Decret 30/2015 obliga a IMPLANTAR el pla DURANT EL PRIMER ANY de vigència i a mantenir-lo de manera continuada: FORMACIÓ i capacitació del personal, INFORMACIÓ als usuaris sobre riscos i mesures, dotació de mitjans, realització de SIMULACRES i revisió de les instal·lacions. ABANS DELS DOS ANYS de vigència, el titular ha d'elaborar un INFORME de les actuacions d'implantació del primer any, signat pel cap de l'emergència, i després informes periòdics. L'art. 9 exigeix designar un CAP D'EMERGÈNCIA amb autoritat i capacitat de gestió: en jubilar-se, cal designar-ne un altre i actualitzar el pla.\nb) L'art. 13 obliga a fer SIMULACRES amb una PERIODICITAT MÍNIMA ANUAL (excepte en activitats temporals), amb mitjans propis o aliens (en aquest cas, amb la seva acceptació prèvia). Si poden provocar trucades al 112 o al CECAT, s'han de COMUNICAR a l'Administració competent amb una antelació mínima de 15 DIES HÀBILS. En els 20 DIES HÀBILS posteriors, el titular ha d'elaborar un INFORME D'AUTOAVALUACIÓ signat pel cap de l'emergència, amb les accions de millora.\nc) Segons l'art. 6, el pla s'ha de REVISAR sempre que hi hagi una MODIFICACIÓ SUBSTANCIAL i, com a mínim, CADA QUATRE ANYS, i ha d'estar permanentment actualitzat. L'ampliació amb una piscina coberta és una modificació substancial que obliga a revisar-lo i a tornar-lo a presentar per homologar. Els incompliments detectats (cap simulacre en tres anys, cap d'emergència no substituït, pla no revisat) poden ser sancionats segons la Llei 4/1997 de protecció civil, i l'Administració pot inspeccionar i requerir-ne l'esmena.",
+   "sources": [
+    "D30_2015"
+   ]
+  },
+  {
+   "id": "c-t122-projecte-mtd",
+   "theme": 122,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Documentació i inspecció inicial d'instal·lacions de BT municipals",
+   "context": "L'Ajuntament de Cornellà executarà quatre instal·lacions noves: a) la instal·lació interior d'un casal de barri (local de pública concurrència) de 30 kW; b) una instal·lació d'enllumenat exterior en un parc de 8 kW; c) l'escomesa d'una bomba de reg de 7 kW; d) un punt de recàrrega exterior per a vehicles municipals de 22 kW en mode 3.",
+   "prompt": "Expliqueu: a) quines requereixen projecte i quines memòria tècnica de disseny segons la ITC-BT-04; b) quines requereixen inspecció inicial per organisme de control (ITC-BT-05); c) la tramitació fins a la posada en servei.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Projecte: casal (pública concurrència, sense límit), enllumenat exterior (>5 kW) i recàrrega exterior (>10 kW); MTD: bomba de 7 kW (≤10 kW)",
+     "weight": 15,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "sense limit"
+      ],
+      [
+       "5 kw"
+      ],
+      [
+       "10 kw"
+      ],
+      [
+       "memoria tecnica de disseny",
+       "mtd"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Inspecció inicial per OC: casal (pública concurrència), enllumenat exterior >5 kW i recàrrega que requereix projecte; la bomba, no",
+     "weight": 12,
+     "keywords": [
+      [
+       "inspeccio inicial"
+      ],
+      [
+       "organisme de control",
+       "oc"
+      ],
+      [
+       "publica concurrencia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tramitació: empresa instal·ladora habilitada, direcció de tècnic titulat si hi ha projecte, verificacions prèvies (UNE 20460-6-61), certificat d'instal·lació i registre a l'òrgan competent abans de la posada en servei",
+     "weight": 13,
+     "keywords": [
+      [
+       "empresa instal·ladora",
+       "empresa instaladora"
+      ],
+      [
+       "certificat d'instal·lacio",
+       "certificat d'instalacio"
+      ],
+      [
+       "registre"
+      ],
+      [
+       "director",
+       "direccio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Inspeccions periòdiques cada 5 anys de les que van requerir inicial",
+     "weight": 5,
+     "keywords": [
+      [
+       "5 anys",
+       "cinc anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-04 (apartat 3.1) exigeix PROJECTE per a: els LOCALS DE PÚBLICA CONCURRÈNCIA SENSE LÍMIT de potència (grup i): el casal; les instal·lacions d'ENLLUMENAT EXTERIOR de P > 5 kW (grup k): el parc de 8 kW; i les infraestructures de recàrrega del vehicle elèctric (grup z) de P > 50 kW, les instal·lacions de recàrrega situades a L'EXTERIOR de P > 10 kW i totes les de mode 4: el punt exterior de 22 kW. Les bombes d'extracció o elevació d'aigua requereixen projecte només si P > 10 kW (grup b): la bomba de 7 kW necessita MEMÒRIA TÈCNICA DE DISSENY (apartat 4).\nb) La ITC-BT-05 (apartat 4.1) obliga a fer INSPECCIÓ INICIAL per ORGANISME DE CONTROL, abans de documentar-les davant l'Administració, als LOCALS DE PÚBLICA CONCURRÈNCIA, a l'ENLLUMENAT EXTERIOR de més de 5 kW i a les ESTACIONS DE RECÀRREGA que requereixin projecte, entre d'altres (industrials > 100 kW, locals mullats > 25 kW, piscines > 10 kW...). Per tant: casal, parc i punt de recàrrega, sí; bomba, no. Aquestes instal·lacions tindran INSPECCIONS PERIÒDIQUES CADA 5 ANYS (apartat 4.2).\nc) Les ha d'executar una EMPRESA INSTAL·LADORA habilitada (ITC-BT-03) i, si tenen projecte, amb la DIRECCIÓ d'un tècnic titulat competent. En acabar, l'empresa fa les VERIFICACIONS PRÈVIES (UNE 20460-6-61), s'obté la inspecció inicial favorable de l'OC quan pertoca i l'empresa emet el CERTIFICAT D'INSTAL·LACIÓ, que presenta a l'òrgan competent de la Generalitat per a la seva INSCRIPCIÓ al registre, juntament amb el projecte o la MTD, el certificat de direcció d'obra i el certificat de l'OC. Amb això es pot contractar el subministrament.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t122-inspeccio-periodica-bt",
+   "theme": 122,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Inspecció periòdica d'una instal·lació elèctrica d'un teatre",
+   "context": "El teatre municipal de Cornellà (local de pública concurrència) passa la inspecció periòdica d'un organisme de control. L'inspector detecta: un circuit d'enllumenat d'emergència sense alimentació (afecta la seguretat del públic), un diferencial que no dispara en la prova, i manca d'identificació de circuits al quadre. La darrera inspecció periòdica va ser fa set anys.",
+   "prompt": "Expliqueu: a) la periodicitat de les inspeccions i si s'ha complert; b) la classificació dels defectes i la qualificació de la instal·lació; c) les conseqüències i els terminis per a l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Inspeccions periòdiques cada 5 anys per a les instal·lacions amb inspecció inicial (pública concurrència): set anys incompleix (ITC-BT-05 4.2)",
+     "weight": 12,
+     "keywords": [
+      [
+       "5 anys",
+       "cinc anys"
+      ],
+      [
+       "incompl",
+       "fora de termini",
+       "set anys"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Classifica defectes: muy greu (perill immediat en pública concurrència / contactes), greu (diferencial que no funciona) i lleu (identificació de circuits)",
+     "weight": 13,
+     "keywords": [
+      [
+       "molt greu",
+       "muy grave"
+      ],
+      [
+       "greu"
+      ],
+      [
+       "lleu"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Amb un defecte molt greu la qualificació és negativa: certificat negatiu remès immediatament a l'òrgan competent (5.2.3)",
+     "weight": 12,
+     "keywords": [
+      [
+       "negativa"
+      ],
+      [
+       "immediatament",
+       "immediat"
+      ],
+      [
+       "organ competent"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Condicionada (si només hi hagués defectes greus): termini màxim de 6 mesos per corregir; lleus abans de la propera inspecció",
+     "weight": 8,
+     "keywords": [
+      [
+       "condicionada"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "propera inspeccio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-05 (apartat 4.2) estableix INSPECCIONS PERIÒDIQUES CADA 5 ANYS de totes les instal·lacions que van precisar inspecció inicial (entre elles els LOCALS DE PÚBLICA CONCURRÈNCIA) i cada 10 anys les comunes d'edificis d'habitatges de més de 100 kW. Que hagin passat set anys suposa un INCOMPLIMENT del titular, que pot ser sancionat segons la Llei 21/1992 d'indústria.\nb) L'apartat 6 classifica els defectes: MOLT GREU és el que constitueix un perill immediat per a la seguretat de les persones o els béns, com els incompliments en contactes directes o en locals de pública concurrència: la manca d'enllumenat d'emergència en un teatre ho és. GREU és el que no suposa un perill immediat però pot donar-lo si falla la instal·lació o redueix la capacitat d'ús, com un DIFERENCIAL que no dispara (protecció contra contactes indirectes). LLEU és el que no suposa perill, com la manca d'identificació de circuits.\nc) Amb almenys un defecte molt greu, la qualificació és NEGATIVA (5.2.3): en instal·lacions en servei, l'OC emet el certificat negatiu i el REMET IMMEDIATAMENT a l'òrgan competent de la Generalitat, que pot ordenar la desconnexió o la suspensió de l'activitat fins a l'esmena. Si només hi hagués defectes greus, seria CONDICIONADA, amb un termini màxim de 6 MESOS per corregir-los (5.2.2). Els lleus s'han de corregir abans de la propera inspecció. L'Ajuntament ha d'encarregar la reparació immediata a una empresa instal·ladora habilitada i sol·licitar una nova inspecció per obtenir la qualificació favorable.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c-t123-tt-diferencial",
+   "theme": 123,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Protecció contra contactes indirectes en esquema TT",
+   "context": "Una nau de la brigada municipal de Cornellà està alimentada en esquema TT. La mesura de la resistència de terra (incloent-hi els conductors de protecció) dona RA = 95 Ω. Els circuits de força estan protegits amb diferencials de 300 mA i els de preses de corrent, amb diferencials de 30 mA. Hi ha una zona de rentat de vehicles que es considera emplaçament conductor.",
+   "prompt": "Expliqueu: a) la condició de protecció en esquema TT i la tensió límit convencional aplicable; b) si la instal·lació compleix a la zona seca i a la zona de rentat; c) les mesures correctores i les revisions periòdiques de la presa de terra.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Condició RA × Ia ≤ U, amb U = 50 V en general i 24 V en locals o emplaçaments conductors (ITC-BT-24 i ITC-BT-18)",
+     "weight": 13,
+     "keywords": [
+      [
+       "ra x ia",
+       "ra·ia",
+       "ra × ia"
+      ],
+      [
+       "50 v"
+      ],
+      [
+       "24 v"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: zona seca 50/0,3 = 167 Ω ≥ 95 compleix; zona conductora 24/0,3 = 80 Ω < 95 no compleix amb 300 mA, sí amb 30 mA (800 Ω)",
+     "weight": 14,
+     "keywords": [
+      [
+       "167",
+       "166"
+      ],
+      [
+       "80"
+      ],
+      [
+       "800"
+      ],
+      [
+       "no compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures: diferencial de 30 mA a la zona de rentat, millorar la presa de terra (més piques o anell), equipotencialitat",
+     "weight": 10,
+     "keywords": [
+      [
+       "30 ma"
+      ],
+      [
+       "piques",
+       "electrode",
+       "anell",
+       "millorar"
+      ],
+      [
+       "equipotencial"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Revisió de la presa de terra per personal tècnicament competent almenys anualment en l'època més seca; electrodes al descobert cada 5 anys en terrenys desfavorables",
+     "weight": 8,
+     "keywords": [
+      [
+       "anualment",
+       "cada any"
+      ],
+      [
+       "mes sec"
+      ],
+      [
+       "5 anys",
+       "cinc anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) En esquema TT, la ITC-BT-24 (apartat 4.1.2) exigeix que totes les masses protegides per un mateix dispositiu estiguin interconnectades i unides a una mateixa presa de terra, i que es compleixi RA × Ia ≤ U, on RA és la suma de les resistències de la presa de terra i dels conductors de protecció, Ia és la corrent diferencial-residual assignada del dispositiu i U és la TENSIÓ DE CONTACTE LÍMIT CONVENCIONAL. La ITC-BT-18 (apartat 9) fixa 24 V en LOCALS O EMPLAÇAMENTS CONDUCTORS i 50 V en la resta de casos.\nb) ZONA SECA: RA màxima = 50 / 0,3 = 166,7 Ω; amb 95 Ω, COMPLEIX amb els diferencials de 300 mA (i encara més amb els de 30 mA, 1.667 Ω). ZONA DE RENTAT (conductora): RA màxima = 24 / 0,3 = 80 Ω; amb 95 Ω, NO COMPLEIX amb 300 mA. Amb un diferencial de 30 mA, el límit és 24 / 0,03 = 800 Ω, i sí que compleix.\nc) Mesures correctores: protegir els circuits de la zona de rentat amb DIFERENCIALS D'ALTA SENSIBILITAT (≤ 30 mA), que a més són protecció complementària contra contactes directes; millorar la presa de terra (més piques, anell perimetral, conductor enterrat) per baixar RA; i fer l'equipotencialitat suplementària de les masses i els elements conductors (secció mínima del conductor principal, la meitat de la del CP més gran, mínim 6 mm²). Segons l'apartat 12 de la ITC-BT-18, personal tècnicament competent ha de COMPROVAR LA PRESA DE TERRA AL MENYS ANUALMENT, en l'ÈPOCA EN QUÈ EL TERRENY ESTIGUI MÉS SEC, i en terrenys desfavorables per als electrodes s'han de posar al descobert per examinar-los almenys cada 5 anys.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t123-banys-escola",
+   "theme": 123,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Volums de protecció als vestidors d'un camp de futbol",
+   "context": "Cornellà reforma els vestidors d'un camp de futbol municipal. El projecte preveu preses de corrent a 0,40 m de la vora del plat de dutxa per a assecadors, un escalfador elèctric instantani dins el volum 1, enllumenat amb lluminàries de classe I sobre les dutxes i un quadre amb un únic diferencial de 300 mA per a tota la instal·lació.",
+   "prompt": "Expliqueu: a) la definició dels volums 0, 1, 2 i 3 als locals amb banyera o dutxa (ITC-BT-27); b) quins elements del projecte no compleixen i per què; c) la protecció diferencial i l'equipotencialitat exigibles.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Volums: 0 interior del plat; 1 fins a 2,25 m d'alçada sobre el plat; 2 fins a 0,60 m del volum 1; 3 fins a 2,40 m més enllà del volum 2",
+     "weight": 13,
+     "keywords": [
+      [
+       "volum 0"
+      ],
+      [
+       "2,25"
+      ],
+      [
+       "0,60"
+      ],
+      [
+       "2,40"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Les preses de corrent no es permeten als volums 0, 1 i 2: a 0,40 m són al volum 2 i no compleixen; al volum 3 només amb transformador d'aïllament, MBTS o diferencial ≤30 mA",
+     "weight": 13,
+     "keywords": [
+      [
+       "preses",
+       "bases"
+      ],
+      [
+       "volum 2"
+      ],
+      [
+       "no compleix"
+      ],
+      [
+       "30 ma"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Escalfador al volum 1 només si compleix la seva norma i està protegit amb diferencial ≤30 mA; lluminàries adequades al volum amb el grau IP exigit",
+     "weight": 9,
+     "keywords": [
+      [
+       "escalfador"
+      ],
+      [
+       "30 ma"
+      ],
+      [
+       "ip"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Diferencial de 300 mA insuficient: cal 30 mA als circuits dels vestidors i connexió equipotencial suplementària de les parts conductores",
+     "weight": 10,
+     "keywords": [
+      [
+       "300 ma"
+      ],
+      [
+       "30 ma"
+      ],
+      [
+       "equipotencial"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-27 defineix: VOLUM 0, l'interior de la banyera o del plat de dutxa; VOLUM 1, limitat pel pla horitzontal superior a 2,25 M sobre el fons del plat i pel pla vertical que n'envolta la vora (en dutxes sense plat, fins a 1,20 m del difusor); VOLUM 2, entre el volum 1 i un pla vertical paral·lel situat a 0,60 M; VOLUM 3, entre el volum 2 i un pla vertical a 2,40 M més enllà, fins a 2,25 m d'alçada.\nb) Les PRESES DE CORRENT a 0,40 m de la vora són al VOLUM 2, on NO es permeten bases (tampoc als volums 0 i 1); al volum 3 només es permeten protegides per TRANSFORMADOR D'AÏLLAMENT, per MBTS o per un DIFERENCIAL de com a màxim 30 mA. Cal desplaçar-les fora del volum 2. L'ESCALFADOR al volum 1 només s'admet si compleix la seva norma i la seva alimentació està protegida addicionalment amb un DIFERENCIAL ≤ 30 mA. Les LLUMINÀRIES sobre les dutxes estan al volum 1: hi ha de ser material adequat (MBTS o aparells que compleixin la norma, amb el grau IPX4 o IPX5 si hi ha dolls d'aigua per neteja, com en vestidors col·lectius) i no de classe I sense protecció addicional.\nc) Un únic diferencial de 300 mA NO és suficient: els circuits dels volums 1, 2 i 3 han d'estar protegits per DIFERENCIALS D'ALTA SENSIBILITAT (≤ 30 mA). A més, cal una CONNEXIÓ EQUIPOTENCIAL SUPLEMENTÀRIA LOCAL que uneixi el conductor de protecció de les masses dels volums 1 a 3 amb totes les parts conductores externes (canonades metàl·liques d'aigua i calefacció, desguassos, plats metàl·lics).",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c-t124-previsio-carregues",
+   "theme": 124,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Previsió de càrregues d'un edifici d'habitatges dotacionals",
+   "context": "Cornellà promou un edifici de 24 habitatges dotacionals: 16 amb electrificació bàsica i 8 amb electrificació elevada. A la planta baixa hi ha 2 locals comercials de 120 m² cadascun i al soterrani, un aparcament de 600 m² amb ventilació forçada (sense preinstal·lació de recàrrega considerada). Els serveis generals (ascensors, enllumenat i grup de pressió) sumen 15 kW.",
+   "prompt": "Expliqueu: a) la càrrega corresponent al conjunt d'habitatges; b) la càrrega dels locals, l'aparcament i el total de l'edifici; c) les conseqüències documentals d'aquest resultat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Potències mínimes: 5.750 W bàsica i 9.200 W elevada; mitjana aritmètica 6.900 W (ITC-BT-10)",
+     "weight": 11,
+     "keywords": [
+      [
+       "5.750"
+      ],
+      [
+       "9.200"
+      ],
+      [
+       "6.900"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Coeficient de simultaneïtat per a n = 24: 15,3 + (24 − 21)·0,5 = 16,8; carrega 6.900 × 16,8 = 115.920 W",
+     "weight": 14,
+     "keywords": [
+      [
+       "16,8"
+      ],
+      [
+       "115.920",
+       "115,9"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Locals 100 W/m² amb mínim 3.450 W: 2 × 12.000 W; aparcament ventilació forçada 20 W/m²: 12.000 W; total ≈ 166,9 kW",
+     "weight": 12,
+     "keywords": [
+      [
+       "100 w"
+      ],
+      [
+       "20 w"
+      ],
+      [
+       "12.000"
+      ],
+      [
+       "166"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Requereix projecte (edifici d'habitatges >100 kW per CGP, i aparcament amb ventilació forçada en qualsevol cas) i cal reservar local per a CT si la previsió ho exigeix",
+     "weight": 8,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "100 kw"
+      ],
+      [
+       "ventilacio forcada"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-10 fixa una previsió mínima de 5.750 W a 230 V per habitatge amb ELECTRIFICACIÓ BÀSICA i 9.200 W amb ELECTRIFICACIÓ ELEVADA. La càrrega del conjunt d'habitatges és la MITJANA ARITMÈTICA de les potències pel COEFICIENT DE SIMULTANEÏTAT de la taula 1. Mitjana: (16 × 5.750 + 8 × 9.200) / 24 = (92.000 + 73.600) / 24 = 6.900 W. Per a n > 21, el coeficient és 15,3 + (n − 21) · 0,5 = 15,3 + 1,5 = 16,8. Càrrega: 6.900 × 16,8 = 115.920 W.\nb) LOCALS COMERCIALS i oficines: mínim 100 W/m² i planta, amb un mínim de 3.450 W per local i simultaneïtat 1: 2 × 120 × 100 = 24.000 W. APARCAMENT amb ventilació FORÇADA: 20 W/m² (10 W/m² si fos natural), mínim 3.450 W, simultaneïtat 1: 600 × 20 = 12.000 W. SERVEIS GENERALS: 15.000 W (sense reducció per simultaneïtat). TOTAL de l'edifici: 115.920 + 24.000 + 12.000 + 15.000 = 166.920 W ≈ 167 kW. Si l'aparcament tingués infraestructura de recàrrega de vehicles elèctrics, caldria sumar-hi la previsió de la ITC-BT-52.\nc) Segons la ITC-BT-04, els edificis d'habitatges requereixen PROJECTE quan P > 100 kW PER CAIXA GENERAL DE PROTECCIÓ (amb una sola CGP, se supera), i els APARCAMENTS AMB VENTILACIÓ FORÇADA el requereixen sigui quina sigui la seva ocupació. A més, segons l'art. 13 del REBT, quan la previsió de càrrega d'un edifici supera 100 kVA (o la potència de la xarxa no és suficient), el propietari ha de reservar un LOCAL per a un CENTRE DE TRANSFORMACIÓ a petició de la distribuïdora.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t124-lga-caiguda",
+   "theme": 124,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Línia general d'alimentació i derivacions individuals",
+   "context": "Per a l'edifici de 24 habitatges anterior, el projectista proposa una centralització de comptadors única a la planta baixa, una LGA de 15 m de longitud amb caiguda de tensió del 0,8 % i derivacions individuals als habitatges amb caigudes de fins a l'1,2 %. La caixa general de protecció s'ubica dins el vestíbul de l'edifici.",
+   "prompt": "Expliqueu: a) les caigudes de tensió màximes admissibles a l'LGA i a les derivacions individuals; b) si la proposta compleix; c) les condicions d'ubicació de la CGP i de la centralització de comptadors.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "LGA: 0,5 % amb comptadors totalment centralitzats i 1 % amb centralitzacions parcials (ITC-BT-14)",
+     "weight": 12,
+     "keywords": [
+      [
+       "0,5 %",
+       "0,5%"
+      ],
+      [
+       "1 %",
+       "1%"
+      ],
+      [
+       "totalment centralitz"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "DI: 1 % amb comptadors totalment concentrats, 0,5 % amb centralitzacions parcials i 1,5 % per a un sol usuari (ITC-BT-15)",
+     "weight": 12,
+     "keywords": [
+      [
+       "1 %",
+       "1%"
+      ],
+      [
+       "0,5 %",
+       "0,5%"
+      ],
+      [
+       "1,5 %",
+       "1,5%"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Avalua: LGA 0,8 % > 0,5 % i DI 1,2 % > 1 %: no compleixen; cal augmentar seccions",
+     "weight": 11,
+     "keywords": [
+      [
+       "no compleix"
+      ],
+      [
+       "seccio",
+       "seccions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "CGP a la façana o en lloc de lliure i permanent accés acordat amb la distribuïdora (ITC-BT-13); comptadors en local o armari de centralització (ITC-BT-16)",
+     "weight": 10,
+     "keywords": [
+      [
+       "facana"
+      ],
+      [
+       "lliure i permanent acces",
+       "acces"
+      ],
+      [
+       "distribuidora"
+      ],
+      [
+       "centralitzacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-14 limita la CAIGUDA DE TENSIÓ de la LÍNIA GENERAL D'ALIMENTACIÓ al 0,5 % quan alimenta COMPTADORS TOTALMENT CENTRALITZATS i a l'1 % quan alimenta centralitzacions parcials. La ITC-BT-15 limita la de les DERIVACIONS INDIVIDUALS a l'1 % amb comptadors totalment concentrats, al 0,5 % amb centralitzacions parcials i a l'1,5 % per a un sol usuari sense LGA. A la instal·lació interior, la ITC-BT-19 admet un 3 % en enllumenat i un 5 % en la resta d'usos, comptant des de l'origen de la instal·lació interior.\nb) Amb una centralització única, l'LGA de 0,8 % SUPERA el 0,5 % i les DI d'1,2 % SUPEREN l'1 %: la proposta NO COMPLEIX. Cal augmentar les seccions de l'LGA (que a més s'ha de dimensionar per a la càrrega prevista segons la ITC-BT-10 amb una secció mínima de 10 mm² Cu o 16 mm² Al) i de les derivacions individuals (mínim 6 mm²), o replantejar la ubicació de la centralització per escurçar els recorreguts.\nc) La CAIXA GENERAL DE PROTECCIÓ (ITC-BT-13) s'ha d'instal·lar preferentment a la FAÇANA exterior de l'edifici, o en un lloc de LLIURE I PERMANENT ACCÉS, en la ubicació que s'acordi entre la propietat i l'EMPRESA DISTRIBUÏDORA, i s'ha d'allunyar d'altres instal·lacions; no s'admet dins el vestíbul si no és accessible lliurement per la distribuïdora. Els COMPTADORS (ITC-BT-16) s'han de concentrar en un LOCAL o ARMARI de centralització d'ús exclusiu, a la planta baixa o soterrani, amb enllumenat, ventilació i accés lliure, i amb ubicacions per a una previsió futura.",
+   "sources": [
+    "REBT"
+   ]
   }
  ]
 }
