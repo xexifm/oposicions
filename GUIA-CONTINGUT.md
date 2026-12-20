@@ -359,7 +359,7 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   xifres dubtoses, però NO s'han contrastat article per article amb el text oficial: cal fer-ho en una
   sessió a l'entorn «oposicions». Els enllaços de `RD355_2024` i `RD164_2025` apunten al cercador del
   BOE perquè no se n'ha pogut confirmar l'identificador.
-- Progrés: temes 101-117, 119, 120, 122-166 i 170 amb resum i 10 preguntes (650 preguntes). PENDENTS per manca d'accés al text oficial: 118 (Llei 3/2010), 121 (Decret 30/2015) i la normativa municipal de Cornellà dels temes 167 (ordenança de residus), 168 (reglament de la deixalleria), 169 (equipaments), 171 (ordenança d'activitats) i 172 (ordenança d'obres en domini públic), que cal fer en una sessió a l'entorn «oposicions».
+- Progrés: temari específic COMPLET (temes 101-172) amb resum i 10 preguntes cadascun (720 preguntes). Els temes 118, 121, 167-169, 171 i 172 es van redactar el 20-12-2026 a partir del text oficial: Llei 3/2010 (BOE consolidat, amb la Llei 11/2026), Decret 30/2015 (Portal Jurídic) i les normes municipals publicades al BOPB (residus 8-11-2024, deixalleria 5-4-2023, activitats 27-5-2025 i obres en domini públic 20-8-2004, Títol II de l'Ordenança general sobre la via pública). Les URL de `norms` apunten a l'anunci del BOPB perquè `seu-e.cat` (normativa de Cornellà) no és accessible des de l'entorn.
 
 ---
 
