@@ -380,7 +380,7 @@ Mobilitat), surt també un **🎓 Simulacre oficial · Tot el temari**.
   l'article de la sanció de la ZBE. El web `www.codigotecnico.org`, `seu-e.cat` i `ajuntament.cornella.cat`
   no són accessibles des de l'entorn: el CTE s'ha contrastat amb els RD que en publiquen els DB al BOE i
   amb els valors consolidats coneguts. Si una norma es modifica, cal tornar a revisar els temes afectats.
-- Progrés: temari específic COMPLET (temes 101-172) amb resum i 10 preguntes cadascun (720 preguntes). Els temes 118, 121, 167-169, 171 i 172 es van redactar el 20-12-2026 a partir del text oficial: Llei 3/2010 (BOE consolidat, amb la Llei 11/2026), Decret 30/2015 (Portal Jurídic) i les normes municipals publicades al BOPB (residus 8-11-2024, deixalleria 5-4-2023, activitats 27-5-2025 i obres en domini públic 20-8-2004, Títol II de l'Ordenança general sobre la via pública). Les URL de `norms` apunten a l'anunci del BOPB perquè `seu-e.cat` (normativa de Cornellà) no és accessible des de l'entorn.
+- Progrés: temari COMPLET (generals 1-18 i específics 101-172) amb resum i 20 preguntes per tema (1.800 preguntes). Les 10 preguntes extra de cada tema (20-12-2026, PR #120-#135) es van redactar contrastant les xifres amb els textos del repositori `data/normativa/`. Els temes 118, 121, 167-169, 171 i 172 es van redactar el 20-12-2026 a partir del text oficial: Llei 3/2010 (BOE consolidat, amb la Llei 11/2026), Decret 30/2015 (Portal Jurídic) i les normes municipals publicades al BOPB (residus 8-11-2024, deixalleria 5-4-2023, activitats 27-5-2025 i obres en domini públic 20-8-2004, Títol II de l'Ordenança general sobre la via pública). Les URL de `norms` apunten a l'anunci del BOPB perquè `seu-e.cat` (normativa de Cornellà) no és accessible des de l'entorn.
 
 ---
 
