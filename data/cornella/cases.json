@@ -3704,7 +3704,7 @@
     },
     {
      "id": "c2",
-     "label": "Classifica defectes: muy greu (perill immediat en pública concurrència / contactes), greu (diferencial que no funciona) i lleu (identificació de circuits)",
+     "label": "Classifica defectes: molt greu (perill immediat en pública concurrència / contactes), greu (diferencial que no funciona) i lleu (identificació de circuits)",
      "weight": 13,
      "keywords": [
       [
@@ -4099,6 +4099,1064 @@
    "model": "a) La ITC-BT-14 limita la CAIGUDA DE TENSIÓ de la LÍNIA GENERAL D'ALIMENTACIÓ al 0,5 % quan alimenta COMPTADORS TOTALMENT CENTRALITZATS i a l'1 % quan alimenta centralitzacions parcials. La ITC-BT-15 limita la de les DERIVACIONS INDIVIDUALS a l'1 % amb comptadors totalment concentrats, al 0,5 % amb centralitzacions parcials i a l'1,5 % per a un sol usuari sense LGA. A la instal·lació interior, la ITC-BT-19 admet un 3 % en enllumenat i un 5 % en la resta d'usos, comptant des de l'origen de la instal·lació interior.\nb) Amb una centralització única, l'LGA de 0,8 % SUPERA el 0,5 % i les DI d'1,2 % SUPEREN l'1 %: la proposta NO COMPLEIX. Cal augmentar les seccions de l'LGA (que a més s'ha de dimensionar per a la càrrega prevista segons la ITC-BT-10 amb una secció mínima de 10 mm² Cu o 16 mm² Al) i de les derivacions individuals (mínim 6 mm²), o replantejar la ubicació de la centralització per escurçar els recorreguts.\nc) La CAIXA GENERAL DE PROTECCIÓ (ITC-BT-13) s'ha d'instal·lar preferentment a la FAÇANA exterior de l'edifici, o en un lloc de LLIURE I PERMANENT ACCÉS, en la ubicació que s'acordi entre la propietat i l'EMPRESA DISTRIBUÏDORA, i s'ha d'allunyar d'altres instal·lacions; no s'admet dins el vestíbul si no és accessible lliurement per la distribuïdora. Els COMPTADORS (ITC-BT-16) s'han de concentrar en un LOCAL o ARMARI de centralització d'ús exclusiu, a la planta baixa o soterrani, amb enllumenat, ventilació i accés lliure, i amb ubicacions per a una previsió futura.",
    "sources": [
     "REBT"
+   ]
+  },
+  {
+   "id": "c-t125-recarga-aparcament-public",
+   "theme": 125,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Punts de recàrrega en un aparcament públic municipal",
+   "context": "Cornellà vol instal·lar en un aparcament municipal soterrani de 160 places, d'ús públic, 6 estacions de recàrrega en mode 3 de 7,4 kW monofàsiques i una estació de recàrrega ràpida de 50 kW en corrent continu (mode 4) a l'exterior. Les estacions seran d'autoservei per a persones no qualificades i n'hi ha una en una plaça accessible.",
+   "prompt": "Expliqueu: a) l'esquema d'instal·lació aplicable i la documentació (projecte o MTD) i inspeccions necessàries; b) els requisits de protecció de les estacions (diferencials i sobretensions) i la caiguda de tensió; c) les condicions d'ubicació de les preses i els requisits d'accessibilitat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Altres instal·lacions de recàrrega (3.3): esquemes 1a, 1b, 1c, 3 o 4b; projecte pel grup z (mode 4 sempre i > 50 kW) i inspecció inicial per OC",
+     "weight": 13,
+     "keywords": [
+      [
+       "4b",
+       "esquema"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "mode 4"
+      ],
+      [
+       "inspeccio inicial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cada punt de connexió protegit individualment amb diferencial ≤30 mA de classe A; protecció contra sobretensions temporals i transitòries; aviso de desconnexió en aparcaments públics",
+     "weight": 14,
+     "keywords": [
+      [
+       "30 ma"
+      ],
+      [
+       "classe a"
+      ],
+      [
+       "individual"
+      ],
+      [
+       "sobretensions"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Caiguda de tensió màxima del 5 % des de l'origen fins al punt de recàrrega; secció mínima 2,5 mm²",
+     "weight": 8,
+     "keywords": [
+      [
+       "5 %",
+       "5%"
+      ],
+      [
+       "2,5"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Preses entre 60 cm i 120 cm d'alçada en estacions d'ús públic, amb contrast cromàtic a les places accessibles",
+     "weight": 10,
+     "keywords": [
+      [
+       "60 cm"
+      ],
+      [
+       "120 cm"
+      ],
+      [
+       "contrast"
+      ],
+      [
+       "accessible"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons la ITC-BT-52 (apartat 3.3), les instal·lacions de recàrrega diferents de les d'habitatges unifamiliars i d'aparcaments col·lectius d'edificis segueixen els ESQUEMES 1a, 1b, 1c, 3 o 4b; en un aparcament municipal el més habitual és el 4b, com a ampliació de la instal·lació dels serveis generals. Són estacions d'AUTOSERVEI (3.3.1), que poden utilitzar qualsevol mode. La ITC-BT-04 (grup z) exigeix PROJECTE per a les infraestructures de recàrrega de P > 50 kW, per a les situades a L'EXTERIOR de P > 10 kW i per a TOTES les que incloguin MODE 4; aquí, el conjunt (44,4 + 50 kW) i l'estació ràpida ho requereixen. Les estacions de recàrrega que requereixen projecte tenen INSPECCIÓ INICIAL per OC (ITC-BT-05) i inspeccions periòdiques cada 5 anys.\nb) Cada PUNT DE CONNEXIÓ s'ha de protegir INDIVIDUALMENT amb un DIFERENCIAL de com a màxim 30 mA, de CLASSE A (o la que exigeixi el fabricant per a corrent continu), que en aparcaments públics ha de tenir un sistema d'avís de desconnexió; els de la via pública han de permetre el rearmament automàtic (apartat 6). Tots els circuits s'han de protegir contra SOBRETENSIONS TEMPORALS (fins a 440 V fase-neutre) i TRANSITÒRIES, prop de l'origen de la instal·lació. La CAIGUDA DE TENSIÓ des de l'origen del circuit fins al punt de recàrrega no pot superar el 5 %, amb conductors de secció mínima 2,5 mm².\nc) Les preses i connectors s'han d'instal·lar a una ALTURA MÍNIMA de 60 CM sobre el terra i, en estacions d'ÚS PÚBLIC, MÀXIMA de 120 CM. A les PLACES ACCESSIBLES han de tenir CONTRAST CROMÀTIC amb l'entorn i estar situades de manera que s'hi pugui accedir des de l'espai d'aproximació. La recàrrega en locals tancats d'aparcament només s'admet sense desprendiment de gasos i si no són locals amb risc d'incendi o explosió. A més, l'aparcament ha de complir la dotació mínima d'estacions del DB HE 6 i l'art. 15 de la Llei 7/2021 (edificis no residencials amb més de 20 places).",
+   "sources": [
+    "REBT",
+    "L7_2021"
+   ]
+  },
+  {
+   "id": "c2-t125-recarga-comunitat",
+   "theme": 125,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Recàrrega en l'aparcament d'un edifici d'habitatges",
+   "context": "Una comunitat de propietaris d'un edifici de 30 habitatges de Cornellà vol instal·lar recàrrega per als veïns en l'aparcament col·lectiu. Pregunta a l'oficina tècnica municipal com dimensionar-la. La potència sense recàrrega és P1 + P2 + P3 + P4 = 180 kW i es preveu una càrrega de recàrrega P5 = 110 kW amb esquema col·lectiu amb comptador principal comú.",
+   "prompt": "Expliqueu: a) quins esquemes es poden fer servir en aparcaments col·lectius i quines exigències té la preinstal·lació; b) la previsió de càrregues de l'edifici amb i sense SPL; c) si cal projecte i quins elements de protecció i maniobra requereix el circuit col·lectiu.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Aparcaments col·lectius: qualsevol dels esquemes (1a, 1b, 1c, 2, 3a, 3b, 4a, 4b) i preinstal·lació amb canalitzacions des de la centralització i mòduls de reserva",
+     "weight": 11,
+     "keywords": [
+      [
+       "esquema"
+      ],
+      [
+       "preinstal·lacio",
+       "preinstalacio"
+      ],
+      [
+       "canalitz"
+      ],
+      [
+       "reserva"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Previsió amb SPL: 180 + 0,3 × 110 = 213 kW; sense SPL: 180 + 110 = 290 kW (ITC-BT-52 4.1)",
+     "weight": 15,
+     "keywords": [
+      [
+       "0,3"
+      ],
+      [
+       "213"
+      ],
+      [
+       "290"
+      ],
+      [
+       "spl"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Explica que el SPL evita la fallada de subministrament de l'edifici reduint la càrrega de recàrrega quan s'acosta a la capacitat de l'LGA",
+     "weight": 8,
+     "keywords": [
+      [
+       "sobrecarreg",
+       "evita"
+      ],
+      [
+       "lga",
+       "linia general"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Projecte per P > 50 kW (grup z); cada circuit col·lectiu amb interruptor automàtic, IGA i diferencials de 30 mA per punt; quadres amb tancament",
+     "weight": 11,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "50 kw"
+      ],
+      [
+       "iga",
+       "interruptor automatic"
+      ],
+      [
+       "30 ma"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-52 (apartat 3.2) admet en aparcaments col·lectius interiors o adscrits a edificis QUALSEVOL DELS ESQUEMES: col·lectius amb comptador principal comú (1a, 1b, 1c), individuals (2, 3a, 3b) o amb circuit addicional (4a, 4b); se'n poden combinar diversos al mateix edifici. La PREINSTAL·LACIÓ ha de facilitar qualsevol esquema posterior: CANALITZACIONS des de la centralització de comptadors i per les vies principals de l'aparcament, i centralització dimensionada amb MÒDULS DE RESERVA (com a mínim el 20 % de les places no associades a habitatges, segons la ITC-BT-16).\nb) Per als esquemes col·lectius 1a, 1b i 1c (apartat 4.1): P_edifici = (P1 + P2 + P3 + P4) + 0,3 · P5 si s'instal·la el SISTEMA DE PROTECCIÓ DE LA LGA (SPL) i (P1 + P2 + P3 + P4) + P5 si no s'instal·la. Amb SPL: 180 + 0,3 × 110 = 213 kW; sense SPL: 180 + 110 = 290 kW. El SPL protegeix la línia general d'alimentació contra sobrecàrregues i EVITA LA FALLADA DE SUBMINISTRAMENT del conjunt de l'edifici reduint o interrompent temporalment la recàrrega; en edificis existents és opcional, a criteri de la junta de propietaris, però permet aprofitar la capacitat de l'LGA existent. En edificis existents, el projecte ha d'incloure el càlcul del nombre màxim d'estacions que admet la potència disponible.\nc) Amb P5 = 110 kW > 50 kW, cal PROJECTE (ITC-BT-04, grup z) i inspecció inicial per OC. Cada circuit de recàrrega col·lectiu ha de partir d'un INTERRUPTOR AUTOMÀTIC de protecció contra sobrecàrregues i curtcircuits, amb un IGA aigües amunt al mateix quadre; les potències normalitzades dels circuits trifàsics són d'11.085 W (3 estacions), 22.170 W (6) o 34.641 W (9). Cada punt de connexió, amb DIFERENCIAL individual de 30 mA classe A, i protecció contra sobretensions. Els quadres han d'estar identificats amb les places i disposar de SISTEMES DE TANCAMENT contra manipulacions.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c-t126-piscina-humits",
+   "theme": 126,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Instal·lacions elèctriques d'una piscina coberta municipal",
+   "context": "Cornellà reforma una piscina coberta municipal. L'enginyer revisa: les dutxes i vestidors (locals mullats); la sala de màquines de depuració (amb condensacions puntuals, local humit); l'enllumenat subaquàtic del vas, i un quadre elèctric que el projecte ubica a la platja de la piscina. La potència total és de 60 kW.",
+   "prompt": "Expliqueu: a) la diferència entre locals humits i mullats i les seves exigències (ITC-BT-30); b) les condicions de l'enllumenat subaquàtic i dels volums de la piscina (ITC-BT-31); c) la documentació i les inspeccions de la instal·lació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Humit: condensació, taques o florit sense gotes; canalitzacions estanques i aparellatge IPX1. Mullat: gotes, fang o vapor; IPX4, aparells de comandament fora del local (ITC-BT-30)",
+     "weight": 14,
+     "keywords": [
+      [
+       "humit"
+      ],
+      [
+       "mullat"
+      ],
+      [
+       "ipx1"
+      ],
+      [
+       "ipx4"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Volum 0 de la piscina: només MBTS a 12 V amb la font fora dels volums 0, 1 i 2; quadre fora dels volums 0, 1 i 2",
+     "weight": 13,
+     "keywords": [
+      [
+       "mbts"
+      ],
+      [
+       "12 v"
+      ],
+      [
+       "volum 0"
+      ],
+      [
+       "fora"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Projecte per ser piscina > 5 kW i local de pública concurrència; inspecció inicial per OC per piscina > 10 kW i pública concurrència; periòdica cada 5 anys",
+     "weight": 13,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "5 kw"
+      ],
+      [
+       "10 kw"
+      ],
+      [
+       "5 anys"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Equipotencialitat suplementària de les parts conductores de la piscina",
+     "weight": 5,
+     "keywords": [
+      [
+       "equipotencial"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-30 defineix els LOCALS HUMITS com aquells on hi ha, momentàniament o permanent, CONDENSACIÓ al sostre i les parets, taques salines o florit, encara que no hi apareguin gotes: la sala de màquines. S'hi exigeixen canalitzacions estanques, aparellatge i connexions amb grau IPX1 (caiguda vertical de gotes), tubs en superfície amb resistència a la corrosió 3, cobertes d'aparells no metàl·liques i lluminàries IPX1 que no siguin de classe 0. Els LOCALS MULLATS són aquells on terres, sostres i parets estan o poden estar impregnats d'humitat, amb GOTES GRANS, FANG o VAPOR durant llargs períodes: dutxes i vestidors col·lectius. A més de les condicions dels humits, hi cal grau IPX4 (projeccions d'aigua), tubs amb resistència a la corrosió 4, i els aparells de comandament, protecció i preses s'han d'instal·lar FORA del local o, si no és possible, amb IPX4; cal un dispositiu de protecció a l'origen de cada circuit que hi entri.\nb) La ITC-BT-31 estableix els volums 0 (interior del vas), 1 i 2. Al VOLUM 0 només s'admet protecció per MOLT BAIXA TENSIÓ DE SEGURETAT (MBTS) a 12 V en corrent altern (30 V en continu), amb la FONT DE SEGURETAT FORA dels volums 0, 1 i 2; les lluminàries subaquàtiques han de complir la seva norma (IPX8) i els cables, les condicions de locals mullats protegits mecànicament. El QUADRE no pot ser a la platja dins dels volums 0, 1 o 2: s'ha de traslladar fora. Cal una connexió EQUIPOTENCIAL suplementària de totes les parts conductores dels volums.\nc) La ITC-BT-04 exigeix PROJECTE per a piscines i fonts de P > 5 kW (grup n) i per a locals de pública concurrència sense límit. La ITC-BT-05 exigeix INSPECCIÓ INICIAL per OC a les PISCINES de més de 10 kW, als locals mullats de més de 25 kW i als de pública concurrència: aquí hi ha obligació per diversos conceptes, amb INSPECCIONS PERIÒDIQUES CADA 5 ANYS.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t126-aparcament-risc",
+   "theme": 126,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Aparcament municipal i local amb risc d'incendi o explosió",
+   "context": "Cornellà construeix un aparcament públic soterrani de 120 places amb ventilació forçada. Al costat, el taller de la brigada municipal té una cabina de pintura amb dissolvents i un magatzem de bombones de propà. L'enginyer ha de definir la instal·lació elèctrica d'aquests espais.",
+   "prompt": "Expliqueu: a) com es classifica l'aparcament i el taller segons la ITC-BT-29 i qui fa la classificació d'emplaçaments; b) les exigències per als equips elèctrics en zones classificades; c) la documentació i les inspeccions exigibles.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Locals amb risc d'incendi o explosió de classe I (gasos, vapors o boires inflamables); la classificació en zones 0, 1 i 2 la fa el projectista segons la UNE-EN 60079-10 (ITC-BT-29)",
+     "weight": 13,
+     "keywords": [
+      [
+       "classe i"
+      ],
+      [
+       "zona 0",
+       "zona 1",
+       "zona 2"
+      ],
+      [
+       "60079"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aparcament amb ventilació forçada: es pot considerar sense zones classificades si la ventilació compleix (NTE/DB SI/HS); si no, zona 2 fins a cert nivell",
+     "weight": 9,
+     "keywords": [
+      [
+       "ventilacio"
+      ],
+      [
+       "aparcament"
+      ],
+      [
+       "zona 2",
+       "no classificat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Equips amb mode de protecció i categoria adequats a la zona (ATEX, RD 144/2016): categoria 1 per a zona 0, 2 per a zona 1 i 3 per a zona 2; cablejat i connexions específics",
+     "weight": 13,
+     "keywords": [
+      [
+       "categoria"
+      ],
+      [
+       "atex",
+       "144/2016"
+      ],
+      [
+       "mode de proteccio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Projecte sense límit (grup l) excepte aparcaments; aparcament amb ventilació forçada amb projecte (grup g); inspecció inicial per OC i periòdica cada 5 anys",
+     "weight": 10,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "sense limit"
+      ],
+      [
+       "inspeccio inicial"
+      ],
+      [
+       "5 anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC-BT-29 regula els LOCALS AMB RISC D'INCENDI O EXPLOSIÓ. Són de CLASSE I els emplaçaments on hi ha o pot haver-hi GASOS, VAPORS O BOIRES INFLAMABLES en quantitat suficient per produir atmosferes explosives (la cabina de pintura amb dissolvents i el magatzem de propà), i de CLASSE II els de pols combustible. Els emplaçaments de classe I es classifiquen en ZONA 0 (atmosfera explosiva present de forma contínua), ZONA 1 (probable en funcionament normal) i ZONA 2 (no probable o de curta durada). La CLASSIFICACIÓ la fa el PROJECTISTA, amb criteris de la norma UNE-EN 60079-10, en funció de les fonts d'escapament i de la ventilació. Els APARCAMENTS són locals de classe I, però amb una VENTILACIÓ (natural o forçada) que compleixi les condicions reglamentàries s'admet que no hi hagi zones classificades o que es limitin a una franja inferior propera al terra.\nb) Els equips elèctrics en zones classificades han de tenir un MODE DE PROTECCIÓ adequat (antideflagrant, seguretat augmentada, seguretat intrínseca, etc.) i una CATEGORIA segons el RD 144/2016 (directiva ATEX): CATEGORIA 1 per a ZONA 0, 2 per a zona 1 i 3 per a zona 2, amb el grup de gas i la classe de temperatura adequats. Els cables i canalitzacions han d'evitar la propagació de l'atmosfera explosiva i la protecció mecànica ha de ser reforçada.\nc) La ITC-BT-04 exigeix PROJECTE per als locals amb risc d'incendi o explosió SENSE LÍMIT de potència (grup l), excepte els aparcaments, que tenen règim propi: els que requereixen VENTILACIÓ FORÇADA sempre (grup g) i els de ventilació natural de més de 5 places (grup h). La ITC-BT-05 exigeix INSPECCIÓ INICIAL per OC als locals amb risc d'incendi o explosió de classe I, excepte els aparcaments de menys de 25 places: aquí, l'aparcament de 120 places i el taller hi estan obligats, amb inspeccions periòdiques CADA 5 ANYS.",
+   "sources": [
+    "REBT"
+   ]
+  },
+  {
+   "id": "c-t127-quadre-enllumenat",
+   "theme": 127,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Projecte d'enllumenat públic d'un carrer",
+   "context": "Cornellà urbanitza un carrer residencial (zona E3) amb vorera i calçada. El projecte preveu 40 lluminàries LED de 45 W (potència total amb equips) que il·luminen una superfície de 4.800 m² amb una il·luminància mitjana en servei de 15 lux. El quadre tindrà rellotge astronòmic i reducció de flux a mitjanit.",
+   "prompt": "Expliqueu: a) el càlcul de l'eficiència energètica de la instal·lació i si compleix el requisit mínim per a enllumenat vial funcional; b) la qualificació energètica si l'eficiència de referència és εR = 28 m²·lux/W; c) els requisits del quadre, la documentació i les inspeccions.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Calcula ε = S·Em/P = 4.800 × 15 / 1.800 = 40 m²·lux/W",
+     "weight": 13,
+     "keywords": [
+      [
+       "40"
+      ],
+      [
+       "1.800"
+      ],
+      [
+       "s·em/p",
+       "s x em",
+       "s·e"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Compara amb l'eficiència mínima de la taula 1 de la ITC-EA-01 per a 15 lux (33 m²·lux/W): compleix",
+     "weight": 10,
+     "keywords": [
+      [
+       "33"
+      ],
+      [
+       "compleix"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Iε = 40/28 = 1,43 > 1,1: qualificació A; etiqueta energètica a la documentació",
+     "weight": 11,
+     "keywords": [
+      [
+       "1,43"
+      ],
+      [
+       "1,1"
+      ],
+      [
+       "qualificacio a",
+       "classe a",
+       "lletra a"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Quadre amb protecció, comandament (rellotge astronòmic o fotocèl·lula) i reducció de flux; projecte i inspecció inicial per OC: amb 1,8 kW no cal inspecció d'OC, sinó verificacions cada 5 anys (≤ 5 kW)",
+     "weight": 11,
+     "keywords": [
+      [
+       "rellotge astronomic",
+       "astronomic"
+      ],
+      [
+       "5 kw"
+      ],
+      [
+       "verificacio",
+       "verificacions"
+      ],
+      [
+       "5 anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ITC-EA-01 del RD 1890/2008 defineix l'EFICIÈNCIA ENERGÈTICA ε = S · Em / P (m²·lux/W), on S és la superfície il·luminada, Em la il·luminància mitjana en servei i P la potència activa total instal·lada (làmpades i equips auxiliars). Potència: 40 × 45 = 1.800 W. ε = 4.800 × 15 / 1.800 = 40 m²·lux/W. Per a ENLLUMENAT VIAL FUNCIONAL amb Em = 15 lux, la taula 1 exigeix una EFICIÈNCIA MÍNIMA de 33 m²·lux/W (i una potència unitària màxima de 0,45 W/m²; aquí 1.800 / 4.800 = 0,375 W/m²): COMPLEIX totes dues.\nb) L'ÍNDEX D'EFICIÈNCIA ENERGÈTICA és Iε = ε / εR = 40 / 28 = 1,43. Segons la taula 4 de l'ITC-EA-01, Iε > 1,1 correspon a la QUALIFICACIÓ A (ICE = 1/Iε = 0,70 < 0,91). La qualificació i l'ETIQUETA ENERGÈTICA s'han d'adjuntar a la documentació tècnica de la instal·lació.\nc) El quadre ha d'incloure la protecció i maniobra (REBT, ITC-BT-09: protecció contra sobreintensitats, diferencial i contactes indirectes) i un sistema d'ACCIONAMENT per RELLOTGE ASTRONÒMIC o fotocèl·lula, amb REGULACIÓ DEL NIVELL LLUMINÓS (reducció de flux en hores de baixa activitat) segons l'ITC-EA-04. En zona E3 les lluminàries han de tenir un FHS inst ≤ 15 % (ITC-EA-03). Com que la potència és d'1,8 kW (≤ 5 kW): segons el REBT n'hi ha prou amb MEMÒRIA TÈCNICA DE DISSENY (projecte a partir de 5 kW), i segons l'ITC-EA-05 cal VERIFICACIÓ INICIAL per l'instal·lador i VERIFICACIONS CADA 5 ANYS; a partir de 5 kW, inspecció inicial i inspeccions cada 5 anys per OC.",
+   "sources": [
+    "RD1890_2008",
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t127-manteniment-enllumenat",
+   "theme": 127,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Pla de manteniment i factor de manteniment de l'enllumenat",
+   "context": "L'Ajuntament de Cornellà licita el manteniment de l'enllumenat públic: 9.000 punts de llum en 120 quadres, la majoria amb potència superior a 5 kW. El responsable vol definir al plec el factor de manteniment, les operacions periòdiques i el registre d'actuacions, i saber quines inspeccions reglamentàries ha de preveure.",
+   "prompt": "Expliqueu: a) el concepte de factor de manteniment i de quins factors depèn; b) les operacions de manteniment que ha d'incloure el plec i el seu registre; c) el règim de verificacions i inspeccions de l'ITC-EA-05.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Factor de manteniment fm = FDFL × FSL × FDLU (× FDSR): depreciació del flux, supervivència de les làmpades, depreciació de la lluminària i de les superfícies (ITC-EA-06)",
+     "weight": 13,
+     "keywords": [
+      [
+       "factor de manteniment"
+      ],
+      [
+       "depreciacio"
+      ],
+      [
+       "supervivencia"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Operacions: reposició de làmpades/mòduls, neteja de lluminàries, revisió de quadres i proteccions, mesures elèctriques i luminotècniques, i registre d'operacions (ITC-EA-06)",
+     "weight": 12,
+     "keywords": [
+      [
+       "neteja"
+      ],
+      [
+       "reposicio",
+       "substitucio"
+      ],
+      [
+       "registre"
+      ],
+      [
+       "mesures"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Inspeccions per OC cada 5 anys per a quadres > 5 kW i verificacions per instal·lador cada 5 anys per als ≤ 5 kW (ITC-EA-05)",
+     "weight": 13,
+     "keywords": [
+      [
+       "5 anys",
+       "cinc anys"
+      ],
+      [
+       "5 kw"
+      ],
+      [
+       "organisme de control",
+       "oc"
+      ],
+      [
+       "verificacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Inspecció REBT de l'enllumenat exterior > 5 kW cada 5 anys també",
+     "weight": 7,
+     "keywords": [
+      [
+       "rebt"
+      ],
+      [
+       "5 anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ITC-EA-06 defineix el FACTOR DE MANTENIMENT (fm) com la relació entre la il·luminància mitjana en la zona il·luminada després d'un període de funcionament i la il·luminància mitjana inicial. És el producte de: el FACTOR DE DEPRECIACIÓ DEL FLUX LLUMINÓS de la làmpada (FDFL), el FACTOR DE SUPERVIVÈNCIA de les làmpades (FSL), el FACTOR DE DEPRECIACIÓ DE LA LLUMINÀRIA per embrutiment (FDLU), que depèn del grau de protecció IP de l'òptica i de la contaminació de l'entorn, i, en túnels i passos inferiors, el de depreciació de les superfícies (FDSR). Com més alt és el factor de manteniment, menys sobredimensionament cal i més eficient és la instal·lació; l'ITC-EA-04 fixa valors mínims de factor de manteniment i d'utilització.\nb) El plec ha d'incloure un PLA DE MANTENIMENT amb: REPOSICIÓ de làmpades o mòduls LED (en grup, abans que la depreciació sigui excessiva), NETEJA de lluminàries i òptiques amb la periodicitat prevista al càlcul del fm, revisió de quadres, proteccions, rellotges i reguladors, MESURES ELÈCTRIQUES (aïllament, presa de terra) i LUMINOTÈCNIQUES (il·luminàncies), reparació d'avaries amb temps de resposta i un REGISTRE D'OPERACIONS DE MANTENIMENT de cada instal·lació, que s'ha de conservar. També pot incloure indicadors de consum i telegestió.\nc) Segons l'ITC-EA-05 (apartat 2.1), totes les instal·lacions tenen VERIFICACIÓ INICIAL; les de MÉS DE 5 KW tenen INSPECCIÓ INICIAL i INSPECCIONS CADA 5 ANYS per un ORGANISME DE CONTROL, i les de fins a 5 kW, VERIFICACIONS CADA 5 ANYS per un instal·lador autoritzat. Inclouen mesures de potència, il·luminàncies, FHS i eficiència. Paral·lelament, la ITC-BT-05 del REBT també exigeix inspecció inicial i periòdica cada 5 anys de l'enllumenat exterior de més de 5 kW.",
+   "sources": [
+    "RD1890_2008",
+    "REBT"
+   ]
+  },
+  {
+   "id": "c-t128-substitucio-led",
+   "theme": 128,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Substitució de làmpades de vapor de sodi per LED",
+   "context": "Cornellà vol substituir 2.000 lluminàries de vapor de sodi d'alta pressió de 150 W (175 W amb equip) per lluminàries LED de 70 W amb telegestió punt a punt, en carrers de zona E3 i en un parc proper a un espai natural (zona E2). Funcionen 4.200 hores l'any i la reducció de flux nocturna és del 40 % durant 2.000 h.",
+   "prompt": "Expliqueu: a) les característiques principals de les làmpades de VSAP i LED (eficàcia, temperatura de color, IRC, vida útil); b) l'estalvi energètic anual aproximat; c) els requisits de contaminació lumínica (FHS i temperatura de color) segons el RD 1890/2008 i la Llei 6/2001 de Catalunya.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "VSAP: eficàcia ~100-130 lm/W, llum groguenca (~2.000 K), IRC baix (~20-25); LED: eficàcia >120 lm/W, temperatura de color seleccionable, IRC ≥70, vida útil >50.000 h i regulable",
+     "weight": 12,
+     "keywords": [
+      [
+       "2.000 k",
+       "2000 k"
+      ],
+      [
+       "irc"
+      ],
+      [
+       "lm/w"
+      ],
+      [
+       "50.000",
+       "vida util"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula: abans 2.000 × 175 W × 4.200 h = 1.470 MWh; després 2.000 × 70 × (2.200 + 0,6 × 2.000) = 476 MWh; estalvi ≈ 994 MWh (≈ 68 %)",
+     "weight": 14,
+     "keywords": [
+      [
+       "1.470"
+      ],
+      [
+       "476"
+      ],
+      [
+       "994",
+       "68"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "FHS inst ≤ 15 % en E3 i ≤ 5 % en E2 (ITC-EA-03); preferència per temperatures de color càlides (≤ 3.000 K, ambre en zones properes a espais naturals)",
+     "weight": 12,
+     "keywords": [
+      [
+       "15 %",
+       "15%"
+      ],
+      [
+       "5 %",
+       "5%"
+      ],
+      [
+       "3.000 k",
+       "3000 k",
+       "calida",
+       "ambre"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Telegestió: regulació, detecció d'avaries i mesura de consums",
+     "weight": 7,
+     "keywords": [
+      [
+       "telegestio"
+      ],
+      [
+       "avaries",
+       "consums"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les làmpades de VAPOR DE SODI D'ALTA PRESSIÓ (VSAP) tenen una eficàcia d'uns 100-130 lm/W, llum groguenca (temperatura de color propera a 2.000 K), RENDIMENT DE COLOR baix (IRC ≈ 20-25), vida d'unes 20.000-30.000 h i necessiten balast i arrencador, amb temps d'encesa. Els LED tenen eficàcies superiors a 120-150 lm/W per lluminària, temperatura de color seleccionable (2.200-4.000 K), IRC ≥ 70, vida útil superior a 50.000-100.000 h (L80), encesa instantània, òptiques precises que redueixen la llum intrusa i FACILITAT DE REGULACIÓ (drivers DALI o 1-10 V, telegestió).\nb) Consum actual: 2.000 × 0,175 kW × 4.200 h = 1.470.000 kWh (1.470 MWh). Amb LED: 2.200 h a ple flux i 2.000 h al 60 %: 2.000 × 0,070 × (2.200 + 0,6 × 2.000) = 2.000 × 0,070 × 3.400 = 476.000 kWh. ESTALVI ≈ 994 MWh/any (≈ 68 %), sense comptar les reduccions de potència contractada i de manteniment. Amb el factor d'emissió de la xarxa, es pot quantificar l'estalvi de CO₂.\nc) L'ITC-EA-03 limita el FLUX HEMISFÈRIC SUPERIOR INSTAL·LAT: ≤ 15 % en ZONA E3 i ≤ 5 % en ZONA E2 (≤ 1 % en E1 i ≤ 25 % en E4); les lluminàries LED de vidre pla horitzontal tenen FHS ≈ 0 %. També cal limitar la llum intrusa. A Catalunya, la Llei 6/2001 d'ordenació ambiental de l'enllumenat i el seu reglament estableixen zones de protecció i limiten l'emissió en longituds d'ona curtes (blaves): cal triar temperatures de color CÀLIDES (≤ 3.000 K en general i més baixes, tipus ambre, en zones de protecció alta properes a espais naturals), i horaris de reducció o apagada. Les lluminàries han de complir també els valors d'eficiència de l'ITC-EA-01.",
+   "sources": [
+    "RD1890_2008"
+   ]
+  },
+  {
+   "id": "c2-t128-telegestio",
+   "theme": 128,
+   "block": 10,
+   "maxPoints": 45,
+   "title": "Implantació d'un sistema de telegestió de l'enllumenat",
+   "context": "L'Ajuntament de Cornellà vol implantar un sistema de telegestió per a 120 quadres d'enllumenat i 9.000 punts de llum. Es planteja entre telegestió de quadre o punt a punt, i vol saber quines funcions ha d'exigir al plec, com afecta la regulació horària i quins avantatges té per al manteniment i per al control de la contaminació lumínica.",
+   "prompt": "Expliqueu: a) els tipus de telegestió (de quadre i punt a punt) i les tecnologies de comunicació; b) les funcions mínimes que hauria d'exigir el plec; c) els beneficis energètics, de manteniment i ambientals.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Telegestió de quadre: control d'encesa, mesura de consums i alarmes del quadre; punt a punt: control i diagnosi individual de cada lluminària (PLC, radiofreqüència, NB-IoT, LoRa)",
+     "weight": 13,
+     "keywords": [
+      [
+       "quadre"
+      ],
+      [
+       "punt a punt"
+      ],
+      [
+       "plc",
+       "radiofrequencia",
+       "lora",
+       "nb-iot"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Funcions: encesa i apagada per rellotge astronòmic, programació de perfils de regulació, mesura d'energia, alarmes d'avaries, inventari georeferenciat i integració en plataforma oberta",
+     "weight": 13,
+     "keywords": [
+      [
+       "astronomic"
+      ],
+      [
+       "perfils",
+       "regulacio"
+      ],
+      [
+       "alarmes",
+       "avaries"
+      ],
+      [
+       "inventari",
+       "gis"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Beneficis: reducció de consum per regulació, detecció immediata d'avaries, manteniment predictiu, verificació de nivells i compliment d'horaris de reducció (ITC-EA-04 i Llei 6/2001)",
+     "weight": 12,
+     "keywords": [
+      [
+       "consum"
+      ],
+      [
+       "predictiu",
+       "avaries"
+      ],
+      [
+       "horari"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Interoperabilitat i ciberseguretat (protocols oberts)",
+     "weight": 7,
+     "keywords": [
+      [
+       "interoperab",
+       "protocol obert",
+       "oberts"
+      ],
+      [
+       "ciberseguretat",
+       "seguretat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La TELEGESTIÓ DE QUADRE actua sobre cada quadre de comandament: encesa i apagada (rellotge astronòmic), regulació de la tensió de capçalera o reductors de flux en capçalera, MESURA DE CONSUMS i ALARMES (manca de tensió, dispar de proteccions, intrusió, consum anòmal). La TELEGESTIÓ PUNT A PUNT afegeix un node a cada lluminària que permet controlar i regular cada punt de llum individualment i diagnosticar-ne l'estat (hores de funcionament, consum, avaria del driver). Les comunicacions poden ser per PLC (corrents portadores per la mateixa línia), RADIOFREQÜÈNCIA en malla (Zigbee, 6LoWPAN), xarxes LPWAN (LoRaWAN, NB-IoT) o cable.\nb) El plec hauria d'exigir: encesa i apagada per RELLOTGE ASTRONÒMIC amb correcció; programació de PERFILS DE REGULACIÓ per carrer o sector; MESURA D'ENERGIA activa i reactiva per quadre; ALARMES automàtiques d'avaries i de consums anòmals; INVENTARI georeferenciat de punts de llum (integració amb SIG); històric de dades i informes; i una PLATAFORMA amb PROTOCOLS OBERTS i interoperables (p. ex. TALQ) per evitar la dependència d'un proveïdor, amb requisits de CIBERSEGURETAT i protecció de dades.\nc) Beneficis: ESTALVI ENERGÈTIC addicional per regulació adaptada a l'ús i per eliminació d'enceses diürnes; MANTENIMENT PREDICTIU i correctiu més ràpid, amb detecció immediata d'avaries i reducció de rondes nocturnes; control de la POTÈNCIA CONTRACTADA i facturació; i compliment dels HORARIS DE REDUCCIÓ i dels nivells màxims de l'ITC-EA-02 i de la Llei 6/2001, que redueix la CONTAMINACIÓ LUMÍNICA. També facilita el càlcul de la qualificació energètica i de la petjada de carboni.",
+   "sources": [
+    "RD1890_2008"
+   ]
+  },
+  {
+   "id": "c-t129-contractacio-energia",
+   "theme": 129,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Contractació del subministrament elèctric municipal",
+   "context": "L'Ajuntament de Cornellà té 350 punts de subministrament elèctric: 260 amb potència ≤ 15 kW (enllumenat i equipaments petits), 85 de més de 15 kW en baixa tensió i 5 en alta tensió (poliesportius i edifici consistorial). Ara tots tenen contracte amb comercialitzadores diferents i alguns al PVPC. Es vol licitar el subministrament per a dos anys.",
+   "prompt": "Expliqueu: a) l'estructura del mercat elèctric i els agents que intervenen en un subministrament; b) els peatges d'accés aplicables a cada grup de punts i els components de la factura; c) com hauria de licitar l'Ajuntament el subministrament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mercat: generació i comercialització liberalitzades; transport (REE) i distribució regulats; mercat majorista OMIE; CNMC regula peatges; Llei 24/2013",
+     "weight": 12,
+     "keywords": [
+      [
+       "omie"
+      ],
+      [
+       "distribu"
+      ],
+      [
+       "comercialitz"
+      ],
+      [
+       "24/2013"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Peatges: 2.0TD (≤ 15 kW, 3 períodes d'energia i 2 de potència), 3.0TD (> 15 kW BT, 6 períodes) i 6.1TD (alta tensió 1-30 kV) (Circular CNMC 3/2020)",
+     "weight": 14,
+     "keywords": [
+      [
+       "2.0td"
+      ],
+      [
+       "3.0td"
+      ],
+      [
+       "6.1td"
+      ],
+      [
+       "15 kw"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Factura: terme de potència, terme d'energia (peatges, càrrecs i energia), excessos de potència i reactiva, impost elèctric, lloguer de comptador i IVA",
+     "weight": 9,
+     "keywords": [
+      [
+       "terme de potencia"
+      ],
+      [
+       "terme d'energia"
+      ],
+      [
+       "impost"
+      ],
+      [
+       "lloguer"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Licitació: contracte de subministrament (LCSP), per lots segons tarifa, preu fix o indexat, o adhesió a central de compres; el PVPC només per a ≤ 10 kW",
+     "weight": 10,
+     "keywords": [
+      [
+       "subministrament"
+      ],
+      [
+       "lots"
+      ],
+      [
+       "central de compres",
+       "acord marc"
+      ],
+      [
+       "10 kw",
+       "pvpc"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 24/2013 del sector elèctric separa les activitats: la GENERACIÓ i la COMERCIALITZACIÓ són LLIURES, i el TRANSPORT (Red Eléctrica) i la DISTRIBUCIÓ (empresa distribuïdora de la zona, propietària de la xarxa i dels comptadors) són REGULATS. L'energia es negocia al MERCAT MAJORISTA (diari i intradiari gestionats per OMIE, i a terminis) i en contractes bilaterals. La COMERCIALITZADORA ven l'energia al consumidor i factura també els peatges i càrrecs, que la CNMC (peatges) i el Ministeri (càrrecs) fixen. Les comercialitzadores de referència ofereixen el PVPC als consumidors de fins a 10 kW.\nb) La Circular CNMC 3/2020 estableix: 2.0TD per a baixa tensió fins a 15 kW (tres períodes d'energia, P1 punta, P2 pla, P3 vall, i dos de potència): els 260 punts; 3.0TD per a baixa tensió de més de 15 kW (sis períodes d'energia i de potència): els 85 punts; i 6.1TD per a alta tensió entre 1 i 30 kV: els 5 punts. La FACTURA inclou: TERME DE POTÈNCIA (peatges i càrrecs per kW contractat i període), TERME D'ENERGIA (energia, peatges i càrrecs per kWh), EXCESSOS DE POTÈNCIA i ENERGIA REACTIVA (no en 2.0TD), IMPOST ESPECIAL SOBRE L'ELECTRICITAT, LLOGUER DEL COMPTADOR i IVA.\nc) És un CONTRACTE DE SUBMINISTRAMENT (LCSP, art. 16) que, per valor, serà harmonitzat. Convé dividir-lo en LOTS per tipus de peatge (2.0TD, 3.0TD, 6.1TD), amb preu fix per període o indexat al mercat, i criteris com el percentatge d'ENERGIA RENOVABLE amb garanties d'origen. Alternativament, l'Ajuntament es pot adherir a una CENTRAL DE COMPRES o a un ACORD MARC (p. ex. de l'ACM o del Consorci Català pel Desenvolupament Local). El PVPC només es pot mantenir en punts de fins a 10 kW. Prèviament convé optimitzar les potències contractades.",
+   "sources": [
+    "L24_2013",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t129-gas-autoconsum",
+   "theme": 129,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Subministrament de gas natural i autoconsum compartit",
+   "context": "Cornellà té 40 equipaments amb calderes de gas natural: 30 amb consums inferiors a 50.000 kWh/any i 10 amb consums de 300.000 kWh/any. També vol fer un autoconsum col·lectiu amb una instal·lació fotovoltaica de 100 kW a la coberta d'un pavelló per abastir tres escoles properes.",
+   "prompt": "Expliqueu: a) els agents i l'estructura del mercat de gas natural i qui pot acollir-se a la TUR; b) com es facturen els subministraments de gas; c) les modalitats d'autoconsum aplicables i els requisits de l'autoconsum col·lectiu de proximitat (RD 244/2019).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mercat de gas: transportista (Enagás GTS com a gestor tècnic), distribuïdores regulades, comercialitzadores lliures; TUR per a consumidors de baixa pressió amb consum ≤ 50.000 kWh/any (Llei 34/1998)",
+     "weight": 13,
+     "keywords": [
+      [
+       "enagas"
+      ],
+      [
+       "distribu"
+      ],
+      [
+       "tur"
+      ],
+      [
+       "50.000"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Factura de gas: terme fix (peatge segons escala de consum RL), terme variable per kWh, impost d'hidrocarburs, lloguer de comptador i IVA",
+     "weight": 10,
+     "keywords": [
+      [
+       "terme fix"
+      ],
+      [
+       "terme variable"
+      ],
+      [
+       "hidrocarburs"
+      ],
+      [
+       "rl"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Autoconsum: sense excedents, amb excedents acollit a compensació (≤ 100 kW, renovable) o no acollit; col·lectiu amb repartiment per coeficients",
+     "weight": 12,
+     "keywords": [
+      [
+       "sense excedents"
+      ],
+      [
+       "compensacio"
+      ],
+      [
+       "100 kw"
+      ],
+      [
+       "coeficients"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Instal·lació propera a través de xarxa: mateix centre de transformació, a menys de 500 m (2.000 m en coberta) o mateixa referència cadastral (art. 3 RD 244/2019)",
+     "weight": 10,
+     "keywords": [
+      [
+       "500 m"
+      ],
+      [
+       "2.000"
+      ],
+      [
+       "cadastral"
+      ],
+      [
+       "proxim"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 34/1998 del sector d'hidrocarburs separa el TRANSPORT (Enagás, que és també GESTOR TÈCNIC DEL SISTEMA), la DISTRIBUCIÓ (empreses distribuïdores amb retribució regulada, propietàries de les xarxes i comptadors) i la COMERCIALITZACIÓ (lliure). Els consumidors connectats a gasoductes de pressió ≤ 4 bar amb CONSUM ANUAL ≤ 50.000 kWh es poden acollir a la TARIFA D'ÚLTIM RECURS (TUR), que ofereixen les comercialitzadores d'últim recurs i fixa el Govern (TUR 1, 2 i 3 segons consum; també s'hi van incloure les comunitats amb calefacció central). Els 30 equipaments petits poden ser a la TUR; els 10 grans han d'anar a mercat lliure (licitació de subministrament).\nb) La factura de gas inclou un TERME FIX mensual (peatges d'accés segons l'escala de consum anual, peatges RL.1 a RL.11 de la CNMC) i un TERME VARIABLE per kWh consumit (energia, peatges i càrrecs), a més de l'IMPOST ESPECIAL SOBRE HIDROCARBURS, el LLOGUER DEL COMPTADOR i l'IVA. El consum en m³ es converteix a kWh amb el poder calorífic superior i el factor de correcció de pressió.\nc) El RD 244/2019 distingeix AUTOCONSUM SENSE EXCEDENTS (amb sistema antiabocament) i AMB EXCEDENTS, que pot estar ACOLLIT A COMPENSACIÓ (font renovable, potència total ≤ 100 kW, contracte únic de consum i serveis auxiliars; els excedents es descompten de la factura mensual) o NO ACOLLIT (venda al mercat). L'AUTOCONSUM COL·LECTIU reparteix l'energia entre diversos consumidors mitjançant COEFICIENTS DE REPARTIMENT (fixos o variables) signats per tots i comunicats a la distribuïdora. Per alimentar les escoles a través de la xarxa és una INSTAL·LACIÓ PROPERA A TRAVÉS DE XARXA (art. 3): connectada en baixa tensió al mateix CENTRE DE TRANSFORMACIÓ, a una distància inferior a 500 M (ampliada a 2.000 m per a fotovoltaiques en cobertes) o a la mateixa referència cadastral. La instal·lació de 100 kW requereix projecte, inscripció al registre d'autoconsum i, si escau, permís d'accés i connexió.",
+   "sources": [
+    "RD244_2019",
+    "L24_2013"
+   ]
+  },
+  {
+   "id": "c-t130-reactiva-bateria",
+   "theme": 130,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Compensació d'energia reactiva en un equipament",
+   "context": "Un poliesportiu municipal de Cornellà amb peatge 3.0TD té una demanda de 80 kW amb un factor de potència mitjà de 0,82 inductiu. A la factura apareix un recàrrec per energia reactiva cada mes i el maxímetre registra en període P1 demandes de 95 kW, superiors a la potència contractada de 85 kW.",
+   "prompt": "Expliqueu: a) quan es factura l'energia reactiva i a quin preu; b) el càlcul de la bateria de condensadors per passar a un factor de potència de 0,98; c) com funcionen el maxímetre i els excessos de potència i quines decisions convé prendre.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Reactiva facturable en 3.0TD i superiors quan supera el 33 % de l'activa (cos φ < 0,95), excepte en P6; preu més alt per a cos φ < 0,80",
+     "weight": 12,
+     "keywords": [
+      [
+       "33 %",
+       "33%"
+      ],
+      [
+       "0,95"
+      ],
+      [
+       "0,80"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Calcula Q = P·(tg φ1 − tg φ2) = 80·(0,698 − 0,203) ≈ 39,6 kvar → bateria automàtica d'uns 40 kvar",
+     "weight": 14,
+     "keywords": [
+      [
+       "tg",
+       "tan"
+      ],
+      [
+       "0,698",
+       "0,70"
+      ],
+      [
+       "0,203",
+       "0,20"
+      ],
+      [
+       "39,6",
+       "40 kvar"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Maxímetre: registra la potència màxima quart-horària; si se supera la contractada es factura el terme d'excessos de potència per període (Circular CNMC 3/2020)",
+     "weight": 10,
+     "keywords": [
+      [
+       "maximetre"
+      ],
+      [
+       "quart",
+       "15 minuts"
+      ],
+      [
+       "excessos"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Decisió: estudiar la corba de càrrega i ajustar la potència contractada per període (P1 ≤ ... ≤ P6) o reduir puntes",
+     "weight": 9,
+     "keywords": [
+      [
+       "optimitz",
+       "ajustar"
+      ],
+      [
+       "corba de carrega"
+      ],
+      [
+       "periode"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ENERGIA REACTIVA es factura en els peatges de més de 15 kW (3.0TD, 6.xTD) a tots els períodes excepte el P6, quan l'energia reactiva supera el 33 % de l'energia activa consumida en el període, és a dir, quan el FACTOR DE POTÈNCIA és inferior a 0,95. El preu fixat per l'Ordre ministerial és de 0,041554 €/kvarh per a 0,80 ≤ cos φ < 0,95 i de 0,062332 €/kvarh per a cos φ < 0,80. Amb cos φ = 0,82, el poliesportiu paga el recàrrec cada mes. La reactiva no produeix treball útil però carrega les línies, augmenta les pèrdues i les caigudes de tensió.\nb) La potència reactiva de compensació és Qc = P · (tg φ1 − tg φ2). cos φ1 = 0,82 → tg φ1 = 0,698; cos φ2 = 0,98 → tg φ2 = 0,203. Qc = 80 × (0,698 − 0,203) = 80 × 0,495 ≈ 39,6 kvar. S'instal·laria una BATERIA AUTOMÀTICA DE CONDENSADORS d'uns 40 kvar amb esglaons i regulador, a la capçalera, amb filtres de rebuig si hi ha harmònics (variadors, LED), i evitant sobrecompensar (factor capacitiu en hores de baixa càrrega).\nc) El MAXÍMETRE registra la POTÈNCIA MÀXIMA DEMANADA en cada període tarifari, integrada en intervals QUART-HORARIS. Si la demanda supera la contractada, la Circular CNMC 3/2020 aplica un TERME D'EXCESSOS DE POTÈNCIA per període, proporcional a l'excés (en punts de mesura tipus 4 i 5, sobre la diferència entre la potència demandada i la contractada). Amb 95 kW de demanda en P1 i 85 kW contractats, l'excés es repeteix. Convé analitzar la CORBA DE CÀRREGA de la distribuïdora i AJUSTAR LES POTÈNCIES CONTRACTADES per període (respectant P1 ≤ P2 ≤ … ≤ P6), o reduir puntes desplaçant càrregues, i amortitzar la bateria amb l'estalvi de reactiva.",
+   "sources": [
+    "L24_2013"
+   ]
+  },
+  {
+   "id": "c2-t130-optimitzacio-potencia",
+   "theme": 130,
+   "block": 11,
+   "maxPoints": 45,
+   "title": "Optimització de potències contractades amb dades quart-horàries",
+   "context": "L'oficina d'energia de Cornellà analitza 20 subministraments 2.0TD d'escoles amb 15 kW contractats a P1 i P2, que tenen demandes màximes reals de 7 kW en punta i 4 kW en vall, i un subministrament 3.0TD d'una biblioteca amb una potència contractada uniforme de 60 kW en tots els períodes, tot i que la demanda en estiu en P1 és de 45 kW i a l'hivern és de 30 kW.",
+   "prompt": "Expliqueu: a) els períodes horaris dels peatges 2.0TD i 3.0TD; b) com s'han d'optimitzar les potències de les escoles i de la biblioteca i quines limitacions hi ha per modificar-les; c) quins sistemes de mesura i control del consum caldria implantar.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "2.0TD: energia P1 punta (10-14 i 18-22 h laborables), P2 pla, P3 vall (0-8 h i caps de setmana); potència P1 i P2. 3.0TD: sis períodes segons temporada (alta, mitjana alta, mitjana, baixa)",
+     "weight": 12,
+     "keywords": [
+      [
+       "punta"
+      ],
+      [
+       "vall"
+      ],
+      [
+       "sis periodes",
+       "6 periodes"
+      ],
+      [
+       "temporada"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Optimització: ajustar la potència a la demanda real amb marge (escoles a ~8 kW P1 / 5 kW P2), biblioteca per període amb P1 ≤ P2 ≤ … ≤ P6",
+     "weight": 13,
+     "keywords": [
+      [
+       "demanda real"
+      ],
+      [
+       "marge"
+      ],
+      [
+       "p1 ≤",
+       "p1<=",
+       "creixent"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Limitacions: modificació gratuïta un cop l'any amb el peatge vigent (12 mesos entre canvis), drets d'escomesa/enganxada en augmentar i comprovació del butlletí (CIE)",
+     "weight": 10,
+     "keywords": [
+      [
+       "12 mesos",
+       "un cop l'any"
+      ],
+      [
+       "drets"
+      ],
+      [
+       "butlleti",
+       "cie"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesura: telemesura dels comptadors intel·ligents, plataforma de gestió energètica, submesura per usos i alarmes",
+     "weight": 10,
+     "keywords": [
+      [
+       "telemesura",
+       "comptador intel·ligent",
+       "comptador intelligent"
+      ],
+      [
+       "plataforma"
+      ],
+      [
+       "submesura"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons la Circular CNMC 3/2020, el peatge 2.0TD té tres PERÍODES D'ENERGIA en dies laborables: P1 PUNTA (10-14 h i 18-22 h), P2 PLA (8-10 h, 14-18 h i 22-24 h) i P3 VALL (0-8 h i tot el dia els caps de setmana i festius nacionals), i dos PERÍODES DE POTÈNCIA (P1 punta-pla i P2 vall). El 3.0TD té SIS PERÍODES d'energia i de potència que depenen de la TEMPORADA (alta, mitjana alta, mitjana i baixa, segons el mes) i de l'hora, amb P6 en hores nocturnes i caps de setmana.\nb) Les escoles tenen 15 kW contractats per a demandes de 7 i 4 kW: es poden reduir a uns 8 kW en P1 i 5 kW en P2, amb un MARGE de seguretat per a puntes, perquè en 2.0TD el limitador del comptador talla el subministrament si se supera. En la biblioteca 3.0TD, s'ha d'ajustar cada període a la demanda màxima prevista (p. ex. 47 kW en P1-P2 i potències iguals o més altes en els períodes successius, respectant P1 ≤ P2 ≤ … ≤ P6), avaluant el cost dels excessos enfront de l'estalvi en el terme fix. LIMITACIONS: la normativa permet canviar la potència sense cost dels peatges un cop cada 12 MESOS (amb excepcions temporals), els AUGMENTS poden comportar drets d'extensió, d'accés i d'enganxada i requerir un CERTIFICAT D'INSTAL·LACIÓ elèctrica que admeti la potència.\nc) Caldria aprofitar la TELEMESURA dels comptadors intel·ligents (corbes quart-horàries de la distribuïdora), una PLATAFORMA DE GESTIÓ ENERGÈTICA municipal que centralitzi factures i lectures, SUBMESURA per usos (climatització, enllumenat, ACS) als edificis grans, ALARMES de consums fora d'horari i indicadors (kWh/m², kWh/usuari), dins del pla d'estalvi i de la comptabilitat energètica municipal.",
+   "sources": [
+    "L24_2013"
    ]
   }
  ]
