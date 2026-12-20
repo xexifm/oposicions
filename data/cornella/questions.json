@@ -23042,6 +23042,966 @@
    "explain": "L'art. 3.g del RD 244/2019 considera instal·lacions pròximes a través de la xarxa les connectades a la XARXA DE BAIXA TENSIÓ DERIVADA DEL MATEIX CENTRE DE TRANSFORMACIÓ, les situades en la mateixa referència cadastral i les connectades a menys de 500 m dels consumidors.",
    "source": "RD244_2019",
    "article": "Art. 3.g RD 244/2019"
+  },
+  {
+   "id": "t137q11",
+   "theme": 137,
+   "block": 11,
+   "q": "Segons la IT 2.2.2.4 del RITE, la prova de resistència mecànica dels circuits primaris solars es fa a una pressió d'una vegada i mitja la màxima de treball, amb un mínim de:",
+   "options": [
+    "6 bar",
+    "1,5 bar",
+    "10 bar",
+    "3 bar"
+   ],
+   "correct": 3,
+   "explain": "La IT 2.2.2.4 del RITE fixa per als CIRCUITS PRIMARIS DE LES INSTAL·LACIONS SOLARS una pressió de prova d'1,5 vegades la pressió màxima de treball, AMB UN MÍNIM DE 3 BAR, comprovant les línies de seguretat; per als circuits de calefacció i aigua refrigerada el mínim és de 6 bar.",
+   "source": "RITE",
+   "article": "IT 2.2.2.4 RITE"
+  },
+  {
+   "id": "t137q12",
+   "theme": 137,
+   "block": 11,
+   "q": "En una instal·lació solar tèrmica, els captadors de tubs de buit, respecte dels plans vidrats, es caracteritzen per:",
+   "options": [
+    "Tenir menys pèrdues a temperatures altes",
+    "Ser més barats i més pesants que els plans",
+    "No necessitar cap fluid caloportador",
+    "No poder treballar durant els mesos d'hivern"
+   ],
+   "correct": 0,
+   "explain": "Els CAPTADORS DE TUBS DE BUIT redueixen les PÈRDUES PER CONVECCIÓ i conducció gràcies al buit entre l'absorbidor i el vidre, cosa que els dona millor rendiment a TEMPERATURES DE TREBALL ALTES o amb poca radiació, però solen ser més cars que els plans.",
+   "source": "CTE",
+   "article": "Solar tèrmica (captadors)"
+  },
+  {
+   "id": "t137q13",
+   "theme": 137,
+   "block": 11,
+   "q": "La funció del vas d'expansió en el circuit primari d'una instal·lació solar tèrmica és:",
+   "options": [
+    "Emmagatzemar l'aigua calenta per al consum",
+    "Absorbir les dilatacions del fluid",
+    "Separar el circuit primari del secundari",
+    "Regular el cabal de la bomba de circulació"
+   ],
+   "correct": 1,
+   "explain": "El VAS D'EXPANSIÓ absorbeix les VARIACIONS DE VOLUM del fluid caloportador degudes als canvis de temperatura (fins i tot l'evaporació en estancament), mantenint la pressió del circuit tancat dins dels límits i evitant que actuï la vàlvula de seguretat.",
+   "source": "CTE",
+   "article": "Solar tèrmica (seguretat)"
+  },
+  {
+   "id": "t137q14",
+   "theme": 137,
+   "block": 11,
+   "q": "En instal·lacions solars tèrmiques, un dissipador de calor s'instal·la per:",
+   "options": [
+    "Augmentar la temperatura de l'acumulador a l'hivern",
+    "Substituir el sistema auxiliar de suport",
+    "Evitar sobreescalfaments per excés de producció",
+    "Reduir el cabal del circuit secundari"
+   ],
+   "correct": 2,
+   "explain": "El DISSIPADOR (aerotermo o similar) evacua l'excedent de calor quan la PRODUCCIÓ SOLAR SUPERA EL CONSUM (estiu, vacances escolars), evitant SOBREESCALFAMENTS, degradació del fluid i actuacions de la vàlvula de seguretat; també es poden tapar captadors o drenar el circuit.",
+   "source": "CTE",
+   "article": "Solar tèrmica (sobreescalfament)"
+  },
+  {
+   "id": "t137q15",
+   "theme": 137,
+   "block": 11,
+   "q": "Segons la normativa de prevenció de la legionel·losi, l'aigua dels acumuladors finals d'ACS s'ha de mantenir com a mínim a:",
+   "options": [
+    "45 °C",
+    "50 °C",
+    "38 °C",
+    "60 °C"
+   ],
+   "correct": 3,
+   "explain": "La normativa de prevenció de la LEGIONEL·LOSI (RD 487/2022) exigeix que l'ACS dels ACUMULADORS FINALS es mantingui a 60 °C com a mínim i que arribi als punts terminals a almenys 50 °C; per això la solar tèrmica necessita sistemes de suport i de tractament tèrmic.",
+   "source": "RD487_2022",
+   "article": "RD 487/2022 (ACS)"
+  },
+  {
+   "id": "t137q16",
+   "theme": 137,
+   "block": 11,
+   "q": "En una instal·lació solar tèrmica de circulació forçada, la bomba del circuit primari s'atura quan:",
+   "options": [
+    "La diferència captador-acumulador és petita",
+    "La temperatura exterior supera els 25 °C",
+    "L'acumulador està per sota dels 40 °C",
+    "Hi ha consum d'aigua calenta als punts"
+   ],
+   "correct": 0,
+   "explain": "El CONTROL DIFERENCIAL activa la bomba quan la temperatura del captador supera la de l'acumulador en uns quants graus (p. ex. 5-7 °C) i l'ATURA QUAN AQUESTA DIFERÈNCIA ÉS PETITA (2-3 °C), per evitar extreure calor de l'acumulador cap als captadors.",
+   "source": "CTE",
+   "article": "Solar tèrmica (control)"
+  },
+  {
+   "id": "t137q17",
+   "theme": 137,
+   "block": 11,
+   "q": "El fluid caloportador amb anticongelant del primari solar s'ha de revisar periòdicament perquè:",
+   "options": [
+    "Augmenta de volum de manera permanent",
+    "Es degrada amb la calor i perd protecció",
+    "Es converteix en aigua potable",
+    "Redueix la pressió de la xarxa d'aigua freda"
+   ],
+   "correct": 1,
+   "explain": "El fluid amb glicol del circuit primari es DEGRADA amb les TEMPERATURES ALTES i l'estancament (acidificació, pèrdua del punt de congelació), cosa que redueix la PROTECCIÓ CONTRA GELADES i la corrosió; cal comprovar-ne periòdicament la densitat i el pH.",
+   "source": "CTE",
+   "article": "Solar tèrmica (manteniment)"
+  },
+  {
+   "id": "t137q18",
+   "theme": 137,
+   "block": 11,
+   "q": "En el DB HE 4, la contribució mínima d'energia renovable per a l'ACS es pot cobrir amb:",
+   "options": [
+    "Exclusivament captadors solars plans",
+    "Calderes de gasoil d'alt rendiment",
+    "Qualsevol energia renovable o residual",
+    "Escalfadors elèctrics instantanis"
+   ],
+   "correct": 2,
+   "explain": "El DB HE 4 (RD 732/2019) és TECNOLÒGICAMENT NEUTRE: la contribució mínima per a ACS (en general el 70 %, o el 60 % per a demandes inferiors a 5.000 l/dia) es pot cobrir amb solar tèrmica, bombes de calor amb SPF suficient, biomassa o energia residual.",
+   "source": "CTE",
+   "article": "DB HE 4"
+  },
+  {
+   "id": "t137q19",
+   "theme": 137,
+   "block": 11,
+   "q": "En una instal·lació solar tèrmica, l'acumulador s'ha de dissenyar per afavorir l'estratificació, que consisteix a:",
+   "options": [
+    "Barrejar tota l'aigua a una temperatura uniforme",
+    "Escalfar només la part inferior del dipòsit",
+    "Mantenir el dipòsit sempre buit durant l'estiu",
+    "Tenir l'aigua calenta a dalt i la freda a baix"
+   ],
+   "correct": 3,
+   "explain": "L'ESTRATIFICACIÓ consisteix a mantenir l'AIGUA CALENTA A LA PART SUPERIOR i la FREDA A LA PART INFERIOR de l'acumulador; així l'aigua que torna als captadors és la més freda (millor rendiment) i el consum agafa la més calenta. Per això s'usen acumuladors verticals.",
+   "source": "CTE",
+   "article": "Solar tèrmica (acumulació)"
+  },
+  {
+   "id": "t137q20",
+   "theme": 137,
+   "block": 11,
+   "q": "La radiació solar que arriba a una superfície a l'exterior de l'atmosfera i que s'utilitza com a referència és la constant solar, d'aproximadament:",
+   "options": [
+    "1.361 W/m²",
+    "1.000 W/m²",
+    "500 W/m²",
+    "2.500 W/m²"
+   ],
+   "correct": 0,
+   "explain": "La CONSTANT SOLAR, irradiància a l'exterior de l'atmosfera perpendicular als raigs, és d'uns 1.361 W/m² (sovint s'arrodoneix a 1.367); a la superfície terrestre, amb cel clar, arriben uns 1.000 W/m², valor que s'utilitza com a referència en les proves.",
+   "source": "CTE",
+   "article": "Radiació solar"
+  },
+  {
+   "id": "t138q11",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, en edificis nous la capacitat mínima d'emmagatzematge de biocombustibles sòlids ha de cobrir el consum de:",
+   "options": [
+    "7 dies",
+    "15 dies",
+    "30 dies",
+    "3 dies"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.3.4.1.4 del RITE exigeix que en EDIFICIS NOUS la CAPACITAT MÍNIMA D'EMMAGATZEMATGE de biocombustibles sigui suficient per cobrir el CONSUM DE 15 DIES, i que es prevegi un procediment de buidatge per a manteniment o risc d'incendi.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t138q12",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, només amb envasos o dipòsits es poden resoldre les instal·lacions de biomassa de potència fins a 70 kW o amb una capacitat d'emmagatzematge de fins a:",
+   "options": [
+    "10 tones",
+    "1 tona",
+    "5 tones",
+    "20 tones"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.3.4.1.4 del RITE permet que les instal·lacions de potència útil ≤ 70 kW o amb capacitat d'emmagatzematge ≤ 5 TONES tinguin com a mínim ENVASOS O DIPÒSITS; la resta han d'incloure un lloc específic d'emmagatzematge (sitja o magatzem).",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t138q13",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, en edificis nous el magatzem de biocombustible sòlid i la sala de màquines han d'estar:",
+   "options": [
+    "Al mateix local sense separació",
+    "A la coberta de l'edifici",
+    "Sempre soterrats",
+    "En locals diferents"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.3.4.1.4 del RITE exigeix que en EDIFICIS NOUS el lloc d'emmagatzematge de biocombustible i la sala de màquines estiguin en LOCALS DIFERENTS, amb elements a les obertures de transport que evitin la propagació d'un incendi entre tots dos.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t138q14",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, en instal·lacions existents reformades on no es poden fer dos locals, el dipòsit de biomassa ha d'estar a una distància de la caldera superior a:",
+   "options": [
+    "0,7 m",
+    "0,3 m",
+    "1,5 m",
+    "3 m"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.3.4.1.4 del RITE disposa que, en instal·lacions EXISTENTS que es reformin i on no es pugui fer la divisió en dos locals, el DIPÒSIT d'emmagatzematge estigui a una DISTÀNCIA DE LA CALDERA SUPERIOR A 0,7 M, amb una paret de protecció entre generador i magatzem.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t138q15",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, dins del magatzem de biocombustible sòlid:",
+   "options": [
+    "Hi ha d'haver enllumenat de 500 lux",
+    "No es permeten instal·lacions elèctriques",
+    "Cal instal·lar preses de corrent estanques",
+    "S'hi ha de situar el quadre de la caldera"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.3.4.1.4 del RITE PROHIBEIX LES INSTAL·LACIONS ELÈCTRIQUES DINS DEL MAGATZEM de biocombustible (risc d'explosió per pols), exigeix parets i portes capaces de suportar la pressió del combustible i presa de terra en els sistemes de transport pneumàtic.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t138q16",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, quan s'utilitza un sistema pneumàtic per transportar la biomassa, ha de disposar de:",
+   "options": [
+    "Vàlvula de seguretat de 3 bar",
+    "Detector de monòxid de carboni",
+    "Presa de terra",
+    "Doble paret metàl·lica"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.3.4.1.4 del RITE exigeix que el SISTEMA PNEUMÀTIC de transport de la biomassa tingui PRESA DE TERRA, per evitar descàrregues electrostàtiques que podrien inflamar la pols, i fixa condicions addicionals per als sistemes pneumàtics d'ompliment.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
+  },
+  {
+   "id": "t138q17",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 3 del RITE, l'accés a l'interior de les sitges de biomassa sòlida està prohibit al personal:",
+   "options": [
+    "Que no sigui de l'empresa subministradora",
+    "Menor de 25 anys d'edat",
+    "Que no tingui el carnet d'instal·lador de gas",
+    "No format en treballs en espais confinats ni autoritzat"
+   ],
+   "correct": 3,
+   "explain": "La IT 3 del RITE PROHIBEIX L'ACCÉS a l'interior de les SITGES DE BIOMASSA SÒLIDA al personal NO FORMAT en prevenció de riscos per a treballs en ESPAIS CONFINATS i no autoritzat pel titular, i obliga a senyalitzar-ho (risc d'atmosferes amb CO i manca d'oxigen).",
+   "source": "RITE",
+   "article": "IT 3 RITE"
+  },
+  {
+   "id": "t138q18",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 3 del RITE, la comprovació i neteja del circuit de fums i xemeneies de les calderes de biomassa s'ha de fer amb una periodicitat:",
+   "options": [
+    "Mensual (si escau)",
+    "Cada dos anys",
+    "Cada cinc anys",
+    "Només en la inspecció periòdica"
+   ],
+   "correct": 0,
+   "explain": "La taula de manteniment preventiu de la IT 3 del RITE assigna periodicitat MENSUAL (m) a la comprovació i neteja, si escau, del CIRCUIT DE FUMS, conductes i xemeneies de les CALDERES DE BIOMASSA, i a la revisió dels elements de seguretat d'aquestes instal·lacions.",
+   "source": "RITE",
+   "article": "IT 3 RITE"
+  },
+  {
+   "id": "t138q19",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons el RITE, la biomassa llenyosa inclou, entre d'altres:",
+   "options": [
+    "La palla i el miscanthus",
+    "Els pèl·lets i les briquetes de fusta",
+    "Els pinyols d'oliva i la pellofa",
+    "Les closques de fruits secs"
+   ],
+   "correct": 1,
+   "explain": "Les definicions del RITE distingeixen la BIOMASSA LLENYOSA (arbres, arbusts i mates: fusta en tronc, estella, PÈL·LETS, BRIQUETES i serradures) de la BIOMASSA NO LLENYOSA (palla, miscanthus, canya, pinyols, gra, closques de fruits secs).",
+   "source": "RITE",
+   "article": "RITE, definicions"
+  },
+  {
+   "id": "t138q20",
+   "theme": 138,
+   "block": 11,
+   "q": "Segons la IT 1.2.4.1.2.2 del RITE, els generadors de biomassa queden exclosos de l'obligació de fraccionar la potència en dos o més generadors quan es superen:",
+   "options": [
+    "70 kW",
+    "1.000 kW",
+    "400 kW",
+    "200 kW"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.2.4.1.2.2 del RITE obliga a instal·lar dos o més generadors quan la potència de les centrals de combustible líquid o gasós SUPERA 400 KW, però n'EXCLOU els generadors alimentats per BIOMASSA i altres combustibles de recuperació.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1.2.2 RITE"
+  },
+  {
+   "id": "t139q11",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 07 del RD 919/2006, les instal·lacions comunes de gas requereixen projecte quan la seva potència útil supera:",
+   "options": [
+    "70 kW",
+    "500 kW",
+    "5.000 kW",
+    "2.000 kW"
+   ],
+   "correct": 3,
+   "explain": "La ITC-ICG 07 del RD 919/2006 exigeix PROJECTE per a les instal·lacions INDIVIDUALS de potència útil superior a 70 kW i per a les INSTAL·LACIONS COMUNES i les ACOMETIDES INTERIORS de més de 2.000 KW; la resta es documenten amb certificat de l'empresa instal·ladora.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07"
+  },
+  {
+   "id": "t139q12",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 07, en la inspecció periòdica d'una instal·lació alimentada des de xarxa de fins a 70 kW, s'inspecciona:",
+   "options": [
+    "Des de la clau d'usuari fins als aparells, inclosos",
+    "Només el comptador i la clau d'edifici",
+    "Des de la clau d'edifici fins als aparells, exclosos",
+    "Únicament els aparells de cuina"
+   ],
+   "correct": 0,
+   "explain": "La ITC-ICG 07, apartat 4.1, preveu INSPECCIONS cada cinc anys; en instal·lacions DE FINS A 70 KW la inspecció comprèn DES DE LA CLAU D'USUARI FINS ALS APARELLS DE GAS, INCLOSOS, i en les de més de 70 kW o centralitzades, des de la clau d'edifici fins a la connexió dels aparells, exclosos.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07, apt. 4.1"
+  },
+  {
+   "id": "t139q13",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 07, en instal·lacions centralitzades de calefacció de més de 70 kW, la inspecció periòdica comprèn:",
+   "options": [
+    "Des de la clau d'usuari fins als aparells, inclosos",
+    "Des de la clau d'edifici fins a la connexió dels aparells, exclosos",
+    "Només la sala de calderes i la xemeneia",
+    "Exclusivament la línia de distribució exterior"
+   ],
+   "correct": 1,
+   "explain": "La ITC-ICG 07, apartat 4.1, disposa que en les INSTAL·LACIONS CENTRALITZADES DE CALEFACCIÓ i en les de més de 70 kW la inspecció comprèn DES DE LA CLAU D'EDIFICI FINS A LA CONNEXIÓ DELS APARELLS, EXCLOSOS (els generadors es revisen d'acord amb el RITE).",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07, apt. 4.1"
+  },
+  {
+   "id": "t139q14",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 08, l'evacuació dels productes de la combustió s'ha de fer, amb caràcter general:",
+   "options": [
+    "Per façana en tots els casos",
+    "A través del celobert",
+    "Per coberta",
+    "Per la xarxa de ventilació"
+   ],
+   "correct": 2,
+   "explain": "La ITC-ICG 08 del RD 919/2006 estableix que, amb caràcter general, l'EVACUACIÓ DELS PRODUCTES DE LA COMBUSTIÓ s'ha de fer PER COBERTA; excepcionalment s'admet per façana en aparells estancs o de tir forçat de potència útil ≤ 70 kW en edificis existents, en les condicions de la UNE 60670.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 08"
+  },
+  {
+   "id": "t139q15",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 08, les sales de calderes de gas de potència útil superior a 70 kW han de complir els requisits de seguretat de la norma:",
+   "options": [
+    "UNE 60670",
+    "UNE 23500",
+    "UNE 157001",
+    "UNE 60601"
+   ],
+   "correct": 3,
+   "explain": "La ITC-ICG 08 del RD 919/2006 remet, per a les instal·lacions de CALDERES A GAS DE POTÈNCIA ÚTIL SUPERIOR A 70 KW, als requisits de seguretat dels locals que les alberguen de la norma UNE 60601; les instal·lacions receptores fins a 5 bar es regeixen per la UNE 60670.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 08"
+  },
+  {
+   "id": "t139q16",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 11, la norma UNE 60670 regula les instal·lacions receptores de gas amb una pressió màxima d'operació (MOP):",
+   "options": [
+    "Inferior o igual a 5 bar",
+    "Superior a 16 bar",
+    "Entre 16 i 40 bar",
+    "Inferior o igual a 0,05 bar"
+   ],
+   "correct": 0,
+   "explain": "La norma UNE 60670, a la qual remeten les ITC-ICG 07 i 11, regula les INSTAL·LACIONS RECEPTORES DE GAS amb una PRESSIÓ MÀXIMA D'OPERACIÓ (MOP) INFERIOR O IGUAL A 5 BAR; per a pressions superiors s'apliquen les UNE 60620.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 11"
+  },
+  {
+   "id": "t139q17",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 07, el titular d'una instal·lació de GLP no alimentada des de xarxa de distribució ha d'encarregar la revisió de la instal·lació i els aparells:",
+   "options": [
+    "Cada any a la distribuïdora",
+    "Cada cinc anys a una empresa instal·ladora",
+    "Cada deu anys a un organisme de control",
+    "Només quan canviï de subministrador"
+   ],
+   "correct": 1,
+   "explain": "La ITC-ICG 07, apartat 4.2, obliga els titulars d'instal·lacions NO ALIMENTADES DES DE XARXES de distribució a fer una REVISIÓ cada CINC ANYS per una empresa instal·ladora habilitada, des de la clau d'usuari fins als aparells, inclosos, si la potència és ≤ 70 kW.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07, apt. 4.2"
+  },
+  {
+   "id": "t139q18",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 07, en una inspecció periòdica, el termini per corregir les faltes d'estanquitat considerades anomalies secundàries és de:",
+   "options": [
+    "Un mes natural",
+    "Tres dies hàbils",
+    "Quinze dies hàbils",
+    "Sis mesos"
+   ],
+   "correct": 2,
+   "explain": "La ITC-ICG 07, apartat 4.1, disposa que si es detecta una ANOMALIA PRINCIPAL que no es pot corregir en el moment s'ha d'interrompre el subministrament i precintar, i que per a les FALTES D'ESTANQUITAT considerades ANOMALIES SECUNDÀRIES es dona un termini de QUINZE DIES HÀBILS per corregir-les.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07, apt. 4.1"
+  },
+  {
+   "id": "t139q19",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 09, els instal·ladors de gas de categoria C poden actuar en:",
+   "options": [
+    "Instal·lacions comunes de qualsevol potència",
+    "Xarxes de distribució en alta pressió",
+    "Plantes satèl·lit de GNL",
+    "Instal·lacions individuals"
+   ],
+   "correct": 3,
+   "explain": "La ITC-ICG 09 i la ITC-ICG 07 preveuen que les INSTAL·LACIONS INDIVIDUALS les poden fer instal·ladors de categories A, B o C, mentre que les INSTAL·LACIONS COMUNES requereixen instal·ladors de categoria A o B.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 07 i 09"
+  },
+  {
+   "id": "t139q20",
+   "theme": 139,
+   "block": 12,
+   "q": "Segons la ITC-ICG 03, els centres d'emmagatzematge i distribució d'envasos de GLP han de ser inspeccionats per un organisme de control:",
+   "options": [
+    "Cada dos anys",
+    "Cada cinc anys",
+    "Cada any",
+    "Cada deu anys"
+   ],
+   "correct": 0,
+   "explain": "La ITC-ICG 03 del RD 919/2006 fa responsable el titular del CENTRE D'EMMAGATZEMATGE d'envasos de GLP que sigui inspeccionat CADA DOS ANYS per un ORGANISME DE CONTROL, que comprova que no se'n sobrepassa la capacitat total i que es compleixen les condicions de seguretat.",
+   "source": "RD919_2006",
+   "article": "ITC-ICG 03"
+  },
+  {
+   "id": "t140q11",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la taula 1.4.1.1 del RITE, la temperatura operativa de disseny a l'hivern per a activitat sedentària és:",
+   "options": [
+    "Entre 23 i 25 °C",
+    "Entre 21 i 23 °C",
+    "Entre 18 i 20 °C",
+    "Entre 24 i 26 °C"
+   ],
+   "correct": 1,
+   "explain": "La taula 1.4.1.1 de la IT 1.1.4.1.2 del RITE fixa per a activitat sedentària (1,2 met) a l'HIVERN una temperatura operativa de 21 A 23 °C amb humitat relativa del 40 al 50 %, i a l'estiu de 23 a 25 °C amb el 45 al 60 %.",
+   "source": "RITE",
+   "article": "IT 1.1.4.1.2 RITE"
+  },
+  {
+   "id": "t140q12",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la taula 1.4.1.1 del RITE, la humitat relativa de disseny a l'estiu ha d'estar entre:",
+   "options": [
+    "40 % i 50 %",
+    "30 % i 70 %",
+    "45 % i 60 %",
+    "50 % i 80 %"
+   ],
+   "correct": 2,
+   "explain": "La taula 1.4.1.1 del RITE fixa per a l'ESTIU una HUMITAT RELATIVA del 45 AL 60 % (temperatura operativa de 23 a 25 °C) i per a l'hivern del 40 al 50 % (21 a 23 °C), per a persones amb activitat sedentària.",
+   "source": "RITE",
+   "article": "IT 1.1.4.1.2 RITE"
+  },
+  {
+   "id": "t140q13",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.1.2 del RITE, la temperatura de l'aire dels locals de piscines climatitzades s'ha de mantenir per sobre de la de l'aigua del vas entre 1 i 2 °C, amb un màxim de:",
+   "options": [
+    "28 °C",
+    "32 °C",
+    "26 °C",
+    "30 °C"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.1.4.1.2 del RITE disposa que la temperatura seca de l'aire dels locals de PISCINES CLIMATITZADES es mantingui entre 1 i 2 °C per sobre de la de l'aigua del vas, AMB UN MÀXIM DE 30 °C, per limitar l'evaporació i les condensacions.",
+   "source": "RITE",
+   "article": "IT 1.1.4.1.2 RITE"
+  },
+  {
+   "id": "t140q14",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.3.2 del RITE, la temperatura de l'aigua de les piscines climatitzades (no terapèutiques) ha d'estar entre:",
+   "options": [
+    "24 °C i 30 °C",
+    "20 °C i 24 °C",
+    "28 °C i 34 °C",
+    "26 °C i 28 °C"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.1.4.3.2 del RITE fixa la temperatura de l'AIGUA de les PISCINES CLIMATITZADES entre 24 I 30 °C segons l'ús principal (excloses les terapèutiques), mesurada al centre a uns 20 cm sota la làmina d'aigua i amb una tolerància de ±1,5 °C.",
+   "source": "RITE",
+   "article": "IT 1.1.4.3.2 RITE"
+  },
+  {
+   "id": "t140q15",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la taula 1.4.2.1 del RITE, el cabal mínim d'aire exterior per persona per a la categoria IDA 1 és:",
+   "options": [
+    "12,5 dm³/s",
+    "20 dm³/s",
+    "8 dm³/s",
+    "5 dm³/s"
+   ],
+   "correct": 1,
+   "explain": "La taula 1.4.2.1 del RITE fixa els CABALS D'AIRE EXTERIOR per persona: IDA 1 (òptima) 20 dm³/s, IDA 2 (bona) 12,5, IDA 3 (mitjana) 8 i IDA 4 (baixa) 5 dm³/s; on es permet fumar, el doble.",
+   "source": "RITE",
+   "article": "IT 1.1.4.2.3 RITE"
+  },
+  {
+   "id": "t140q16",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la taula 1.4.2.1 del RITE, el cabal mínim d'aire exterior per persona per a la categoria IDA 3 és:",
+   "options": [
+    "12,5 dm³/s",
+    "5 dm³/s",
+    "8 dm³/s",
+    "20 dm³/s"
+   ],
+   "correct": 2,
+   "explain": "La taula 1.4.2.1 del RITE assigna a la categoria IDA 3 (aire de qualitat mitjana: comerços, cinemes, teatres, restaurants, gimnasos...) un cabal de 8 DM³/S PER PERSONA, mentre que IDA 2 (oficines, aules) exigeix 12,5 dm³/s.",
+   "source": "RITE",
+   "article": "IT 1.1.4.2.3 RITE"
+  },
+  {
+   "id": "t140q17",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.2.3 del RITE, en locals on està permès fumar els cabals d'aire exterior han de ser com a mínim:",
+   "options": [
+    "Els mateixos de la taula 1.4.2.1",
+    "Un 25 % superiors als de la taula",
+    "El triple dels de la taula 1.4.2.1",
+    "El doble dels de la taula 1.4.2.1"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.1.4.2.3 del RITE exigeix que en els LOCALS ON ESTIGUI PERMÈS FUMAR els cabals d'aire exterior siguin, com a mínim, EL DOBLE dels de la taula 1.4.2.1, i que les zones de fumadors siguin locals estancs en depressió respecte dels contigus.",
+   "source": "RITE",
+   "article": "IT 1.1.4.2.3 RITE"
+  },
+  {
+   "id": "t140q18",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.3.1 del RITE, en la preparació de l'ACS no es permet:",
+   "options": [
+    "La barreja directa d'aigua freda amb condensat o vapor de calderes",
+    "L'ús de bombes de calor aerotèrmiques",
+    "La producció instantània amb caldera mixta",
+    "L'ús d'intercanviadors de plaques"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.1.4.3.1 del RITE exigeix complir la normativa de prevenció de la legionel·losi, preveure els tractaments de xoc tèrmic i químic, i NO PERMET preparar ACS mitjançant la BARREJA DIRECTA D'AIGUA FREDA AMB CONDENSAT O VAPOR procedent de calderes.",
+   "source": "RITE",
+   "article": "IT 1.1.4.3.1 RITE"
+  },
+  {
+   "id": "t140q19",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons l'art. 27.2 del RITE, el registre de les operacions de manteniment s'ha de conservar durant un temps no inferior a:",
+   "options": [
+    "Dos anys",
+    "Cinc anys",
+    "Deu anys",
+    "Un any"
+   ],
+   "correct": 1,
+   "explain": "L'art. 27 del RITE exigeix que tota instal·lació tèrmica disposi d'un REGISTRE de les operacions de manteniment i reparacions, que forma part del Llibre de l'edifici, és responsabilitat del titular i s'ha de CONSERVAR DURANT UN TEMPS NO INFERIOR A CINC ANYS.",
+   "source": "RITE",
+   "article": "Art. 27 RITE"
+  },
+  {
+   "id": "t140q20",
+   "theme": 140,
+   "block": 12,
+   "q": "Segons l'art. 26.6 del RITE, el manteniment s'ha de fer sota la direcció d'un tècnic titulat com a director de manteniment quan la potència supera, en calor:",
+   "options": [
+    "70 kW",
+    "400 kW",
+    "5.000 kW",
+    "1.000 kW"
+   ],
+   "correct": 2,
+   "explain": "L'art. 26.6.c del RITE exigeix, en instal·lacions de més de 5.000 KW EN CALOR o 1.000 kW en fred (o solars de més de 400 kW), un contracte de manteniment i que aquest es faci sota la direcció d'un TÈCNIC TITULAT COMPETENT com a DIRECTOR DE MANTENIMENT.",
+   "source": "RITE",
+   "article": "Art. 26.6 RITE"
+  },
+  {
+   "id": "t141q11",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la IT 1.2.4.1.2.2 del RITE, en les centrals de producció de calor de combustible líquid o gasós cal instal·lar dos o més generadors quan la potència útil supera:",
+   "options": [
+    "70 kW",
+    "1.000 kW",
+    "200 kW",
+    "400 kW"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.2.4.1.2.2 del RITE (FRACCIONAMENT DE POTÈNCIA) exigeix DOS O MÉS GENERADORS quan la potència útil nominal SUPERA 400 KW; per sota, si la instal·lació fa calefacció i ACS, es pot usar un únic generador si la demanda d'ACS és igual o superior a l'escaló mínim.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1.2.2 RITE"
+  },
+  {
+   "id": "t141q12",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la IT 1.2.4.1.2.3 del RITE, la regulació dels cremadors alimentats amb combustible gasós ha de ser:",
+   "options": [
+    "Sempre modulant",
+    "D'una sola marxa",
+    "De dues marxes fins a 400 kW",
+    "Lliure segons el fabricant"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.2.4.1.2.3 del RITE exigeix que la REGULACIÓ DELS CREMADORS de COMBUSTIBLE GASÓS sigui SEMPRE MODULANT; per a combustibles líquids de fins a 70 kW s'admet una o dues marxes si està justificat, i modulant per sobre.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1.2.3 RITE"
+  },
+  {
+   "id": "t141q13",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la IT 1.2.4.1.2.2 del RITE, una bomba de calor reversible d'expansió directa amb una sola unitat exterior i diverses interiors es considera:",
+   "options": [
+    "Tants generadors com unitats interiors",
+    "Un únic generador",
+    "Dos generadors (calor i fred)",
+    "Un sistema sense generador"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.2.4.1.2.2 del RITE considera les BOMBES DE CALOR REVERSIBLES D'EXPANSIÓ DIRECTA com un GENERADOR ÚNIC quan consten d'una SOLA UNITAT EXTERIOR i una o diverses unitats interiors; els generadors modulars de gas també compten com un, llevat d'independització hidràulica.",
+   "source": "RITE",
+   "article": "IT 1.2.4.1.2.2 RITE"
+  },
+  {
+   "id": "t141q14",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la IT 4.3.1 del RITE, la inspecció d'eficiència energètica dels sistemes de calefacció i ACS amb generadors de més de 70 kW s'ha de fer cada:",
+   "options": [
+    "2 anys",
+    "5 anys",
+    "4 anys",
+    "10 anys"
+   ],
+   "correct": 2,
+   "explain": "La IT 4.3.1 del RITE fixa que la INSPECCIÓ D'EFICIÈNCIA ENERGÈTICA dels sistemes de calefacció, ventilació i ACS amb generadors de potència útil superior a 70 kW (IT 4.2.1) es faci CADA 4 ANYS; la dels sistemes d'aire condicionat (IT 4.2.2), també cada 4 anys.",
+   "source": "RITE",
+   "article": "IT 4.3.1 RITE"
+  },
+  {
+   "id": "t141q15",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la IT 4.3.3 del RITE, la inspecció de la instal·lació tèrmica completa es fa cada:",
+   "options": [
+    "10 anys",
+    "5 anys",
+    "20 anys",
+    "15 anys"
+   ],
+   "correct": 3,
+   "explain": "La IT 4.3.3 del RITE disposa que la INSPECCIÓ DE LA INSTAL·LACIÓ TÈRMICA COMPLETA (instal·lacions de més de 70 kW amb més de 15 anys d'antiguitat) coincideixi amb la primera inspecció del generador un cop superats els quinze anys i es repeteixi CADA QUINZE ANYS.",
+   "source": "RITE",
+   "article": "IT 4.3.3 RITE"
+  },
+  {
+   "id": "t141q16",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons l'art. 15.1 del RITE, una instal·lació tèrmica de potència en generació de calor o fred superior a 70 kW requereix:",
+   "options": [
+    "Un projecte",
+    "Una memòria tècnica",
+    "Cap documentació",
+    "Una declaració responsable"
+   ],
+   "correct": 0,
+   "explain": "L'art. 15.1 del RITE exigeix PROJECTE quan la potència tèrmica nominal en generació de calor o fred és SUPERIOR A 70 KW; entre 5 i 70 kW n'hi ha prou amb memòria tècnica, i per sota de 5 kW no cal presentar documentació.",
+   "source": "RITE",
+   "article": "Art. 15.1 RITE"
+  },
+  {
+   "id": "t141q17",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons l'art. 15.2 del RITE, quan en un edifici hi ha diversos generadors, la potència per determinar la documentació exigida s'obté:",
+   "options": [
+    "Agafant la del generador més gran",
+    "Sumant les potències dels generadors necessaris per al servei",
+    "Fent la mitjana de les potències",
+    "Agafant només la de calefacció"
+   ],
+   "correct": 1,
+   "explain": "L'art. 15.2 del RITE disposa que, amb MÚLTIPLES GENERADORS de calor, fred o tots dos, la potència a efectes de documentació és la SUMA DE LES POTÈNCIES dels generadors de calor o de fred NECESSARIS PER COBRIR EL SERVEI, sense comptar-hi les reserves.",
+   "source": "RITE",
+   "article": "Art. 15.2 RITE"
+  },
+  {
+   "id": "t141q18",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons l'art. 15.3 del RITE, en les instal·lacions solars tèrmiques la documentació exigida es determina segons la potència:",
+   "options": [
+    "De la superfície de captació en m²",
+    "De la bomba del circuit primari",
+    "De l'equip d'energia de suport",
+    "De l'acumulador expressada en litres"
+   ],
+   "correct": 2,
+   "explain": "L'art. 15.3 del RITE disposa que, en les INSTAL·LACIONS SOLARS TÈRMIQUES, la documentació tècnica de disseny és la que correspon a la POTÈNCIA de l'EQUIP D'ENERGIA DE SUPORT; si no n'hi ha, es calcula a partir de la superfície de captació.",
+   "source": "RITE",
+   "article": "Art. 15.3 RITE"
+  },
+  {
+   "id": "t141q19",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons la IT 4.2.1 del RITE, han de ser inspeccionats periòdicament els sistemes de calefacció i ACS amb generadors de calor de potència útil superior a:",
+   "options": [
+    "20 kW",
+    "400 kW",
+    "1.000 kW",
+    "70 kW"
+   ],
+   "correct": 3,
+   "explain": "La IT 4.2.1 del RITE obliga a inspeccionar periòdicament els sistemes de calefacció i les instal·lacions combinades de calefacció, ventilació i ACS amb GENERADORS DE CALOR de POTÈNCIA ÚTIL SUPERIOR A 70 KW, excloent els destinats únicament a ACS.",
+   "source": "RITE",
+   "article": "IT 4.2.1 RITE"
+  },
+  {
+   "id": "t141q20",
+   "theme": 141,
+   "block": 12,
+   "q": "Segons l'art. 15.1.c del RITE, no cal presentar documentació tècnica per a les instal·lacions de potència en generació de calor o fred inferior a:",
+   "options": [
+    "5 kW",
+    "10 kW",
+    "20 kW",
+    "70 kW"
+   ],
+   "correct": 0,
+   "explain": "L'art. 15.1.c del RITE eximeix de presentar documentació tècnica davant l'òrgan competent les instal·lacions de POTÈNCIA INFERIOR A 5 KW i les de producció d'ACS amb escalfadors instantanis, acumuladors o termos elèctrics, entre d'altres.",
+   "source": "RITE",
+   "article": "Art. 15.1 RITE"
+  },
+  {
+   "id": "t142q11",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 2.2.2.4 del RITE, la prova de resistència mecànica dels circuits tancats d'aigua calenta (fins a 100 °C) es fa a 1,5 vegades la pressió màxima de treball, amb un mínim de:",
+   "options": [
+    "3 bar",
+    "6 bar",
+    "10 bar",
+    "4 bar"
+   ],
+   "correct": 1,
+   "explain": "La IT 2.2.2.4 del RITE fixa per als circuits tancats d'AIGUA REFREDADA O CALENTA fins a 100 °C una pressió de prova d'1,5 VEGADES la pressió màxima efectiva de treball, AMB UN MÍNIM DE 6 BAR; per als circuits d'ACS, el doble de la pressió màxima, amb un mínim de 6 bar.",
+   "source": "RITE",
+   "article": "IT 2.2.2.4 RITE"
+  },
+  {
+   "id": "t142q12",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 2.2.2.4 del RITE, en els circuits d'ACS la pressió de prova de resistència mecànica és:",
+   "options": [
+    "Una vegada i mitja la pressió de treball",
+    "La mateixa pressió de treball",
+    "El doble de la pressió màxima de treball",
+    "Tres vegades la pressió de treball"
+   ],
+   "correct": 2,
+   "explain": "La IT 2.2.2.4 del RITE exigeix en els CIRCUITS D'AIGUA CALENTA SANITÀRIA una pressió de prova equivalent a DUES VEGADES LA PRESSIÓ MÀXIMA efectiva de treball a la temperatura de servei, amb un mínim de 6 bar.",
+   "source": "RITE",
+   "article": "IT 2.2.2.4 RITE"
+  },
+  {
+   "id": "t142q13",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.3.4.1.3 del RITE, la sortida de productes de la combustió per façana ha de distar d'una paret frontal amb finestres almenys:",
+   "options": [
+    "1 m",
+    "2 m",
+    "5 m",
+    "3 m"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.3.4.1.3 del RITE exigeix que la SORTIDA DE PRODUCTES DE LA COMBUSTIÓ diste almenys 3 M d'una PARET FRONTAL AMB FINESTRA o buits de ventilació i 2 m d'una paret frontal sense finestres, a més del que indica la UNE 60670-6.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.3 RITE"
+  },
+  {
+   "id": "t142q14",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.3.4.1.3 del RITE, la sortida de productes de la combustió ha de distar d'una paret frontal sense finestres ni buits almenys:",
+   "options": [
+    "2 m",
+    "3 m",
+    "0,5 m",
+    "1,5 m"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.3.4.1.3 del RITE fixa una distància mínima de 2 M entre la sortida de productes de la combustió i una PARET FRONTAL SENSE FINESTRES ni buits de ventilació, i de 3 m si la paret frontal té finestres o buits.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.3 RITE"
+  },
+  {
+   "id": "t142q15",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.3.4.2 del RITE, el tram que connecta els circuits tancats al dispositiu d'alimentació ha de tenir una vàlvula automàtica d'alleujament de diàmetre mínim:",
+   "options": [
+    "DN 10",
+    "DN 20",
+    "DN 50",
+    "DN 32"
+   ],
+   "correct": 1,
+   "explain": "La IT 1.3.4.2 del RITE exigeix, en el tram que connecta els circuits tancats al dispositiu d'alimentació, una VÀLVULA AUTOMÀTICA D'ALLEUJAMENT de DIÀMETRE MÍNIM DN 20, tarada a la pressió màxima de servei en el punt de connexió més 0,2 a 0,3 bar.",
+   "source": "RITE",
+   "article": "IT 1.3.4.2 RITE"
+  },
+  {
+   "id": "t142q16",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.2.4.2 del RITE, per evitar la congelació de l'aigua en canonades exposades a l'exterior es pot recórrer, entre d'altres tècniques, a:",
+   "options": [
+    "Augmentar el diàmetre de la canonada",
+    "Reduir l'aïllament tèrmic",
+    "Una barreja d'aigua amb anticongelant",
+    "Pintar les canonades de color fosc"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.2.4.2 del RITE preveu, per EVITAR LA CONGELACIÓ en canonades exposades a temperatures inferiors a la de canvi d'estat, l'ús d'una BARREJA D'AIGUA AMB ANTICONGELANT, la circulació del fluid o l'aïllament amb traçat elèctric, entre d'altres.",
+   "source": "RITE",
+   "article": "IT 1.2.4.2 RITE"
+  },
+  {
+   "id": "t142q17",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.3.4 del RITE, les xarxes de conductes d'aire han de disposar de:",
+   "options": [
+    "Filtres absoluts a cada reixeta",
+    "Comportes tallafoc a cada metre",
+    "Humidificadors de vapor de caldera",
+    "Obertures de servei per a la neteja i desinfecció"
+   ],
+   "correct": 3,
+   "explain": "La IT 1.1.4.3.4 del RITE exigeix que les XARXES DE CONDUCTES tinguin OBERTURES DE SERVEI segons la UNE-ENV 12097 per permetre les operacions de NETEJA I DESINFECCIÓ, i que els elements instal·lats siguin desmuntables o accessibles per al manteniment.",
+   "source": "RITE",
+   "article": "IT 1.1.4.3.4 RITE"
+  },
+  {
+   "id": "t142q18",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.1.4.3.3 del RITE, la humectació de l'aire mitjançant injecció directa de vapor de calderes:",
+   "options": [
+    "No es permet, llevat que el vapor tingui qualitat sanitària",
+    "Es permet sempre que la caldera sigui de gas",
+    "És obligatòria en hospitals i llars d'infants",
+    "Només es permet a l'estiu"
+   ],
+   "correct": 0,
+   "explain": "La IT 1.1.4.3.3 del RITE exigeix que l'aigua d'aportació per a humectació o refredament adiabàtic tingui QUALITAT SANITÀRIA i NO PERMET la humectació per INJECCIÓ DIRECTA DE VAPOR DE CALDERES, llevat que el vapor tingui qualitat sanitària.",
+   "source": "RITE",
+   "article": "IT 1.1.4.3.3 RITE"
+  },
+  {
+   "id": "t142q19",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 2.2.2.4 del RITE, els equips i accessoris que no suporten les pressions de prova:",
+   "options": [
+    "S'han de substituir abans de la prova",
+    "S'exclouen de la prova",
+    "Es proven a pressió doble",
+    "Invaliden tota la instal·lació"
+   ],
+   "correct": 1,
+   "explain": "La IT 2.2.2.4 del RITE disposa que els EQUIPS, APARELLS I ACCESSORIS que no suportin les pressions de prova de resistència mecànica QUEDEN EXCLOSOS DE LA PROVA, que es fa després de la prova preliminar d'estanquitat.",
+   "source": "RITE",
+   "article": "IT 2.2.2.4 RITE"
+  },
+  {
+   "id": "t142q20",
+   "theme": 142,
+   "block": 12,
+   "q": "Segons la IT 1.3.4.1.4 del RITE, les parets, el terra i el sostre del magatzem de biocombustible han de:",
+   "options": [
+    "Ser de vidre per poder-hi veure",
+    "Tenir obertures de ventilació a ras de terra",
+    "Impedir les filtracions d'humitat",
+    "Estar revestits de fusta"
+   ],
+   "correct": 2,
+   "explain": "La IT 1.3.4.1.4 del RITE exigeix que les PARETS, el TERRA i el SOSTRE del magatzem de biocombustibles NO PERMETIN FILTRACIONS D'HUMITAT (impermeabilitzant-los si cal), perquè la humitat degrada el combustible i en redueix el poder calorífic.",
+   "source": "RITE",
+   "article": "IT 1.3.4.1.4 RITE"
   }
  ]
 }
