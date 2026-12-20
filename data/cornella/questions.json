@@ -21122,6 +21122,966 @@
    "explain": "La ITC-BT-17, apartat 1.1, situa els DISPOSITIUS GENERALS I INDIVIDUALS DE COMANDAMENT I PROTECCIÓ, en HABITATGES, a una ALTURA entre 1,4 M I 2 M, junt a la porta d'entrada i mai en dormitoris o banys; en locals comercials l'altura mínima és d'1 m.",
    "source": "REBT",
    "article": "ITC-BT-17, apt. 1.1"
+  },
+  {
+   "id": "t125q11",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, la caiguda de tensió màxima en qualsevol circuit des de l'origen fins al punt de recàrrega és:",
+   "options": [
+    "3 %",
+    "5 %",
+    "1,5 %",
+    "6,5 %"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-52, apartat 5, limita la CAIGUDA DE TENSIÓ màxima admissible en qualsevol circuit des del seu origen fins al PUNT DE RECÀRREGA al 5 %; els conductors seran generalment de coure, amb una secció no inferior a 2,5 mm².",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 5"
+  },
+  {
+   "id": "t125q12",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, la secció dels conductors dels circuits de recàrrega no ha de ser inferior a:",
+   "options": [
+    "1,5 mm²",
+    "4 mm²",
+    "2,5 mm²",
+    "6 mm²"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-52, apartat 5, exigeix que els conductors dels circuits de RECÀRREGA siguin generalment de coure amb una SECCIÓ NO INFERIOR A 2,5 MM² (es pot usar alumini en determinades instal·lacions) i que la caiguda de tensió fins al punt de recàrrega no superi el 5 %.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 5"
+  },
+  {
+   "id": "t125q13",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, l'altura mínima d'instal·lació de les preses de corrent i connectors de recàrrega és de:",
+   "options": [
+    "40 cm sobre el terra",
+    "80 cm sobre el terra",
+    "100 cm sobre el terra",
+    "60 cm sobre el terra"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-52, apartat 5, fixa l'ALTURA MÍNIMA de les preses de corrent i connectors en 60 CM sobre el terra i, si l'estació és d'ÚS PÚBLIC, una altura màxima de 120 cm; a les places accessibles s'han de complir les condicions d'accessibilitat.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 5"
+  },
+  {
+   "id": "t125q14",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, en una estació de recàrrega d'ús públic les preses i connectors no poden estar a més de:",
+   "options": [
+    "120 cm d'altura",
+    "150 cm d'altura",
+    "100 cm d'altura",
+    "180 cm d'altura"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-52, apartat 5, estableix que la ALTURA MÀXIMA de les preses de corrent i connectors en les estacions de recàrrega previstes per a ÚS PÚBLIC és de 120 CM, i la mínima, en tots els casos, de 60 cm sobre el nivell del terra.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 5"
+  },
+  {
+   "id": "t125q15",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, els punts de recàrrega de corrent altern de més de 3,7 kW i fins a 22 kW han de disposar com a mínim de bases o connectors:",
+   "options": [
+    "Del tipus 1",
+    "Del tipus 2",
+    "Domèstics tipus Schuko",
+    "Del tipus CHAdeMO"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-52, apartat 5, per garantir la interconnectivitat, exigeix que els punts de recàrrega de CORRENT ALTERN de potència superior a 3,7 kW i inferior o igual a 22 kW estiguin equipats almenys amb bases o connectors DEL TIPUS 2 (UNE-EN 62196-2).",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 5"
+  },
+  {
+   "id": "t125q16",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, quan els cables d'alimentació de les estacions de recàrrega discorren per l'exterior han de tenir una tensió assignada de:",
+   "options": [
+    "450/750 V",
+    "300/500 V",
+    "0,6/1 kV",
+    "1,8/3 kV"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-52, apartat 5, disposa que, quan els CABLES D'ALIMENTACIÓ de les estacions de recàrrega DISCORREN PER L'EXTERIOR, han de ser de TENSIÓ ASSIGNADA 0,6/1 KV, per la seva més resistència a les condicions ambientals.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 5"
+  },
+  {
+   "id": "t125q17",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, en la preinstal·lació d'aparcaments d'edificis de nova construcció la centralització de comptadors ha de tenir mòduls de reserva per a almenys:",
+   "options": [
+    "El 10 % de les places de garatge",
+    "El 50 % de les places de garatge",
+    "El 100 % de les places de garatge",
+    "El 20 % de les places de garatge"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-52, apartat 3, exigeix en els aparcaments d'edificis nous la instal·lació de sistemes de conducció de cables per les vies principals i dimensionar la CENTRALITZACIÓ DE COMPTADORS amb MÒDULS DE RESERVA per a ALMENYS EL 20 % de les places de garatge.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 3"
+  },
+  {
+   "id": "t125q18",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, en l'esquema col·lectiu (1a, 1b, 1c) amb SPL instal·lat, la potència de recàrrega P5 es computa en la previsió de l'edifici multiplicada per:",
+   "options": [
+    "0,3",
+    "1,0",
+    "0,5",
+    "0,1"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-52, apartat 4.1, calcula la previsió de l'edifici en l'esquema col·lectiu com P = (P1 + P2 + P3 + P4) + 0,3·P5 SI S'INSTAL·LA EL SPL (sistema de protecció de la línia general d'alimentació) i amb P5 íntegra si no s'instal·la.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 4.1"
+  },
+  {
+   "id": "t125q19",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons la ITC-BT-52, en l'esquema 4 la previsió de càrregues es fa amb un factor de simultaneïtat de la recàrrega amb la resta de circuits igual a:",
+   "options": [
+    "0,3",
+    "1,0",
+    "0,5",
+    "0,8"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-52, apartat 4.3, estableix que en l'ESQUEMA 4 (circuits de recàrrega individuals des de la instal·lació interior o dels serveis generals) la previsió de càrregues es fa amb un FACTOR DE SIMULTANEÏTAT IGUAL A 1,0 entre el vehicle elèctric i la resta de circuits.",
+   "source": "REBT",
+   "article": "ITC-BT-52, apt. 4.3"
+  },
+  {
+   "id": "t125q20",
+   "theme": 125,
+   "block": 10,
+   "q": "Segons l'art. 48.3 de la Llei 24/2013, les instal·lacions de recàrrega de vehicles han d'estar inscrites en un llistat de punts de recàrrega gestionat per:",
+   "options": [
+    "Els ajuntaments",
+    "La CNMC",
+    "Les comunitats autònomes",
+    "Red Eléctrica"
+   ],
+   "correct": 2,
+   "explain": "L'art. 48 de la Llei 24/2013 permet a QUALSEVOL CONSUMIDOR prestar serveis de recàrrega energètica i disposa que les instal·lacions de recàrrega s'inscriguin en un LLISTAT DE PUNTS DE RECÀRREGA gestionat per les COMUNITATS AUTÒNOMES, accessible per mitjans electrònics.",
+   "source": "L24_2013",
+   "article": "Art. 48 Llei 24/2013"
+  },
+  {
+   "id": "t126q11",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-30, en els locals humits la aparamenta (caixes, interruptors, preses) ha de tenir com a mínim el grau de protecció:",
+   "options": [
+    "IPX4",
+    "IPX5",
+    "IP2X",
+    "IPX1"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-30, apartat 1, exigeix en els LOCALS HUMITS que les canalitzacions siguin estanques i que les caixes de connexió, interruptors, preses de corrent i la resta d'aparamenta tinguin el grau de protecció contra la caiguda vertical de gotes d'aigua, IPX1; en els locals mullats es puja a IPX4.",
+   "source": "REBT",
+   "article": "ITC-BT-30, apt. 1"
+  },
+  {
+   "id": "t126q12",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-30, en els locals mullats l'ús d'aparells mòbils o portàtils:",
+   "options": [
+    "Està prohibit, llevat de MBTS o separació de circuits",
+    "Està permès si són de classe I amb presa de terra",
+    "Està permès sense cap condició addicional",
+    "Només es permet amb diferencials de 300 mA"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-30, apartat 2, PROHIBEIX en els LOCALS MULLATS l'ús d'aparells mòbils o portàtils, EXCEPTE si es fa servir com a sistema de protecció la SEPARACIÓ DE CIRCUITS o les MOLT BAIXES TENSIONS DE SEGURETAT (MBTS); la aparamenta s'ha de situar fora del local o ser IPX4.",
+   "source": "REBT",
+   "article": "ITC-BT-30, apt. 2"
+  },
+  {
+   "id": "t126q13",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-30, en els locals humits els receptors d'enllumenat han d'estar protegits contra la caiguda vertical d'aigua i:",
+   "options": [
+    "Han de ser sempre de classe III",
+    "No han de ser de classe 0",
+    "Han d'anar a una altura mínima de 3 m",
+    "Han de tenir protecció IP68"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-30, apartat 1, disposa que en els LOCALS HUMITS els receptors d'ENLLUMENAT estiguin protegits contra la caiguda vertical d'aigua (IPX1) i NO SIGUIN DE CLASSE 0, i que els aparells d'enllumenat portàtils siguin de classe II.",
+   "source": "REBT",
+   "article": "ITC-BT-30, apt. 1"
+  },
+  {
+   "id": "t126q14",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-33, en les instal·lacions provisionals d'obres amb esquema TT, la tensió límit convencional no ha de superar:",
+   "options": [
+    "50 V",
+    "12 V",
+    "24 V",
+    "110 V"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-33, apartat 4, disposa que en les INSTAL·LACIONS PROVISIONALS I TEMPORALS D'OBRES, quan la protecció contra contactes indirectes es fa per tall automàtic en esquema TT, la TENSIÓ LÍMIT CONVENCIONAL NO HA DE SUPERAR 24 V de valor eficaç en corrent altern.",
+   "source": "REBT",
+   "article": "ITC-BT-33, apt. 4"
+  },
+  {
+   "id": "t126q15",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-33, en les instal·lacions d'obres cada base o grup de bases de presa de corrent ha d'estar protegit per:",
+   "options": [
+    "Un fusible gG de 16 A a cada una de les bases",
+    "Un diferencial de 300 mA de tipus selectiu S",
+    "Un transformador d'aïllament d'1 kVA per base",
+    "Un diferencial de 30 mA o alimentat a MBTS"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-33, apartat 4, exigeix que cada BASE O GRUP DE BASES de presa de corrent de les instal·lacions d'obres estigui protegit per DIFERENCIALS DE 30 MA com a màxim, o bé alimentat a MBTS, o protegit per separació elèctrica de circuits.",
+   "source": "REBT",
+   "article": "ITC-BT-33, apt. 4"
+  },
+  {
+   "id": "t126q16",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-33, les envolvents, aparamenta i preses de corrent d'obres situades a la intempèrie han de tenir com a mínim el grau de protecció:",
+   "options": [
+    "IP45",
+    "IP20",
+    "IP65",
+    "IP44"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-33, apartat 5, exigeix que les ENVOLVENTS, la aparamenta, les PRESES DE CORRENT i els elements de la instal·lació d'obres que estiguin a la INTEMPÈRIE tinguin com a mínim un grau de protecció IP45 segons la UNE 20.324.",
+   "source": "REBT",
+   "article": "ITC-BT-33, apt. 5"
+  },
+  {
+   "id": "t126q17",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-33, els cables de les escomeses i instal·lacions exteriors d'obres han de ser de tensió assignada mínima 450/750 V i:",
+   "options": [
+    "Unipolars sense coberta instal·lats sota tub rígid",
+    "Amb coberta de policloroprè aptes per a serveis mòbils",
+    "De coure nu enterrats directament en el terreny",
+    "Amb aïllament de PVC per a instal·lació fixa interior"
+   ],
+   "correct": 1,
+   "explain": "La ITC-BT-33, apartat 5, exigeix que els cables de les ESCOMESES i instal·lacions exteriors d'obres siguin de tensió assignada mínima 450/750 V, amb COBERTA DE POLICLOROPRÈ o similar (UNE 21.027 o UNE 21.150) i APTES PER A SERVEIS MÒBILS.",
+   "source": "REBT",
+   "article": "ITC-BT-33, apt. 5"
+  },
+  {
+   "id": "t126q18",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-34, en fires i estands, els circuits d'enllumenat i les preses de corrent de menys de 32 A s'han de protegir amb un diferencial de corrent assignat no superior a:",
+   "options": [
+    "300 mA",
+    "100 mA",
+    "30 mA",
+    "500 mA"
+   ],
+   "correct": 2,
+   "explain": "La ITC-BT-34, apartat 4, exigeix en les instal·lacions de FIRES, ESTANDS i atraccions que tots els circuits d'ENLLUMENAT, les lluminàries d'emergència i les PRESES DE CORRENT de menys de 32 A estiguin protegits per un DIFERENCIAL DE 30 MA com a màxim.",
+   "source": "REBT",
+   "article": "ITC-BT-34, apt. 4"
+  },
+  {
+   "id": "t126q19",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-34, en les fires les canalitzacions metàl·liques o no metàl·liques han de tenir un grau de protecció de:",
+   "options": [
+    "IP2X",
+    "IPX4",
+    "IP6X",
+    "IP4X"
+   ],
+   "correct": 3,
+   "explain": "La ITC-BT-34, apartat 6, exigeix que les CANALITZACIONS de les instal·lacions temporals de fires i estands, metàl·liques o no, tinguin un grau de protecció IP4X segons la UNE 20.324, i que els cables exteriors siguin de 450/750 V amb coberta de policloroprè.",
+   "source": "REBT",
+   "article": "ITC-BT-34, apt. 6"
+  },
+  {
+   "id": "t126q20",
+   "theme": 126,
+   "block": 10,
+   "q": "Segons la ITC-BT-34, les lluminàries fixes de fires situades a menys de 2,5 m del terra o en llocs accessibles han de:",
+   "options": [
+    "Estar fermament fixades i evitar perill o inflamació",
+    "Funcionar sempre a MBTS de 12 V",
+    "Ser de classe 0 amb pantalla de vidre",
+    "Tenir un diferencial de 300 mA propi"
+   ],
+   "correct": 0,
+   "explain": "La ITC-BT-34, apartat 6, disposa que les LLUMINÀRIES FIXES situades a MENYS DE 2,5 M del terra o en llocs accessibles a les persones estiguin FERMAMENT FIXADES i situades de manera que s'impedeixi tot risc de perill per a les persones o d'inflamació de materials.",
+   "source": "REBT",
+   "article": "ITC-BT-34, apt. 6"
+  },
+  {
+   "id": "t127q11",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons l'art. 2.1 del RD 1890/2008, el reglament d'eficiència energètica en enllumenat exterior s'aplica a les instal·lacions de potència instal·lada superior a:",
+   "options": [
+    "5 kW",
+    "1 kW",
+    "10 kW",
+    "0,5 kW"
+   ],
+   "correct": 1,
+   "explain": "L'art. 2.1 del RD 1890/2008 aplica el reglament a les instal·lacions DE MÉS D'1 KW de potència instal·lada d'enllumenat exterior (ITC-BT-09), de fonts (ITC-BT-31) i d'enllumenats festius i nadalencs (ITC-BT-34).",
+   "source": "RD1890_2008",
+   "article": "Art. 2.1 RD 1890/2008"
+  },
+  {
+   "id": "t127q12",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons l'art. 2.3.c del RD 1890/2008, una modificació d'una instal·lació existent és d'importància quan afecta més del:",
+   "options": [
+    "25 % de la potència o lluminàries",
+    "10 % de la potència o lluminàries",
+    "50 % de la potència o lluminàries",
+    "75 % de la potència o lluminàries"
+   ],
+   "correct": 2,
+   "explain": "L'art. 2.3 del RD 1890/2008 aplica el reglament a les instal·lacions noves, a les existents si un estudi d'eficiència ho aconsella i a les existents objecte de MODIFICACIONS D'IMPORTÀNCIA, entenent com a tal la que afecta MÉS DEL 50 % DE LA POTÈNCIA O LLUMINÀRIES instal·lades.",
+   "source": "RD1890_2008",
+   "article": "Art. 2.3 RD 1890/2008"
+  },
+  {
+   "id": "t127q13",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons la ITC-EA-05 del RD 1890/2008, cal inspecció inicial prèvia a la posada en servei en les instal·lacions de potència instal·lada superior a:",
+   "options": [
+    "1 kW",
+    "10 kW",
+    "50 kW",
+    "5 kW"
+   ],
+   "correct": 3,
+   "explain": "La ITC-EA-05, apartat 2.1, preveu VERIFICACIÓ INICIAL per a totes les instal·lacions, INSPECCIÓ INICIAL per a les DE MÉS DE 5 KW, verificacions cada 5 anys per a les de fins a 5 kW i inspeccions cada 5 anys per a les de més de 5 kW.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-05, apt. 2.1"
+  },
+  {
+   "id": "t127q14",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons la ITC-EA-05 del RD 1890/2008, les instal·lacions d'enllumenat exterior de fins a 5 kW se sotmeten periòdicament a:",
+   "options": [
+    "Verificacions cada 5 anys",
+    "Inspeccions cada 2 anys",
+    "Inspeccions anuals per OC",
+    "Cap control periòdic"
+   ],
+   "correct": 0,
+   "explain": "La ITC-EA-05, apartat 2.1, sotmet les instal·lacions DE FINS A 5 KW a VERIFICACIONS CADA 5 ANYS (fetes per l'instal·lador) i les de més de 5 kW a INSPECCIONS cada 5 anys per organisme de control, a més de la verificació o inspecció inicial.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-05, apt. 2.1"
+  },
+  {
+   "id": "t127q15",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons la ITC-EA-05, és defecte molt greu no assolir injustificadament el percentatge dels valors mínims d'eficiència energètica de la ITC-EA-01 del:",
+   "options": [
+    "50 %",
+    "75 %",
+    "90 %",
+    "60 %"
+   ],
+   "correct": 1,
+   "explain": "La ITC-EA-05, apartat 2.4.1, considera DEFECTE MOLT GREU, entre d'altres, NO ASSOLIR injustificadament el 75 % dels valors d'EFICIÈNCIA ENERGÈTICA mínima, superar en més del 50 % els nivells màxims d'il·luminació o incomplir en més del 15 % el límit de FHS.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-05, apt. 2.4.1"
+  },
+  {
+   "id": "t127q16",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons la ITC-EA-05, és defecte molt greu superar injustificadament els nivells màxims d'il·luminació en servei de la ITC-EA-02 en més del:",
+   "options": [
+    "20 %",
+    "10 %",
+    "50 %",
+    "100 %"
+   ],
+   "correct": 2,
+   "explain": "La ITC-EA-05, apartat 2.4.1, qualifica de DEFECTE MOLT GREU SUPERAR injustificadament EN MÉS DEL 50 % els NIVELLS MÀXIMS D'IL·LUMINACIÓ en servei amb manteniment de la ITC-EA-02, i també mancar del sistema de regulació del nivell lluminós.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-05, apt. 2.4.1"
+  },
+  {
+   "id": "t127q17",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons l'art. 12.4 del RD 1890/2008, el titular d'una instal·lació d'enllumenat exterior ha de fer una anàlisi dels consums:",
+   "options": [
+    "Cada cinc anys amb la inspecció",
+    "Només quan canviï de comercialitzadora",
+    "Cada mes amb lectures del comptador",
+    "Com a mínim una vegada l'any"
+   ],
+   "correct": 3,
+   "explain": "L'art. 12 del RD 1890/2008 obliga els titulars a mantenir les instal·lacions, disposar d'un pla de manteniment i un registre d'operacions i a fer, COM A MÍNIM UNA VEGADA L'ANY, una ANÀLISI DELS CONSUMS anuals i de la seva evolució per corregir-ne les desviacions.",
+   "source": "RD1890_2008",
+   "article": "Art. 12.4 RD 1890/2008"
+  },
+  {
+   "id": "t127q18",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons l'art. 8.7 del RD 1890/2008, la regulació del temps de funcionament de l'enllumenat exterior del seu àmbit territorial correspon a:",
+   "options": [
+    "Les administracions locals",
+    "El Ministeri d'Indústria",
+    "Les empreses distribuïdores",
+    "Els organismes de control"
+   ],
+   "correct": 0,
+   "explain": "L'art. 8.7 del RD 1890/2008 atribueix a les ADMINISTRACIONS LOCALS la regulació del TEMPS DE FUNCIONAMENT de les instal·lacions d'enllumenat exterior del seu àmbit territorial que no siguin de competència estatal o autonòmica.",
+   "source": "RD1890_2008",
+   "article": "Art. 8.7 RD 1890/2008"
+  },
+  {
+   "id": "t127q19",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons l'art. 8.3 del RD 1890/2008, l'enllumenat exterior (excepte túnels i passos inferiors) ha d'estar en funcionament com a màxim:",
+   "options": [
+    "De 18 h a 8 h tot l'any",
+    "Entre la posta i la sortida del sol",
+    "Les 24 hores en zones urbanes",
+    "Fins a mitjanit en tots els casos"
+   ],
+   "correct": 1,
+   "explain": "L'art. 8.3 del RD 1890/2008 limita el funcionament de l'enllumenat exterior, excepte túnels i passos inferiors, al període comprès ENTRE LA POSTA DEL SOL I LA SEVA SORTIDA o quan la lluminositat ambient ho requereixi, amb rellotges astronòmics en enllumenats ornamentals.",
+   "source": "RD1890_2008",
+   "article": "Art. 8.3 RD 1890/2008"
+  },
+  {
+   "id": "t127q20",
+   "theme": 127,
+   "block": 10,
+   "q": "Segons l'art. 14 del RD 1890/2008, quan per motius de seguretat no es poden complir determinades prescripcions, el titular ha de:",
+   "options": [
+    "Aplicar directament mesures alternatives",
+    "Comunicar-ho a l'empresa distribuïdora",
+    "Sol·licitar una excepció a l'Administració competent",
+    "Esperar a la inspecció periòdica"
+   ],
+   "correct": 2,
+   "explain": "L'art. 14 del RD 1890/2008 preveu que, quan per motius de SEGURETAT o INTERÈS PÚBLIC no es puguin complir determinades prescripcions, el titular presenti a l'òrgan competent una SOL·LICITUD D'EXCEPCIÓ amb els motius i les mesures alternatives, que s'ha de resoldre de manera expressa.",
+   "source": "RD1890_2008",
+   "article": "Art. 14 RD 1890/2008"
+  },
+  {
+   "id": "t128q11",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-03 del RD 1890/2008, el flux hemisfèric superior instal·lat en una zona E2 no pot superar el:",
+   "options": [
+    "1 %",
+    "15 %",
+    "25 %",
+    "5 %"
+   ],
+   "correct": 3,
+   "explain": "La taula 2 de la ITC-EA-03 limita el FLUX HEMISFÈRIC SUPERIOR INSTAL·LAT (FHS inst) segons la zona: E1 ≤ 1 %, E2 ≤ 5 %, E3 ≤ 15 % i E4 ≤ 25 %; a més, només s'ha d'il·luminar la superfície que es vol dotar d'enllumenat.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-03, taula 2"
+  },
+  {
+   "id": "t128q12",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-03, el flux hemisfèric superior instal·lat en una zona E3 no pot superar el:",
+   "options": [
+    "15 %",
+    "5 %",
+    "25 %",
+    "1 %"
+   ],
+   "correct": 0,
+   "explain": "La taula 2 de la ITC-EA-03 fixa per a la zona E3 un FHS inst ≤ 15 %, per a la E4 ≤ 25 %, per a la E2 ≤ 5 % i per a la E1 ≤ 1 %; incomplir aquests límits en més del 15 % és defecte molt greu (ITC-EA-05).",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-03, taula 2"
+  },
+  {
+   "id": "t128q13",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-03, el flux hemisfèric superior instal·lat en una zona E4 no pot superar el:",
+   "options": [
+    "15 %",
+    "25 %",
+    "50 %",
+    "5 %"
+   ],
+   "correct": 1,
+   "explain": "La taula 2 de la ITC-EA-03 admet en les zones E4 (de més lluminositat, centres urbans amb activitat nocturna) un FHS inst de fins al 25 %, mentre que les zones E1 (més protegides) només admeten l'1 %.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-03, taula 2"
+  },
+  {
+   "id": "t128q14",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-03, en la zona E1 s'han d'utilitzar làmpades de vapor de sodi o, si no és possible, filtrar la radiació de longituds d'ona inferiors a:",
+   "options": [
+    "380 nm",
+    "550 nm",
+    "440 nm",
+    "600 nm"
+   ],
+   "correct": 2,
+   "explain": "La ITC-EA-03, apartat 1.2, disposa que en la ZONA E1 s'utilitzin LÀMPADES DE VAPOR DE SODI i, quan no sigui possible, es FILTRI la radiació de longituds d'ona INFERIORS A 440 NM (la part blava de l'espectre, més contaminant).",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-03, apt. 1.2"
+  },
+  {
+   "id": "t128q15",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons el RD 1890/2008, el flux hemisfèric superior instal·lat (FHS inst) d'una lluminària es defineix com:",
+   "options": [
+    "El flux total de la làmpada expressat en lúmens per watt",
+    "La il·luminància mitjana mesurada a nivell del terra",
+    "El percentatge del flux de la lluminària que arriba a la calçada",
+    "El % del flux emès per sobre del pla horitzontal"
+   ],
+   "correct": 3,
+   "explain": "L'art. 3 i la ITC-EA-03 del RD 1890/2008 defineixen el FLUX HEMISFÈRIC SUPERIOR INSTAL·LAT (FHS inst o ULOR inst) com la PROPORCIÓ, en %, del flux d'una lluminària que s'emet PER SOBRE DEL PLA HORITZONTAL, amb la lluminària en la seva posició d'instal·lació.",
+   "source": "RD1890_2008",
+   "article": "Art. 3 RD 1890/2008"
+  },
+  {
+   "id": "t128q16",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons el RD 1890/2008, l'eficàcia lluminosa d'una làmpada és la relació entre:",
+   "options": [
+    "El flux lluminós emès i la potència consumida",
+    "La il·luminància i la superfície il·luminada",
+    "La luminància i la intensitat lluminosa",
+    "El flux útil i el flux total de la lluminària"
+   ],
+   "correct": 0,
+   "explain": "L'art. 3 del RD 1890/2008 defineix l'EFICÀCIA LLUMINOSA d'una làmpada com la relació entre el FLUX LLUMINÓS EMÈS i la POTÈNCIA CONSUMIDA, expressada en lm/W; el rendiment de la lluminària, en canvi, relaciona el flux que surt de la lluminària amb el de les làmpades.",
+   "source": "RD1890_2008",
+   "article": "Art. 3 RD 1890/2008"
+  },
+  {
+   "id": "t128q17",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-01 del RD 1890/2008, la qualificació energètica de les instal·lacions es basa en l'índex d'eficiència energètica Iε, que és el quocient entre:",
+   "options": [
+    "La potència instal·lada i la superfície il·luminada",
+    "L'eficiència de la instal·lació i la de referència",
+    "El consum anual i el nombre total de lluminàries",
+    "La il·luminància mitjana i la il·luminància mínima"
+   ],
+   "correct": 1,
+   "explain": "La ITC-EA-01 del RD 1890/2008 defineix l'ÍNDEX D'EFICIÈNCIA ENERGÈTICA Iε com el quocient entre l'EFICIÈNCIA ENERGÈTICA DE LA INSTAL·LACIÓ (ε) i un valor d'EFICIÈNCIA DE REFERÈNCIA (εR), i la qualificació s'expressa amb una escala de lletres de la A a la G.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-01"
+  },
+  {
+   "id": "t128q18",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-01, queden eximides de la qualificació energètica les instal·lacions realitzades en zones:",
+   "options": [
+    "E2",
+    "E3",
+    "E1",
+    "E4"
+   ],
+   "correct": 2,
+   "explain": "La ITC-EA-01 del RD 1890/2008 eximeix de la necessitat de QUALIFICACIÓ ENERGÈTICA les instal·lacions fetes en ZONES E1, d'acord amb la classificació de la ITC-EA-03, on l'enllumenat s'ha de reduir al mínim imprescindible.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-01"
+  },
+  {
+   "id": "t128q19",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons l'art. 8.4 del RD 1890/2008, quan s'especifiqui, l'enllumenat exterior ha de tenir dos nivells d'il·luminació per:",
+   "options": [
+    "Augmentar-lo automàticament en dies de pluja intensa",
+    "Alternar lluminàries enceses i apagades durant la nit",
+    "Encendre'l abans en les zones comercials i turístiques",
+    "Reduir-lo quan baixa l'activitat, amb uniformitat"
+   ],
+   "correct": 3,
+   "explain": "L'art. 8.4 del RD 1890/2008 preveu que, quan s'especifiqui, l'enllumenat exterior tingui DOS NIVELLS D'IL·LUMINACIÓ per passar, en les hores en què DISMINUEIX L'ACTIVITAT, del nivell normal a un de REDUÏT, MANTENINT LA UNIFORMITAT (no s'admet apagar lluminàries alternes).",
+   "source": "RD1890_2008",
+   "article": "Art. 8.4 RD 1890/2008"
+  },
+  {
+   "id": "t128q20",
+   "theme": 128,
+   "block": 10,
+   "q": "Segons la ITC-EA-03, per reduir les emissions cap al cel, a més dels límits de FHS, cal:",
+   "options": [
+    "Il·luminar només la superfície que cal il·luminar",
+    "Instal·lar sempre lluminàries de més potència unitària",
+    "Orientar els projectors cap a les façanes dels edificis",
+    "Utilitzar làmpades de vapor de mercuri d'alta pressió"
+   ],
+   "correct": 0,
+   "explain": "La ITC-EA-03, apartat 1.1, exigeix, a més de no superar els límits de FHS, IL·LUMINAR NOMÉS LA SUPERFÍCIE QUE ES VOL DOTAR D'ENLLUMENAT, no superar els nivells màxims de la ITC-EA-02 i complir els factors d'utilització i manteniment mínims de la ITC-EA-04.",
+   "source": "RD1890_2008",
+   "article": "ITC-EA-03, apt. 1.1"
+  },
+  {
+   "id": "t129q11",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 2.2 de la Llei 24/2013, el subministrament d'energia elèctrica constitueix:",
+   "options": [
+    "Un servei públic de titularitat estatal",
+    "Un servei d'interès econòmic general",
+    "Una activitat reservada a l'Estat",
+    "Un servei mínim obligatori municipal"
+   ],
+   "correct": 1,
+   "explain": "L'art. 2 de la Llei 24/2013 reconeix la LLIURE INICIATIVA EMPRESARIAL en les activitats de subministrament elèctric, amb les limitacions de les activitats de monopoli natural, i declara que el subministrament constitueix un SERVEI D'INTERÈS ECONÒMIC GENERAL.",
+   "source": "L24_2013",
+   "article": "Art. 2 Llei 24/2013"
+  },
+  {
+   "id": "t129q12",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 9.1 de la Llei 24/2013, en l'autoconsum sense excedents els dispositius instal·lats:",
+   "options": [
+    "Permeten vendre directament l'energia al mercat diari",
+    "Obliguen el titular a inscriure's com a productor",
+    "Impedeixen injectar energia excedentària a la xarxa",
+    "Requereixen una línia directa independent de la xarxa"
+   ],
+   "correct": 2,
+   "explain": "L'art. 9.1 de la Llei 24/2013 distingeix l'AUTOCONSUM SENSE EXCEDENTS, en què els dispositius físics IMPEDEIXEN LA INJECCIÓ d'energia excedentària a la xarxa (un sol subjecte, el consumidor), i l'autoconsum AMB EXCEDENTS, amb dos subjectes: consumidor i productor.",
+   "source": "L24_2013",
+   "article": "Art. 9.1 Llei 24/2013"
+  },
+  {
+   "id": "t129q13",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 9.3 de la Llei 24/2013, les instal·lacions d'autoconsum amb excedents queden exemptes d'inscripció al registre de producció si no superen:",
+   "options": [
+    "15 kW",
+    "1.000 kW",
+    "50 kW",
+    "100 kW"
+   ],
+   "correct": 3,
+   "explain": "L'art. 9.3 de la Llei 24/2013 eximeix de l'obligació d'INSCRIPCIÓ al registre administratiu d'instal·lacions de producció les instal·lacions DE NO MÉS DE 100 KW associades a AUTOCONSUM AMB EXCEDENTS, tot i que les comunitats autònomes les poden donar d'alta d'ofici.",
+   "source": "L24_2013",
+   "article": "Art. 9.3 Llei 24/2013"
+  },
+  {
+   "id": "t129q14",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 5.4 de la Llei 24/2013, les infraestructures del subministrament elèctric declarades d'utilitat pública tenen, a tots els efectes, la condició de:",
+   "options": [
+    "Sistemes generals",
+    "Béns patrimonials municipals",
+    "Equipaments privats d'interès",
+    "Dotacions locals de barri"
+   ],
+   "correct": 0,
+   "explain": "L'art. 5 de la Llei 24/2013 obliga el planejament urbanístic a tenir en compte la planificació de les xarxes de transport i distribució, reservant-hi sòl, i disposa que les infraestructures del subministrament declarades d'utilitat pública tenen la condició de SISTEMES GENERALS.",
+   "source": "L24_2013",
+   "article": "Art. 5 Llei 24/2013"
+  },
+  {
+   "id": "t129q15",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 52.3 de la Llei 24/2013, a una administració pública acollida al PVPC es pot interrompre el subministrament si no ha pagat transcorreguts des del primer requeriment:",
+   "options": [
+    "Dos mesos",
+    "Quatre mesos",
+    "Sis mesos",
+    "Un any"
+   ],
+   "correct": 1,
+   "explain": "L'art. 52.3 de la Llei 24/2013 permet suspendre el subministrament als consumidors en PVPC o TUR al cap de dos mesos del requeriment fefaent de pagament, però en el cas de les ADMINISTRACIONS PÚBLIQUES només si transcorreguts QUATRE MESOS des del primer requeriment el pagament no s'ha fet efectiu.",
+   "source": "L24_2013",
+   "article": "Art. 52.3 Llei 24/2013"
+  },
+  {
+   "id": "t129q16",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 52.4 de la Llei 24/2013, quin d'aquests subministraments es pot considerar essencial?",
+   "options": [
+    "L'enllumenat ornamental de monuments i fonts públiques",
+    "Les oficines administratives dels ajuntaments",
+    "L'enllumenat públic a càrrec de l'Administració",
+    "Les instal·lacions esportives municipals cobertes"
+   ],
+   "correct": 2,
+   "explain": "L'art. 52.4 de la Llei 24/2013 considera SUBMINISTRAMENTS ESSENCIALS, entre d'altres, l'ENLLUMENAT PÚBLIC A CÀRREC DE LES ADMINISTRACIONS (no els ornamentals de places, monuments o fonts), l'aigua de consum humà per xarxa i les instal·lacions de bombers, protecció civil i policia.",
+   "source": "L24_2013",
+   "article": "Art. 52.4 Llei 24/2013"
+  },
+  {
+   "id": "t129q17",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 67.1 de la Llei 24/2013, les infraccions molt greus del sector elèctric se sancionen amb multes de:",
+   "options": [
+    "600.001 a 6.000.000 d'euros",
+    "Fins a 600.000 euros en tot cas",
+    "100.001 a 1.000.000 d'euros",
+    "6.000.001 a 60.000.000 d'euros"
+   ],
+   "correct": 3,
+   "explain": "L'art. 67 de la Llei 24/2013 fixa per a les infraccions MOLT GREUS multes de 6.000.001 A 60.000.000 D'EUROS, per a les greus de 600.001 a 6.000.000 i per a les lleus fins a 600.000 euros, sense superar el 10 % de la xifra de negocis de l'infractor.",
+   "source": "L24_2013",
+   "article": "Art. 67 Llei 24/2013"
+  },
+  {
+   "id": "t129q18",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 13.2 de la Llei 24/2013, entre els ingressos del sistema elèctric que financen els seus costos hi ha:",
+   "options": [
+    "Els peatges d'accés i els càrrecs",
+    "Els impostos municipals sobre construccions",
+    "Les taxes per llicències d'obres",
+    "Els beneficis de les comercialitzadores"
+   ],
+   "correct": 0,
+   "explain": "L'art. 13.2 de la Llei 24/2013 enumera els INGRESSOS DEL SISTEMA: els PEATGES D'ACCÉS a les xarxes (que cobreixen transport i distribució), els CÀRRECS per a la resta de costos (art. 16), mecanismes financers, partides dels pressupostos generals i altres ingressos atribuïts per norma.",
+   "source": "L24_2013",
+   "article": "Art. 13.2 Llei 24/2013"
+  },
+  {
+   "id": "t129q19",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 9.2 de la Llei 24/2013, s'entenen en tot cas com a instal·lacions pròximes a efectes d'autoconsum les connectades:",
+   "options": [
+    "A qualsevol punt de la xarxa de transport nacional",
+    "A la xarxa de BT del mateix centre de transformació",
+    "A menys de 10 km de distància del punt de consum",
+    "Amb la mateixa comercialitzadora del consumidor"
+   ],
+   "correct": 1,
+   "explain": "L'art. 9.2 de la Llei 24/2013 considera en tot cas INSTAL·LACIONS PRÒXIMES les connectades a la xarxa interior dels consumidors associats, les unides per línies directes i les connectades a la XARXA DE BAIXA TENSIÓ derivada del MATEIX CENTRE DE TRANSFORMACIÓ.",
+   "source": "L24_2013",
+   "article": "Art. 9.2 Llei 24/2013"
+  },
+  {
+   "id": "t129q20",
+   "theme": 129,
+   "block": 11,
+   "q": "Segons l'art. 2.1 de la Llei 24/2013, en les activitats destinades al subministrament elèctric es reconeix:",
+   "options": [
+    "El monopoli de l'Estat en totes les activitats del sector",
+    "L'exclusivitat de les empreses públiques estatals",
+    "La lliure iniciativa empresarial, amb límits als monopolis",
+    "La reserva als municipis de l'activitat de distribució"
+   ],
+   "correct": 2,
+   "explain": "L'art. 2.1 de la Llei 24/2013 reconeix la LLIURE INICIATIVA EMPRESARIAL per exercir les activitats de subministrament, sens perjudici de les limitacions de les que tenen caràcter de MONOPOLI NATURAL (transport i distribució, que són activitats regulades).",
+   "source": "L24_2013",
+   "article": "Art. 2.1 Llei 24/2013"
+  },
+  {
+   "id": "t130q11",
+   "theme": 130,
+   "block": 11,
+   "q": "En una instal·lació amb una potència activa de 80 kW i una potència reactiva de 60 kVAr, la potència aparent és:",
+   "options": [
+    "140 kVA",
+    "120 kVA",
+    "70 kVA",
+    "100 kVA"
+   ],
+   "correct": 3,
+   "explain": "La POTÈNCIA APARENT es calcula com S = √(P² + Q²) = √(80² + 60²) = √(6.400 + 3.600) = √10.000 = 100 kVA. El factor de potència resultant és cos φ = P/S = 80/100 = 0,80, valor que comportaria recàrrec per energia reactiva.",
+   "source": "REBT",
+   "article": "Triangle de potències"
+  },
+  {
+   "id": "t130q12",
+   "theme": 130,
+   "block": 11,
+   "q": "El factor de potència d'una instal·lació es defineix com el quocient entre:",
+   "options": [
+    "La potència activa i l'aparent",
+    "La potència reactiva i la potència activa",
+    "La potència aparent i la potència reactiva",
+    "La tensió i la intensitat de la línia"
+   ],
+   "correct": 0,
+   "explain": "El FACTOR DE POTÈNCIA (cos φ en règim sinusoïdal) és el quocient entre la POTÈNCIA ACTIVA P (kW) i la POTÈNCIA APARENT S (kVA). Un valor baix implica més corrent per a la mateixa potència útil, més pèrdues i penalitzacions per energia reactiva.",
+   "source": "REBT",
+   "article": "Triangle de potències"
+  },
+  {
+   "id": "t130q13",
+   "theme": 130,
+   "block": 11,
+   "q": "Un receptor trifàsic a 400 V que absorbeix 34,6 kW amb cos φ = 1 consumeix una intensitat aproximada de:",
+   "options": [
+    "87 A",
+    "50 A",
+    "29 A",
+    "150 A"
+   ],
+   "correct": 1,
+   "explain": "En trifàsic, I = P / (√3 · U · cos φ) = 34.600 / (1,732 · 400 · 1) ≈ 34.600 / 692,8 ≈ 50 A. Aquest càlcul és la base per dimensionar conductors i proteccions i per triar la potència a contractar.",
+   "source": "REBT",
+   "article": "Càlcul trifàsic"
+  },
+  {
+   "id": "t130q14",
+   "theme": 130,
+   "block": 11,
+   "q": "Si es millora el factor de potència d'una instal·lació mantenint la mateixa potència activa:",
+   "options": [
+    "Augmenta la intensitat consumida",
+    "Augmenta l'energia activa facturada",
+    "Disminueix la intensitat i les pèrdues a les línies",
+    "Disminueix la tensió als receptors"
+   ],
+   "correct": 2,
+   "explain": "Com que I = P / (√3 · U · cos φ), MILLORAR EL FACTOR DE POTÈNCIA amb la mateixa P REDUEIX LA INTENSITAT; com que les pèrdues per efecte Joule són proporcionals a I², també es redueixen les PÈRDUES, la caiguda de tensió i la potència aparent necessària.",
+   "source": "REBT",
+   "article": "Compensació de reactiva"
+  },
+  {
+   "id": "t130q15",
+   "theme": 130,
+   "block": 11,
+   "q": "Les pèrdues per efecte Joule en un conductor són proporcionals a:",
+   "options": [
+    "La intensitat",
+    "L'arrel de la intensitat",
+    "La tensió nominal",
+    "El quadrat de la intensitat"
+   ],
+   "correct": 3,
+   "explain": "Les PÈRDUES PER EFECTE JOULE valen P = R · I², és a dir, són proporcionals AL QUADRAT DE LA INTENSITAT: reduir la intensitat a la meitat redueix les pèrdues a una quarta part. Per això compensar la reactiva o augmentar la secció és eficaç.",
+   "source": "REBT",
+   "article": "Efecte Joule"
+  },
+  {
+   "id": "t130q16",
+   "theme": 130,
+   "block": 11,
+   "q": "Les bateries de condensadors per compensar l'energia reactiva es connecten, respecte de la càrrega:",
+   "options": [
+    "En paral·lel",
+    "En sèrie",
+    "En triangle obert",
+    "Entre neutre i terra"
+   ],
+   "correct": 0,
+   "explain": "Les BATERIES DE CONDENSADORS es connecten EN PARAL·LEL amb la càrrega (normalment al quadre general, amb regulació automàtica per escalons) per aportar la potència reactiva capacitiva que compensa la inductiva dels motors i equips, sense alterar la tensió d'alimentació.",
+   "source": "REBT",
+   "article": "Compensació de reactiva"
+  },
+  {
+   "id": "t130q17",
+   "theme": 130,
+   "block": 11,
+   "q": "Un equip de 2 kW que funciona 5 hores diàries durant 30 dies consumeix:",
+   "options": [
+    "10 kWh",
+    "300 kWh",
+    "150 kWh",
+    "60 kWh"
+   ],
+   "correct": 1,
+   "explain": "L'ENERGIA és potència per temps: E = 2 kW × 5 h/dia × 30 dies = 300 kWh. El terme d'energia de la factura es calcula multiplicant aquests kWh pel preu de cada període horari, mentre que el terme de potència depèn dels kW contractats.",
+   "source": "REBT",
+   "article": "Energia consumida"
+  },
+  {
+   "id": "t130q18",
+   "theme": 130,
+   "block": 11,
+   "q": "Les hores equivalents d'utilització d'un subministrament es calculen dividint:",
+   "options": [
+    "La potència contractada per l'energia mensual facturada",
+    "El cost anual de la factura per la potència contractada",
+    "L'energia anual consumida per la potència màxima demandada",
+    "L'energia reactiva consumida per l'energia activa total"
+   ],
+   "correct": 2,
+   "explain": "Les HORES EQUIVALENTS (o d'utilització) s'obtenen dividint l'ENERGIA ANUAL CONSUMIDA (kWh) per la POTÈNCIA MÀXIMA DEMANDADA (kW). Un valor baix indica puntes de potència poc aprofitades i suggereix revisar la potència contractada o desplaçar consums.",
+   "source": "REBT",
+   "article": "Indicadors de gestió energètica"
+  },
+  {
+   "id": "t130q19",
+   "theme": 130,
+   "block": 11,
+   "q": "Per comparar el consum energètic d'edificis municipals de mides diferents s'utilitza com a indicador bàsic:",
+   "options": [
+    "El consum total anual en kWh",
+    "La potència contractada en kW",
+    "El nombre de lluminàries instal·lades",
+    "El consum específic en kWh per m² i any"
+   ],
+   "correct": 3,
+   "explain": "Per comparar EDIFICIS de mides diferents s'utilitza el CONSUM ESPECÍFIC (kWh/m²·any), i per comparar períodes amb climatologia diferent s'hi aplica la correcció per graus-dia; són els indicadors bàsics de la comptabilitat energètica municipal.",
+   "source": "REBT",
+   "article": "Indicadors de gestió energètica"
+  },
+  {
+   "id": "t130q20",
+   "theme": 130,
+   "block": 11,
+   "q": "La potència reactiva necessària per passar el factor de potència d'una càrrega de 100 kW de 0,80 (tg φ = 0,75) a 1 (tg φ = 0) és:",
+   "options": [
+    "75 kVAr",
+    "100 kVAr",
+    "25 kVAr",
+    "125 kVAr"
+   ],
+   "correct": 0,
+   "explain": "La potència de compensació és Qc = P · (tg φ1 − tg φ2) = 100 · (0,75 − 0) = 75 kVAr. A la pràctica no es compensa fins a 1 sinó fins a valors propers (0,95-0,98) per evitar sobrecompensació i ressonàncies.",
+   "source": "REBT",
+   "article": "Compensació de reactiva"
   }
  ]
 }
