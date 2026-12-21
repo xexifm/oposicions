@@ -9458,6 +9458,1084 @@
     "D30_2015",
     "REBT"
    ]
+  },
+  {
+   "id": "c-t155-fira-electrica",
+   "theme": 155,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Instal·lació elèctrica temporal d'una fira al carrer",
+   "context": "Cornellà organitza una fira d'artesania amb 60 parades en un passeig, amb una potència total prevista de 70 kW alimentada des d'un quadre provisional connectat a la xarxa de la distribuïdora. Hi haurà també atraccions infantils i una carpa de restauració.",
+   "prompt": "Expliqueu: a) la documentació i les inspeccions exigibles a la instal·lació elèctrica temporal; b) els requisits tècnics de la ITC-BT-34 (proteccions, cables, preses de terra); c) les obligacions de l'organitzador i dels firaires i el control municipal.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Instal·lació temporal en emplaçament obert de P > 50 kW: projecte (ITC-BT-04, grup d); execució per empresa instal·ladora, certificat i inspecció per OC per ser de pública concurrència",
+     "weight": 13,
+     "keywords": [
+      [
+       "projecte"
+      ],
+      [
+       "50 kw"
+      ],
+      [
+       "empresa instal·ladora",
+       "empresa instaladora"
+      ],
+      [
+       "certificat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "ITC-BT-34: diferencial ≤ 30 mA a preses de corrent i circuits d'enllumenat de les parades, quadres amb grau IP adequat i tancament, cables de cobertura resistent (H07RN-F) protegits del pas",
+     "weight": 13,
+     "keywords": [
+      [
+       "30 ma"
+      ],
+      [
+       "ip"
+      ],
+      [
+       "h07rn",
+       "cable"
+      ],
+      [
+       "proteccio mecanica",
+       "protegits"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Presa de terra i equipotencialitat de les estructures metàl·liques; protecció contra contactes en atraccions",
+     "weight": 9,
+     "keywords": [
+      [
+       "presa de terra"
+      ],
+      [
+       "equipotencial"
+      ],
+      [
+       "atraccions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Obligacions: firaires amb butlletí o certificat de les seves instal·lacions, assegurança, revisions abans de l'obertura; control municipal per ordenança i llicència d'ocupació de via pública",
+     "weight": 10,
+     "keywords": [
+      [
+       "firaires"
+      ],
+      [
+       "asseguranca"
+      ],
+      [
+       "ordenanc"
+      ],
+      [
+       "via publica"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons la ITC-BT-04 (grup d), les instal·lacions de CARÀCTER TEMPORAL en locals o EMPLAÇAMENTS OBERTS requereixen PROJECTE quan la potència prevista és superior a 50 kW: amb 70 kW, cal projecte signat per tècnic competent i direcció d'obra; si no, memòria tècnica de disseny. L'han d'executar EMPRESES INSTAL·LADORES habilitades, que emeten el CERTIFICAT D'INSTAL·LACIÓ i el tramiten davant l'òrgan competent, i la distribuïdora connecta el subministrament provisional. Com que és un espai de PÚBLICA CONCURRÈNCIA, cal INSPECCIÓ INICIAL per organisme de control abans de l'obertura (ITC-BT-05) i una verificació a cada nou muntatge.\nb) La ITC-BT-34 (instal·lacions de fires, mercats i atraccions) exigeix: protecció de les PRESES DE CORRENT i dels circuits d'ENLLUMENAT de les parades amb DIFERENCIALS d'alta sensibilitat (≤ 30 mA) i protecció de capçalera selectiva; QUADRES amb grau de protecció adequat a la intempèrie, tancats amb clau i accessibles només a personal autoritzat; CABLES flexibles amb coberta resistent a l'abrasió i a l'aigua (tipus H07RN-F o equivalent), PROTEGITS mecànicament en les zones de pas de vianants i vehicles o elevats; lluminàries fora de l'abast del públic. Totes les masses i ESTRUCTURES METÀL·LIQUES de les parades i atraccions s'han de connectar a una PRESA DE TERRA i a l'EQUIPOTENCIALITAT.\nc) L'organitzador (l'Ajuntament o l'entitat) és responsable de la instal·lació general; cada FIRAIRE ha d'aportar el certificat o butlletí de la seva instal·lació, l'ASSEGURANÇA de responsabilitat civil i, en les atraccions, el certificat de muntatge i revisió anual. El control municipal es fa per l'ORDENANÇA de fires i de domini públic: autorització d'OCUPACIÓ DE LA VIA PÚBLICA, condicions de seguretat, horaris, neteja i inspecció prèvia a l'obertura.",
+   "sources": [
+    "REBT",
+    "ORDDPCORN"
+   ]
+  },
+  {
+   "id": "c2-t155-mercat-setmanal",
+   "theme": 155,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Reordenació d'un mercat no sedentari",
+   "context": "L'Ajuntament de Cornellà vol reordenar el mercat setmanal no sedentari (180 parades) i traslladar-lo a un altre carrer per obres. Cal definir l'adjudicació de parades, la distribució per sectors, l'accessibilitat, l'evacuació, el subministrament elèctric i la gestió de residus.",
+   "prompt": "Expliqueu: a) el règim jurídic d'adjudicació d'autoritzacions de venda no sedentària (concurrència, durada, transmissió); b) els criteris tècnics de disseny del recinte (passadissos, accessos d'emergència, accessibilitat); c) els serveis (electricitat, residus, neteja) i el control.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Autoritzacions municipals per a l'ocupació del domini públic, atorgades per procediment de concurrència competitiva, transparent i no discriminatori, durada limitada i no renovació automàtica (Directiva de serveis)",
+     "weight": 13,
+     "keywords": [
+      [
+       "concurrencia"
+      ],
+      [
+       "durada"
+      ],
+      [
+       "domini public"
+      ],
+      [
+       "no discriminatori"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Disseny: passadissos lliures per a vianants i vehicles d'emergència (≥ 3,5-5 m), separació de parades, accessos i itineraris accessibles, pla d'evacuació",
+     "weight": 12,
+     "keywords": [
+      [
+       "emergencia"
+      ],
+      [
+       "3,5",
+       "5 m"
+      ],
+      [
+       "accessib"
+      ],
+      [
+       "evacuacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Electricitat amb quadres temporals i diferencials 30 mA (ITC-BT-34); prohibició de grups electrògens sense control",
+     "weight": 9,
+     "keywords": [
+      [
+       "itc-bt-34"
+      ],
+      [
+       "30 ma"
+      ],
+      [
+       "quadres"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Residus: recollida selectiva per fraccions, neteja posterior a càrrec del servei o dels paradistes, taxa; inspecció i sancions per ordenança",
+     "weight": 11,
+     "keywords": [
+      [
+       "recollida selectiva"
+      ],
+      [
+       "neteja"
+      ],
+      [
+       "taxa"
+      ],
+      [
+       "ordenanc"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La venda no sedentària requereix AUTORITZACIÓ MUNICIPAL, que suposa un ús privatiu del DOMINI PÚBLIC. D'acord amb la Directiva 2006/123 i la Llei 17/2009, com que el nombre d'autoritzacions és limitat per l'espai, s'han d'atorgar per un PROCEDIMENT DE CONCURRÈNCIA competitiva, IMPARCIAL, TRANSPARENT i NO DISCRIMINATORI, amb una DURADA LIMITADA i sense renovació automàtica ni avantatges per al titular sortint. L'ordenança municipal regula els requisits (alta fiscal i a la Seguretat Social, assegurança, carnet de manipulador si escau), la transmissió i les causes d'extinció. El trasllat per obres es pot acordar per interès públic, amb audiència als paradistes.\nb) El recinte s'ha de dissenyar amb sectors per tipus de producte, PASSADISSOS LLIURES amb amplada suficient per a vianants i per a l'accés de VEHICLES D'EMERGÈNCIA (orientativament 3,5-5 m i gàlib lliure), separacions entre blocs de parades per evitar la propagació d'incendis, ACCESSOS i ITINERARIS ACCESSIBLES (Codi d'accessibilitat, Decret 209/2023), hidrants accessibles i un PLA D'EVACUACIÓ i d'emergència coordinat amb la Policia Local i els Bombers. Cal preveure la càrrega i descàrrega fora de l'horari de venda.\nc) El SUBMINISTRAMENT ELÈCTRIC s'ha de fer amb quadres temporals segons la ITC-BT-34 (diferencials de 30 mA, cables protegits) i evitar grups electrògens individuals. Els RESIDUS s'han de recollir selectivament (orgànica, envasos, cartró) amb contenidors específics, i la NETEJA posterior la fa el servei municipal amb la TAXA corresponent o els paradistes segons l'ordenança. El control el fan els inspectors de mercats i la Policia Local, amb el règim sancionador de l'ordenança.",
+   "sources": [
+    "ORDDPCORN",
+    "D209_2023",
+    "REBT"
+   ]
+  },
+  {
+   "id": "c-t156-apq-liquids",
+   "theme": 156,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Emmagatzematge de líquids inflamables en una brigada municipal",
+   "context": "El magatzem de la brigada municipal de Cornellà guarda en un local interior 800 litres de pintures i dissolvents de punt d'inflamació 25 °C (classe B1) en envasos de 25 litres, i un dipòsit exterior de 3.000 litres de gasoil (classe C) per als vehicles. No hi ha cap documentació del magatzem.",
+   "prompt": "Expliqueu: a) la classificació dels productes segons la ITC MIE APQ-1 i el criteri d'exclusió del RD 656/2017; b) quina documentació requereix cada emmagatzematge i la tramitació; c) les mesures de seguretat i les revisions i inspeccions periòdiques.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Classes APQ-1: A (liquats), B (punt d'inflamació < 55 °C; B1 < 38 °C, B2 38-55 °C), C (55-100 °C), D (> 100 °C)",
+     "weight": 11,
+     "keywords": [
+      [
+       "classe b"
+      ],
+      [
+       "b1"
+      ],
+      [
+       "55"
+      ],
+      [
+       "classe c"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Documentació: projecte o, per sota de capacitats, memòria (interior: B 300 l, C 3.000 l; exterior: B 500 l, C 5.000 l): pintures (800 l B) → projecte; gasoil exterior 3.000 l C → memòria (art. 7 APQ-1)",
+     "weight": 14,
+     "keywords": [
+      [
+       "300"
+      ],
+      [
+       "500"
+      ],
+      [
+       "memoria"
+      ],
+      [
+       "projecte"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tramitació: comunicació de posada en servei a l'òrgan competent amb projecte o memòria i certificat de direcció d'obra o d'OC (art. 3 RD 656/2017)",
+     "weight": 10,
+     "keywords": [
+      [
+       "comunicacio"
+      ],
+      [
+       "posada en servei"
+      ],
+      [
+       "certificat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Seguretat i inspeccions: cubetes de retenció, ventilació, extintors, distàncies; revisions periòdiques i certificat d'OC cada cinc anys; prova d'estanquitat cada 5 anys en dipòsits enterrats",
+     "weight": 10,
+     "keywords": [
+      [
+       "cubeta"
+      ],
+      [
+       "cinc anys",
+       "5 anys"
+      ],
+      [
+       "organisme de control",
+       "oc"
+      ],
+      [
+       "ventilacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La ITC MIE APQ-1 classifica els líquids inflamables i combustibles: CLASSE A (productes liquats), CLASSE B (punt d'inflamació inferior a 55 °C), amb subclasse B1 (< 38 °C) i B2 (38-55 °C), CLASSE C (entre 55 i 100 °C) i CLASSE D (superior a 100 °C). Les pintures i dissolvents de 25 °C són classe B1; el gasoil és classe C. L'art. 2 del RD 656/2017 i la taula I exclouen de l'aplicació els emmagatzematges per sota de determinades quantitats segons la classe de perill CLP (per als líquids inflamables de categoria 2 i 3, uns 250 l), i els 800 l de pintures superen aquest llindar.\nb) L'art. 3 del Reglament exigeix PROJECTE, però la ITC APQ-1 (art. 7) permet substituir-lo per una MEMÒRIA en emmagatzematges de capacitat inferior a: classe B, 300 l en interior i 500 l en exterior; classe C, 3.000 l en interior i 5.000 l en exterior. Les pintures (800 l de classe B en interior) requereixen PROJECTE; el dipòsit EXTERIOR de 3.000 l de gasoil (classe C) pot anar amb MEMÒRIA. La posada en servei es fa per COMUNICACIÓ a l'òrgan competent de la Generalitat amb el projecte o memòria, el CERTIFICAT del director d'obra o, en instal·lacions sense projecte, d'un ORGANISME DE CONTROL, i el certificat de construcció dels recipients.\nc) Mesures: armaris protegits o sala amb resistència al foc, CUBETES DE RETENCIÓ, VENTILACIÓ, instal·lació elèctrica adequada a la classificació de zones (ITC-BT-29), mitjans d'extinció (extintors, BIE si cal), senyalització, separació de productes incompatibles i distàncies del dipòsit exterior. Revisions periòdiques per inspector propi o OC, i CADA CINC ANYS el titular ha de presentar un CERTIFICAT d'ORGANISME DE CONTROL de conformitat; els recipients i canonades enterrats requereixen una PROVA D'ESTANQUITAT cada cinc anys.",
+   "sources": [
+    "RD656_2017",
+    "REBT"
+   ]
+  },
+  {
+   "id": "c2-t156-apq-piscina-incompatibles",
+   "theme": 156,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Productes químics incompatibles a la sala de tractament d'una piscina",
+   "context": "A la sala de depuració de la piscina municipal de Cornellà s'emmagatzemen junts 2.000 litres d'hipoclorit sòdic i 600 litres d'àcid clorhídric en garrafes, sense cubetes, en un local sense ventilació natural. Un operari ha patit una intoxicació lleu per vapors durant un trasbals.",
+   "prompt": "Expliqueu: a) els perills dels productes i per què són incompatibles; b) les ITC aplicables (APQ-6 corrosius, APQ-10 recipients mòbils) i la documentació; c) les mesures de seguretat i de prevenció de riscos laborals.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Hipoclorit (corrosiu, perillós per al medi aquàtic) i àcid clorhídric (corrosiu): la barreja allibera clor gas tòxic; no es poden emmagatzemar junts",
+     "weight": 13,
+     "keywords": [
+      [
+       "clor gas"
+      ],
+      [
+       "incompatib"
+      ],
+      [
+       "corrosiu"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "ITC MIE APQ-6 (líquids corrosius) i APQ-10 (emmagatzematge en recipients mòbils); per sobre dels llindars d'exclusió, projecte o memòria i comunicació",
+     "weight": 11,
+     "keywords": [
+      [
+       "apq-6"
+      ],
+      [
+       "apq-10"
+      ],
+      [
+       "memoria",
+       "projecte"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures: separació física o recintes diferents, cubetes de retenció per a cada producte, ventilació, dosificació automàtica sense trasbals manual, rentaulls i dutxa d'emergència, senyalització",
+     "weight": 13,
+     "keywords": [
+      [
+       "separacio"
+      ],
+      [
+       "cubetes"
+      ],
+      [
+       "ventilacio"
+      ],
+      [
+       "dutxa d'emergencia",
+       "rentaulls"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "PRL: avaluació de riscos químics (RD 374/2001), fitxes de dades de seguretat, EPI, formació i procediment de trasbals; investigació de l'accident",
+     "weight": 8,
+     "keywords": [
+      [
+       "374/2001",
+       "avaluacio de riscos"
+      ],
+      [
+       "fitxes"
+      ],
+      [
+       "epi"
+      ],
+      [
+       "formacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'HIPOCLORIT SÒDIC és corrosiu i molt tòxic per als organismes aquàtics; l'ÀCID CLORHÍDRIC és corrosiu i desprèn vapors irritants. Són INCOMPATIBLES: en contacte, l'àcid descompon l'hipoclorit i allibera CLOR GAS, molt tòxic. Emmagatzemar-los junts, sense cubetes i sense ventilació, crea un risc greu d'intoxicació en cas de vessament o confusió durant el trasbals, com ha passat.\nb) Els líquids corrosius es regulen per la ITC MIE APQ-6 i l'emmagatzematge en RECIPIENTS MÒBILS (garrafes, bidons) per la ITC MIE APQ-10, segons els perills. Si les quantitats superen els llindars d'exclusió de la taula I del RD 656/2017 (per als corrosius, de l'ordre de 1.000 l), cal PROJECTE o MEMÒRIA segons les capacitats, COMUNICACIÓ de posada en servei a l'òrgan competent i les revisions i el certificat d'organisme de control cada cinc anys.\nc) Mesures: SEPARACIÓ en recintes o zones diferents (amb paret o distància suficient) i CUBETES DE RETENCIÓ independents per a cada producte, amb capacitat suficient; VENTILACIÓ natural o forçada; preferir dipòsits amb DOSIFICACIÓ automàtica i càrrega des de l'exterior per evitar el trasbals manual; senyalització, accés restringit, RENTAULLS i DUTXA D'EMERGÈNCIA, kit d'absorció de vessaments. En prevenció de riscos laborals, cal l'AVALUACIÓ del risc químic (RD 374/2001), FITXES DE DADES DE SEGURETAT disponibles, EPI (ulleres, guants, protecció respiratòria), FORMACIÓ, un procediment de treball i la INVESTIGACIÓ de l'accident per adoptar mesures correctores.",
+   "sources": [
+    "RD656_2017",
+    "L31_1995",
+    "RD742_2013"
+   ]
+  },
+  {
+   "id": "c-t157-compatibilitat-us",
+   "theme": 157,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Informe de compatibilitat urbanística d'una activitat",
+   "context": "Una empresa vol instal·lar a Cornellà un taller de reparació de vehicles de 600 m² en una planta baixa d'un edifici residencial en sòl urbà consolidat qualificat de zona residencial (clau 13 del PGM). Abans de presentar el projecte, sol·licita a l'Ajuntament un informe de compatibilitat urbanística.",
+   "prompt": "Expliqueu: a) el contingut i els efectes de l'informe de compatibilitat urbanística en la tramitació d'activitats (Llei 20/2009 i ordenances); b) com es determina si l'ús és admès segons el planejament (classificació, qualificació, usos, condicions de situació); c) la llicència o comunicació d'obres necessària i les conseqüències de fer obres sense títol.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Informe urbanístic previ que acredita la compatibilitat de l'activitat amb el planejament; es pot demanar abans de redactar el projecte i és vinculant per a l'Ajuntament (art. 60 Llei 20/2009); termini de resposta",
+     "weight": 12,
+     "keywords": [
+      [
+       "informe urbanistic",
+       "compatibilitat"
+      ],
+      [
+       "previ"
+      ],
+      [
+       "vinculant"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Planejament: classificació (sòl urbà), qualificació (clau 13 PGM), usos admesos i condicions de situació (planta baixa), ordenances de regulació d'usos (sorolls, superfície màxima d'usos industrials en zones residencials)",
+     "weight": 13,
+     "keywords": [
+      [
+       "classificacio"
+      ],
+      [
+       "qualificacio"
+      ],
+      [
+       "clau 13"
+      ],
+      [
+       "usos admesos"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Les obres requereixen llicència urbanística (art. 187 TRLUC) o comunicació prèvia (art. 187 bis) segons l'abast",
+     "weight": 9,
+     "keywords": [
+      [
+       "187"
+      ],
+      [
+       "187 bis"
+      ],
+      [
+       "comunicacio previa"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Obres sense títol: suspensió provisional, requeriment de legalització en dos mesos, restauració de la realitat física i expedient sancionador (arts. 205-206 TRLUC)",
+     "weight": 11,
+     "keywords": [
+      [
+       "suspensio"
+      ],
+      [
+       "dos mesos"
+      ],
+      [
+       "restauracio"
+      ],
+      [
+       "205"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 20/2009 permet sol·licitar, prèviament a la redacció del projecte, l'INFORME URBANÍSTIC de l'ajuntament que acredita la COMPATIBILITAT de l'activitat projectada amb el PLANEJAMENT urbanístic vigent (art. 60). L'ajuntament l'ha d'emetre en el termini establert; l'informe és VINCULANT per a l'Ajuntament si és desfavorable i, si és favorable, no prejutja la resta de requisits. També és exigible per a la comunicació d'activitats en edificacions sense ús específic (art. 52.2). Les ordenances municipals d'activitats en concreten el contingut.\nb) Per determinar si l'ús és admès cal comprovar: la CLASSIFICACIÓ del sòl (urbà consolidat); la QUALIFICACIÓ urbanística (clau 13, densificació urbana, del PGM metropolità); els USOS ADMESOS per la zona i el seu grau de compatibilitat amb l'habitatge (el PGM i les ordenances metropolitanes d'edificació classifiquen els usos industrials en categories segons molèsties, i en zones residencials normalment només admeten tallers de categories baixes, amb límits de superfície i potència); les CONDICIONS DE SITUACIÓ (planta baixa, accés independent); i, si escau, plans especials d'usos o de regulació d'activitats municipals. Un taller de 600 m² en un edifici residencial pot superar els límits de compatibilitat; l'informe ho ha de concloure motivadament, juntament amb les exigències de la Llei 16/2002 (soroll) i de la Llei 20/2009.\nc) Les obres d'adequació requereixen LLICÈNCIA URBANÍSTICA (art. 187 TRLUC: obres que afectin l'estructura, canvis d'ús, etc.) o COMUNICACIÓ PRÈVIA (art. 187 bis: obres menors i altres supòsits). Si es fan obres SENSE TÍTOL, l'Ajuntament n'ha d'ordenar la SUSPENSIÓ PROVISIONAL, requerir la LEGALITZACIÓ en el termini de DOS MESOS (art. 205) i, si no és possible o no es demana, ordenar la RESTAURACIÓ de la realitat física alterada (art. 206), a més d'incoar l'expedient SANCIONADOR per infracció urbanística (arts. 211 i ss.).",
+   "sources": [
+    "TRLUC",
+    "L20_2009"
+   ]
+  },
+  {
+   "id": "c2-t157-us-provisional",
+   "theme": 157,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Ús provisional d'un solar per a un aparcament",
+   "context": "Una entitat vol fer servir durant tres anys un solar de Cornellà qualificat com a equipament públic pendent d'expropiació per habilitar-hi un aparcament en superfície i una zona de food trucks els caps de setmana. L'Ajuntament s'ho planteja per pal·liar la manca d'aparcament al barri.",
+   "prompt": "Expliqueu: a) el règim dels usos i obres provisionals del TRLUC (requisits, procediment, condicions); b) els informes i autoritzacions sectorials necessaris (activitats, seguretat, accessibilitat); c) les garanties i el compromís de desmuntatge.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Usos provisionals: admesos mentre no s'executi el planejament, si no estan prohibits i no dificulten l'execució; sense dret a indemnització en revocar-los (art. 53 TRLUC)",
+     "weight": 12,
+     "keywords": [
+      [
+       "53"
+      ],
+      [
+       "provisional"
+      ],
+      [
+       "indemnitzacio"
+      ],
+      [
+       "no dificultin",
+       "dificultar"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Procediment: sol·licitud, informació pública de 20 dies, informe i autorització de l'ajuntament, inscripció al Registre de la Propietat de les condicions (art. 54)",
+     "weight": 12,
+     "keywords": [
+      [
+       "54"
+      ],
+      [
+       "vint dies",
+       "20 dies"
+      ],
+      [
+       "registre de la propietat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Sectorials: comunicació d'activitat (Llei 18/2020) o espectacles si escau, drenatge, accessibilitat de places, enllumenat, prevenció d'incendis",
+     "weight": 10,
+     "keywords": [
+      [
+       "18/2020"
+      ],
+      [
+       "accessib"
+      ],
+      [
+       "enllumenat",
+       "drenatge"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Garanties: compromís de cessament i desmuntatge quan ho acordi l'Ajuntament, sense indemnització, i garantia econòmica",
+     "weight": 11,
+     "keywords": [
+      [
+       "desmuntatge",
+       "enderroc"
+      ],
+      [
+       "garantia"
+      ],
+      [
+       "sense indemnitzacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 53 del TRLUC permet, mentre no s'hagi iniciat l'execució del planejament, autoritzar USOS I OBRES DE CARÀCTER PROVISIONAL en sòl que el planejament destina a altres usos (com un equipament pendent d'expropiació), sempre que no estiguin prohibits per la legislació urbanística o sectorial ni pel planejament, i que no en DIFICULTIN L'EXECUCIÓ. Els usos admesos inclouen aparcaments, activitats d'esbarjo i de lleure, mercats, etc., amb instal·lacions fàcilment desmuntables. L'autorització està subjecta a la condició que l'ús cessi i les obres s'enderroquin quan ho acordi l'ajuntament, SENSE DRET A INDEMNITZACIÓ.\nb) El procediment (art. 54) comença amb la sol·licitud de la persona interessada amb la documentació de l'ús i les obres; l'ajuntament la sotmet a INFORMACIÓ PÚBLICA durant VINT DIES i resol; l'eficàcia de l'autorització, amb les condicions acceptades, queda condicionada a la seva INSCRIPCIÓ al REGISTRE DE LA PROPIETAT. A més, calen els títols sectorials: comunicació d'activitat (Llei 18/2020) per a l'aparcament i els food trucks (o autorització d'activitat extraordinària si escau), condicions de seguretat contra incendis, places ACCESSIBLES, ENLLUMENAT i DRENATGE del paviment, i les autoritzacions sanitàries de la venda d'aliments.\nc) El titular ha d'acceptar expressament el CESSAMENT i el DESMUNTATGE o enderroc a requeriment de l'ajuntament, sense indemnització, i l'ajuntament pot exigir una GARANTIA econòmica que en cobreixi el cost. Si s'incompleix, l'ajuntament pot executar subsidiàriament el desmuntatge amb càrrec a la garantia.",
+   "sources": [
+    "TRLUC",
+    "L18_2020"
+   ]
+  },
+  {
+   "id": "c-t158-carrega-foc-comercial",
+   "theme": 158,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Nivell de risc intrínsec d'una nau amb zona de venda",
+   "context": "Una empresa de bricolatge vol implantar a Cornellà, en un edifici aïllat de 4.000 m², una zona de venda al públic de 2.500 m² i un magatzem logístic de 1.500 m² amb prestatgeries de 6 m d'alçada. Es discuteix si s'ha d'aplicar el RSCIEI o el DB SI del CTE.",
+   "prompt": "Expliqueu: a) quina normativa s'aplica a cada zona i el criteri de l'annex I del RSCIEI sobre zones d'ús no industrial; b) com es calcula el nivell de risc intrínsec del magatzem i què implica la densitat de càrrega de foc alta; c) les instal·lacions de protecció que poden ser exigibles.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Zona de venda: ús comercial, DB SI del CTE; magatzem: si és establiment industrial o magatzem amb càrrega de foc > 3.000.000 MJ s'aplica RSCIEI; en un edifici comercial, els magatzems de > 1.000 m² es poden considerar segons el RSCIEI (DB SI, àmbit)",
+     "weight": 13,
+     "keywords": [
+      [
+       "db si"
+      ],
+      [
+       "rsciei"
+      ],
+      [
+       "comercial"
+      ],
+      [
+       "magatzem"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Càlcul: Qs per al magatzem segons emmagatzematge (qvi × hi × si × Ci × R / A) i classificació en un dels vuit nivells; amb emmagatzematge alt Qs pot ser medi o alt",
+     "weight": 12,
+     "keywords": [
+      [
+       "qs"
+      ],
+      [
+       "qv",
+       "mj/m3",
+       "mj/m³"
+      ],
+      [
+       "vuit nivells",
+       "nivell"
+      ],
+      [
+       "alcada",
+       "hi"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Implicacions: superfície màxima del sector, resistència al foc d'estructura i separadors, evacuació, control de fums",
+     "weight": 9,
+     "keywords": [
+      [
+       "superficie maxima"
+      ],
+      [
+       "resistencia al foc"
+      ],
+      [
+       "control de fums",
+       "fums"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Instal·lacions: detecció, BIE, hidrants, ruixadors (ESFR en prestatgeries altes) segons RSCIEI annex III i DB SI 4",
+     "weight": 11,
+     "keywords": [
+      [
+       "ruixadors"
+      ],
+      [
+       "bie"
+      ],
+      [
+       "hidrants"
+      ],
+      [
+       "deteccio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El DB SI del CTE s'aplica als edificis d'ús COMERCIAL, com la ZONA DE VENDA, que s'ha de justificar amb els seus requisits (sectors de fins a 2.500 m² en comercial, ampliables amb ruixadors, ocupació de 2 m²/persona en zones de venda de planta baixa, evacuació, instal·lacions del SI 4). El RSCIEI (RD 164/2025) s'aplica als ESTABLIMENTS INDUSTRIALS i als MAGATZEMS amb una càrrega de foc total elevada; el DB SI (àmbit, apartat II) indica que les zones d'ús industrial o d'emmagatzematge integrades en edificis d'altres usos se'ls apliquen les condicions del RSCIEI quan la seva càrrega de foc o superfície supera els llindars establerts (p. ex. magatzems amb càrrega de foc total superior a 3.000.000 MJ). El magatzem logístic de 1.500 m² amb prestatgeries de 6 m probablement supera aquest valor i ha de constituir un SECTOR independent justificat amb el RSCIEI.\nb) Per al magatzem, la densitat de càrrega de foc ponderada i corregida es calcula pel mètode de l'apartat 3.2.3 de l'annex I: Qs = Σ(qvi · hi · si · Ci) · R / A, on qvi és la càrrega de foc per m³ del producte emmagatzemat (taula 1.3.5), hi l'alçada d'emmagatzematge i si la superfície de cada zona. Amb productes de bricolatge (plàstics, fusta, pintures) i 6 m d'alçada, Qs pot situar-se en RISC MITJÀ alt o ALT. Això determina la superfície màxima del sector (taula 2.1.1), la resistència al foc de l'estructura i dels elements separadors, i les exigències d'evacuació i de CONTROL DE FUMS.\nc) Instal·lacions (annex III del RSCIEI i DB SI 4): DETECCIÓ AUTOMÀTICA i polsadors, BIE, extintors, HIDRANTS exteriors, sistemes d'evacuació de fums i, amb risc mitjà o alt i aquestes superfícies, RUIXADORS AUTOMÀTICS (amb prestatgeries altes, ruixadors intermedis o de tipus ESFR), a més de l'enllumenat d'emergència i la senyalització. A la zona comercial, segons el DB SI 4 (ruixadors a partir de 1.500 m² de superfície construïda en comercial, entre d'altres).",
+   "sources": [
+    "RD164_2025",
+    "CTE"
+   ]
+  },
+  {
+   "id": "c2-t158-verificacio-condicions",
+   "theme": 158,
+   "block": 14,
+   "maxPoints": 45,
+   "title": "Verificació de condicions d'un establiment industrial existent",
+   "context": "En el control posterior d'una activitat industrial de Cornellà (nau de 2.200 m² tipus B, un sol sector, risc intrínsec mitjà 3), el tècnic municipal comprova que l'empresa ha incorporat un magatzem de plàstics que eleva la càrrega de foc fins a Qs = 1.900 MJ/m², i que la nau no té ruixadors.",
+   "prompt": "Expliqueu: a) com afecta l'increment de càrrega de foc al nivell de risc intrínsec i si el sector continua complint la superfície màxima; b) quines obligacions té el titular davant d'aquesta modificació; c) quines actuacions pot fer l'Ajuntament i quina coordinació cal amb la Generalitat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Qs 1.900 MJ/m² → risc mitjà nivell 5 (1.700 < Qs ≤ 3.400): augmenta el nivell (abans 3)",
+     "weight": 12,
+     "keywords": [
+      [
+       "1.900"
+      ],
+      [
+       "nivell 5",
+       "mitja 5"
+      ],
+      [
+       "3.400"
+      ],
+      [
+       "1.700"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tipus B mitjà 5: superfície màxima 5.000 m² (taula 2.1.1): la superfície de 2.200 m² continua complint, però poden canviar altres exigències (resistència al foc, instal·lacions)",
+     "weight": 12,
+     "keywords": [
+      [
+       "5.000"
+      ],
+      [
+       "compleix"
+      ],
+      [
+       "resistencia al foc",
+       "instal·lacions"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Augment del nivell de risc = modificació significativa: cal projecte i nova documentació de posada en servei per a la part afectada (art. 12.4)",
+     "weight": 12,
+     "keywords": [
+      [
+       "modificacio significativa"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "12.4"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Ajuntament: requeriment d'esmena (Llei 18/2020 / ordenança), comunicació a l'òrgan d'indústria (competent en seguretat industrial), suspensió si hi ha risc",
+     "weight": 9,
+     "keywords": [
+      [
+       "requeriment"
+      ],
+      [
+       "industria"
+      ],
+      [
+       "suspensio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Amb Qs = 1.900 MJ/m², l'establiment passa del risc MITJÀ NIVELL 3 (850-1.275 MJ/m²) al RISC MITJÀ NIVELL 5 (1.700 < Qs ≤ 3.400 MJ/m²) de la taula 1.3.1 del RSCIEI. En configuració TIPUS B i risc mitjà 5, la superfície màxima d'un sector és de 5.000 m² (taula 2.1.1): els 2.200 m² CONTINUEN COMPLINT. Però l'increment de nivell pot comportar més exigències de resistència al foc de l'estructura i dels elements separadors, de l'evacuació i de les instal·lacions de protecció (annex III), que caldrà verificar.\nb) Segons l'art. 3.h del RSCIEI, un AUGMENT DEL NIVELL DE RISC INTRÍNSEC és una MODIFICACIÓ SIGNIFICATIVA. L'art. 12.4 obliga el titular a tornar a presentar els documents dels arts. 10 i 11 (PROJECTE signat per tècnic competent, CERTIFICAT i, si se superen els llindars, acta d'inspecció inicial d'organisme de control) per a la part afectada davant l'òrgan competent en indústria, i a adequar l'establiment als requisits del nou nivell. A més, la modificació afecta la comunicació d'activitat municipal i, si escau, la intervenció ambiental.\nc) L'Ajuntament, en el control posterior (Llei 18/2020, art. 43, i ordenança d'activitats), pot REQUERIR l'esmena i la presentació de la nova documentació, amb un termini; si hi ha RISC per a les persones, pot ordenar la SUSPENSIÓ CAUTELAR de l'activitat o de la part afectada. Com que la seguretat industrial és competència de la Generalitat, cal COMUNICAR-HO a l'òrgan competent en indústria (i als Bombers, si escau), que pot fer la seva inspecció i aplicar el règim sancionador de la Llei 21/1992 d'indústria.",
+   "sources": [
+    "RD164_2025",
+    "L18_2020"
+   ]
+  },
+  {
+   "id": "c-t159-mapa-capacitat",
+   "theme": 159,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Mapa de capacitat acústica i zones de sensibilitat",
+   "context": "L'Ajuntament de Cornellà revisa el mapa de capacitat acústica. En un barri residencial proper a la ronda, els mesuraments donen nivells nocturns de 62 dB(A) de manera reiterada, molt per sobre dels objectius. També hi ha una zona de bars amb queixes dels caps de setmana i un sector industrial.",
+   "prompt": "Expliqueu: a) el contingut i la finalitat del mapa de capacitat acústica i les zones de sensibilitat (Llei 16/2002); b) les eines per actuar en zones on se superen els objectius (ZARE, plans d'acció, zones de soroll de les infraestructures); c) la relació amb el planejament urbanístic.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mapa de capacitat acústica municipal: zones de sensibilitat alta (A), moderada (B) i baixa (C) i valors límit d'immissió de cada zona; revisió com a màxim cada deu anys; accés ciutadà (arts. 5 i 7)",
+     "weight": 13,
+     "keywords": [
+      [
+       "capacitat acustica"
+      ],
+      [
+       "alta",
+       "a)"
+      ],
+      [
+       "moderada"
+      ],
+      [
+       "deu anys"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "ZARE (zona acústica de règim especial): quan se superen en 10 dB(A) o més els valors de la zona moderada dues vegades per setmana durant dues setmanes consecutives; mesures (limitació d'horaris, activitats) (art. 9)",
+     "weight": 12,
+     "keywords": [
+      [
+       "zare"
+      ],
+      [
+       "10 db"
+      ],
+      [
+       "dues setmanes"
+      ],
+      [
+       "horaris"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Infraestructures: zona de soroll i pla de mesures de l'administració titular de la ronda (pantalles, paviment fonoabsorbent, limitació de velocitat)",
+     "weight": 10,
+     "keywords": [
+      [
+       "infraestructur"
+      ],
+      [
+       "pla"
+      ],
+      [
+       "pantalles",
+       "paviment"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Planejament: ha de tenir en compte les zones de sensibilitat i les zones de soroll; condicions d'aïllament per a noves construccions (art. 7.7)",
+     "weight": 10,
+     "keywords": [
+      [
+       "planejament"
+      ],
+      [
+       "aillament"
+      ],
+      [
+       "noves construccions"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 16/2002 de protecció contra la contaminació acústica obliga els ajuntaments a elaborar un MAPA DE CAPACITAT ACÚSTICA (art. 7) amb els nivells d'immissió dels emissors, les ZONES DE SENSIBILITAT ACÚSTICA atribuïdes i els VALORS LÍMIT d'immissió i d'atenció de cada zona. El territori es divideix en zones de sensibilitat ALTA (A), que requereixen protecció alta (residencial, sanitari, docent), MODERADA (B), que admeten una percepció mitjana (usos mixtos, terciari) i BAIXA (C), que admeten una percepció elevada (industrial, infraestructures) (art. 5). Les zones s'han de revisar com a màxim CADA DEU ANYS i els ciutadans hi tenen dret d'accés.\nb) Es poden declarar ZONES ACÚSTIQUES DE RÈGIM ESPECIAL (ZARE) on se sobrepassen els valors límit de la zona moderada en 10 dB(A) o més, dues vegades per setmana durant dues setmanes consecutives o tres d'alternes (art. 9): la zona de bars podria ser-ho, amb mesures com la limitació d'horaris, la prohibició de noves activitats, la restricció del trànsit o la vigilància reforçada. Per a la RONDA, les infraestructures de transport tenen una ZONA DE SOROLL i, si superen els valors, l'administració titular ha d'elaborar un PLA DE MESURES per reduir l'impacte (pantalles acústiques, paviments fonoabsorbents, limitació de velocitat), coordinat amb els mapes estratègics i plans d'acció de la Llei 37/2003 i el RD 1367/2007.\nc) Els instruments de PLANEJAMENT URBANÍSTIC han de tenir en compte les zones de sensibilitat acústica i les zones de soroll (art. 7.7), evitar la proximitat d'usos sensibles a fonts de soroll i imposar condicions d'AÏLLAMENT a les noves construccions situades en zones de soroll (DB HR del CTE), a més d'incorporar estudis d'impacte acústic.",
+   "sources": [
+    "L16_2002",
+    "L37_2003",
+    "RD1367_2007"
+   ]
+  },
+  {
+   "id": "c2-t159-mesura-soroll-veinal",
+   "theme": 159,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Mesura de soroll per una denúncia d'un veí",
+   "context": "Un veí de Cornellà denuncia el soroll nocturn de la maquinària de climatització d'un supermercat situada al pati interior d'illa. Els tècnics municipals fan mesures a l'habitació del veí entre les 23 i les 7 h amb la finestra tancada: LAeq = 31 dB(A) amb la maquinària en marxa i 24 dB(A) de soroll de fons. El soroll té un component tonal clar.",
+   "prompt": "Expliqueu: a) el procediment de mesura (sonòmetre, nombre de mesures, condicions); b) el càlcul del nivell d'avaluació LAr amb les correccions i la comparació amb el valor límit a l'interior d'un dormitori; c) les mesures que pot exigir l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mesura amb sonòmetre de classe 1 verificat i calibrat, com a mínim 3 mesures vàlides (diferència ≤ 3 dB(A)), soroll de fons amb la font aturada, finestres tancades (annex 4)",
+     "weight": 12,
+     "keywords": [
+      [
+       "classe 1"
+      ],
+      [
+       "3 mesures",
+       "tres mesures"
+      ],
+      [
+       "3 db"
+      ],
+      [
+       "soroll de fons"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "LAr = LAeq,T + Kt + Kf + Ki; correcció per soroll de fons; amb component tonal Kt (fins a 6 dB) → LAr ≈ 31 + 3-6 = 34-37 dB(A)",
+     "weight": 13,
+     "keywords": [
+      [
+       "lar"
+      ],
+      [
+       "kt"
+      ],
+      [
+       "tonal"
+      ],
+      [
+       "soroll de fons"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Valor límit nocturn en dormitoris d'habitatge: 25 dB(A) (annex 4): s'incompleix",
+     "weight": 10,
+     "keywords": [
+      [
+       "25 db",
+       "25 db(a)"
+      ],
+      [
+       "dormitori"
+      ],
+      [
+       "incompl"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesures: requeriment de correcció (antivibratoris, pantalles, silenciadors, canvi d'ubicació, horaris), termini, nova mesura, mesures provisionals i sancions (Llei 16/2002 i ordenança)",
+     "weight": 10,
+     "keywords": [
+      [
+       "antivibrator",
+       "pantalla",
+       "silenciador"
+      ],
+      [
+       "termini"
+      ],
+      [
+       "sancio",
+       "sancions"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons l'annex 4 de la Llei 16/2002 (immissió a l'ambient interior produïda per activitats i veïnat) i la normativa de desplegament, les mesures s'han de fer amb SONÒMETRE integrador de CLASSE 1 verificat i calibrat abans i després, a l'habitació afectada, amb les FINESTRES TANCADES i en condicions de funcionament normal de la font. S'han de fer com a mínim 3 MESURES representatives de cada fase de soroll, vàlides si la diferència entre valors extrems és ≤ 3 dB(A), i mesurar el SOROLL DE FONS amb la font aturada per corregir-lo. Es valoren els components tonals, de baixa freqüència i impulsius.\nb) El NIVELL D'AVALUACIÓ és LAr = LAeq,T + Kt + Kf + Ki, on Kt, Kf i Ki són les correccions per components TONALS, de BAIXA FREQÜÈNCIA i IMPULSIUS (de 0 a 6 dB cadascuna segons la prominència). Correcció per soroll de fons: la diferència 31 − 24 = 7 dB permet corregir el nivell de la font a uns 30 dB(A) (resta energètica: 10·log(10^3,1 − 10^2,4) ≈ 30,0). Amb un component tonal clar, Kt de 3 a 6 dB: LAr ≈ 33-36 dB(A). El VALOR LÍMIT d'immissió nocturn en DORMITORIS d'habitatge de l'annex 4 és de 25 dB(A) (amb un increment de 3 dB(A) per a activitats existents): s'INCOMPLEIX clarament.\nc) L'Ajuntament ha de REQUERIR al titular la correcció amb un TERMINI: suports ANTIVIBRATORIS, PANTALLES acústiques o encapsulament, SILENCIADORS, equips de menor potència sonora, canvi d'UBICACIÓ, limitació d'HORARIS de funcionament nocturn. Després cal una nova mesura per comprovar-ho. Si no s'esmena, pot imposar MESURES PROVISIONALS (precinte de l'equip, limitació d'horari) i incoar un expedient SANCIONADOR d'acord amb la Llei 16/2002 i l'ordenança municipal de soroll.",
+   "sources": [
+    "L16_2002"
+   ]
+  },
+  {
+   "id": "c-t160-estudi-acustic",
+   "theme": 160,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Estudi d'impacte acústic d'un gimnàs",
+   "context": "Un gimnàs de 500 m² vol obrir a Cornellà en un local de planta baixa d'un edifici d'habitatges, amb música ambient a 85 dB(A), classes dirigides amb música a 95 dB(A) i caiguda de pesos lliures. L'Ajuntament demana un estudi d'impacte acústic abans de la comunicació d'activitat.",
+   "prompt": "Expliqueu: a) el contingut de l'estudi d'impacte acústic i els objectius de qualitat a l'exterior i a l'interior dels habitatges; b) el càlcul de l'aïllament necessari i les solucions constructives (soroll aeri i d'impactes); c) els controls i els elements de garantia (limitador, certificat de mesures).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Estudi: descripció de focus i nivells d'emissió, horaris, receptors, valors límit aplicables (annex 3 a l'exterior, annex 4 a l'interior), càlcul de nivells i mesures correctores",
+     "weight": 12,
+     "keywords": [
+      [
+       "focus"
+      ],
+      [
+       "receptors"
+      ],
+      [
+       "annex 3"
+      ],
+      [
+       "annex 4"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Aïllament: emissió 95 dB(A) i objectiu interior nocturn 25-30 dB(A) → aïllament a so aeri ≥ 65-70 dB(A) amb el veí; solucions: sostre i parets flotants, envans dobles amb absorbent, vestíbul acústic",
+     "weight": 13,
+     "keywords": [
+      [
+       "95"
+      ],
+      [
+       "65",
+       "70"
+      ],
+      [
+       "flotant"
+      ],
+      [
+       "vestibul"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Soroll d'impactes i vibracions: terra flotant amb material elàstic i paviments esmorteïdors a la zona de pesos, bancades antivibratòries",
+     "weight": 10,
+     "keywords": [
+      [
+       "impactes"
+      ],
+      [
+       "terra flotant"
+      ],
+      [
+       "vibracions"
+      ],
+      [
+       "elastic"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Garanties: limitador-enregistrador de so precintat, certificat de mesures d'aïllament per entitat col·laboradora abans de l'inici, controls periòdics",
+     "weight": 10,
+     "keywords": [
+      [
+       "limitador"
+      ],
+      [
+       "certificat"
+      ],
+      [
+       "entitat col·laboradora",
+       "entitat colaboradora"
+      ],
+      [
+       "mesures"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ESTUDI D'IMPACTE ACÚSTIC ha d'incloure: la descripció de l'activitat, els FOCUS emissors (música, veu, maquinària, impactes) i els seus nivells i horaris; la identificació dels RECEPTORS (habitatges contigus, superior, exterior); els VALORS LÍMIT aplicables segons la Llei 16/2002 (ANNEX 3 per a la immissió a l'EXTERIOR segons la zona de sensibilitat; ANNEX 4 per a l'INTERIOR dels habitatges, amb valors molt exigents en dormitoris a la nit) i l'ordenança municipal; el CÀLCUL de nivells transmesos; i les MESURES CORRECTORES i el pla de verificació.\nb) Amb una emissió de 95 dB(A) en classes dirigides i un objectiu a l'interior dels habitatges de l'ordre de 25-30 dB(A), cal un AÏLLAMENT a soroll aeri d'uns 65-70 dB(A) entre el local i els habitatges, molt superior al que dona un forjat convencional (≈ 50 dB). Solucions: SOSTRE FLOTANT o suspès amb esmorteïdors i absorbent, TRASDOSSATS i envans dobles desolidaritzats, tractament de passos d'instal·lacions, fusteries acústiques i VESTÍBUL ACÚSTIC a l'entrada. Per al SOROLL D'IMPACTES i les VIBRACIONS (pesos lliures, salts), cal un TERRA FLOTANT sobre material ELÀSTIC i paviments esmorteïdors específics a la zona de pesos, i BANCADES antivibratòries per a la maquinària. També es poden limitar els horaris de les classes.\nc) Garanties: LIMITADOR-ENREGISTRADOR de so precintat i programat per no superar el nivell de disseny, que registri l'historial; CERTIFICAT DE MESURES d'aïllament i de nivells transmesos fet per una ENTITAT COL·LABORADORA o tècnic competent abans de l'inici de l'activitat (adjunt a la comunicació); i CONTROLS PERIÒDICS i inspeccions per denúncia.",
+   "sources": [
+    "L16_2002",
+    "CTE",
+    "L18_2020"
+   ]
+  },
+  {
+   "id": "c2-t160-terrasses-soroll",
+   "theme": 160,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Terrasses de bars i soroll a la via pública",
+   "context": "En una plaça de Cornellà amb cinc bars, les terrasses ocupen gran part de l'espai i els veïns denuncien soroll fins a la 1 de la matinada els caps de setmana. Els mesuraments a les façanes donen Ln = 60 dB(A) els divendres i dissabtes. L'Ajuntament vol actuar.",
+   "prompt": "Expliqueu: a) el marc normatiu del soroll a la via pública i de les terrasses (Llei 16/2002, ordenances, espectacles); b) les mesures de gestió que pot adoptar l'Ajuntament (horaris, aforament de terrasses, ZARE); c) com s'ha de documentar i motivar la decisió.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Comportaments a la via pública i terrasses regulats per l'ordenança municipal (civisme, soroll, ocupació de la via pública) i la Llei 16/2002; terrasses com a ocupació de domini públic autoritzada",
+     "weight": 12,
+     "keywords": [
+      [
+       "ordenanc"
+      ],
+      [
+       "16/2002"
+      ],
+      [
+       "domini public",
+       "via publica"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Mesures: reducció d'horaris de terrasses, limitació del nombre de taules, distàncies a façanes, prohibició de música, campanyes i vigilància; declaració de ZARE si se superen els valors",
+     "weight": 13,
+     "keywords": [
+      [
+       "horari"
+      ],
+      [
+       "taules"
+      ],
+      [
+       "zare"
+      ],
+      [
+       "vigilancia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Comparació amb els valors límit de la zona (sensibilitat alta residencial a la nit: 45 dB(A)): 60 dB(A) supera en més de 10 dB(A)",
+     "weight": 10,
+     "keywords": [
+      [
+       "45"
+      ],
+      [
+       "60"
+      ],
+      [
+       "10 db"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Motivació: mesuraments representatius, informe tècnic, audiència als interessats, proporcionalitat i seguiment",
+     "weight": 10,
+     "keywords": [
+      [
+       "informe tecnic"
+      ],
+      [
+       "audiencia"
+      ],
+      [
+       "proporcional"
+      ],
+      [
+       "seguiment"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El soroll dels comportaments a la VIA PÚBLICA i de les TERRASSES es regula per l'ORDENANÇA municipal (soroll, civisme i ocupació de la via pública) en el marc de la Llei 16/2002, que atribueix als ajuntaments la regulació i el control dels sorolls de comportament i de les activitats. Les terrasses són una ocupació privativa del DOMINI PÚBLIC subjecta a AUTORITZACIÓ municipal temporal, en la qual l'Ajuntament pot fixar condicions (horaris, nombre de taules, distàncies) per raons d'interès públic i convivència; els horaris d'establiments es regeixen també per la normativa d'espectacles i activitats recreatives.\nb) Els nivells mesurats (Ln = 60 dB(A)) superen àmpliament el valor límit nocturn d'una zona de sensibilitat alta residencial (de l'ordre de 45 dB(A) a la nit) i, si se superen els valors de la zona moderada en 10 dB(A) o més de manera reiterada, es pot declarar una ZONA ACÚSTICA DE RÈGIM ESPECIAL (ZARE, art. 9 Llei 16/2002) amb mesures específiques. Mesures possibles: REDUIR L'HORARI de les terrasses (p. ex. fins a les 23 h entre setmana i les 24 h els caps de setmana), LIMITAR EL NOMBRE DE TAULES i cadires i fixar distàncies a les façanes, prohibir la música i els aparells a l'exterior, augmentar la VIGILÀNCIA de la Policia Local, campanyes de sensibilització i figures de mediadors, i sancionar els incompliments.\nc) La decisió s'ha de basar en MESURAMENTS representatius (diversos dies i horaris, mètode normalitzat), un INFORME TÈCNIC que valori el compliment dels objectius de qualitat, l'AUDIÈNCIA als titulars de les terrasses i associacions veïnals, i ha de ser PROPORCIONADA i motivada; cal fer-ne el SEGUIMENT i revisar-la segons els resultats.",
+   "sources": [
+    "L16_2002",
+    "ORDDPCORN"
+   ]
   }
  ]
 }
