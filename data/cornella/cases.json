@@ -14955,6 +14955,1114 @@
    "sources": [
     "LCSP"
    ]
+  },
+  {
+   "id": "c-t13-subvencions-eficiencia",
+   "theme": 13,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Convocatòria de subvencions per a rehabilitació energètica",
+   "context": "L'Ajuntament de Cornellà vol subvencionar comunitats de propietaris que instal·lin plaques fotovoltaiques i millorin l'aïllament, amb un pressupost de 500.000 €. També vol donar directament 60.000 € a una cooperativa energètica local i ajudar una entitat veïnal per un projecte de refugi climàtic no previst.",
+   "prompt": "Expliqueu: a) el concepte de subvenció i les modalitats de concessió (concurrència competitiva i concessió directa) segons la Llei 38/2003; b) el contingut de les bases reguladores i de la convocatòria i les obligacions dels beneficiaris; c) la justificació, el control i el reintegrament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Subvenció: disposició dinerària sense contraprestació directa, subjecta a un objectiu o activitat d'utilitat pública (art. 2); pla estratègic de subvencions previ (art. 8)",
+     "weight": 11,
+     "keywords": [
+      [
+       "sense contraprestacio"
+      ],
+      [
+       "utilitat publica"
+      ],
+      [
+       "pla estrategic"
+      ],
+      [
+       "art. 2",
+       "2 llei"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Concurrència competitiva com a regla general (art. 22.1); concessió directa: nominatives previstes al pressupost, imposades per una norma amb rang de llei i, excepcionalment, per raons d'interès públic, social o humanitari acreditades (art. 22.2)",
+     "weight": 13,
+     "keywords": [
+      [
+       "concurrencia competitiva"
+      ],
+      [
+       "22.2"
+      ],
+      [
+       "nominativ"
+      ],
+      [
+       "excepcional"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Bases reguladores (ordenança general o bases específiques aprovades pel ple i publicades), convocatòria publicada a la BDNS i extracte al BOP; requisits dels beneficiaris (art. 13): al corrent d'obligacions tributàries i amb la Seguretat Social",
+     "weight": 11,
+     "keywords": [
+      [
+       "bases reguladores"
+      ],
+      [
+       "bdns"
+      ],
+      [
+       "13"
+      ],
+      [
+       "seguretat social"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Justificació mitjançant compte justificatiu (art. 30) i comprovació; reintegrament amb interessos de demora per incompliment (art. 37); prescripció de 4 anys (art. 39); control financer de la intervenció",
+     "weight": 10,
+     "keywords": [
+      [
+       "compte justificatiu"
+      ],
+      [
+       "37"
+      ],
+      [
+       "interessos de demora"
+      ],
+      [
+       "4 anys",
+       "quatre anys"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 2 de la Llei 38/2003 general de subvencions defineix la SUBVENCIÓ com tota disposició dinerària feta per les administracions a favor de persones públiques o privades SENSE CONTRAPRESTACIÓ DIRECTA dels beneficiaris, subjecta al compliment d'un objectiu, l'execució d'un projecte o la realització d'una activitat, i que tingui per objecte el FOMENT d'una activitat d'UTILITAT PÚBLICA o interès social. Cal aprovar prèviament un PLA ESTRATÈGIC DE SUBVENCIONS (art. 8) i complir els principis de publicitat, transparència, concurrència, objectivitat, igualtat, no discriminació, eficàcia i eficiència. El procediment ordinari és la CONCURRÈNCIA COMPETITIVA (art. 22.1): comparació de les sol·licituds per establir una prelació segons criteris de valoració. Es poden concedir de forma DIRECTA (art. 22.2): les previstes NOMINATIVAMENT al pressupost, les imposades per una norma amb rang de LLEI i, amb caràcter EXCEPCIONAL, aquelles en què s'acreditin raons d'interès públic, social, econòmic o humanitari que en dificultin la convocatòria pública. La subvenció a les comunitats, per concurrència; la de la cooperativa, si és nominativa al pressupost; la del refugi, només si es justifica l'excepcionalitat.\nb) Les BASES REGULADORES (en una ordenança general de subvencions o en bases específiques aprovades pel ple, art. 17) fixen l'objecte, els requisits dels beneficiaris, els criteris de valoració, la quantia, el termini i la forma de justificació. La CONVOCATÒRIA es publica a la BASE DE DADES NACIONAL DE SUBVENCIONS (BDNS), que en remet l'extracte al butlletí oficial. Els BENEFICIARIS (art. 13) no poden estar incursos en prohibicions i han d'estar al corrent de les obligacions tributàries i amb la Seguretat Social; han de complir l'objectiu, justificar-lo i sotmetre's al control (art. 14).\nc) La JUSTIFICACIÓ es fa normalment amb un COMPTE JUSTIFICATIU (art. 30) amb factures i memòria; l'òrgan concedent ho comprova i la INTERVENCIÓ fa el control financer. Procedeix el REINTEGRAMENT de les quantitats percebudes i els INTERESSOS DE DEMORA en cas d'obtenció falsejant condicions, incompliment de l'objectiu, de la justificació o de les obligacions (art. 37). El dret a reconèixer el reintegrament PRESCRIU als QUATRE ANYS (art. 39). Les ajudes a comunitats poden estar subjectes també al règim de minimis si hi ha activitat econòmica.",
+   "sources": [
+    "L38_2003",
+    "TRLHL"
+   ]
+  },
+  {
+   "id": "c2-t13-conveni-col·laboracio",
+   "theme": 13,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Conveni de col·laboració amb una universitat i una entitat",
+   "context": "L'Ajuntament de Cornellà vol signar un conveni amb una universitat per monitorar la qualitat de l'aire als barris durant sis anys, amb una aportació municipal de 90.000 €/any, i un altre amb una entitat sense ànim de lucre per gestionar un servei d'assessorament energètic als veïns a canvi d'una compensació econòmica.",
+   "prompt": "Expliqueu: a) el concepte de conveni administratiu i la diferència amb els contractes i les subvencions; b) el contingut mínim, la durada i els tràmits dels convenis (arts. 47-53 Llei 40/2015); c) si els dos convenis plantejats són admissibles o caldria una altra figura.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Conveni: acord amb efectes jurídics per a un fi comú entre administracions o amb subjectes privats; no pot tenir per objecte prestacions pròpies dels contractes (art. 47.1); si les té, cal la LCSP",
+     "weight": 13,
+     "keywords": [
+      [
+       "fi comu"
+      ],
+      [
+       "47"
+      ],
+      [
+       "prestacions propies dels contractes"
+      ],
+      [
+       "lcsp"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Contingut (art. 49): subjectes, competència, objecte, obligacions i compromisos econòmics, conseqüències de l'incompliment, mecanisme de seguiment, règim de modificació i durada; durada màxima de 4 anys, prorrogables fins a 4 més (art. 49.h)",
+     "weight": 13,
+     "keywords": [
+      [
+       "49"
+      ],
+      [
+       "4 anys",
+       "quatre anys"
+      ],
+      [
+       "prorrog"
+      ],
+      [
+       "seguiment"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Tràmits: memòria justificativa de necessitat, oportunitat, impacte econòmic i caràcter no contractual (art. 50), informes jurídic i de la intervenció, aprovació per l'òrgan competent i publicitat",
+     "weight": 10,
+     "keywords": [
+      [
+       "memoria justificativa"
+      ],
+      [
+       "50"
+      ],
+      [
+       "no contractual"
+      ],
+      [
+       "publicitat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Cas: el conveni amb la universitat és admissible si hi ha col·laboració real (recerca d'interès comú) però amb durada de 4 + 4 anys; el servei d'assessorament a canvi de preu és un contracte de serveis i s'ha de licitar",
+     "weight": 9,
+     "keywords": [
+      [
+       "universitat"
+      ],
+      [
+       "contracte de serveis"
+      ],
+      [
+       "licitar"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 47 de la Llei 40/2015 defineix els CONVENIS com els acords amb efectes jurídics adoptats per les administracions públiques entre si o amb subjectes de dret privat per a un FI COMÚ. NO poden tenir per objecte PRESTACIONS PRÒPIES DELS CONTRACTES: en aquest cas, se n'ha d'ajustar la naturalesa i el règim a la LCSP. Tampoc no poden suposar cessió de la titularitat de la competència. Es diferencien de la SUBVENCIÓ perquè hi ha obligacions recíproques per a un objectiu compartit (encara que un conveni pot instrumentar una subvenció nominativa), i del CONTRACTE perquè no hi ha un intercanvi de prestació per preu en un mercat.\nb) El CONTINGUT MÍNIM (art. 49) inclou els subjectes i la competència en què es fonamenta cada administració, l'objecte, les obligacions i COMPROMISOS ECONÒMICS i la seva distribució temporal, les conseqüències de l'INCOMPLIMENT, el MECANISME DE SEGUIMENT (comissió mixta), el règim de modificació i el termini de VIGÈNCIA, que no pot ser superior a QUATRE ANYS, llevat que una norma en prevegi un de superior, i que es pot PRORROGAR per un període de fins a quatre anys addicionals per acord unànime abans d'acabar. TRÀMITS (art. 50): MEMÒRIA JUSTIFICATIVA que analitzi la necessitat i l'oportunitat, l'impacte econòmic, el caràcter no contractual i el compliment de la llei; informes jurídics i de la INTERVENCIÓ (si hi ha compromisos de despesa); aprovació per l'òrgan competent; signatura; i PUBLICITAT al portal de transparència i registre de convenis.\nc) El conveni amb la UNIVERSITAT és admissible si respon a una col·laboració real en un projecte d'interès comú (recerca, transferència de coneixement) en què cada part aporta recursos i no es tracta d'un encàrrec de serveis retribuït a preu de mercat; però la durada de sis anys s'ha d'ajustar a 4 anys + pròrroga. El servei d'ASSESSORAMENT ENERGÈTIC als veïns a canvi d'una COMPENSACIÓ ECONÒMICA és una prestació pròpia d'un CONTRACTE DE SERVEIS (o, segons el cas, una concessió) i s'ha de LICITAR d'acord amb la LCSP (es poden reservar contractes a entitats d'economia social, DA 4a LCSP); alternativament, si l'activitat és de l'entitat i l'Ajuntament només la vol fomentar, podria ser una subvenció.",
+   "sources": [
+    "L40_2015",
+    "LCSP",
+    "L38_2003"
+   ]
+  },
+  {
+   "id": "c-t14-forma-gestio",
+   "theme": 14,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Elecció de la forma de gestió d'un servei municipal",
+   "context": "Cornellà vol canviar la gestió del servei de manteniment de l'enllumenat i dels semàfors, ara contractat, i el de la piscina municipal, gestionada per concessió que acaba l'any vinent. Es plantegen tres opcions: gestió directa per l'Ajuntament, una societat mercantil municipal o una nova concessió de serveis.",
+   "prompt": "Expliqueu: a) el concepte de servei públic local i les formes de gestió directa i indirecta (art. 85 LRBRL); b) els requisits per optar per una entitat pública empresarial o una societat mercantil i el contingut de la memòria justificativa; c) les característiques de la concessió de serveis (transferència del risc operacional, durada, tarifes) i la reversió.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Servei públic local: activitats de competència local per a la satisfacció de necessitats col·lectives; gestió directa (per la mateixa entitat, organisme autònom, entitat pública empresarial local, societat mercantil local de capital íntegrament públic) o indirecta (contractes de la LCSP) (art. 85)",
+     "weight": 13,
+     "keywords": [
+      [
+       "85"
+      ],
+      [
+       "gestio directa"
+      ],
+      [
+       "gestio indirecta"
+      ],
+      [
+       "societat mercantil"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "L'EPE i la societat només si s'acredita, mitjançant memòria justificativa, que són més sostenibles i eficients que la gestió per la pròpia entitat o organisme autònom, amb informe de l'interventor (art. 85.2)",
+     "weight": 12,
+     "keywords": [
+      [
+       "sostenible",
+       "sostenibles"
+      ],
+      [
+       "eficient"
+      ],
+      [
+       "memoria justificativa"
+      ],
+      [
+       "interventor"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Concessió de serveis: transferència del risc operacional al concessionari (demanda o oferta); durada màxima de 25 anys en serveis i 40 en obres (art. 29.6 LCSP); retribució per tarifes o pagaments; reversió dels béns",
+     "weight": 12,
+     "keywords": [
+      [
+       "risc operacional"
+      ],
+      [
+       "25 anys"
+      ],
+      [
+       "tarif"
+      ],
+      [
+       "reversio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Exercici de potestats públiques reservat a gestió directa per la mateixa entitat; manteniment amb contracte de serveis si no hi ha risc operacional",
+     "weight": 8,
+     "keywords": [
+      [
+       "potestats"
+      ],
+      [
+       "contracte de serveis"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Són SERVEIS PÚBLICS LOCALS els que presten les entitats locals en l'àmbit de les seves competències per satisfer necessitats col·lectives. L'art. 85 LRBRL disposa que s'han de gestionar de la forma més SOSTENIBLE I EFICIENT entre les següents: GESTIÓ DIRECTA, per la mateixa entitat local, per un ORGANISME AUTÒNOM local, per una ENTITAT PÚBLICA EMPRESARIAL local o per una SOCIETAT MERCANTIL LOCAL de capital social íntegrament públic; o GESTIÓ INDIRECTA, mitjançant les modalitats de contractes de la LCSP (concessió de serveis). Els serveis que impliquen exercici d'AUTORITAT només es poden gestionar per la mateixa entitat local. El TRLMRLC (arts. 249 i ss.) i el ROAS (Decret 179/1995) regulen a Catalunya els expedients d'establiment i de canvi de forma de gestió.\nb) Només es pot optar per una ENTITAT PÚBLICA EMPRESARIAL o una SOCIETAT MERCANTIL quan s'acrediti, mitjançant una MEMÒRIA JUSTIFICATIVA elaborada a aquest efecte, que resulten MÉS SOSTENIBLES I EFICIENTS que la gestió per la mateixa entitat o per un organisme autònom, amb criteris de rendibilitat econòmica i recuperació de la inversió, i amb l'INFORME DE L'INTERVENTOR local, que ha de valorar la sostenibilitat financera (art. 85.2). L'expedient s'ha de sotmetre a informació pública i l'ha d'aprovar el ple. Per al manteniment de l'enllumenat, si no hi ha risc operacional, la gestió indirecta seria un CONTRACTE DE SERVEIS (no una concessió).\nc) En la CONCESSIÓ DE SERVEIS (art. 15 LCSP), el concessionari gestiona el servei i es retribueix amb el dret a explotar-lo (TARIFES dels usuaris, amb o sense pagaments de l'Administració), assumint el RISC OPERACIONAL (exposició a les incerteses del mercat de demanda o d'oferta). La DURADA màxima, incloses les pròrrogues, és de 25 ANYS en els contractes de concessió de serveis (15 en serveis sanitaris) i 40 en els que comporten obres (art. 29.6). L'Administració conserva les potestats de policia, pot modificar el servei per interès públic mantenint l'EQUILIBRI ECONÒMIC i, en acabar, els béns REVERTEIXEN a l'Administració en bon estat. Per a la piscina, una nova concessió és possible si es transfereix el risc; si no, gestió directa o contracte de serveis.",
+   "sources": [
+    "LRBRL",
+    "LCSP",
+    "ROAS",
+    "DL2_2003"
+   ]
+  },
+  {
+   "id": "c2-t14-tarifa-servei",
+   "theme": 14,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Tarifes i prestació patrimonial d'un servei gestionat indirectament",
+   "context": "El concessionari del servei municipal d'aparcament soterrat de Cornellà demana pujar les tarifes un 15 % perquè els ingressos han baixat amb la ZBE i el teletreball. També hi ha veïns que reclamen que les tarifes de la piscina municipal (gestió directa) són massa altes per a famílies vulnerables.",
+   "prompt": "Expliqueu: a) la naturalesa jurídica de les contraprestacions dels serveis públics (taxa, preu públic, prestació patrimonial de caràcter públic no tributari) segons el TRLHL i la LCSP; b) si el concessionari té dret a l'augment de tarifes (risc operacional, equilibri econòmic, causes de restabliment); c) com es poden establir tarifes socials i qui les aprova.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Taxa: serveis o activitats de sol·licitud o recepció obligatòria o no prestats pel sector privat (art. 20 TRLHL); preu públic: serveis de sol·licitud voluntària també prestats pel sector privat (art. 41); prestació patrimonial no tributària: tarifes de serveis gestionats per concessionaris o societats (art. 20.6 TRLHL, DA 43a LCSP)",
+     "weight": 14,
+     "keywords": [
+      [
+       "taxa"
+      ],
+      [
+       "preu public"
+      ],
+      [
+       "prestacio patrimonial"
+      ],
+      [
+       "20.6"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Les tarifes de la concessió s'aproven per ordenança (prestació patrimonial no tributària); el concessionari assumeix el risc operacional: la baixa de la demanda no dona dret per si sola al restabliment",
+     "weight": 12,
+     "keywords": [
+      [
+       "ordenanca"
+      ],
+      [
+       "risc operacional"
+      ],
+      [
+       "baixa de la demanda",
+       "demanda"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Restabliment de l'equilibri econòmic només per modificacions acordades per l'Administració, actuacions de l'Administració que determinin la ruptura (factum principis) o força major (art. 290 LCSP); la ZBE pot ser una actuació a valorar",
+     "weight": 10,
+     "keywords": [
+      [
+       "290"
+      ],
+      [
+       "equilibri economic"
+      ],
+      [
+       "factum principis",
+       "actuacions de l'administracio"
+      ],
+      [
+       "forca major"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Tarifes socials: bonificacions per capacitat econòmica (art. 24.4 i 44.2 TRLHL), aprovades pel ple en l'ordenança fiscal o de preus públics; el preu públic pot ser inferior al cost per raons socials amb consignació pressupostària",
+     "weight": 9,
+     "keywords": [
+      [
+       "capacitat economica"
+      ],
+      [
+       "24.4",
+       "44.2"
+      ],
+      [
+       "ple"
+      ],
+      [
+       "bonificaci"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les contraprestacions dels serveis públics poden tenir diverses naturaleses: TAXES (art. 20 TRLHL) quan el servei o activitat és de sol·licitud o recepció obligatòria o no el presta el sector privat; PREUS PÚBLICS (art. 41) per serveis o activitats de sol·licitud VOLUNTÀRIA que també presta el sector privat (com una piscina amb oferta privada comparable); i PRESTACIONS PATRIMONIALS DE CARÀCTER PÚBLIC NO TRIBUTARI (art. 20.6 TRLHL, afegit per la DA 43a de la LCSP), que són les contraprestacions exigides per la prestació d'un servei gestionat de forma directa per una entitat pública empresarial o societat, o de forma indirecta per un CONCESSIONARI, i que s'han d'establir per ORDENANÇA, amb informació pública.\nb) En la concessió de l'aparcament, el concessionari assumeix el RISC OPERACIONAL: la caiguda dels ingressos per la baixa de la demanda forma part d'aquest risc i NO dona dret per si sola a l'augment de tarifes. L'art. 290 LCSP preveu el RESTABLIMENT DE L'EQUILIBRI ECONÒMIC només quan l'Administració modifica les condicions d'explotació, quan actuacions de l'Administració concedent, per la seva naturalesa, determinen de forma directa la ruptura substancial de l'economia del contracte (factum principis) o per FORÇA MAJOR. La implantació de la ZBE per l'Ajuntament podria considerar-se una actuació de l'Administració que cal valorar si té incidència directa i substancial, però la pandèmia o el teletreball no ho són. En tot cas, la modificació de tarifes s'ha d'aprovar per l'Ajuntament mitjançant l'ordenança.\nc) Es poden establir TARIFES SOCIALS: les ordenances de taxes i de preus públics poden tenir en compte criteris genèrics de CAPACITAT ECONÒMICA dels obligats (arts. 24.4 i 44.2 TRLHL), amb bonificacions per a famílies vulnerables, nombroses, persones amb discapacitat, etc. Quan hi ha raons socials, benèfiques o culturals, els preus públics poden fixar-se per sota del cost del servei, consignant al pressupost la diferència resultant. Les aprova el PLE en l'ordenança fiscal o de preus públics (o es pot delegar la fixació de preus públics a la junta de govern, art. 47 TRLHL).",
+   "sources": [
+    "TRLHL",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t15-alteracio-qualificacio",
+   "theme": 15,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Desafectació i cessió d'un bé municipal",
+   "context": "L'Ajuntament de Cornellà té una antiga escola en desús (bé de servei públic) i vol cedir-la gratuïtament a una fundació sense ànim de lucre per fer-hi un centre d'economia circular. També vol vendre una parcel·la patrimonial sobrant i recuperar un tros de vorera ocupat il·legalment per un comerç.",
+   "prompt": "Expliqueu: a) la classificació dels béns locals i el procediment d'alteració de la qualificació jurídica (desafectació) (Decret 336/1988); b) els requisits de la cessió gratuïta i de l'alienació de béns patrimonials; c) les potestats de defensa dels béns (inventari, recuperació d'ofici, desnonament administratiu).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Béns de domini públic (ús i servei públic), comunals i patrimonials; inalienables, inembargables i imprescriptibles els demanials; alteració de la qualificació per expedient amb informació pública de 15 dies i acord del ple per majoria absoluta si desafecta (art. 20)",
+     "weight": 13,
+     "keywords": [
+      [
+       "domini public"
+      ],
+      [
+       "patrimonial"
+      ],
+      [
+       "15 dies"
+      ],
+      [
+       "majoria absoluta"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cessió gratuïta a entitats sense ànim de lucre per a fins d'utilitat pública, amb informació pública de 30 dies i comunicació a la Generalitat; reversió automàtica si no es destina a l'ús en 5 anys o no es manté 30 anys (arts. 49-50)",
+     "weight": 13,
+     "keywords": [
+      [
+       "cessio gratuita"
+      ],
+      [
+       "30 dies"
+      ],
+      [
+       "reversio"
+      ],
+      [
+       "5 anys",
+       "30 anys"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Alienació de béns patrimonials per subhasta pública (art. 42), excepte permuta i supòsits d'alienació directa (parcel·les sobrants al colindant, art. 43)",
+     "weight": 9,
+     "keywords": [
+      [
+       "subhasta"
+      ],
+      [
+       "42"
+      ],
+      [
+       "parcel·les sobrants",
+       "parceles sobrants",
+       "colindant"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Defensa: inventari actualitzat i inscripció al Registre de la Propietat; recuperació d'ofici dels béns de domini públic en qualsevol moment i dels patrimonials en 1 any (art. 147); sense interdictes",
+     "weight": 10,
+     "keywords": [
+      [
+       "inventari"
+      ],
+      [
+       "recuperacio d'ofici"
+      ],
+      [
+       "un any",
+       "1 any"
+      ],
+      [
+       "147"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El Decret 336/1988 (Reglament del patrimoni dels ens locals) i el TRLMRLC classifiquen els béns en de DOMINI PÚBLIC (ÚS PÚBLIC, com les voreres, i SERVEI PÚBLIC, com l'escola), COMUNALS i PATRIMONIALS. Els de domini públic són INALIENABLES, INEMBARGABLES i IMPRESCRIPTIBLES. Per cedir o vendre l'escola cal primer l'ALTERACIÓ DE LA QUALIFICACIÓ JURÍDICA (DESAFECTACIÓ): un EXPEDIENT que acrediti l'OPORTUNITAT i la LEGALITAT del canvi, amb INFORMACIÓ PÚBLICA prèvia de 15 DIES, resolt pel PLE amb el vot favorable de la MAJORIA ABSOLUTA del nombre legal de membres quan comporti la desafectació de béns de domini públic (art. 20). L'afectació també pot ser automàtica (aprovació de plans i projectes, adscripció de més de 25 anys, art. 21).\nb) La CESSIÓ GRATUÏTA de béns patrimonials (art. 49) només es pot fer a altres administracions o a ENTITATS PRIVADES SENSE ÀNIM DE LUCRE per a fins d'utilitat pública o interès social que redundin en benefici dels veïns; l'expedient s'ha de sotmetre a INFORMACIÓ PÚBLICA un mínim de 30 DIES i donar-ne compte a la Generalitat, i l'aprova el ple. Si els béns no es destinen a l'ús previst en el termini fixat (per defecte, 5 ANYS) o deixen de destinar-s'hi (manteniment de 30 ANYS), REVERTEIXEN AUTOMÀTICAMENT a l'ens local (art. 50), cosa que ha de constar a l'acord. L'ALIENACIÓ de béns patrimonials s'ha de fer per SUBHASTA PÚBLICA (art. 42), excepte la permuta i els supòsits d'alienació directa (art. 43), com les PARCEL·LES SOBRANTS, que es poden alienar directament als propietaris colindants; cal informe de valoració tècnica i, si supera el 25 % dels recursos ordinaris, autorització o comunicació a la Generalitat.\nc) Els ens locals tenen l'obligació de formar i mantenir l'INVENTARI de béns i d'inscriure'ls al REGISTRE DE LA PROPIETAT. Poden RECUPERAR D'OFICI la possessió dels béns de DOMINI PÚBLIC en QUALSEVOL MOMENT i dels PATRIMONIALS dins d'UN ANY des de la usurpació (art. 147), sense que s'admetin interdictes contra aquestes actuacions (art. 149). L'ocupació il·legal de la vorera pel comerç es pot recuperar d'ofici amb un requeriment i, si no es compleix, execució subsidiària; a més, es pot sancionar d'acord amb l'ordenança i liquidar la taxa per l'ocupació.",
+   "sources": [
+    "D336_1988",
+    "DL2_2003"
+   ]
+  },
+  {
+   "id": "c2-t15-us-patrimonial",
+   "theme": 15,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Arrendament de béns patrimonials i ús en precari",
+   "context": "Cornellà té una nau industrial patrimonial buida i rep una oferta d'una empresa per llogar-la deu anys per un preu inferior al de mercat. Una associació ocupa en precari un local municipal i l'Ajuntament el necessita per a un servei de serveis socials. A més, es vol posar una coberta fotovoltaica en una altra nau patrimonial mitjançant un dret de superfície.",
+   "prompt": "Expliqueu: a) el règim de l'arrendament i altres cessions d'ús dels béns patrimonials (subhasta, concurs, preu de mercat) i de la utilització dels béns patrimonials; b) l'extinció del precari i el desnonament administratiu; c) la constitució d'un dret de superfície sobre béns patrimonials per a una instal·lació d'energia renovable.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Arrendament i cessió d'ús de béns patrimonials per subhasta pública o, excepcionalment, per concurs (art. 72.2), amb preu no inferior al 6 % del valor en venda (o justificació); exclosos de la LCSP (art. 9) i regits pel dret patrimonial",
+     "weight": 13,
+     "keywords": [
+      [
+       "72"
+      ],
+      [
+       "subhasta"
+      ],
+      [
+       "concurs"
+      ],
+      [
+       "preu de mercat",
+       "6 %",
+       "6%"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Precari: s'extingeix per la reclamació del bé per l'ens local amb un requeriment previ i termini, sense dret a indemnització (art. 76); si no es desallotja, desnonament administratiu",
+     "weight": 12,
+     "keywords": [
+      [
+       "precari"
+      ],
+      [
+       "76"
+      ],
+      [
+       "requeriment"
+      ],
+      [
+       "desnonament"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Desnonament administratiu: procediment amb declaració de l'extinció del dret, requeriment de desallotjament i execució forçosa (arts. 150 i ss. Decret 336/1988)",
+     "weight": 10,
+     "keywords": [
+      [
+       "desnonament administratiu"
+      ],
+      [
+       "execucio forcosa"
+      ],
+      [
+       "desallotjament"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Dret de superfície sobre béns patrimonials: per licitació, amb cànon, durada i reversió de les instal·lacions; compatibilitat urbanística i autorització d'autoconsum o venda d'energia",
+     "weight": 10,
+     "keywords": [
+      [
+       "dret de superficie"
+      ],
+      [
+       "canon"
+      ],
+      [
+       "reversio"
+      ],
+      [
+       "licitacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Els BÉNS PATRIMONIALS s'han d'administrar amb criteris de RENDIBILITAT (art. 69 i ss. del Decret 336/1988). L'ARRENDAMENT i qualsevol altra forma de cessió d'ús s'han de fer mitjançant SUBHASTA PÚBLICA o, EXCEPCIONALMENT, per CONCURS (art. 72.2), amb un preu que no pot ser inferior al que correspon segons el valor del bé en el mercat (el reglament preveu, com a referència, un rendiment mínim del 6 % del valor en venda), llevat de cessions a entitats sense ànim de lucre justificades. Aquests negocis estan EXCLOSOS de la LCSP (art. 9), però s'apliquen els seus principis. Un lloguer per sota del mercat a una empresa, sense licitació, no és admissible; cal valoració tècnica i un procediment amb concurrència.\nb) El PRECARI és una situació d'ús sense títol o per mera tolerància, essencialment revocable. S'EXTINGEIX per la RECLAMACIÓ del bé per part de l'ens local, amb un REQUERIMENT previ i un termini per desallotjar (art. 76), sense dret a indemnització. Si l'associació no desallotja, l'Ajuntament pot exercir el DESNONAMENT ADMINISTRATIU (arts. 150 i ss.): declaració de l'extinció del dret d'ocupació, requeriment de desallotjament en el termini fixat i, si no s'atén, EXECUCIÓ FORÇOSA (llançament) amb càrrec a l'ocupant. Es pot oferir a l'associació un espai alternatiu per a la seva activitat.\nc) Sobre una nau patrimonial es pot constituir un DRET DE SUPERFÍCIE a favor d'una empresa o d'una comunitat energètica per instal·lar una coberta FOTOVOLTAICA: s'atorga per LICITACIÓ (concurs) amb un CÀNON (en diners o en energia), una DURADA determinada (p. ex. 25 anys) i la REVERSIÓ de les instal·lacions a l'Ajuntament en acabar, amb les condicions de manteniment i desmantellament. Cal la compatibilitat urbanística, el títol d'obres i el règim d'autoconsum o de venda d'energia (RD 244/2019) i, si s'aprofita per a equipaments, l'acord de repartiment.",
+   "sources": [
+    "D336_1988",
+    "LCSP",
+    "RD244_2019"
+   ]
+  },
+  {
+   "id": "c-t16-sancio-procediment",
+   "theme": 16,
+   "block": 5,
+   "maxPoints": 45,
+   "title": "Procediment sancionador per una infracció ambiental",
+   "context": "La Policia Local de Cornellà aixeca acta perquè una empresa aboca residus de construcció en un solar municipal. Han passat 10 mesos des dels fets quan s'incoa l'expedient. L'empresa al·lega que la infracció és lleu i ha prescrit, que no se li va donar audiència i que ja havia estat sancionada per la Generalitat pels mateixos fets.",
+   "prompt": "Expliqueu: a) els principis de la potestat sancionadora (legalitat, tipicitat, responsabilitat, proporcionalitat, prescripció, non bis in idem) (arts. 25-31 L40/2015); b) les especialitats del procediment sancionador (arts. 63-64, 85, 89-90 L39/2015) i els terminis; c) la resolució de les al·legacions de l'empresa (prescripció i non bis in idem).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Principis: legalitat (norma amb rang de llei, art. 25), irretroactivitat (art. 26), tipicitat (art. 27), responsabilitat per dol o culpa (art. 28), proporcionalitat (art. 29), prescripció (art. 30), concurrència de sancions — non bis in idem (art. 31)",
+     "weight": 13,
+     "keywords": [
+      [
+       "tipicitat"
+      ],
+      [
+       "proporcionalitat"
+      ],
+      [
+       "non bis in idem"
+      ],
+      [
+       "28"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Prescripció de les infraccions: molt greus 3 anys, greus 2 anys i lleus 6 mesos, llevat que la llei sectorial en fixi d'altres; s'interromp amb la iniciació del procediment amb coneixement de l'interessat (art. 30)",
+     "weight": 12,
+     "keywords": [
+      [
+       "3 anys"
+      ],
+      [
+       "2 anys"
+      ],
+      [
+       "6 mesos"
+      ],
+      [
+       "interromp"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Procediment: separació entre fase instructora i sancionadora (art. 63), acord d'iniciació amb contingut mínim (art. 64), al·legacions 10 dies, proposta de resolució i audiència, termini màxim de resolució de 9 mesos si no n'hi ha un altre; reconeixement de responsabilitat i pagament voluntari amb reduccions (art. 85)",
+     "weight": 11,
+     "keywords": [
+      [
+       "63"
+      ],
+      [
+       "64"
+      ],
+      [
+       "85"
+      ],
+      [
+       "separacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Non bis in idem: no es poden sancionar fets ja sancionats penalment o administrativament quan hi ha identitat de subjecte, fet i fonament (art. 31); si el fonament és diferent (residus vs ús del domini públic) es pot sancionar",
+     "weight": 9,
+     "keywords": [
+      [
+       "identitat de subjecte, fet i fonament",
+       "identitat"
+      ],
+      [
+       "31"
+      ],
+      [
+       "fonament"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La L40/2015 regula els PRINCIPIS de la potestat sancionadora: LEGALITAT (només per habilitació d'una norma amb rang de llei, art. 25), IRRETROACTIVITAT de les disposicions desfavorables i retroactivitat de les favorables (art. 26), TIPICITAT (només són infraccions les vulneracions previstes com a tals per una llei; els reglaments poden introduir especificacions, art. 27), RESPONSABILITAT de les persones físiques o jurídiques a títol de DOL o CULPA (art. 28), PROPORCIONALITAT en la graduació de la sanció (intencionalitat, continuïtat, naturalesa dels perjudicis, reincidència, art. 29), PRESCRIPCIÓ (art. 30) i CONCURRÈNCIA DE SANCIONS (non bis in idem, art. 31).\nb) Les especialitats del procediment (L39/2015): separació entre la fase INSTRUCTORA i la SANCIONADORA, encomanades a òrgans diferents (art. 63); l'ACORD D'INICIACIÓ ha d'identificar els presumptes responsables, els fets, la qualificació, la sanció que podria correspondre, l'instructor i l'òrgan competent, i les possibilitats de reconeixement voluntari (art. 64); al·legacions en DEU DIES; PROPOSTA DE RESOLUCIÓ amb audiència (art. 89); RESOLUCIÓ motivada (art. 90), que no s'executa fins que és ferma en via administrativa. El RECONEIXEMENT DE RESPONSABILITAT i el PAGAMENT VOLUNTARI permeten reduccions d'almenys el 20 % cadascun (art. 85). Si la norma no fixa termini, el procediment s'ha de resoldre en el termini general (tres mesos) o el que fixi la norma sectorial; si no, CADUCA.\nc) La PRESCRIPCIÓ de les infraccions, si la llei sectorial no en fixa d'altres, és de 3 ANYS les molt greus, 2 ANYS les greus i 6 MESOS les lleus (art. 30), i s'interromp per la iniciació del procediment amb coneixement de l'interessat. L'abocament de residus en un solar és una infracció tipificada a la Llei 7/2022, generalment GREU (o molt greu si posa en perill el medi), amb terminis de prescripció propis més llargs: no hauria prescrit als 10 mesos. La manca d'audiència s'esmena en el procediment (tràmit d'al·legacions a l'acord d'inici i a la proposta). Pel NON BIS IN IDEM, no es poden sancionar fets ja sancionats penalment o administrativament quan hi ha IDENTITAT DE SUBJECTE, FET I FONAMENT (art. 31): si la Generalitat ja ha sancionat per la infracció de residus, l'Ajuntament no la pot sancionar pel mateix fonament, però sí, si escau, per l'ocupació del domini públic municipal (fonament diferent) i exigir la reposició dels danys.",
+   "sources": [
+    "L40_2015",
+    "L39_2015",
+    "L7_2022"
+   ]
+  },
+  {
+   "id": "c2-t16-mesures-provisionals-sancio",
+   "theme": 16,
+   "block": 5,
+   "maxPoints": 45,
+   "title": "Mesures provisionals i reposició en un expedient sancionador",
+   "context": "Un restaurant de Cornellà amplia la terrassa sense autorització ocupant la calçada i manté un extractor que genera soroll per sobre dels límits. L'Ajuntament incoa un expedient sancionador i vol retirar immediatament la terrassa i precintar l'extractor, a més d'exigir la reposició dels elements urbans danyats.",
+   "prompt": "Expliqueu: a) les mesures provisionals en el procediment sancionador (abans i després de la iniciació) i els seus requisits (art. 56 L39/2015); b) la compatibilitat de la sanció amb l'obligació de reposar la situació alterada i indemnitzar els danys (art. 28.2 L40/2015); c) l'execució forçosa (execució subsidiària, multa coercitiva) i la prescripció de les sancions.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Mesures provisionals per assegurar l'eficàcia de la resolució, proporcionades; abans de la iniciació en casos d'urgència, s'han de confirmar, modificar o aixecar en l'acord d'iniciació en 15 dies (art. 56.2); no poden causar perjudicis de difícil reparació",
+     "weight": 13,
+     "keywords": [
+      [
+       "56"
+      ],
+      [
+       "15 dies",
+       "quinze dies"
+      ],
+      [
+       "proporcional"
+      ],
+      [
+       "acord d'iniciacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Precinte de l'extractor i retirada de la terrassa com a mesures provisionals; restabliment de la legalitat independent de la sanció",
+     "weight": 9,
+     "keywords": [
+      [
+       "precinte"
+      ],
+      [
+       "retirada"
+      ],
+      [
+       "restabliment"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "La sanció és compatible amb l'exigència de reposició de la situació alterada a l'estat originari i la indemnització pels danys i perjudicis, que es poden determinar en el mateix procediment (art. 28.2 L40/2015, art. 90.4 L39)",
+     "weight": 12,
+     "keywords": [
+      [
+       "28.2"
+      ],
+      [
+       "reposicio"
+      ],
+      [
+       "indemnitzacio"
+      ],
+      [
+       "compatible"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Execució forçosa: execució subsidiària a càrrec de l'obligat i multes coercitives reiterades (arts. 100-103 L39); prescripció de les sancions: molt greus 3 anys, greus 2 i lleus 1 any (art. 30)",
+     "weight": 11,
+     "keywords": [
+      [
+       "execucio subsidiaria"
+      ],
+      [
+       "multes coercitives"
+      ],
+      [
+       "1 any",
+       "un any"
+      ],
+      [
+       "100"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Iniciat el procediment, l'òrgan competent pot adoptar, d'ofici o a instància de part, de manera motivada, les MESURES PROVISIONALS que consideri oportunes per assegurar l'EFICÀCIA de la resolució que es pugui dictar, si hi ha elements de judici suficients i d'acord amb els principis de PROPORCIONALITAT, efectivitat i menor onerositat (art. 56.1 L39/2015). Abans de la iniciació, en els casos d'URGÈNCIA inajornable i per a la protecció provisional dels interessos implicats, també es poden adoptar, però s'han de CONFIRMAR, MODIFICAR o AIXECAR en l'ACORD D'INICIACIÓ, que s'ha de dictar dins dels QUINZE DIES següents (art. 56.2). Mesures possibles: suspensió temporal d'activitats, PRECINTE d'equips, retirada de béns, etc. No es poden adoptar mesures que causin perjudicis de difícil o impossible reparació. El PRECINTE de l'extractor i la RETIRADA de la terrassa il·legal són adequats.\nb) Les responsabilitats administratives derivades de la infracció són COMPATIBLES amb l'exigència a l'infractor de la REPOSICIÓ de la situació alterada a l'ESTAT ORIGINARI, així com amb la INDEMNITZACIÓ pels DANYS I PERJUDICIS causats, que pot determinar l'òrgan competent en el mateix procediment o en un de complementari (art. 28.2 L40/2015 i art. 90.4 L39/2015). A més, l'ocupació il·legal del domini públic es pot recuperar d'ofici i comporta la liquidació de la taxa.\nc) Si l'infractor no compleix voluntàriament, l'Administració pot recórrer a l'EXECUCIÓ FORÇOSA (arts. 99-105 L39/2015): l'EXECUCIÓ SUBSIDIÀRIA (art. 102), fent els actes no personalíssims per si mateixa o per tercers a càrrec de l'obligat (retirada de la terrassa), i les MULTES COERCITIVES (art. 103), reiterades en lapses suficients, quan una llei les autoritzi, independents de les sancions i compatibles. Les SANCIONS PRESCRIUEN (art. 30 L40/2015), si la llei sectorial no disposa el contrari, als 3 ANYS les molt greus, als 2 ANYS les greus i a l'ANY les lleus, comptant des de l'endemà de la fermesa de la resolució.",
+   "sources": [
+    "L39_2015",
+    "L40_2015",
+    "L16_2002",
+    "ORDDPCORN"
+   ]
+  },
+  {
+   "id": "c-t17-reclamacio-patrimonial",
+   "theme": 17,
+   "block": 5,
+   "maxPoints": 45,
+   "title": "Reclamació de responsabilitat patrimonial per una caiguda",
+   "context": "Una veïna de Cornellà cau a la vorera per una rajola trencada senyalitzada feia dos mesos per diverses queixes i es trenca el canell. Presenta una reclamació de 18.000 € onze mesos després de l'accident, quan ja té l'alta mèdica. El tram de vorera té un contracte de manteniment adjudicat a una empresa.",
+   "prompt": "Expliqueu: a) els requisits de la responsabilitat patrimonial de les administracions (arts. 32-34 L40/2015) i la seva aplicació al cas; b) el procediment de reclamació (termini per reclamar, instrucció, dictamen, termini per resoldre) (L39/2015); c) la responsabilitat del contractista i l'acció de regrés.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Requisits: lesió efectiva, avaluable econòmicament i individualitzada que el particular no té el deure jurídic de suportar; imputable al funcionament normal o anormal dels serveis públics; relació de causalitat; exclusió de la força major (arts. 32 i 34)",
+     "weight": 14,
+     "keywords": [
+      [
+       "efectiva"
+      ],
+      [
+       "deure juridic de suportar"
+      ],
+      [
+       "relacio de causalitat"
+      ],
+      [
+       "forca major"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Cas: defecte de manteniment conegut i no reparat → funcionament anormal; valoració de la possible concurrència de culpa de la víctima (atenció deguda); quantia segons barem de trànsit orientatiu",
+     "weight": 10,
+     "keywords": [
+      [
+       "funcionament anormal"
+      ],
+      [
+       "concurrencia de culpa",
+       "culpa de la victima"
+      ],
+      [
+       "barem"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Termini de reclamació d'1 any des del fet o, en danys físics, des de la curació o determinació de seqüeles (art. 67.1 L39/2015): onze mesos des de l'accident, en termini; termini per resoldre 6 mesos amb silenci desestimatori (art. 91.3)",
+     "weight": 12,
+     "keywords": [
+      [
+       "1 any",
+       "un any"
+      ],
+      [
+       "67"
+      ],
+      [
+       "curacio",
+       "sequeles"
+      ],
+      [
+       "6 mesos"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Contractista: respon dels danys causats a tercers com a conseqüència de l'execució del contracte, excepte si deriven d'una ordre de l'Administració (art. 196 LCSP); l'Administració pot repetir contra el seu personal per dol, culpa o negligència greus (art. 36 L40/2015)",
+     "weight": 9,
+     "keywords": [
+      [
+       "196"
+      ],
+      [
+       "contractista"
+      ],
+      [
+       "36"
+      ],
+      [
+       "regres"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Els particulars tenen dret a ser indemnitzats per les administracions de tota LESIÓ que pateixin en els seus béns i drets, sempre que sigui conseqüència del FUNCIONAMENT NORMAL O ANORMAL dels serveis públics, llevat dels casos de FORÇA MAJOR (art. 32 L40/2015). El dany ha de ser EFECTIU, AVALUABLE ECONÒMICAMENT i INDIVIDUALITZAT, i ANTIJURÍDIC: el particular no ha de tenir el DEURE JURÍDIC DE SUPORTAR-LO (art. 34); i hi ha d'haver RELACIÓ DE CAUSALITAT entre el funcionament del servei i el dany. Una rajola trencada, coneguda per l'Ajuntament per queixes prèvies i no reparada, implica un funcionament ANORMAL del servei de manteniment de la via pública (competència municipal, art. 25 LRBRL). Cal valorar si hi ha CONCURRÈNCIA DE CULPA de la víctima (si el defecte era visible i evitable amb una atenció normal), que pot moderar la indemnització. La quantia es calcula amb criteris de valoració, sovint el BAREM de trànsit com a referència orientativa (dies de curació, seqüeles).\nb) El dret a reclamar PRESCRIU a l'ANY de produir-se el fet o de manifestar-se'n l'efecte lesiu; en cas de DANYS FÍSICS o psíquics, el termini comença a comptar des de la CURACIÓ o la determinació de l'abast de les SEQÜELES (art. 67.1 L39/2015): onze mesos des de l'accident, i encara menys des de l'alta, és dins de termini. Procediment: sol·licitud amb especificació de les lesions, la relació de causalitat, l'avaluació econòmica i el moment de la lesió; informe del servei afectat; proves; audiència; DICTAMEN de la Comissió Jurídica Assessora quan la quantia és igual o superior a 50.000 € (aquí no); proposta de resolució i resolució. Termini per resoldre: SIS MESOS; si no, la sol·licitud s'entén DESESTIMADA (art. 91.3) i es pot anar al contenciós.\nc) Si el dany es deu a l'execució del contracte de manteniment, el CONTRACTISTA ha d'indemnitzar tots els danys i perjudicis que es causin a tercers com a conseqüència de les operacions que requereixi l'execució del contracte, llevat que siguin conseqüència immediata i directa d'una ordre de l'Administració (art. 196 LCSP). El perjudicat pot requerir l'òrgan de contractació perquè es pronunciï sobre a qui correspon la responsabilitat. L'Administració que indemnitza pot exercir l'ACCIÓ DE REGRÉS contra les autoritats i el personal al seu servei quan hagin actuat amb DOL, CULPA o NEGLIGÈNCIA GREUS (art. 36 L40/2015).",
+   "sources": [
+    "L40_2015",
+    "L39_2015",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t17-responsabilitat-obra",
+   "theme": 17,
+   "block": 5,
+   "maxPoints": 45,
+   "title": "Danys causats per una obra pública municipal",
+   "context": "Durant les obres municipals d'un col·lector a Cornellà, la vibració de la maquinària provoca esquerdes en dues cases veïnes i un comerç ha d'estar tancat tres setmanes perquè l'accés queda bloquejat. Els afectats reclamen a l'Ajuntament els danys i el lucre cessant. El projecte preveia aquestes afectacions.",
+   "prompt": "Expliqueu: a) si els danys per obres públiques i el tancament temporal del comerç són indemnitzables (danys antijurídics, càrregues generals, lucre cessant); b) la distribució de responsabilitat entre l'Ajuntament, el redactor del projecte i el contractista; c) el procediment de reclamació i la intervenció del contractista i les asseguradores.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Danys a les cases: lesió antijurídica causalment vinculada a l'obra → indemnitzables; restriccions temporals d'accés: càrregues generals a suportar llevat que siguin especials, excessives o desproporcionades",
+     "weight": 13,
+     "keywords": [
+      [
+       "antijuridic"
+      ],
+      [
+       "carregues generals"
+      ],
+      [
+       "especials",
+       "desproporcion"
+      ],
+      [
+       "obra"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Lucre cessant indemnitzable si és real i provat (no expectatives), amb documentació comptable; el dany ha de ser efectiu i individualitzat",
+     "weight": 10,
+     "keywords": [
+      [
+       "lucre cessant"
+      ],
+      [
+       "provat",
+       "acreditat"
+      ],
+      [
+       "efectiu"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Responsabilitat: contractista pels danys de l'execució (art. 196 LCSP); si el dany deriva de vicis del projecte, responsabilitat de l'Administració amb repetició al redactor (art. 315 LCSP); ordres de l'Administració",
+     "weight": 12,
+     "keywords": [
+      [
+       "196"
+      ],
+      [
+       "315"
+      ],
+      [
+       "redactor"
+      ],
+      [
+       "vicis del projecte"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Procediment de responsabilitat patrimonial amb audiència al contractista i a l'asseguradora; termini d'un any; mediació o acords indemnitzatoris (terminació convencional, art. 86 L39/2015)",
+     "weight": 10,
+     "keywords": [
+      [
+       "audiencia al contractista"
+      ],
+      [
+       "asseguradora"
+      ],
+      [
+       "un any",
+       "1 any"
+      ],
+      [
+       "86"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les ESQUERDES a les cases causades per la vibració de la maquinària són una lesió EFECTIVA, AVALUABLE i INDIVIDUALITZADA, ANTIJURÍDICA (els propietaris no tenen el deure de suportar-la) i en RELACIÓ DE CAUSALITAT amb l'execució de l'obra pública: són indemnitzables, amb independència que l'obra sigui lícita (responsabilitat objectiva per funcionament normal). En canvi, les RESTRICCIONS TEMPORALS d'accés i les molèsties derivades d'obres a la via pública es consideren, en general, CÀRREGUES GENERALS que els ciutadans han de suportar; només són indemnitzables quan són ESPECIALS, EXCESSIVES o DESPROPORCIONADES (per durada o intensitat) respecte de la resta. Un tancament de tres setmanes per bloqueig total de l'accés pot superar el que és exigible. El LUCRE CESSANT és indemnitzable si és REAL i està PROVAT (comptabilitat, declaracions fiscals), no per meres expectatives.\nb) El CONTRACTISTA ha d'indemnitzar els danys causats a tercers com a conseqüència de les operacions d'execució del contracte (art. 196 LCSP), llevat que derivin d'una ordre immediata i directa de l'Administració, en què respon aquesta. Si el dany deriva de VICIS DEL PROJECTE elaborat per l'Administració, respon l'Administració; si el projecte el va redactar un tercer contractat, l'Administració pot exigir-li responsabilitat pels danys derivats dels errors o omissions del projecte (art. 315 LCSP). Com que el projecte preveia les afectacions, caldrà analitzar si l'execució va ser correcta (mesures contra vibracions, testimonis) o si el dany és inherent al projecte.\nc) Els afectats poden adreçar la reclamació a l'Ajuntament en el termini d'UN ANY; en la tramitació s'ha de donar AUDIÈNCIA AL CONTRACTISTA i a les ASSEGURADORES (pòlissa de responsabilitat civil del contractista i de l'Ajuntament), i l'òrgan de contractació s'ha de pronunciar sobre a qui correspon la responsabilitat. Es pot acabar per ACORD INDEMNITZATORI (terminació convencional, art. 86 L39/2015). L'Ajuntament pot pagar i repetir contra el contractista o descomptar-ho de la garantia.",
+   "sources": [
+    "L40_2015",
+    "LCSP",
+    "L39_2015"
+   ]
+  },
+  {
+   "id": "c-t18-classes-personal",
+   "theme": 18,
+   "block": 5,
+   "maxPoints": 45,
+   "title": "Provisió de personal i classes d'empleats públics",
+   "context": "L'Ajuntament de Cornellà necessita cobrir: una plaça d'enginyer/a tècnic/a industrial vacant a la RLT reservada a funcionari; un tècnic per a un programa temporal de rehabilitació energètica finançat amb fons europeus durant dos anys; un conserge per a una escola; i un assessor de confiança per a l'alcaldia.",
+   "prompt": "Expliqueu: a) les classes de personal al servei de les administracions (art. 8 TREBEP) i les funcions reservades als funcionaris (art. 9.2); b) com s'ha de cobrir cada lloc (oposició, interinatge per programa, personal laboral, eventual) i els requisits i la durada; c) els principis d'accés a l'ocupació pública i els grups de classificació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Classes (art. 8): funcionaris de carrera, funcionaris interins, personal laboral (fix, per temps indefinit o temporal) i personal eventual; les funcions que impliquen exercici de potestats públiques o salvaguarda dels interessos generals són reservades a funcionaris (art. 9.2)",
+     "weight": 13,
+     "keywords": [
+      [
+       "funcionaris de carrera"
+      ],
+      [
+       "interins"
+      ],
+      [
+       "personal laboral"
+      ],
+      [
+       "9.2"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Interins (art. 10): places vacants (màxim 3 anys), substitució, execució de programes temporals (màxim 3 anys, ampliable 12 mesos) o excés d'acumulació de tasques; selecció àgil amb publicitat, igualtat, mèrit i capacitat",
+     "weight": 12,
+     "keywords": [
+      [
+       "10"
+      ],
+      [
+       "programes temporals"
+      ],
+      [
+       "3 anys"
+      ],
+      [
+       "acumulacio de tasques"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Eventual (art. 12): funcions de confiança o assessorament especial, nomenament i cessament lliures, cessa amb l'autoritat; el nombre i retribucions s'aproven pel ple (art. 104 LRBRL)",
+     "weight": 10,
+     "keywords": [
+      [
+       "eventual"
+      ],
+      [
+       "confianca"
+      ],
+      [
+       "104"
+      ],
+      [
+       "cessa"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Accés: igualtat, mèrit, capacitat, publicitat, transparència, imparcialitat (arts. 55 i 61); sistemes oposició, concurs-oposició i concurs excepcional; grups A1, A2, B, C1, C2 (art. 76): enginyer tècnic A2",
+     "weight": 10,
+     "keywords": [
+      [
+       "merit"
+      ],
+      [
+       "capacitat"
+      ],
+      [
+       "a2"
+      ],
+      [
+       "76"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El TREBEP (Reial decret legislatiu 5/2015) classifica els EMPLEATS PÚBLICS (art. 8) en FUNCIONARIS DE CARRERA, FUNCIONARIS INTERINS, PERSONAL LABORAL (fix, per temps indefinit o temporal) i PERSONAL EVENTUAL. L'exercici de les funcions que impliquen la participació directa o indirecta en l'exercici de POTESTATS PÚBLIQUES o en la salvaguarda dels INTERESSOS GENERALS correspon EXCLUSIVAMENT als FUNCIONARIS públics (art. 9.2), en els termes de la llei de desplegament. Les funcions tècniques d'inspecció, informes de llicències i control de l'enginyer/a són pròpies de funcionari.\nb) La PLAÇA VACANT d'enginyer/a tècnic/a industrial s'ha d'incloure a l'oferta pública d'ocupació i cobrir per OPOSICIÓ o CONCURS-OPOSICIÓ; mentrestant es pot nomenar un FUNCIONARI INTERÍ per vacant, amb una durada màxima de TRES ANYS (art. 10.1.a, Llei 20/2021). El tècnic del PROGRAMA temporal finançat amb fons europeus es pot nomenar com a funcionari INTERÍ per EXECUCIÓ DE PROGRAMES de caràcter temporal (art. 10.1.c), de durada no superior a tres anys, ampliable fins a dotze mesos més, i cessa en acabar el programa. El CONSERGE pot ser PERSONAL LABORAL (fix, mitjançant procés selectiu) si la RLT ho preveu. L'ASSESSOR de l'alcaldia és PERSONAL EVENTUAL (art. 12): fa funcions de CONFIANÇA o assessorament especial, és nomenat i cessat lliurement i CESSA automàticament quan cessa l'autoritat a qui assessora; el ple n'aprova el nombre, les característiques i les retribucions (art. 104 LRBRL) i no pot fer funcions tècniques ordinàries.\nc) L'accés a l'ocupació pública es regeix pels principis d'IGUALTAT, MÈRIT i CAPACITAT (art. 103.3 CE i art. 55 TREBEP), PUBLICITAT de les convocatòries i bases, TRANSPARÈNCIA, IMPARCIALITAT i professionalitat dels òrgans de selecció, independència i discrecionalitat tècnica, adequació entre els processos i les funcions, i agilitat. Els sistemes selectius són l'OPOSICIÓ i el CONCURS-OPOSICIÓ i, excepcionalment, el CONCURS (art. 61). Els cossos i escales es classifiquen en GRUPS segons la titulació exigida (art. 76): A1 i A2 (grau universitari), B (tècnic superior), C1 (batxillerat o tècnic) i C2 (ESO); l'enginyer/a tècnic/a s'integra en el subgrup A2.",
+   "sources": [
+    "TREBEP",
+    "LRBRL",
+    "CE1978"
+   ]
+  },
+  {
+   "id": "c2-t18-regim-disciplinari",
+   "theme": 18,
+   "block": 5,
+   "maxPoints": 45,
+   "title": "Deures, incompatibilitats i règim disciplinari",
+   "context": "Un enginyer municipal de Cornellà, funcionari, informa favorablement una llicència d'activitat d'una empresa en la qual el seu germà és administrador, i a més fa projectes privats per a empreses del municipi sense haver demanat compatibilitat. L'Ajuntament vol actuar.",
+   "prompt": "Expliqueu: a) els deures i el codi de conducta dels empleats públics (arts. 52-54 TREBEP) i el deure d'abstenció (art. 23 L40/2015); b) el règim d'incompatibilitats per a activitats privades (Llei 53/1984) i la seva aplicació; c) el règim disciplinari: faltes, sancions, prescripció i procediment.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Codi de conducta: objectivitat, integritat, neutralitat, imparcialitat, confidencialitat, abstenció en assumptes en què tingui interès personal (arts. 52-54); abstenció per parentiu de consanguinitat dins del 4t grau o afinitat dins del 2n (art. 23 L40/2015)",
+     "weight": 13,
+     "keywords": [
+      [
+       "imparcialitat"
+      ],
+      [
+       "abstencio"
+      ],
+      [
+       "23"
+      ],
+      [
+       "4t grau",
+       "quart grau"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Incompatibilitats: no es poden exercir activitats privades relacionades directament amb els assumptes en què intervé el seu servei; cal reconeixement de compatibilitat previ; limitació si el complement específic supera el 30 % de les retribucions bàsiques (Llei 53/1984, arts. 11-16)",
+     "weight": 12,
+     "keywords": [
+      [
+       "53/1984"
+      ],
+      [
+       "compatibilitat"
+      ],
+      [
+       "30 %",
+       "30%"
+      ],
+      [
+       "relacionades directament"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Faltes molt greus (art. 95.2): incompliment del deure de respecte a la Constitució, abús d'autoritat, actuació amb interès personal en assumptes, incompliment de les normes d'incompatibilitat; sancions: separació del servei, suspensió de funcions fins a 6 anys, trasllat, demèrit (art. 96)",
+     "weight": 11,
+     "keywords": [
+      [
+       "95"
+      ],
+      [
+       "separacio del servei"
+      ],
+      [
+       "suspensio"
+      ],
+      [
+       "96"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Prescripció de faltes: molt greus 3 anys, greus 2 i lleus 6 mesos; sancions: molt greus 3 anys, greus 2 i lleus 1 any (art. 97); procediment amb separació instrucció-resolució, audiència i presumpció d'innocència (art. 98); mesures provisionals",
+     "weight": 9,
+     "keywords": [
+      [
+       "97"
+      ],
+      [
+       "3 anys"
+      ],
+      [
+       "98"
+      ],
+      [
+       "presumpcio d'innocencia"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El TREBEP estableix que els empleats públics han de complir les seves tasques amb diligència i vetllar pels interessos generals amb subjecció a l'ordenament, actuant d'acord amb els principis d'OBJECTIVITAT, INTEGRITAT, NEUTRALITAT, responsabilitat, IMPARCIALITAT, CONFIDENCIALITAT, dedicació al servei públic, transparència, exemplaritat, austeritat i eficàcia (art. 52), que configuren el CODI DE CONDUCTA (principis ètics, art. 53, i de conducta, art. 54). S'han d'ABSTENIR en aquells assumptes en què tinguin un INTERÈS PERSONAL. L'art. 23 L40/2015 obliga a abstenir-se, entre d'altres, quan hi ha parentiu de CONSANGUINITAT dins del QUART GRAU o d'afinitat dins del segon amb els interessats o administradors d'entitats interessades: el germà és parent de segon grau, de manera que l'enginyer s'havia d'abstenir. L'actuació d'autoritats i personal en què concorrin motius d'abstenció no implica necessàriament la invalidesa dels actes, però sí responsabilitat.\nb) La Llei 53/1984 d'incompatibilitats exigeix el RECONEIXEMENT PREVI DE COMPATIBILITAT per exercir activitats privades (art. 14), que no es pot concedir per a activitats RELACIONADES DIRECTAMENT amb les que desenvolupa el departament o servei on està destinat (art. 11), com fer projectes per a empreses del municipi que després ha d'informar. Tampoc no es pot reconèixer als llocs amb un complement específic superior al 30 % de les retribucions bàsiques (llevat de les excepcions legals), i l'activitat no pot afectar l'horari ni la imparcialitat. L'exercici sense compatibilitat és una infracció.\nc) Són FALTES MOLT GREUS (art. 95.2 TREBEP), entre d'altres, la publicació o utilització indeguda de documentació, l'ABÚS D'AUTORITAT, l'adopció d'acords manifestament il·legals que causin perjudici greu, l'actuació amb INTERÈS PERSONAL i l'INCOMPLIMENT DE LES NORMES SOBRE INCOMPATIBILITATS quan doni lloc a una situació d'incompatibilitat. Les SANCIONS (art. 96) poden ser SEPARACIÓ DEL SERVEI (faltes molt greus), SUSPENSIÓ FERMA DE FUNCIONS fins a 6 anys, trasllat forçós, demèrit o advertiment. PRESCRIPCIÓ (art. 97): faltes molt greus als 3 anys, greus als 2 anys i lleus als 6 mesos; sancions molt greus als 3 anys, greus als 2 i lleus a l'any. El PROCEDIMENT (art. 98) ha de respectar la separació entre instrucció i resolució, la PRESUNCIÓ D'INNOCÈNCIA, l'audiència i el dret de defensa, i es poden adoptar mesures provisionals (suspensió provisional). Si els fets poden ser delicte (prevaricació, negociacions prohibides), cal posar-ho en coneixement del Ministeri Fiscal i suspendre el procediment disciplinari.",
+   "sources": [
+    "TREBEP",
+    "L40_2015"
+   ]
   }
  ]
 }
