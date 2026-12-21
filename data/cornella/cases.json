@@ -13836,6 +13836,1125 @@
     "LJCA",
     "TRLUC"
    ]
+  },
+  {
+   "id": "c-t7-organs-competencia",
+   "theme": 7,
+   "block": 2,
+   "maxPoints": 45,
+   "title": "Òrgan competent per aprovar actuacions municipals",
+   "context": "A l'Ajuntament de Cornellà (uns 90.000 habitants) cal aprovar: el projecte d'obres d'una escola de 3 M€ prevista al pressupost; un contracte de manteniment de l'enllumenat per quatre anys amb un valor de 2,4 M€; l'ordenança de la ZBE; la contractació d'una operació de crèdit; i la sanció a un establiment per una infracció lleu.",
+   "prompt": "Expliqueu: a) l'organització municipal (òrgans necessaris i complementaris) en un municipi d'aquesta població; b) l'òrgan competent per a cadascuna de les actuacions plantejades (LRBRL i LCSP, DA 2a); c) les delegacions possibles i els requisits de les sessions i acords del ple.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Òrgans necessaris: alcalde, tinents d'alcalde, ple, junta de govern local (obligatòria > 5.000 habitants) i comissions informatives; complementaris: consells de districte, òrgans de participació (arts. 20 LRBRL, 48 TRLMRLC)",
+     "weight": 12,
+     "keywords": [
+      [
+       "alcalde"
+      ],
+      [
+       "ple"
+      ],
+      [
+       "junta de govern"
+      ],
+      [
+       "5.000"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Competències: ordenança ZBE → ple (art. 22.2.d); contracte de 2,4 M€ i 4 anys → alcalde si no supera el 10 % dels recursos ordinaris ni 6 M€ i la durada ≤ 4 anys (DA 2a LCSP), si no el ple; projecte d'obres previst al pressupost → alcalde (o ple si no ho és)",
+     "weight": 14,
+     "keywords": [
+      [
+       "22.2"
+      ],
+      [
+       "10 %",
+       "10%"
+      ],
+      [
+       "6 m",
+       "6.000.000"
+      ],
+      [
+       "da 2",
+       "disposicio addicional segona"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Operació de crèdit: alcalde si està prevista al pressupost i l'import acumulat no supera el 10 % dels recursos ordinaris; si no, ple (arts. 21.1.f i 22.2.m); sanció lleu → alcalde (art. 21.1.n)",
+     "weight": 10,
+     "keywords": [
+      [
+       "operacio de credit",
+       "credit"
+      ],
+      [
+       "21.1"
+      ],
+      [
+       "sancio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Delegacions de l'alcalde a la junta de govern o regidors (art. 21.3); acords del ple per majoria simple i majoria absoluta en els supòsits de l'art. 47.2",
+     "weight": 9,
+     "keywords": [
+      [
+       "delegacio",
+       "delegar"
+      ],
+      [
+       "21.3"
+      ],
+      [
+       "majoria absoluta"
+      ],
+      [
+       "47"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La LRBRL (art. 20) i el TRLMRLC (art. 48) estableixen com a ÒRGANS NECESSARIS: l'ALCALDE, els TINENTS D'ALCALDE, el PLE i la JUNTA DE GOVERN LOCAL, obligatòria en els municipis de més de 5.000 habitants (també les COMISSIONS INFORMATIVES o d'estudi, informe i consulta en aquests municipis), i, en els municipis de més de 5.000 habitants, la comissió especial de comptes. Són ÒRGANS COMPLEMENTARIS els que creïn l'ajuntament o les lleis: consells de districte o de barri, òrgans de participació sectorial, regidors delegats, etc. Cornellà no és municipi de gran població del títol X de la LRBRL, i aplica el règim comú i el TRLMRLC.\nb) L'ORDENANÇA de la ZBE la aprova el PLE (art. 22.2.d LRBRL). En contractes, la DA 2a de la LCSP atribueix a l'ALCALDE les competències com a òrgan de contractació quan el valor estimat no supera el 10 % dels recursos ordinaris del pressupost ni, en qualsevol cas, 6 milions d'euros, i la durada no és superior a QUATRE ANYS (incloses pròrrogues) o el valor acumulat no supera aquests límits; en la resta, el PLE. Un contracte de 2,4 M€ i quatre anys correspon normalment a l'alcalde (cal comprovar el 10 % dels recursos ordinaris). L'aprovació del PROJECTE d'obres correspon a l'òrgan competent per contractar-lo si està previst al pressupost. Les OPERACIONS DE CRÈDIT previstes al pressupost amb un import acumulat dins de l'exercici que no superi el 10 % dels recursos ordinaris corresponen a l'alcalde (art. 21.1.f); la resta, al ple (art. 22.2.m). La SANCIÓ per infracció a una ordenança correspon a l'alcalde (art. 21.1.n), llevat que una llei l'atribueixi a un altre òrgan.\nc) L'alcalde pot DELEGAR les seves atribucions a la JUNTA DE GOVERN LOCAL i, de manera genèrica o especial, als regidors (art. 21.3), excepte les indelegables (convocar el ple, dirigir el govern, contractar personal en casos determinats...). El ple pot delegar a la junta de govern algunes competències (art. 22.4). Els acords del ple s'adopten per MAJORIA SIMPLE, i calen MAJORIA ABSOLUTA del nombre legal de membres en els supòsits de l'art. 47.2 (p. ex. operacions de crèdit superiors al 10 %, alienació de béns superior al 20 %, aprovació del planejament general).",
+   "sources": [
+    "LRBRL",
+    "DL2_2003",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t7-serveis-minims",
+   "theme": 7,
+   "block": 2,
+   "maxPoints": 45,
+   "title": "Serveis mínims obligatoris i competències pròpies",
+   "context": "Un grup municipal de Cornellà proposa que l'Ajuntament assumeixi la gestió de les escoles de música i la promoció d'energia renovable a les comunitats de veïns, mentre un altre grup alerta que l'Ajuntament no presta adequadament els serveis obligatoris de protecció civil i de transport col·lectiu urbà.",
+   "prompt": "Expliqueu: a) els serveis mínims obligatoris de l'art. 26 LRBRL segons la població i els que corresponen a Cornellà; b) les competències pròpies (art. 25), delegades (art. 27) i les competències diferents de les pròpies (art. 7.4); c) els requisits per exercir activitats no obligatòries (sostenibilitat financera, informes vinculants).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Art. 26: tots els municipis (enllumenat, cementiri, recollida de residus, neteja, aigua, clavegueram, accés als nuclis, pavimentació); > 5.000 (parc públic, biblioteca, tractament de residus); > 20.000 (protecció civil, serveis socials, incendis, instal·lacions esportives); > 50.000 (transport col·lectiu urbà, medi ambient urbà)",
+     "weight": 14,
+     "keywords": [
+      [
+       "26"
+      ],
+      [
+       "50.000"
+      ],
+      [
+       "transport col·lectiu",
+       "transport colectiu"
+      ],
+      [
+       "proteccio civil"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Competències pròpies (art. 25.2) en els termes de les lleis: urbanisme, medi ambient urbà, aigua, infraestructura viària, mobilitat, promoció de l'esport, cultura, etc.; delegades per l'Estat o la CA amb finançament (art. 27)",
+     "weight": 11,
+     "keywords": [
+      [
+       "25.2"
+      ],
+      [
+       "27"
+      ],
+      [
+       "delegades"
+      ],
+      [
+       "financament"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Altres competències (art. 7.4): només si no posen en risc la sostenibilitat financera i no hi ha duplicitat, amb informes vinculants de l'administració competent per raó de matèria i de la que té la tutela financera",
+     "weight": 12,
+     "keywords": [
+      [
+       "7.4"
+      ],
+      [
+       "sostenibilitat financera"
+      ],
+      [
+       "duplicitat"
+      ],
+      [
+       "informes vinculants"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Cas: escola de música (cultura) i foment de renovables com a medi ambient urbà o activitat de foment; cal garantir abans els serveis obligatoris",
+     "weight": 8,
+     "keywords": [
+      [
+       "escola de musica",
+       "cultura"
+      ],
+      [
+       "renovables",
+       "foment"
+      ],
+      [
+       "obligatoris"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 26 LRBRL fixa els SERVEIS MÍNIMS OBLIGATORIS: en TOTS els municipis, enllumenat públic, cementiri, recollida de residus, neteja viària, abastament domiciliari d'aigua potable, clavegueram, accés als nuclis de població i pavimentació de les vies públiques; als de més de 5.000 habitants, a més, parc públic, biblioteca pública i tractament de residus; als de més de 20.000, PROTECCIÓ CIVIL, avaluació i informació de situacions de necessitat social i atenció immediata, PREVENCIÓ I EXTINCIÓ D'INCENDIS i instal·lacions esportives d'ús públic; als de més de 50.000, TRANSPORT COL·LECTIU URBÀ DE VIATGERS i MEDI AMBIENT URBÀ. Cornellà, amb uns 90.000 habitants, ha de prestar tots aquests serveis (alguns es presten per l'AMB o la Generalitat, com la prevenció d'incendis a Catalunya pels Bombers de la Generalitat o el transport per l'AMB).\nb) Les COMPETÈNCIES PRÒPIES (art. 25.2) s'exerceixen en els termes de la legislació estatal i autonòmica: urbanisme, medi ambient urbà, abastament d'aigua i tractament d'aigües residuals, infraestructura viària, trànsit i mobilitat, protecció civil, promoció de l'esport i de la cultura, etc. Les DELEGADES (art. 27) les poden atribuir l'Estat i les CA per millorar l'eficiència, amb la DOTACIÓ de mitjans econòmics i per un termini mínim de cinc anys. El TRLMRLC i les lleis catalanes atribueixen competències addicionals (art. 66 TRLMRLC).\nc) L'art. 7.4 permet exercir COMPETÈNCIES DIFERENTS de les pròpies i de les delegades només quan no es posi en risc la SOSTENIBILITAT FINANCERA del conjunt de la hisenda municipal i no hi hagi un supòsit d'execució simultània del mateix servei per una altra administració (DUPLICITAT), amb INFORMES previs i VINCULANTS de l'administració competent per raó de la matèria i de la que exerceix la tutela financera. L'escola de música es pot emparar en la competència pròpia de cultura; la promoció de renovables, en el medi ambient urbà o com a activitat de FOMENT. En qualsevol cas, l'Ajuntament ha de garantir abans la prestació adequada dels serveis obligatoris.",
+   "sources": [
+    "LRBRL",
+    "DL2_2003"
+   ]
+  },
+  {
+   "id": "c-t8-pressupost-modificacio",
+   "theme": 8,
+   "block": 2,
+   "maxPoints": 45,
+   "title": "Pressupost municipal i modificació de crèdits",
+   "context": "A l'Ajuntament de Cornellà cal executar d'urgència la reparació d'un col·lector esfondrat (600.000 €), sense crèdit suficient a l'aplicació pressupostària. A més, a l'octubre encara no s'ha aprovat el pressupost de l'exercici següent i es vol saber què passarà l'1 de gener.",
+   "prompt": "Expliqueu: a) el contingut del pressupost general de l'entitat local i el procediment d'aprovació (TRLHL); b) les modificacions de crèdit possibles per finançar la despesa (crèdit extraordinari, suplement, transferència, generació, incorporació) i qui les aprova; c) la pròrroga del pressupost i els principis d'estabilitat pressupostària.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Pressupost general: el de l'entitat, els dels organismes autònoms i els estats de previsió de les societats; aprovació inicial pel ple, exposició pública de 15 dies hàbils per a reclamacions, aprovació definitiva i publicació; abans del 31 de desembre (arts. 164-169 TRLHL)",
+     "weight": 13,
+     "keywords": [
+      [
+       "164"
+      ],
+      [
+       "15 dies"
+      ],
+      [
+       "reclamacions"
+      ],
+      [
+       "31 de desembre"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Modificacions: crèdit extraordinari (no hi ha crèdit) o suplement (insuficient) aprovats pel ple amb la mateixa tramitació que el pressupost, finançats amb romanent de tresoreria, nous ingressos o baixes (art. 177); transferències, generació i incorporació segons les bases d'execució",
+     "weight": 13,
+     "keywords": [
+      [
+       "credit extraordinari"
+      ],
+      [
+       "suplement"
+      ],
+      [
+       "177"
+      ],
+      [
+       "romanent"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Urgència: en calamitats o necessitat urgent, els acords del ple de crèdits extraordinaris són executius des de l'aprovació inicial (art. 177.6); emergència contractual (art. 120 LCSP)",
+     "weight": 9,
+     "keywords": [
+      [
+       "177.6",
+       "executius"
+      ],
+      [
+       "emergencia"
+      ],
+      [
+       "120"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pròrroga automàtica del pressupost anterior si no s'aprova a 1 de gener (art. 169.6), amb exclusions; estabilitat pressupostària, regla de despesa i sostenibilitat (LO 2/2012)",
+     "weight": 10,
+     "keywords": [
+      [
+       "prorroga"
+      ],
+      [
+       "169.6"
+      ],
+      [
+       "2/2012"
+      ],
+      [
+       "regla de despesa"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El PRESSUPOST GENERAL de l'entitat local (art. 164 TRLHL) integra el pressupost de la mateixa entitat, els dels seus ORGANISMES AUTÒNOMS i els ESTATS DE PREVISIÓ de despeses i ingressos de les SOCIETATS MERCANTILS de capital íntegrament local, amb les bases d'execució i annexos (pla d'inversions, estat del deute, memòria, informe econòmic financer). El forma l'alcalde i l'APROVA INICIALMENT el PLE; s'exposa al públic durant QUINZE DIES HÀBILS per a RECLAMACIONS i s'entén aprovat definitivament si no n'hi ha (si n'hi ha, el ple les resol en un mes); es publica resumit al butlletí oficial (art. 169). L'aprovació definitiva s'ha de fer abans del 31 DE DESEMBRE de l'any anterior.\nb) MODIFICACIONS DE CRÈDIT: si NO HI HA CRÈDIT, CRÈDIT EXTRAORDINARI; si n'hi ha però és INSUFICIENT, SUPLEMENT DE CRÈDIT (art. 177). Els aprova el PLE amb els mateixos tràmits que el pressupost i es financen amb el ROMANENT LÍQUID DE TRESORERIA, nous o majors ingressos, baixes d'altres crèdits o, per a inversions, operacions de crèdit. Les TRANSFERÈNCIES de crèdit, les GENERACIONS per ingressos i les INCORPORACIONS de romanents s'aproven segons les bases d'execució (sovint per l'alcalde quan són dins del mateix àrea de despesa). Per a la reparació del col·lector, si no hi ha crèdit a l'aplicació, un suplement o crèdit extraordinari, o una transferència si n'hi ha disponible.\nc) En casos de CALAMITAT pública o necessitat urgent, els acords de crèdits extraordinaris i suplements són EXECUTIUS des de l'aprovació inicial (art. 177.6), i l'obra es pot executar per tramitació d'EMERGÈNCIA (art. 120 LCSP), tramitant després la cobertura pressupostària. Si el pressupost no s'aprova abans de l'1 de gener, es PRORROGA AUTOMÀTICAMENT el de l'exercici anterior amb els seus crèdits inicials, excloent els que corresponguin a serveis que s'acabin o es financin amb ingressos afectats (art. 169.6). Tot el procés ha de complir l'ESTABILITAT PRESSUPOSTÀRIA, la REGLA DE DESPESA i la sostenibilitat financera (LO 2/2012), amb informe de la intervenció.",
+   "sources": [
+    "TRLHL",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t8-tributs-obres",
+   "theme": 8,
+   "block": 2,
+   "maxPoints": 45,
+   "title": "Tributs locals en una obra i en l'ocupació de la via pública",
+   "context": "Una empresa obté llicència per construir a Cornellà una nau de 2.000 m² amb un pressupost d'execució material de 1,6 M€. A més, una companyia elèctrica ocupa el subsòl municipal amb les seves línies i una altra empresa instal·la una grua i tanques a la vorera durant sis mesos.",
+   "prompt": "Expliqueu: a) els recursos de les hisendes locals i la classificació dels tributs (impostos obligatoris i potestatius, taxes, contribucions especials, preus públics); b) l'ICIO i la taxa per llicència urbanística aplicables a l'obra (fet imposable, base, tipus màxim, meritació); c) les taxes per utilització privativa o aprofitament especial del domini públic, inclòs el règim de l'1,5 % per a empreses de subministrament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Recursos (art. 2 TRLHL): tributs propis (impostos, taxes, contribucions especials), recàrrecs, participació en tributs de l'Estat i CA, subvencions, preus públics, operacions de crèdit, multes; impostos obligatoris IBI, IAE, IVTM i potestatius ICIO i IIVTNU",
+     "weight": 12,
+     "keywords": [
+      [
+       "ibi"
+      ],
+      [
+       "iae"
+      ],
+      [
+       "icio"
+      ],
+      [
+       "preus publics"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "ICIO: fet imposable la realització d'una construcció, instal·lació o obra que requereixi llicència o declaració; base el cost real i efectiu (execució material); tipus màxim 4 %; meritació a l'inici de l'obra (arts. 100-103)",
+     "weight": 13,
+     "keywords": [
+      [
+       "cost real i efectiu",
+       "execucio material"
+      ],
+      [
+       "4 %",
+       "4%"
+      ],
+      [
+       "100"
+      ],
+      [
+       "inici"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Calcula: amb un tipus del 4 %, 1,6 M€ × 4 % = 64.000 €; la taxa per llicència és compatible (fet imposable diferent: activitat administrativa)",
+     "weight": 9,
+     "keywords": [
+      [
+       "64.000"
+      ],
+      [
+       "compatible"
+      ],
+      [
+       "taxa"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Taxes per ocupació (art. 20 i 24): grues i tanques segons el valor de mercat de la utilitat; empreses de subministrament d'interès general: 1,5 % dels ingressos bruts de facturació al municipi (art. 24.1.c)",
+     "weight": 11,
+     "keywords": [
+      [
+       "1,5 %",
+       "1,5%"
+      ],
+      [
+       "ingressos bruts"
+      ],
+      [
+       "24"
+      ],
+      [
+       "valor de mercat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 2 del TRLHL enumera els RECURSOS de les hisendes locals: ingressos de dret privat, TRIBUTS PROPIS (IMPOSTOS, TAXES i CONTRIBUCIONS ESPECIALS) i recàrrecs sobre tributs d'altres administracions, PARTICIPACIONS en els tributs de l'Estat i de les comunitats autònomes, SUBVENCIONS, PREUS PÚBLICS, operacions de crèdit, multes i sancions. Els municipis han d'exigir obligatòriament l'IBI, l'IAE i l'IVTM, i poden establir l'ICIO i l'impost sobre l'increment de valor dels terrenys de naturalesa urbana (IIVTNU), mitjançant ordenances fiscals.\nb) L'IMPOST SOBRE CONSTRUCCIONS, INSTAL·LACIONS I OBRES (arts. 100-103) grava la realització de qualsevol construcció, instal·lació o obra que requereixi llicència urbanística o declaració responsable/comunicació prèvia. La BASE IMPOSABLE és el COST REAL I EFECTIU de l'obra (pressupost d'execució material, sense IVA, beneficis ni honoraris), el TIPUS no pot excedir el 4 % i el MERITACIÓ es produeix en INICIAR-SE l'obra (es pot exigir una liquidació provisional en concedir la llicència i una definitiva en acabar). Amb el tipus màxim: 1.600.000 × 4 % = 64.000 €. La TAXA PER LLICÈNCIA URBANÍSTICA grava l'activitat administrativa de control i és COMPATIBLE amb l'ICIO.\nc) Les TAXES per UTILITZACIÓ PRIVATIVA o APROFITAMENT ESPECIAL del domini públic (art. 20.3) es fixen prenent com a referència el VALOR DE MERCAT de la utilitat derivada (art. 24.1.a): la grua, les tanques i la bastida a la vorera, per superfície i temps. Per a les EMPRESES EXPLOTADORES DE SERVEIS DE SUBMINISTRAMENT que afecten la generalitat del veïnat (electricitat, gas, aigua), la quantia consisteix en l'1,5 % dels INGRESSOS BRUTS procedents de la facturació anual obtinguda al terme municipal (art. 24.1.c), compatible amb altres taxes per prestació de serveis, i que inclou l'ocupació del subsòl, el sòl i el vol.",
+   "sources": [
+    "TRLHL"
+   ]
+  },
+  {
+   "id": "c-t9-jerarquia-reglament",
+   "theme": 9,
+   "block": 3,
+   "maxPoints": 45,
+   "title": "Legalitat d'una ordenança i potestat reglamentària local",
+   "context": "L'Ajuntament de Cornellà aprova una ordenança de soroll que tipifica com a infracció molt greu una conducta que la Llei 16/2002 qualifica de lleu i que estableix sancions superiors a les màximes de la llei. A més, una instrucció de l'alcaldia imposa als ciutadans requisits nous per presentar comunicacions d'activitat.",
+   "prompt": "Expliqueu: a) el principi de legalitat i les fonts del dret administratiu (constitució, llei, reglament, costum, principis generals) i la jerarquia normativa; b) les classes de lleis i de reglaments i la potestat reglamentària local (ordenances, reglaments, bans) i el seu procediment d'aprovació (art. 49 LRBRL); c) els vicis de l'ordenança i de la instrucció i com es poden impugnar.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Submissió de l'Administració a la llei i al dret (art. 103 CE); fonts: Constitució, tractats, lleis (orgàniques, ordinàries, decrets llei i legislatius), reglaments, costum i principis generals; jerarquia i competència (art. 9.3 CE, art. 1 Codi civil)",
+     "weight": 12,
+     "keywords": [
+      [
+       "103"
+      ],
+      [
+       "jerarquia"
+      ],
+      [
+       "reglament"
+      ],
+      [
+       "principis generals"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Potestat reglamentària local: ordenances i reglaments; procediment (art. 49 LRBRL): aprovació inicial pel ple, informació pública i audiència 30 dies, resolució de reclamacions i aprovació definitiva; publicació íntegra al BOP (art. 70.2) i entrada en vigor",
+     "weight": 13,
+     "keywords": [
+      [
+       "49"
+      ],
+      [
+       "30 dies",
+       "trenta dies"
+      ],
+      [
+       "aprovacio inicial"
+      ],
+      [
+       "70.2"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Ordenances tipificadores: poden graduar infraccions i sancions dins dels límits de la llei (arts. 139-141 LRBRL, art. 27 L40/2015); una ordenança que contradiu la llei és nul·la de ple dret (art. 47.2 L39/2015)",
+     "weight": 11,
+     "keywords": [
+      [
+       "139"
+      ],
+      [
+       "nul·la de ple dret",
+       "nul de ple dret"
+      ],
+      [
+       "47.2"
+      ],
+      [
+       "limits de la llei"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Les instruccions internes (art. 6 L40/2015) no poden imposar obligacions als ciutadans; impugnació: recurs contenciós directe contra l'ordenança en 2 mesos i recurs indirecte contra actes d'aplicació",
+     "weight": 9,
+     "keywords": [
+      [
+       "instruccions"
+      ],
+      [
+       "art. 6",
+       "6 l40"
+      ],
+      [
+       "recurs indirecte"
+      ],
+      [
+       "2 mesos",
+       "dos mesos"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 103 CE sotmet l'Administració a la LLEI I AL DRET (principi de legalitat), i l'art. 9.3 garanteix la JERARQUIA NORMATIVA. Les FONTS del dret públic són: la CONSTITUCIÓ (norma suprema), els tractats internacionals i el dret de la UE (primacia), les LLEIS (orgàniques, ordinàries, estatals i autonòmiques, i normes amb rang de llei: decrets llei i decrets legislatius), els REGLAMENTS (dictats pel Govern, les CA i els ens locals, sempre subordinats a la llei), el COSTUM (subsidiari, poc rellevant en dret administratiu) i els PRINCIPIS GENERALS DEL DRET; la jurisprudència complementa l'ordenament.\nb) Els reglaments es classifiquen per la seva relació amb la llei (EXECUTIUS, que la desenvolupen; INDEPENDENTS, en l'àmbit organitzatiu; d'urgència), per l'òrgan i per l'àmbit (generals o d'organització). Els ens locals tenen POTESTAT REGLAMENTÀRIA (art. 4 LRBRL) que s'exerceix mitjançant ORDENANCES i REGLAMENTS, aprovats pel ple. Procediment (art. 49 LRBRL i art. 178 TRLMRLC): consulta pública prèvia (art. 133 L39/2015), APROVACIÓ INICIAL pel ple, INFORMACIÓ PÚBLICA i audiència dels interessats durant TRENTA DIES com a mínim, resolució de reclamacions i APROVACIÓ DEFINITIVA (si no hi ha reclamacions, l'acord inicial esdevé definitiu); PUBLICACIÓ ÍNTEGRA al butlletí oficial i entrada en vigor quinze dies hàbils després de la comunicació a l'Estat i la CA (art. 70.2 LRBRL).\nc) Les ordenances poden TIPIFICAR infraccions i sancions en defecte de llei sectorial (arts. 139-141 LRBRL) i, quan hi ha llei, només poden introduir especificacions o graduacions dins dels LÍMITS DE LA LLEI (art. 27.3 L40/2015). Qualificar de molt greu el que la llei considera lleu i augmentar les sancions vulnera la jerarquia normativa: la disposició és NUL·LA DE PLE DRET (art. 47.2 L39/2015). Les INSTRUCCIONS i ordres de servei (art. 6 L40/2015) només dirigeixen l'activitat dels òrgans inferiors i NO poden imposar obligacions als ciutadans. Contra l'ordenança es pot interposar RECURS CONTENCIÓS ADMINISTRATIU DIRECTE en DOS MESOS des de la publicació, i RECURS INDIRECTE contra els actes que l'apliquin, al·legant-ne la il·legalitat.",
+   "sources": [
+    "CE1978",
+    "LRBRL",
+    "L39_2015",
+    "L40_2015",
+    "L16_2002"
+   ]
+  },
+  {
+   "id": "c2-t9-participacio-normativa",
+   "theme": 9,
+   "block": 3,
+   "maxPoints": 45,
+   "title": "Elaboració d'un reglament municipal amb participació ciutadana",
+   "context": "L'Ajuntament de Cornellà vol aprovar un reglament d'ús dels horts urbans i un altre de funcionament de la deixalleria. Es vol saber si cal consulta pública prèvia, com s'han de fer l'audiència i la informació pública, i quin és el paper del pla anual normatiu i de la publicació.",
+   "prompt": "Expliqueu: a) els principis de bona regulació (art. 129 L39/2015) i la planificació normativa (pla anual normatiu); b) la participació ciutadana en l'elaboració de normes (consulta pública prèvia, audiència i informació pública, art. 133 L39/2015) i les excepcions; c) la publicació, l'entrada en vigor i l'avaluació normativa.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Principis de bona regulació: necessitat, eficàcia, proporcionalitat, seguretat jurídica, transparència i eficiència (art. 129); pla anual normatiu publicat al portal de transparència (art. 132)",
+     "weight": 12,
+     "keywords": [
+      [
+       "129"
+      ],
+      [
+       "necessitat"
+      ],
+      [
+       "proporcionalitat"
+      ],
+      [
+       "pla anual normatiu"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Consulta pública prèvia a través del portal web sobre els problemes, la necessitat, els objectius i les alternatives; audiència i informació pública quan afecta drets i interessos (art. 133)",
+     "weight": 13,
+     "keywords": [
+      [
+       "consulta publica previa"
+      ],
+      [
+       "133"
+      ],
+      [
+       "alternatives"
+      ],
+      [
+       "audiencia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Excepcions: normes organitzatives, pressupostàries o quan hi ha raons greus d'interès públic; possibilitat de prescindir-ne si la norma no té impacte significatiu en l'activitat econòmica",
+     "weight": 9,
+     "keywords": [
+      [
+       "organitzatives"
+      ],
+      [
+       "interes public"
+      ],
+      [
+       "impacte significatiu"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Publicació íntegra al BOP, entrada en vigor segons l'art. 70.2 LRBRL, i avaluació periòdica de la normativa vigent (art. 130)",
+     "weight": 11,
+     "keywords": [
+      [
+       "bop",
+       "butlleti oficial"
+      ],
+      [
+       "70.2"
+      ],
+      [
+       "130"
+      ],
+      [
+       "avaluacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 129 L39/2015 obliga les administracions, en l'exercici de la iniciativa legislativa i la potestat reglamentària, a actuar d'acord amb els PRINCIPIS DE BONA REGULACIÓ: NECESSITAT i EFICÀCIA (justificació per una raó d'interès general i identificació clara dels fins), PROPORCIONALITAT (la regulació imprescindible i menys restrictiva), SEGURETAT JURÍDICA (coherència amb l'ordenament), TRANSPARÈNCIA (accés a la documentació i participació) i EFICIÈNCIA (evitar càrregues administratives innecessàries). Les administracions han de fer públic anualment un PLA ANUAL NORMATIU amb les iniciatives que s'aprovaran l'any següent (art. 132), que s'ha de publicar al portal de transparència. (STC 55/2018 en limita l'abast per als ens locals).\nb) Amb caràcter previ a l'elaboració del projecte, s'ha de fer una CONSULTA PÚBLICA a través del portal web per recollir l'opinió dels subjectes i organitzacions afectats sobre els PROBLEMES que es volen solucionar, la NECESSITAT i oportunitat de la norma, els OBJECTIUS i les possibles ALTERNATIVES (art. 133.1). Quan la norma afecta drets i interessos legítims, s'ha de publicar el text al portal web per donar AUDIÈNCIA als ciutadans i recollir aportacions (art. 133.2), que en l'àmbit local es fa coincidir amb la INFORMACIÓ PÚBLICA de 30 dies de l'art. 49 LRBRL. Es pot PRESCINDIR de la consulta en normes PRESSUPOSTÀRIES o ORGANITZATIVES, quan hi ha RAONS GREUS D'INTERÈS PÚBLIC o quan la norma no té un impacte significatiu en l'activitat econòmica ni imposa obligacions rellevants (art. 133.4). Els reglaments d'horts urbans i de la deixalleria afecten els usuaris i requereixen consulta i audiència.\nc) Un cop aprovats definitivament, s'han de PUBLICAR ÍNTEGRAMENT al BUTLLETÍ OFICIAL DE LA PROVÍNCIA (i referència al DOGC) i entren en vigor un cop transcorregut el termini de 15 dies hàbils de l'art. 65.2 LRBRL (art. 70.2). Les administracions han de revisar periòdicament la seva normativa vigent per adaptar-la als principis de bona regulació i comprovar si s'han assolit els objectius (AVALUACIÓ NORMATIVA, art. 130), amb un informe que s'ha de fer públic.",
+   "sources": [
+    "L39_2015",
+    "LRBRL"
+   ]
+  },
+  {
+   "id": "c-t10-notificacio-silenci",
+   "theme": 10,
+   "block": 3,
+   "maxPoints": 45,
+   "title": "Termini, silenci i notificació en una sol·licitud de llicència",
+   "context": "Una empresa sol·licita a Cornellà el 2 de març una llicència d'obres per a un magatzem. L'Ajuntament li requereix documentació el 20 de març i l'empresa l'aporta el 10 d'abril. A finals de juliol no ha rebut cap resolució. Mentrestant, una notificació enviada per correu postal a un veí interessat no s'ha pogut lliurar en dos intents.",
+   "prompt": "Expliqueu: a) els elements de l'acte administratiu i l'obligació de resoldre, el termini màxim i el còmput (suspensió per requeriment d'esmena); b) els efectes del silenci administratiu en aquest cas (art. 24 L39/2015 i TRLUC); c) el règim de les notificacions (electròniques i en paper), els intents i la notificació per edictes.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Elements: subjecte (òrgan competent), objecte, causa, finalitat, motivació, forma; obligació de resoldre i notificar (art. 21); termini màxim de 3 mesos si la norma no en fixa un altre; el requeriment d'esmena suspèn el còmput (art. 22.1.a)",
+     "weight": 13,
+     "keywords": [
+      [
+       "21"
+      ],
+      [
+       "3 mesos",
+       "tres mesos"
+      ],
+      [
+       "suspen"
+      ],
+      [
+       "22"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Silenci: positiu com a regla general (art. 24), però negatiu quan suposa transferir facultats relatives al domini públic o al servei públic, o en contra de la legalitat urbanística; el TRLUC preveu silenci positiu en llicències sense que s'adquireixin facultats contràries a la llei (art. 5 i 188)",
+     "weight": 12,
+     "keywords": [
+      [
+       "24"
+      ],
+      [
+       "positiu"
+      ],
+      [
+       "negatiu"
+      ],
+      [
+       "legalitat urbanistica"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Notificacions electròniques obligatòries per a persones jurídiques (art. 14.2); s'entenen rebutjades als 10 dies naturals sense accedir-hi (art. 43); en paper, dos intents en dies i hores diferents (art. 42)",
+     "weight": 11,
+     "keywords": [
+      [
+       "14.2"
+      ],
+      [
+       "10 dies"
+      ],
+      [
+       "43"
+      ],
+      [
+       "dos intents"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Si no es pot notificar: anunci al BOE (Tauler Edictal Únic) (art. 44); la notificació s'ha de fer en 10 dies des de la data de l'acte (art. 40.2)",
+     "weight": 9,
+     "keywords": [
+      [
+       "boe"
+      ],
+      [
+       "44"
+      ],
+      [
+       "tauler edictal"
+      ],
+      [
+       "40"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ACTE ADMINISTRATIU és una declaració de voluntat, judici, coneixement o desig dictada per una Administració en l'exercici d'una potestat administrativa. Els seus ELEMENTS són subjectius (ÒRGAN COMPETENT, titular), objectius (contingut lícit, possible i determinat; CAUSA i FINALITAT d'interès públic) i formals (procediment, MOTIVACIÓ quan és exigible i forma escrita). L'Administració està obligada a dictar RESOLUCIÓ EXPRESSA i a NOTIFICAR-LA (art. 21 L39/2015) dins del termini màxim que fixi la norma del procediment; si no en fixa cap, TRES MESOS des de l'entrada de la sol·licitud al registre de l'òrgan competent. El còmput se SUSPÈN quan s'ha de requerir l'esmena de deficiències o l'aportació de documents, pel temps entre la notificació del requeriment i el compliment (art. 22.1.a): del 20 de març al 10 d'abril, 21 dies. El termini acabaria a principis de juny (més els 21 dies, cap a finals de juny); a finals de juliol ha vençut.\nb) Segons l'art. 24, en els procediments iniciats a sol·licitud de l'interessat el venciment del termini sense resolució expressa legitima per entendre-la ESTIMADA per SILENCI POSITIU, llevat que una llei amb rang de llei o el dret de la UE disposin el contrari i, en tot cas, en els procediments el resultat dels quals suposi transferir facultats relatives al DOMINI PÚBLIC o al SERVEI PÚBLIC, el dret de petició, les activitats que puguin danyar el medi ambient i la impugnació d'actes (SILENCI NEGATIU). En urbanisme, el TRLUC preveu el silenci positiu en les llicències (art. 188), però en cap cas no es poden adquirir per silenci facultats que contravinguin la llei o el planejament (art. 5): si el projecte compleix, l'empresa té la llicència atorgada; si no, no l'adquireix. L'Administració ha de resoldre igualment (confirmatòria).\nc) Les persones jurídiques estan obligades a relacionar-se electrònicament (art. 14.2), i se'ls notifica per COMPAREIXENÇA a la seu electrònica: la notificació s'entén practicada quan s'hi accedeix i REBUTJADA quan passen DEU DIES NATURALS sense accedir-hi (art. 43). La notificació s'ha de cursar en el termini de DEU DIES des que es dicta l'acte (art. 40.2). Per a les persones físiques en paper, si ningú no se'n fa càrrec, s'han de fer DOS INTENTS en dies diferents i en hores diferents dins dels tres dies següents (art. 42.2). Si no es pot practicar, es notifica per un ANUNCI al BOE (Tauler Edictal Únic, art. 44).",
+   "sources": [
+    "L39_2015",
+    "TRLUC"
+   ]
+  },
+  {
+   "id": "c2-t10-nul·litat-anul·labilitat",
+   "theme": 10,
+   "block": 3,
+   "maxPoints": 45,
+   "title": "Invalidesa d'un acte i conservació",
+   "context": "L'Ajuntament de Cornellà adjudica un contracte sense publicar l'anunci de licitació a la Plataforma de Contractació; atorga una llicència d'activitat dictada per un regidor sense delegació; i aprova una sanció sense donar tràmit d'audiència al sancionat, tot i que aquest va presentar al·legacions per iniciativa pròpia.",
+   "prompt": "Expliqueu: a) els supòsits de nul·litat de ple dret (art. 47 L39/2015) i d'anul·labilitat (art. 48); b) com qualificaríeu cadascun dels vicis plantejats; c) els mecanismes de conservació dels actes (convalidació, conversió, conservació, incomunicació d'invalidesa).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Nul·litat de ple dret (art. 47): lesió de drets susceptibles d'empara, òrgan manifestament incompetent per raó de matèria o territori, contingut impossible, delicte, prescindir totalment i absolutament del procediment, adquisició de facultats sense requisits essencials, etc.",
+     "weight": 13,
+     "keywords": [
+      [
+       "47"
+      ],
+      [
+       "manifestament incompetent"
+      ],
+      [
+       "prescindir totalment"
+      ],
+      [
+       "requisits essencials"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Anul·labilitat (art. 48): qualsevol infracció de l'ordenament; els defectes de forma només si l'acte no té els requisits formals per assolir la seva fi o produeixen indefensió",
+     "weight": 11,
+     "keywords": [
+      [
+       "48"
+      ],
+      [
+       "indefensio"
+      ],
+      [
+       "defectes de forma",
+       "defecte de forma"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Cas: omissió de la publicitat de la licitació → nul·litat (art. 39 LCSP); regidor sense delegació → anul·labilitat per incompetència jeràrquica (convalidable); manca d'audiència sense indefensió real → no invalida",
+     "weight": 12,
+     "keywords": [
+      [
+       "39"
+      ],
+      [
+       "incompetencia jerarquica",
+       "jerarquica"
+      ],
+      [
+       "convalid"
+      ],
+      [
+       "indefensio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Conservació: convalidació dels actes anul·lables (art. 52), conversió d'actes viciats (art. 50), conservació d'actes i tràmits el contingut dels quals no hauria variat (art. 51), transmissibilitat (art. 49)",
+     "weight": 9,
+     "keywords": [
+      [
+       "52"
+      ],
+      [
+       "50"
+      ],
+      [
+       "51"
+      ],
+      [
+       "49"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 47.1 L39/2015 declara NULS DE PLE DRET els actes que LESIONEN DRETS i llibertats susceptibles d'empara constitucional; els dictats per òrgan MANIFESTAMENT INCOMPETENT per raó de la MATÈRIA o del TERRITORI; els de CONTINGUT IMPOSSIBLE; els constitutius d'INFRACCIÓ PENAL; els dictats PRESCINDINT TOTALMENT I ABSOLUTAMENT del PROCEDIMENT o de les normes de formació de la voluntat dels òrgans col·legiats; els actes, expressos o presumptes, pels quals s'ADQUIREIXEN FACULTATS O DRETS sense els REQUISITS ESSENCIALS; i els establerts expressament per llei. També són nul·les les disposicions generals que vulneren normes de rang superior (art. 47.2). Són ANUL·LABLES (art. 48) els actes que incorren en qualsevol altra INFRACCIÓ DE L'ORDENAMENT, inclosa la desviació de poder; els DEFECTES DE FORMA només en determinen l'anul·labilitat quan l'acte no té els requisits formals indispensables per assolir la seva fi o produeix INDEFENSIÓ; i les actuacions fora de termini només quan ho imposi la naturalesa del termini.\nb) L'ADJUDICACIÓ sense publicar l'anunci de licitació és causa de NUL·LITAT específica de la LCSP (art. 39.2.c, prescindir dels requisits de publicitat). La LLICÈNCIA dictada per un REGIDOR SENSE DELEGACIÓ és un supòsit d'incompetència JERÀRQUICA (no manifesta per matèria o territori): és ANUL·LABLE i es pot CONVALIDAR per l'òrgan competent (l'alcalde). La SANCIÓ sense tràmit d'audiència és en principi un vici de procediment, però si el sancionat va presentar al·legacions i no hi ha INDEFENSIÓ material, no n'implica la invalidesa (si s'hagués prescindit totalment del procediment sancionador, seria nul·la).\nc) L'ordenament afavoreix la CONSERVACIÓ dels actes: la nul·litat o anul·labilitat d'un acte no implica la dels successius independents ni de les parts independents (art. 49); els actes nuls o anul·lables que continguin els elements d'un altre de diferent produeixen els efectes d'aquest (CONVERSIÓ, art. 50); l'òrgan que declara la nul·litat o anul·la les actuacions ha de CONSERVAR els actes i tràmits el contingut dels quals s'hauria mantingut igual sense la infracció (art. 51); i l'Administració pot CONVALIDAR els actes anul·lables esmenant-ne els vicis; en cas d'incompetència no determinant de nul·litat, la convalidació la fa l'òrgan competent quan sigui superior jeràrquic (art. 52).",
+   "sources": [
+    "L39_2015",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t11-recursos-terminis",
+   "theme": 11,
+   "block": 3,
+   "maxPoints": 45,
+   "title": "Recurs contra una denegació de llicència",
+   "context": "L'Ajuntament de Cornellà denega per decret de l'alcalde, notificat el 3 de febrer, una llicència d'activitat. L'empresa interessada no està d'acord i vol recórrer. Passat un temps, l'Ajuntament s'adona que l'any anterior va atorgar una altra llicència nul·la de ple dret i una tercera anul·lable que perjudica l'interès públic.",
+   "prompt": "Expliqueu: a) els recursos administratius possibles contra el decret (reposició potestativa) i els terminis d'interposició i resolució; b) el recurs contenciós administratiu: òrgan competent, termini i silenci; c) la revisió d'ofici dels actes nuls (art. 106), la declaració de lesivitat dels anul·lables (art. 107) i la revocació (art. 109).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Els actes de l'alcalde posen fi a la via administrativa (art. 52 LRBRL); recurs potestatiu de reposició en 1 mes, resolució en 1 mes (silenci desestimatori); no es pot anar al contenciós fins que es resol (arts. 123-124 L39/2015)",
+     "weight": 13,
+     "keywords": [
+      [
+       "posen fi a la via administrativa"
+      ],
+      [
+       "reposicio"
+      ],
+      [
+       "un mes",
+       "1 mes"
+      ],
+      [
+       "123"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Contenciós: jutjats contenciosos administratius per a actes municipals (art. 8 LJCA), termini de 2 mesos des de la notificació (art. 46); contra la desestimació presumpta, el termini no corre (doctrina TC)",
+     "weight": 12,
+     "keywords": [
+      [
+       "8"
+      ],
+      [
+       "2 mesos",
+       "dos mesos"
+      ],
+      [
+       "46"
+      ],
+      [
+       "jutjat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Revisió d'ofici d'actes nuls en qualsevol moment, amb dictamen favorable del Consell d'Estat o òrgan consultiu autonòmic (Comissió Jurídica Assessora), caducitat en 6 mesos si s'inicia d'ofici (art. 106)",
+     "weight": 11,
+     "keywords": [
+      [
+       "106"
+      ],
+      [
+       "dictamen"
+      ],
+      [
+       "comissio juridica assessora",
+       "consell d'estat"
+      ],
+      [
+       "6 mesos"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Lesivitat dels anul·lables en 4 anys i impugnació davant el contenciós (art. 107); revocació dels actes desfavorables mentre no hagi prescrit (art. 109); rectificació d'errors materials",
+     "weight": 9,
+     "keywords": [
+      [
+       "107"
+      ],
+      [
+       "4 anys",
+       "quatre anys"
+      ],
+      [
+       "lesivitat"
+      ],
+      [
+       "109"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Els actes i acords de l'ALCALDE i del PLE POSEN FI A LA VIA ADMINISTRATIVA (art. 52 LRBRL). Contra el decret es pot interposar, POTESTATIVAMENT, RECURS DE REPOSICIÓ davant el mateix òrgan en el termini d'UN MES des de la notificació (fins al 3 de març), o anar directament al contenciós (art. 123 L39/2015). El recurs de reposició s'ha de resoldre i notificar en UN MES (art. 124); transcorregut, s'entén DESESTIMAT. Mentre no es resolgui no es pot interposar el recurs contenciós. El recurs d'ALÇADA procedeix contra actes que no posen fi a la via administrativa (un mes per interposar-lo i tres per resoldre'l), i el recurs extraordinari de REVISIÓ, contra actes ferms en els supòsits taxats de l'art. 125.\nb) Contra els actes de les entitats locals, són competents els JUTJATS CONTENCIOSOS ADMINISTRATIUS (art. 8 LJCA), excepte en matèria de planejament i disposicions generals (Sala del TSJ). El termini d'interposició és de DOS MESOS des de l'endemà de la notificació de l'acte exprés (art. 46.1). Contra la desestimació presumpta per SILENCI, la LJCA preveu sis mesos, però el TC i el TS han establert que no corre cap termini mentre l'Administració no resolgui expressament. Per a l'empresa: dos mesos des de la notificació del decret o, si recorre en reposició, des de la notificació de la resolució del recurs.\nc) La REVISIÓ D'OFICI (art. 106) permet declarar la NUL·LITAT dels actes nuls de ple dret en QUALSEVOL MOMENT, d'ofici o a sol·licitud de l'interessat, amb DICTAMEN FAVORABLE del Consell d'Estat o de l'òrgan consultiu equivalent de la comunitat autònoma (a Catalunya, la COMISSIÓ JURÍDICA ASSESSORA); si s'inicia d'ofici, el procediment CADUCA als SIS MESOS. Els actes favorables ANUL·LABLES no es poden revisar d'ofici: l'Administració els ha de DECLARAR LESIUS per a l'interès públic en el termini de QUATRE ANYS des que es van dictar i impugnar-los després davant el contenciós (art. 107). Els actes de GRAVAMEN o desfavorables es poden REVOCAR mentre no hagi transcorregut el termini de prescripció, si no constitueix dispensa no permesa ni és contrari a l'interès públic (art. 109.1); i els ERRORS materials, de fet o aritmètics es poden RECTIFICAR en qualsevol moment (art. 109.2).",
+   "sources": [
+    "L39_2015",
+    "LJCA",
+    "LRBRL"
+   ]
+  },
+  {
+   "id": "c2-t11-mesures-cautelars-jud",
+   "theme": 11,
+   "block": 3,
+   "maxPoints": 45,
+   "title": "Recurs contenciós i mesures cautelars contra una ordre d'enderroc",
+   "context": "L'Ajuntament de Cornellà ordena, per resolució de l'alcalde, l'enderroc d'una ampliació il·legal d'una nau industrial en el termini d'un mes. El propietari vol recórrer i evitar que s'executi l'enderroc mentre es tramita el procés judicial. També hi ha veïns que volen personar-se.",
+   "prompt": "Expliqueu: a) la legitimació, el procediment abreujat o ordinari i els requisits de l'escrit d'interposició del recurs contenciós (LJCA); b) les mesures cautelars (suspensió de l'acte) i els criteris per adoptar-les (periculum in mora, fumus boni iuris, ponderació d'interessos); c) l'execució de les sentències i l'acció pública en matèria urbanística.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Legitimació de qui té un dret o interès legítim (art. 19 LJCA); acció pública en urbanisme (art. 12 TRLUC); procediment abreujat per a assumptes de quantia ≤ 30.000 € i altres matèries (art. 78), ordinari en la resta",
+     "weight": 12,
+     "keywords": [
+      [
+       "19"
+      ],
+      [
+       "interes legitim"
+      ],
+      [
+       "accio publica"
+      ],
+      [
+       "78"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Mesures cautelars (arts. 129-130 LJCA): es poden sol·licitar en qualsevol moment; s'adopten quan l'execució de l'acte pot fer perdre la finalitat legítima del recurs (periculum in mora), ponderant els interessos en conflicte; es poden exigir caucions",
+     "weight": 14,
+     "keywords": [
+      [
+       "129"
+      ],
+      [
+       "130"
+      ],
+      [
+       "perdre la finalitat legitima",
+       "periculum"
+      ],
+      [
+       "caucio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "En enderrocs, la jurisprudència sol acordar la suspensió perquè l'execució és irreversible, llevat de perill o interès públic prevalent; mesures cautelaríssimes en urgència (art. 135)",
+     "weight": 9,
+     "keywords": [
+      [
+       "irreversible"
+      ],
+      [
+       "suspensio"
+      ],
+      [
+       "135"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Execució de sentències: correspon a l'òrgan que va dictar l'acte sota control judicial, en 2 mesos (art. 104); impossibilitat material o legal d'executar (art. 105); multes coercitives",
+     "weight": 10,
+     "keywords": [
+      [
+       "104"
+      ],
+      [
+       "2 mesos",
+       "dos mesos"
+      ],
+      [
+       "105"
+      ],
+      [
+       "multes coercitives"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Estan LEGITIMATS per recórrer les persones físiques o jurídiques que tinguin un DRET o INTERÈS LEGÍTIM (art. 19 LJCA): el propietari i els veïns afectats. En urbanisme, l'art. 12 TRLUC reconeix l'ACCIÓ PÚBLICA, que permet a qualsevol persona exigir el compliment de la legalitat urbanística; els veïns es poden personar com a codemandats (en defensa de l'ordre d'enderroc). El recurs s'inicia per ESCRIT D'INTERPOSICIÓ que identifica l'acte, amb el document que acredita la representació, la legitimació i l'acte impugnat (art. 45); després es reclama l'expedient i es formalitza la demanda. El PROCEDIMENT ABREUJAT (art. 78) s'aplica als assumptes de quantia no superior a 30.000 € i a determinades matèries (personal, sancions...); la resta, el PROCEDIMENT ORDINARI.\nb) Les MESURES CAUTELARS (arts. 129-136 LJCA) es poden sol·licitar en qualsevol moment del procés i tenen per objecte assegurar l'efectivitat de la sentència. Només es poden acordar, previ valoració circumstanciada de tots els interessos en conflicte, quan l'execució de l'acte pot fer PERDRE LA SEVA FINALITAT LEGÍTIMA AL RECURS (periculum in mora), i es poden denegar si en pot resultar una pertorbació greu dels interessos generals o de tercers (art. 130). El fumus boni iuris (aparença de bon dret) és un criteri complementari. Es poden exigir CAUCIONS per respondre dels perjudicis (art. 133). En un ENDERROC, l'execució és IRREVERSIBLE i la jurisprudència sol acordar la SUSPENSIÓ, llevat que hi hagi risc per a la seguretat o un interès públic prevalent. En casos d'especial urgència es poden demanar MESURES CAUTELARÍSSIMES sense audiència prèvia (art. 135).\nc) L'EXECUCIÓ de les sentències correspon a l'òrgan que va dictar l'acte, que ha de dur-la a terme en DOS MESOS des de la comunicació de la sentència ferma (art. 104), sota control del jutjat, que pot imposar MULTES COERCITIVES als responsables (art. 112). Si concorren causes d'IMPOSSIBILITAT material o legal d'executar, s'han de plantejar al jutjat, que fixarà la indemnització procedent (art. 105). Si la sentència confirma l'ordre, l'Ajuntament executarà l'enderroc, subsidiàriament si el propietari no ho fa.",
+   "sources": [
+    "LJCA",
+    "TRLUC"
+   ]
+  },
+  {
+   "id": "c-t12-procediment-adjudicacio",
+   "theme": 12,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Elecció del procediment d'adjudicació d'un contracte",
+   "context": "L'Ajuntament de Cornellà ha de contractar: les obres de reurbanització d'un carrer (valor estimat 1,4 M€); el servei de redacció d'un projecte d'enginyeria (85.000 €); el subministrament de material elèctric (12.000 €); i la reparació urgent d'un mur després d'un temporal amb risc per a les persones.",
+   "prompt": "Expliqueu: a) els tipus de contractes del sector públic i la seva qualificació; b) el procediment d'adjudicació adequat per a cada cas (obert, simplificat, simplificat abreujat, menor, emergència) amb els llindars de la LCSP; c) els criteris d'adjudicació, les garanties i la formalització.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Tipus (arts. 12-18 LCSP): obres, concessió d'obres, concessió de serveis, subministrament, serveis i mixtos; qualificació segons l'objecte",
+     "weight": 10,
+     "keywords": [
+      [
+       "obres"
+      ],
+      [
+       "subministrament"
+      ],
+      [
+       "serveis"
+      ],
+      [
+       "concessio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Procediments: obres d'1,4 M€ → obert simplificat (≤ 2 M€ en obres, art. 159) o obert; servei de 85.000 € → obert simplificat (si ≤ llindar harmonitzat); subministrament de 12.000 € → contracte menor (< 15.000 €, art. 118); mur → tramitació d'emergència (art. 120)",
+     "weight": 15,
+     "keywords": [
+      [
+       "159"
+      ],
+      [
+       "2.000.000",
+       "2 m"
+      ],
+      [
+       "118"
+      ],
+      [
+       "120"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Criteris: millor relació qualitat-preu amb diversos criteris, preferentment automàtics; en serveis intel·lectuals com la redacció de projectes, el preu no pot ser l'únic criteri i els qualitatius han de pesar almenys el 51 % (art. 145)",
+     "weight": 10,
+     "keywords": [
+      [
+       "145"
+      ],
+      [
+       "qualitat-preu"
+      ],
+      [
+       "51 %",
+       "51%"
+      ],
+      [
+       "intel·lectual",
+       "intelectual"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Garantia definitiva del 5 % del preu d'adjudicació, IVA exclòs (art. 107); formalització en document administratiu en 15 dies hàbils (art. 153)",
+     "weight": 10,
+     "keywords": [
+      [
+       "5 %",
+       "5%"
+      ],
+      [
+       "107"
+      ],
+      [
+       "153"
+      ],
+      [
+       "15 dies"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La LCSP qualifica els contractes segons el seu objecte (arts. 12-18): OBRES (execució d'una obra o d'obres de l'annex I), CONCESSIÓ D'OBRES i CONCESSIÓ DE SERVEIS (la retribució consisteix en el dret a explotar l'obra o el servei, amb transferència del risc operacional), SUBMINISTRAMENT (adquisició, arrendament de productes o béns mobles), SERVEIS (prestacions de fer consistents en el desenvolupament d'una activitat) i MIXTOS (que es regeixen per la prestació principal). La reurbanització és un contracte d'obres; la redacció del projecte, de serveis; el material elèctric, de subministrament.\nb) OBRES de 1,4 M€: es poden adjudicar pel PROCEDIMENT OBERT SIMPLIFICAT (art. 159), admès en obres de valor estimat igual o inferior a 2.000.000 € si entre els criteris no n'hi ha d'avaluables per judici de valor que superin el 25 % (45 % en serveis intel·lectuals), o pel procediment OBERT ordinari. SERVEI de 85.000 €: obert simplificat (valor inferior al llindar harmonitzat de serveis). SUBMINISTRAMENT de 12.000 €: CONTRACTE MENOR (valor estimat inferior a 15.000 € en subministraments i serveis i a 40.000 € en obres, art. 118), amb informe de necessitat, aprovació de la despesa i factura, justificant que no s'altera l'objecte per evitar les regles generals. La REPARACIÓ DEL MUR amb risc per a les persones: TRAMITACIÓ D'EMERGÈNCIA (art. 120), en què l'òrgan de contractació pot ordenar l'execució sense tramitar expedient, donant compte al ple, i amb un termini d'inici no superior a un mes.\nc) L'adjudicació es fa a la MILLOR RELACIÓ QUALITAT-PREU segons diversos criteris, preferentment avaluables automàticament (art. 145). En els contractes de serveis de caràcter INTEL·LECTUAL, com la redacció de projectes, el preu no pot ser l'únic factor i els criteris relacionats amb la qualitat han de representar almenys el 51 % de la puntuació. L'adjudicatari ha de constituir una GARANTIA DEFINITIVA del 5 % del preu final ofert, IVA exclòs (art. 107), i el contracte es FORMALITZA en document administratiu dins dels QUINZE DIES HÀBILS següents a la notificació de l'adjudicació (en els contractes susceptibles de recurs especial, després de quinze dies del termini de recurs) (art. 153).",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t12-execucio-contracte",
+   "theme": 12,
+   "block": 4,
+   "maxPoints": 45,
+   "title": "Incidències en l'execució d'un contracte d'obres",
+   "context": "En les obres d'un poliesportiu de Cornellà (preu 2 M€, termini 10 mesos), el contractista acumula 40 dies de retard per causes imputables a ell, demana un modificat per unitats no previstes per valor de 300.000 € i reclama el pagament de dues certificacions endarrerides tres mesos.",
+   "prompt": "Expliqueu: a) les prerrogatives de l'Administració i els drets i deures del contractista en l'execució; b) les penalitats per demora (art. 193 LCSP) i el càlcul en aquest cas, i la possibilitat de resolució; c) els límits de la modificació del contracte (arts. 203-205) i el dret al cobrament i els interessos de demora (art. 198).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Prerrogatives: interpretar, resoldre dubtes, modificar per interès públic, acordar la resolució, inspeccionar i suspendre (art. 190); deures del contractista: executar a risc i ventura segons plecs; drets: cobrament, revisió de preus si escau",
+     "weight": 11,
+     "keywords": [
+      [
+       "190"
+      ],
+      [
+       "risc i ventura"
+      ],
+      [
+       "prerrogatives"
+      ],
+      [
+       "interpretar"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Penalitats per demora de 0,60 € diaris per cada 1.000 € del preu, IVA exclòs (art. 193); 40 dies × 0,60 × 2.000 = 48.000 €; si arriben al 5 % del preu (100.000 €), facultat de resoldre o imposar noves penalitats",
+     "weight": 13,
+     "keywords": [
+      [
+       "0,60"
+      ],
+      [
+       "48.000"
+      ],
+      [
+       "5 %",
+       "5%"
+      ],
+      [
+       "193"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Modificació: prevista al plec fins al 20 % (art. 204) o no prevista en supòsits taxats, sense superar el 15 % en obres per circumstàncies imprevisibles i el 50 % (art. 205); 300.000 € = 15 % del preu, al límit",
+     "weight": 11,
+     "keywords": [
+      [
+       "204"
+      ],
+      [
+       "205"
+      ],
+      [
+       "15 %",
+       "15%"
+      ],
+      [
+       "20 %",
+       "20%"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Pagament en 30 dies des de l'aprovació de la certificació, que s'ha de fer en 30 dies des de la prestació; interessos de demora i indemnització per costos de cobrament (art. 198, Llei 3/2004); suspensió si la demora supera 4 mesos i resolució si supera 6",
+     "weight": 10,
+     "keywords": [
+      [
+       "30 dies"
+      ],
+      [
+       "198"
+      ],
+      [
+       "interessos de demora"
+      ],
+      [
+       "4 mesos",
+       "6 mesos"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'òrgan de contractació té les PRERROGATIVES d'INTERPRETAR els contractes, resoldre els dubtes que n'ofereixi el compliment, MODIFICAR-LOS per raons d'interès públic, declarar la responsabilitat imputable al contractista, SUSPENDRE'N l'execució, acordar-ne la RESOLUCIÓ i determinar-ne els efectes, i INSPECCIONAR l'activitat (art. 190 LCSP). El contractista executa el contracte a RISC I VENTURA, d'acord amb els plecs i el projecte i les instruccions del director facultatiu, i té dret al COBRAMENT del preu, a la revisió de preus si està prevista i a les indemnitzacions en els casos legals.\nb) Quan el contractista incorre en DEMORA per causes imputables a ell, l'Administració pot optar per la RESOLUCIÓ del contracte o per imposar PENALITATS DIÀRIES de 0,60 € per cada 1.000 € del preu del contracte, IVA exclòs (art. 193.3), llevat que el plec en prevegi d'altres. Càlcul: 2.000.000 / 1.000 × 0,60 = 1.200 €/dia; 40 dies × 1.200 = 48.000 €. Cada vegada que les penalitats arribin a un múltiple del 5 % del preu (100.000 €), l'òrgan de contractació pot acordar la resolució o continuar amb noves penalitats. Les penalitats es fan efectives mitjançant deducció de les certificacions.\nc) La MODIFICACIÓ del contracte només es pot fer (art. 203) quan estigui PREVISTA al plec, de forma clara, precisa i inequívoca, fins a un màxim del 20 % del preu inicial (art. 204), o, excepcionalment, sense estar prevista, en els supòsits de l'art. 205 (prestacions addicionals, circumstàncies imprevisibles o modificacions no substancials), amb límits: en el cas de circumstàncies imprevisibles, el 50 % del preu inicial, i les modificacions no substancials no poden alterar la naturalesa global del contracte (en obres, 15 % del preu i el llindar harmonitzat). 300.000 € és el 15 % del preu, al límit; cal justificar-ho, tramitar l'expedient amb audiència i informe, i reajustar la garantia. Pel que fa al PAGAMENT, l'Administració ha d'aprovar les certificacions en els TRENTA DIES següents a la prestació i pagar-les en els TRENTA DIES següents a l'aprovació (art. 198.4); si es retarda, ha d'abonar els INTERESSOS DE DEMORA i la indemnització pels costos de cobrament (Llei 3/2004). Si la demora supera QUATRE MESOS, el contractista pot SUSPENDRE el compliment, i si supera SIS MESOS, pot demanar la RESOLUCIÓ i l'indemnització dels perjudicis.",
+   "sources": [
+    "LCSP"
+   ]
   }
  ]
 }
