@@ -11639,6 +11639,1102 @@
     "ORDRESCORN",
     "DEIXCORN"
    ]
+  },
+  {
+   "id": "c-t167-grans-generadors",
+   "theme": 167,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Comerços i grans generadors a l'ordenança de residus",
+   "context": "Un supermercat de Cornellà diposita cada dia als contenidors del carrer grans quantitats de cartró i restes orgàniques, que desborden els contenidors i embruten la via pública. Un restaurant també hi deixa bosses barrejades fora d'horari. Els veïns es queixen a l'Ajuntament.",
+   "prompt": "Expliqueu: a) com classifica l'Ordenança reguladora de la gestió dels residus municipals de Cornellà els generadors comercials (petits i grans generadors) i les obligacions de cadascun; b) les obligacions de separació i lliurament de les fraccions; c) l'actuació d'inspecció i el règim sancionador.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "L'ordenança distingeix petits generadors comercials (poden usar la recollida domiciliària o comercial municipal) i grans generadors (punt intensiu d'aportació d'una fracció), que han de tenir un sistema de gestió propi o específic i acreditar-lo",
+     "weight": 13,
+     "keywords": [
+      [
+       "gran generador"
+      ],
+      [
+       "petits generadors"
+      ],
+      [
+       "gestio propi",
+       "gestor"
+      ],
+      [
+       "acredit"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Separació en origen de les fraccions (orgànica, paper i cartró, envasos, vidre, resta) i lliurament en els horaris, punts i condicions establerts; prohibició de deixar residus fora dels contenidors",
+     "weight": 12,
+     "keywords": [
+      [
+       "separacio en origen"
+      ],
+      [
+       "fraccions"
+      ],
+      [
+       "horari"
+      ],
+      [
+       "fora dels contenidors"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Inspecció municipal amb deure de col·laboració, requeriment i mesures; infraccions lleus, greus i molt greus amb sancions segons la Llei 7/2022 i l'ordenança; reincidència i reparació de danys",
+     "weight": 12,
+     "keywords": [
+      [
+       "inspeccio"
+      ],
+      [
+       "deure de col·laboracio"
+      ],
+      [
+       "lleus",
+       "greus"
+      ],
+      [
+       "reparacio de danys"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Mesures: obligar el supermercat a compactar o contractar recollida específica de cartró i orgànica, i campanya informativa al restaurant",
+     "weight": 8,
+     "keywords": [
+      [
+       "recollida especifica",
+       "contractar"
+      ],
+      [
+       "cartro"
+      ],
+      [
+       "informativa"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ordenança reguladora de la gestió dels residus municipals de Cornellà defineix els PETITS GENERADORS comercials, que poden utilitzar els serveis municipals de recollida (domiciliària o comercial) en les condicions establertes, i els GRANS GENERADORS, activitats econòmiques que, per les seves característiques, constitueixen un punt intensiu d'aportació de residus d'una determinada fracció, de manera que es justifica una gestió específica. Els grans generadors han de gestionar els seus residus per mitjà d'un gestor autoritzat o del servei municipal específic que es determini, i ACREDITAR-HO davant l'Ajuntament (contractes, justificants de lliurament), a més de pagar la taxa que correspongui. Un supermercat amb grans volums de cartró i orgànica n'és un exemple.\nb) Tots els generadors han de SEPARAR EN ORIGEN les fraccions (orgànica, paper i cartró, envasos lleugers, vidre, resta i, si escau, tèxtil, olis i residus especials) i lliurar-les en els ELEMENTS DE CONTENIDORITZACIÓ, HORARIS i condicions previstos: el cartró plegat, l'orgànica en bossa compostable, sense deixar residus FORA DELS CONTENIDORS ni a la via pública. La finalitat de l'ordenança és reduir la fracció resta i els impropis i augmentar la recollida separada.\nc) El SERVEI D'INSPECCIÓ municipal pot fer comprovacions, i els titulars tenen el DEURE DE COL·LABORACIÓ. Davant les irregularitats, l'Ajuntament pot requerir l'adequació (obligar el supermercat a contractar una RECOLLIDA ESPECÍFICA de cartró i orgànica o a compactar, i el restaurant a respectar horaris i separar) i incoar el procediment sancionador: l'ordenança tipifica infraccions LLEUS, GREUS i MOLT GREUS (abandonament de residus, barreja, lliurament fora d'horari, incompliment de les obligacions dels grans generadors), d'acord amb la Llei 7/2022, amb agreujament per REINCIDÈNCIA i l'obligació de REPARAR ELS DANYS i assumir els costos de neteja.",
+   "sources": [
+    "ORDRESCORN",
+    "L7_2022"
+   ]
+  },
+  {
+   "id": "c2-t167-recollida-especial",
+   "theme": 167,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Voluminosos, poda i residus especials al municipi",
+   "context": "Els serveis de neteja de Cornellà recullen cada setmana mobles i electrodomèstics abandonats al carrer, restes de poda de jardins privats i petites quantitats de runa d'obres domèstiques. La regidoria vol revisar com s'han de gestionar segons l'ordenança.",
+   "prompt": "Expliqueu: a) com regula l'ordenança de residus la recollida de voluminosos i RAEE domèstics i l'abandonament a la via pública; b) el tractament de les restes vegetals (fracció vegetal i poda) i de la runa d'obra menor; c) les mesures per reduir l'abandonament i fomentar la reutilització.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Voluminosos i RAEE: servei de recollida a domicili amb cita prèvia o portar-los a la deixalleria; prohibit deixar-los a la via pública fora del dia i lloc indicats; RAEE també als distribuïdors (un per un)",
+     "weight": 13,
+     "keywords": [
+      [
+       "cita previa"
+      ],
+      [
+       "deixalleria"
+      ],
+      [
+       "via publica"
+      ],
+      [
+       "distribuidor",
+       "un per un"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Fracció vegetal: petita i no llenyosa assimilable a l'orgànica; poda llenyosa que requereix recollida específica i trituració",
+     "weight": 11,
+     "keywords": [
+      [
+       "fraccio vegetal"
+      ],
+      [
+       "poda"
+      ],
+      [
+       "triturac"
+      ],
+      [
+       "organica"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Runa: les runes d'obra major queden excloses del servei municipal (gestor autoritzat); petites quantitats d'obra menor a la deixalleria segons límits",
+     "weight": 11,
+     "keywords": [
+      [
+       "obra major"
+      ],
+      [
+       "exclos"
+      ],
+      [
+       "obra menor"
+      ],
+      [
+       "deixalleria"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Reutilització: deixalleria amb espai de reutilització, campanyes, identificació d'infractors i sancions per abandonament",
+     "weight": 10,
+     "keywords": [
+      [
+       "reutilitzacio"
+      ],
+      [
+       "campanyes"
+      ],
+      [
+       "sancio",
+       "sancions"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ordenança de residus de Cornellà preveu per als MOBLES, VOLUMINOSOS i RAEE domèstics un servei de RECOLLIDA amb CITA PRÈVIA (dia i lloc assignat) o el lliurament a la DEIXALLERIA municipal; queda PROHIBIT deixar-los a la VIA PÚBLICA fora del dia i lloc indicats, i l'abandonament és una infracció. Els RAEE també es poden lliurar als DISTRIBUÏDORS quan es compra un aparell equivalent (sistema un per un, RD 110/2015). Els residus especials domèstics (piles, fluorescents, pintures, olis) s'han de portar a la deixalleria o als punts específics.\nb) La FRACCIÓ VEGETAL es divideix en restes de mida petita i tipus no llenyós (gespa, fullaraca), ASSIMILABLES A LA FRACCIÓ ORGÀNICA, i la PODA, de mida gran i tipus llenyós, que requereix una RECOLLIDA ESPECÍFICA i una TRITURACIÓ prèvia a la valorització (compostatge, biomassa); els jardins privats l'han de lliurar a la deixalleria o pel servei específic. Les RUNES D'OBRA MAJOR queden EXCLOSES del servei municipal i s'han de gestionar per gestor autoritzat (RD 105/2008 i fiança de la llicència); les petites quantitats d'OBRA MENOR domèstica es poden portar a la deixalleria dins dels límits que fixa el reglament de la deixalleria.\nc) Mesures: millorar la comunicació del servei de voluminosos (app, telèfon), potenciar l'ESPAI DE REUTILITZACIÓ de la deixalleria i acords amb entitats socials, campanyes de sensibilització, vigilància dels punts negres amb identificació dels infractors i aplicació de SANCIONS, i aplicar bonificacions a la taxa per l'ús de la deixalleria.",
+   "sources": [
+    "ORDRESCORN",
+    "DEIXCORN",
+    "L7_2022"
+   ]
+  },
+  {
+   "id": "c-t168-deixalleria-admissio",
+   "theme": 168,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Admissió de residus a la deixalleria municipal",
+   "context": "A la deixalleria municipal de Cornellà es presenten: un veí amb un sofà i dues llaunes de pintura; una petita empresa de reformes amb una furgoneta carregada de runa i fibrociment; un particular amb pneumàtics d'un taller i un usuari que vol endur-se una cadira de l'espai de reutilització.",
+   "prompt": "Expliqueu: a) els usuaris i els residus admesos a la deixalleria segons el Reglament d'ús de la deixalleria municipal de Cornellà; b) com s'ha d'actuar en cada cas plantejat; c) el funcionament de l'espai de reutilització i el règim d'infraccions del reglament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Usuaris: particulars del municipi i, en determinades condicions, petits comerços i activitats; residus domèstics i assimilables en quantitats limitades; exclosos els residus industrials, perillosos no domèstics i els que superin els límits",
+     "weight": 12,
+     "keywords": [
+      [
+       "particulars"
+      ],
+      [
+       "comerc"
+      ],
+      [
+       "quantitats"
+      ],
+      [
+       "exclos"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Casos: sofà i pintura domèstica admesos; runa i fibrociment d'una empresa de reformes no admesos (gestor autoritzat i, l'amiant, empresa RERA); pneumàtics de taller no (responsabilitat ampliada del productor)",
+     "weight": 14,
+     "keywords": [
+      [
+       "sofa",
+       "voluminos"
+      ],
+      [
+       "fibrociment",
+       "amiant"
+      ],
+      [
+       "empresa"
+      ],
+      [
+       "pneumatics"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Espai de reutilització: l'encarregat valora els objectes, que es cataloguen i etiqueten, i es poden cedir als ciutadans en les condicions del reglament",
+     "weight": 9,
+     "keywords": [
+      [
+       "reutilitzacio"
+      ],
+      [
+       "catalog",
+       "etiquet"
+      ],
+      [
+       "encarregat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Infraccions del reglament: molt greus fins a 3.000 €, greus fins a 1.500 € i lleus fins a 750 €; agreujament si hi ha risc per a la salut o la seguretat",
+     "weight": 10,
+     "keywords": [
+      [
+       "3.000"
+      ],
+      [
+       "1.500"
+      ],
+      [
+       "750"
+      ],
+      [
+       "salut"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El Reglament d'ús de la deixalleria municipal de Cornellà la defineix com una instal·lació de recollida selectiva per als residus municipals que no tenen recollida específica a la via pública. Hi poden accedir els PARTICULARS del municipi i, en les condicions que s'estableixin, PETITS COMERÇOS i activitats amb residus assimilables. S'hi admeten residus domèstics (voluminosos, RAEE, fusta, ferralla, envasos, vidre, tèxtil, olis, piles, pintures i altres residus especials domèstics, runa de petites obres) en les QUANTITATS màximes fixades. Se n'EXCLOUEN els residus industrials, els perillosos no domèstics, els que superen els límits i els que no estan inclosos a la llista, i cal identificar-se i seguir les indicacions de l'encarregat.\nb) El VEÍ amb un sofà i dues llaunes de pintura domèstica: ADMÈS, cada residu al seu contenidor (la pintura, al punt de residus especials). La EMPRESA DE REFORMES amb runa: NO ADMESA (és un residu d'activitat professional en quantitat que supera els límits; s'ha de gestionar amb gestor autoritzat); el FIBROCIMENT amb amiant mai no s'ha d'acceptar: requereix retirada per empresa inscrita al RERA i gestió com a residu perillós. Els PNEUMÀTICS d'un taller: NO ADMESOS (són residus d'una activitat sotmesa a responsabilitat ampliada del productor, que s'han de lliurar als sistemes de gestió dels pneumàtics). L'usuari que vol la cadira: pot fer-ho per l'espai de reutilització.\nc) A l'ESPAI DE REUTILITZACIÓ, l'ENCARREGAT de la deixalleria valora els objectes en bon estat i els diposita en aquest espai, on un treballador municipal els CATALOGA i ETIQUETA (nom, codi, data) i es poden cedir als ciutadans segons les condicions del reglament. El reglament tipifica INFRACCIONS i fixa sancions de fins a 3.000 € les MOLT GREUS, fins a 1.500 € les GREUS i fins a 750 € les LLEUS; l'afectació del risc per a la salut de les persones o la seguretat de la instal·lació agreuja la sanció.",
+   "sources": [
+    "DEIXCORN",
+    "ORDRESCORN"
+   ]
+  },
+  {
+   "id": "c2-t168-deixalleria-gestio",
+   "theme": 168,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Explotació i millora de la deixalleria municipal",
+   "context": "L'Ajuntament de Cornellà vol licitar la gestió de la deixalleria (horaris, personal, transport de residus als gestors) i millorar-ne els resultats: augmentar les entrades, reduir els impropis i implantar la identificació dels usuaris per aplicar bonificacions a la taxa de residus.",
+   "prompt": "Expliqueu: a) els horaris i el funcionament de la deixalleria segons el reglament i com es poden modificar; b) les obligacions de l'empresa gestora (control d'entrades, registre, lliurament a gestors autoritzats, seguretat); c) les propostes de millora i el seu encaix amb la Llei 7/2022.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Horaris fixats al reglament (de dilluns a divendres matí i tarda, i dissabtes o diumenges al matí; festius tancat), modificables per acord entre l'Ajuntament i l'empresa gestora; informació pública dels horaris",
+     "weight": 12,
+     "keywords": [
+      [
+       "horari"
+      ],
+      [
+       "dilluns a divendres"
+      ],
+      [
+       "festius"
+      ],
+      [
+       "empresa gestora"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Obligacions de la gestora: control d'accés i identificació, comprovació dels residus, registre d'entrades i sortides, lliurament a gestors autoritzats amb documentació de trasllat, manteniment, seguretat i prevenció de riscos",
+     "weight": 13,
+     "keywords": [
+      [
+       "registre"
+      ],
+      [
+       "gestors autoritzats"
+      ],
+      [
+       "identificacio"
+      ],
+      [
+       "seguretat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Millores: identificació d'usuaris amb bonificació a la taxa (pagament per generació), deixalleria mòbil, espai de reutilització, campanyes; indicadors de quantitats i qualitat",
+     "weight": 11,
+     "keywords": [
+      [
+       "bonificacio"
+      ],
+      [
+       "deixalleria mobil"
+      ],
+      [
+       "reutilitzacio"
+      ],
+      [
+       "indicadors"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Encaix amb la Llei 7/2022: objectius de reciclatge, recollida separada de tèxtils, olis i perillosos domèstics, taxa no deficitària",
+     "weight": 9,
+     "keywords": [
+      [
+       "7/2022"
+      ],
+      [
+       "textils",
+       "olis"
+      ],
+      [
+       "taxa"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El Reglament d'ús de la deixalleria de Cornellà fixa l'HORARI d'obertura al públic (de DILLUNS A DIVENDRES al matí i a la tarda, i els caps de setmana al matí, TANCAT els FESTIUS) i un horari específic de recepció de residus. L'horari establert inicialment es pot MODIFICAR per ACORD entre l'Ajuntament i l'EMPRESA GESTORA, i cal donar-ne publicitat. El reglament regula també l'accés, la identificació dels usuaris, els residus admesos i les normes de comportament a la instal·lació.\nb) L'empresa gestora, en el contracte de serveis, ha de: controlar l'ACCÉS i la IDENTIFICACIÓ dels usuaris; comprovar els residus i rebutjar els no admesos; dirigir els usuaris als contenidors correctes; portar un REGISTRE d'entrades per tipus i quantitat i de sortides; lliurar els residus a GESTORS AUTORITZATS amb els documents de trasllat (contractes de tractament i documents d'identificació per als perillosos); mantenir la instal·lació neta i segura; complir la PREVENCIÓ DE RISCOS laborals i el pla d'emergència; i lliurar informes periòdics a l'Ajuntament.\nc) Propostes: IDENTIFICACIÓ D'USUARIS (targeta ciutadana) amb BONIFICACIÓ a la taxa de residus en funció de l'ús, com a sistema de pagament per generació; DEIXALLERIA MÒBIL als barris; potenciar l'ESPAI DE REUTILITZACIÓ; campanyes informatives; i INDICADORS d'entrades, quantitats per fracció i nivell d'impropis. Encaix amb la Llei 7/2022: contribueix als objectius de preparació per a la reutilització i reciclatge (55 % el 2025), a la recollida separada de TÈXTILS, OLIS i residus domèstics PERILLOSOS, i a la TAXA específica i no deficitària que pot incorporar incentius.",
+   "sources": [
+    "DEIXCORN",
+    "L7_2022",
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c-t169-us-equipament",
+   "theme": 169,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Cessió d'ús d'un equipament municipal a una entitat",
+   "context": "Una associació cultural sol·licita a l'Ajuntament de Cornellà l'ús exclusiu, durant quatre anys, d'una sala d'un centre cívic per fer-hi la seva activitat, i una empresa vol instal·lar un quiosc-bar permanent, amb obres, en un parc públic. L'Ajuntament ha de determinar el títol habilitant.",
+   "prompt": "Expliqueu: a) la classificació dels béns de les entitats locals (domini públic, servei públic, patrimonials) i la naturalesa del centre cívic i del parc (Decret 336/1988); b) els tipus d'ús del domini públic i el títol habilitant per a l'associació i per al quiosc; c) el procediment, les condicions i les garanties de la concessió.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Béns de domini públic (ús públic i servei públic) i patrimonials; el centre cívic és bé de servei públic i el parc, d'ús públic (arts. 2-5 Decret 336/1988)",
+     "weight": 11,
+     "keywords": [
+      [
+       "domini public"
+      ],
+      [
+       "servei public"
+      ],
+      [
+       "us public"
+      ],
+      [
+       "patrimonial"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Usos: comú general, comú especial (llicència), privatiu sense transformació (llicència d'ocupació temporal, en precari) i privatiu amb transformació (concessió) (arts. 56-59)",
+     "weight": 13,
+     "keywords": [
+      [
+       "comu general"
+      ],
+      [
+       "comu especial"
+      ],
+      [
+       "privatiu"
+      ],
+      [
+       "concessio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Associació: ús dels béns de servei públic segons el reglament del servei; ús exclusiu temporal → llicència o conveni de cessió; quiosc amb obres → concessió administrativa (art. 59), resolta en 6 mesos amb silenci desestimatori",
+     "weight": 11,
+     "keywords": [
+      [
+       "llicencia",
+       "conveni"
+      ],
+      [
+       "quiosc"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "desestimatori"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Concessió: licitació pública, termini màxim de 50 anys, garantia provisional del 2 % i definitiva del 3 %, cànon, reversió i rescat per interès públic amb indemnització (arts. 61-70)",
+     "weight": 10,
+     "keywords": [
+      [
+       "50 anys"
+      ],
+      [
+       "2 %",
+       "2%"
+      ],
+      [
+       "3 %",
+       "3%"
+      ],
+      [
+       "rescat",
+       "reversio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El Reglament del patrimoni dels ens locals (Decret 336/1988) classifica els béns en de DOMINI PÚBLIC, que comprenen els d'ÚS PÚBLIC (places, carrers, PARCS) i els de SERVEI PÚBLIC (destinats directament al compliment de competències: escoles, poliesportius, CENTRES CÍVICS), i PATRIMONIALS (els que no estan afectats a l'ús o al servei públic). El centre cívic és un bé de servei públic, i el parc, un bé d'ús públic; tots dos són inalienables, inembargables i imprescriptibles.\nb) Tipus d'ús dels béns de domini públic: ÚS COMÚ GENERAL, que qualsevol ciutadà pot exercir lliurement (art. 56.1); ÚS COMÚ ESPECIAL, quan concorren circumstàncies de perillositat, intensitat o altres, subjecte a LLICÈNCIA (art. 56.2-3); ÚS PRIVATIU sense transformació, subjecte a LLICÈNCIA D'OCUPACIÓ TEMPORAL en precari i revocable (art. 57.2); i ÚS PRIVATIU que comporta la TRANSFORMACIÓ o modificació del domini públic, subjecte a CONCESSIÓ ADMINISTRATIVA (art. 59). L'ús dels béns de servei públic es regeix per les normes del servei (art. 54). L'ASSOCIACIÓ pot obtenir l'ús d'una sala mitjançant llicència o conveni de cessió temporal d'acord amb el reglament dels centres cívics, amb concurrència si hi ha altres interessats. El QUIOSC-BAR permanent amb obres comporta transformació del domini públic: requereix CONCESSIÓ, la petició de la qual s'ha de resoldre en SIS MESOS amb SILENCI DESESTIMATORI (art. 59).\nc) La concessió s'atorga per LICITACIÓ (concurs) amb un plec de condicions que fixa l'objecte, les obres, el termini, el CÀNON, les obligacions i la garantia provisional del 2 %; el TERMINI no pot excedir 50 ANYS (art. 61); l'adjudicatari constitueix una GARANTIA DEFINITIVA del 3 % del valor del domini públic ocupat i del pressupost de les obres en 15 dies (art. 68); l'ens local es reserva la facultat de RESCAT per interès públic amb indemnització; i en finalitzar (art. 70) les obres REVERTEIXEN a l'Ajuntament. L'atorgament correspon al ple (més de 5 anys, majoria absoluta en certs casos).",
+   "sources": [
+    "D336_1988",
+    "ORDACTCORN"
+   ]
+  },
+  {
+   "id": "c2-t169-equipament-seguretat",
+   "theme": 169,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Posada en funcionament d'un equipament municipal",
+   "context": "Cornellà ha acabat la construcció d'un nou centre cívic amb una sala polivalent per a 600 persones, biblioteca i aules. L'equipament el gestionarà una entitat per contracte. Abans d'obrir-lo, cal complir els tràmits d'activitat, seguretat i autoprotecció.",
+   "prompt": "Expliqueu: a) el règim d'intervenció per a les activitats i equipaments de titularitat municipal segons l'Ordenança d'activitats de Cornellà (art. 14); b) les inscripcions d'instal·lacions, certificats i inspeccions necessàries abans de l'obertura; c) les obligacions d'autoprotecció i de manteniment durant l'explotació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Activitats de titularitat municipal (gestionades directament o per gestors): la intervenció es fa per l'acte d'aprovació del projecte amb informe tècnic, sense comunicació ordinària, però han de complir la normativa (art. 14 ordenança)",
+     "weight": 12,
+     "keywords": [
+      [
+       "titularitat municipal"
+      ],
+      [
+       "14"
+      ],
+      [
+       "projecte"
+      ],
+      [
+       "informe tecnic"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Inscripcions al RITSIC de les instal·lacions (BT, tèrmiques, PCI, ascensors) i inspeccions inicials exigibles (art. 4 ordenança)",
+     "weight": 12,
+     "keywords": [
+      [
+       "ritsic"
+      ],
+      [
+       "inspeccions inicials",
+       "inspeccio inicial"
+      ],
+      [
+       "instal·lacions",
+       "instalacions"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Prevenció d'incendis: informe previ de Bombers i acta de comprovació si és a l'annex de la Llei 3/2010, o certificació dels productes de protecció passiva",
+     "weight": 10,
+     "keywords": [
+      [
+       "3/2010"
+      ],
+      [
+       "bombers"
+      ],
+      [
+       "proteccio passiva"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Autoprotecció: pla d'autoprotecció si supera els llindars del Decret 30/2015 (edifici > 1.000 persones, epígraf B); manteniment RIPCI, REBT, RITE i simulacres",
+     "weight": 11,
+     "keywords": [
+      [
+       "30/2015"
+      ],
+      [
+       "pla d'autoproteccio"
+      ],
+      [
+       "manteniment"
+      ],
+      [
+       "simulacre"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 14 de l'Ordenança d'activitats de Cornellà regula les ACTIVITATS I EQUIPAMENTS DE TITULARITAT MUNICIPAL: quan l'activitat que es vol implantar o modificar és de titularitat municipal i gestionada per qualsevol de les formes de gestió (directa o per contracte), la intervenció administrativa es fa amb l'aprovació del PROJECTE i els INFORMES TÈCNICS corresponents, sense necessitat de tramitar la comunicació o llicència ordinària, però l'equipament ha de complir íntegrament la normativa sectorial (seguretat, incendis, accessibilitat, soroll) i les mateixes condicions que una activitat privada. També s'apliquen la Llei 11/2009 (els establiments de titularitat municipal estan exempts de llicència, art. 29.7) i la normativa de patrimoni.\nb) Segons l'art. 4 de l'ordenança, cal adjuntar les INSCRIPCIONS al RITSIC (Registre d'instal·lacions tècniques de seguretat industrial de Catalunya) de totes les instal·lacions de l'activitat (baixa tensió, tèrmiques, protecció contra incendis, ascensors, gas) i les INSPECCIONS INICIALS que exigeixi la normativa (per exemple, la inspecció inicial de BT per pública concurrència). Si l'activitat és a l'annex de la Llei 3/2010 (en funció de l'ocupació i la superfície), cal l'INFORME PREVI de prevenció d'incendis i l'ACTA DE COMPROVACIÓ; si no, la certificació dels productes de PROTECCIÓ PASSIVA que exigeix l'ordenança.\nc) Amb una sala de 600 persones i la resta d'usos, cal valorar l'ocupació total: si l'edifici supera les 1.000 persones, cal PLA D'AUTOPROTECCIÓ d'interès local (Decret 30/2015, epígraf B), homologat per la comissió municipal, implantat el primer any i amb SIMULACRES anuals. Durant l'explotació, l'entitat gestora i l'Ajuntament han de garantir el MANTENIMENT de les instal·lacions (RIPCI, REBT, RITE, ascensors), les inspeccions periòdiques i el control de l'aforament.",
+   "sources": [
+    "ORDACTCORN",
+    "D30_2015",
+    "L3_2010"
+   ]
+  },
+  {
+   "id": "c-t170-zbe-cornella",
+   "theme": 170,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Aplicació de la zona de baixes emissions a Cornellà",
+   "context": "Un ciutadà de Cornellà amb un turisme dièsel de 2004 sense distintiu ambiental rep una multa per circular per la ZBE un dimarts a les 9 h. Un altre, amb una furgoneta de repartiment de 2005, demana com pot continuar treballant, i un tercer vol accedir esporàdicament per anar al metge amb un cotxe de 1998.",
+   "prompt": "Expliqueu: a) l'àmbit, els vehicles afectats i l'horari de restricció de l'Ordenança de la ZBE de Cornellà; b) les excepcions, autoritzacions i el registre metropolità de vehicles; c) el control, el règim sancionador i el seguiment de la mesura.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Restricció als vehicles més contaminants sense distintiu ambiental de la DGT, dies laborables de dilluns a divendres de 7.00 a 20.00 h (art. 7); àmbit delimitat en coordinació amb l'AMB",
+     "weight": 13,
+     "keywords": [
+      [
+       "distintiu ambiental"
+      ],
+      [
+       "7.00",
+       "7"
+      ],
+      [
+       "20.00",
+       "20"
+      ],
+      [
+       "laborables"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Excepcions: vehicles de persones amb mobilitat reduïda, serveis d'emergència i essencials, transport de persones amb malalties, vehicles singulars i moratòries; autoritzacions diàries esporàdiques (màxim 24 l'any); inscripció prèvia al Registre metropolità de vehicles (AMB)",
+     "weight": 13,
+     "keywords": [
+      [
+       "mobilitat reduida"
+      ],
+      [
+       "24"
+      ],
+      [
+       "registre metropolita"
+      ],
+      [
+       "emergencia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Control automàtic per lectura de matrícules i plataforma de l'AMB, sense perjudici de la Guàrdia Urbana; senyalització DGT als accessos",
+     "weight": 9,
+     "keywords": [
+      [
+       "lectura de matricules"
+      ],
+      [
+       "amb"
+      ],
+      [
+       "senyalitz"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Sanció: infracció greu del RDL 6/2015 amb multa de 200 €, incrementable un 30 % en cas de reincidència en un any; seguiment de la qualitat de l'aire per l'Ajuntament",
+     "weight": 10,
+     "keywords": [
+      [
+       "200"
+      ],
+      [
+       "30 %",
+       "30%"
+      ],
+      [
+       "reincidenc"
+      ],
+      [
+       "qualitat de l'aire"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ordenança de la ZBE de Cornellà, dictada a l'empara de la Llei 7/2021 (art. 14), la Llei 34/2007 i el RDL 6/2015, restringeix l'accés i la circulació dins la ZONA DE BAIXES EMISSIONS dels VEHICLES MÉS CONTAMINANTS, és a dir, els que NO TENEN ASSIGNAT CAP DISTINTIU AMBIENTAL de la DGT (annex II del Reglament general de vehicles). La restricció s'aplica tots els DIES LABORABLES, de DILLUNS A DIVENDRES, de 7.00 A 20.00 HORES (art. 7), dins de l'àmbit delimitat al terme municipal, en coordinació amb l'AMB, la Generalitat i l'Estat. El turisme dièsel de 2004 sense etiqueta que circula un dimarts a les 9 h incompleix la restricció. En episodis ambientals de contaminació es poden activar mesures excepcionals (art. 8).\nb) No estan afectats, entre d'altres: els vehicles per al transport de persones amb MOBILITAT REDUÏDA, els vehicles de SERVEIS d'emergència i essencials, els dedicats al transport de persones amb malalties o discapacitats que els condicionen l'ús del transport públic, i determinats vehicles singulars i professionals amb moratòries. Es poden obtenir AUTORITZACIONS DIÀRIES per accedir ESPORÀDICAMENT, amb un màxim de 24 L'ANY (ampliable per decret d'alcaldia): el ciutadà que va al metge pot utilitzar-les. Per gaudir de les excepcions i autoritzacions cal la INSCRIPCIÓ PRÈVIA al REGISTRE METROPOLITÀ de vehicles estrangers i altres vehicles autoritzats, gestionat per l'AMB. La furgoneta de repartiment haurà de comprovar si té alguna moratòria per a vehicles professionals o substituir-la per un vehicle amb distintiu, amb els ajuts existents.\nc) El CONTROL es fa automàticament mitjançant un sistema de LECTURA DE MATRÍCULES i la plataforma tecnològica de l'AMB, sens perjudici de la Guàrdia Urbana, i la ZBE està SENYALITZADA amb la senyalització de la DGT als accessos. No respectar les restriccions és una infracció GREU del RDL 6/2015 (art. 76.z3) sancionada amb MULTA DE 200 € (art. 15), que es pot incrementar un 30 % en cas de REINCIDÈNCIA (més d'una infracció en un any declarada per resolució ferma). L'Ajuntament ha d'analitzar els efectes de la mesura en la QUALITAT DE L'AIRE (art. 13).",
+   "sources": [
+    "ORDZBECORN",
+    "L7_2021"
+   ]
+  },
+  {
+   "id": "c2-t170-pmus",
+   "theme": 170,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Revisió del pla de mobilitat urbana sostenible",
+   "context": "Cornellà ha de revisar el seu PMUS. Les dades mostren que el 35 % dels desplaçaments interns es fan en vehicle privat, hi ha congestió a les entrades a les rondes i manca de carrils bici connectats, i els barris amb més contaminació coincideixen amb els eixos de més trànsit.",
+   "prompt": "Expliqueu: a) l'obligació i el contingut d'un PMUS (Llei 7/2021, Llei 9/2003 de mobilitat de Catalunya); b) les mesures que hauria d'incloure per reduir el vehicle privat i millorar la qualitat de l'aire; c) els indicadors de seguiment i la relació amb la ZBE i el planejament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Obligació dels municipis > 50.000 habitants (i territoris insulars) d'adoptar PMUS amb ZBE i mesures de reducció d'emissions abans de 2023 (art. 14 Llei 7/2021); a Catalunya, Llei 9/2003 i pla director de mobilitat",
+     "weight": 13,
+     "keywords": [
+      [
+       "50.000"
+      ],
+      [
+       "pmus"
+      ],
+      [
+       "zbe",
+       "zona de baixes emissions"
+      ],
+      [
+       "9/2003"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Contingut: diagnosi de la mobilitat, objectius, mesures per modes, pla d'actuacions amb calendari i pressupost, avaluació ambiental i participació",
+     "weight": 10,
+     "keywords": [
+      [
+       "diagnosi"
+      ],
+      [
+       "objectius"
+      ],
+      [
+       "pressupost"
+      ],
+      [
+       "participacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures: pacificació i superilles, xarxa de carrils bici connectada, prioritat al transport públic, gestió de l'aparcament, camins escolars, distribució urbana de mercaderies, electrificació",
+     "weight": 12,
+     "keywords": [
+      [
+       "pacificacio",
+       "superilla"
+      ],
+      [
+       "carrils bici",
+       "bicicleta"
+      ],
+      [
+       "transport public"
+      ],
+      [
+       "aparcament"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Indicadors: repartiment modal, emissions i qualitat de l'aire, accidentalitat, km de xarxa ciclable; revisió periòdica i coordinació amb planejament i estudis de mobilitat generada",
+     "weight": 10,
+     "keywords": [
+      [
+       "repartiment modal"
+      ],
+      [
+       "emissions"
+      ],
+      [
+       "accidentalitat"
+      ],
+      [
+       "mobilitat generada"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 14 de la Llei 7/2021 de canvi climàtic obliga els municipis de MÉS DE 50.000 HABITANTS (i els territoris insulars, i els de més de 20.000 amb problemes de qualitat de l'aire) a adoptar, abans de 2023, PLANS DE MOBILITAT URBANA SOSTENIBLE que introdueixin mesures de mitigació per reduir les emissions, incloent-hi l'establiment de ZONES DE BAIXES EMISSIONS, mesures per facilitar els desplaçaments a peu, en bicicleta i en transport públic, l'electrificació i la mobilitat compartida. A Catalunya, la Llei 9/2003 de la mobilitat i el Pla director de mobilitat de la Regió Metropolitana de Barcelona n'estableixen el marc; els PMUS són obligatoris per als municipis de més de 20.000 habitants i s'han de revisar periòdicament.\nb) Contingut: DIAGNOSI de la mobilitat (enquestes, aforaments, repartiment modal, accidentalitat, emissions), OBJECTIUS quantificats, MESURES per modes, PLA D'ACTUACIONS amb calendari, responsables i PRESSUPOST, avaluació ambiental i PARTICIPACIÓ ciutadana. Mesures per a Cornellà: PACIFICACIÓ del trànsit i SUPERILLES als barris amb més contaminació, zones 30, una XARXA DE CARRILS BICI connectada i aparcaments segurs, PRIORITAT AL TRANSPORT PÚBLIC (carrils bus, freqüència, intermodalitat amb el metro i Rodalies), GESTIÓ DE L'APARCAMENT (regulació, aparcaments dissuasius a les entrades), camins escolars, regulació de la DISTRIBUCIÓ URBANA DE MERCADERIES i ELECTRIFICACIÓ de flotes i punts de recàrrega.\nc) Indicadors: REPARTIMENT MODAL (reduir el 35 % de vehicle privat), EMISSIONS i nivells de NO₂ i PM10, ACCIDENTALITAT, km de xarxa ciclable, ús del transport públic i velocitat comercial. El PMUS s'ha de coordinar amb la ZBE (ordenança municipal i metropolitana), amb el PLANEJAMENT urbanístic i els ESTUDIS D'AVALUACIÓ DE LA MOBILITAT GENERADA dels nous desenvolupaments (Decret 344/2006), i revisar-se periòdicament.",
+   "sources": [
+    "L7_2021",
+    "ORDZBECORN"
+   ]
+  },
+  {
+   "id": "c-t171-ordenanca-activitats",
+   "theme": 171,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Inici d'una activitat de l'annex III a Cornellà",
+   "context": "Una empresa vol obrir a Cornellà un taller de fusteria de l'annex III de la Llei 20/2009, en una nau amb productes de protecció passiva contra incendis (pintura intumescent a l'estructura) i lluernes a la coberta. L'activitat no requereix informe previ de Bombers.",
+   "prompt": "Expliqueu: a) quina documentació addicional exigeix l'Ordenança d'activitats de Cornellà per a les activitats de l'annex III (certificació d'entitat de control) i en relació amb la protecció passiva i les lluernes; b) els controls periòdics exigits per l'ordenança; c) les inscripcions d'instal·lacions i les limitacions a la transmissió de títols.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Comunicació d'inici de l'annex III acompanyada d'una certificació tècnica favorable d'una entitat de control ambiental (art. 7 ordenança)",
+     "weight": 12,
+     "keywords": [
+      [
+       "certificacio"
+      ],
+      [
+       "entitat de control"
+      ],
+      [
+       "annex iii"
+      ],
+      [
+       "7"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Protecció passiva: certificació dels productes i de la seva aplicació quan no cal informe de Bombers; lluernes: justificar la ITC SP 108 (ordenança)",
+     "weight": 12,
+     "keywords": [
+      [
+       "proteccio passiva"
+      ],
+      [
+       "sp 108"
+      ],
+      [
+       "lluernes"
+      ],
+      [
+       "certificacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Controls periòdics de les activitats de l'annex III cada vuit anys, si no hi ha un termini menor",
+     "weight": 11,
+     "keywords": [
+      [
+       "vuit anys",
+       "8 anys"
+      ],
+      [
+       "controls periodics"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Inscripcions RITSIC de totes les instal·lacions i inspeccions (art. 4); no es poden transmetre títols si el titular té un expedient sancionador o de restabliment obert",
+     "weight": 10,
+     "keywords": [
+      [
+       "ritsic"
+      ],
+      [
+       "transmetre",
+       "transmissio"
+      ],
+      [
+       "expedient"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ordenança d'activitats de Cornellà desenvolupa la Llei 20/2009 i la Llei 18/2020. Per a les activitats de l'ANNEX III de la Llei 20/2009, la COMUNICACIÓ d'inici d'activitat o de modificació substancial ha d'anar acompanyada d'una CERTIFICACIÓ TÈCNICA FAVORABLE lliurada per una ENTITAT DE CONTROL en l'àmbit de la prevenció i el control ambiental (art. 7), a més del projecte i del certificat del tècnic. Quan l'activitat disposa de PRODUCTES DE PROTECCIÓ PASSIVA contra incendis i no requereix l'informe preceptiu de Bombers, cal aportar la documentació acreditativa de la certificació dels productes i de la seva correcta aplicació; i, si té LLUERNES en coberta, s'ha de justificar la ITC SP 108 (lluernes en coberta en establiments industrials) amb la documentació corresponent.\nb) Les activitats de l'annex III s'han de sotmetre a CONTROLS PERIÒDICS CADA VUIT ANYS, atenent la necessitat de comprovar les emissions a l'atmosfera (sorolls, vibracions, lluminositat), a l'aigua o la caracterització de residus, sempre que no hi hagi un termini menor fixat per la normativa sectorial.\nc) Segons l'art. 4, s'han d'adjuntar a l'inici de totes les activitats les INSCRIPCIONS al RITSIC de totes les instal·lacions (BT, tèrmiques, PCI, aire comprimit, etc.) a nom del titular, i les inspeccions inicials o periòdiques exigides. L'ordenança també estableix que NO es poden TRANSMETRE les comunicacions, llicències ni autoritzacions quan el titular és objecte d'un EXPEDIENT sancionador o de restabliment de la legalitat fins que no hi hagi resolució ferma.",
+   "sources": [
+    "ORDACTCORN",
+    "L20_2009",
+    "L18_2020"
+   ]
+  },
+  {
+   "id": "c2-t171-restabliment-legalitat",
+   "theme": 171,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Restabliment de la legalitat d'una activitat",
+   "context": "En una inspecció de la Policia Local i dels tècnics municipals de Cornellà es comprova que un magatzem de pneumàtics usats funciona sense haver presentat cap comunicació, amb una gran acumulació de material combustible a prop d'habitatges. El titular diu que vol vendre el negoci.",
+   "prompt": "Expliqueu: a) l'àmbit d'aplicació del sistema municipal d'intervenció administrativa de l'Ordenança d'activitats (control, restabliment de la legalitat, mesures cautelars, sanció); b) les mesures que pot adoptar l'Ajuntament de manera immediata i el procediment; c) els efectes sobre la transmissió del negoci i la coordinació amb altres administracions.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "L'ordenança abasta la regulació i el control, el restabliment de la legalitat i dels interessos generals vulnerats, les mesures cautelars i la sanció de les conductes (art. 2)",
+     "weight": 11,
+     "keywords": [
+      [
+       "restabliment de la legalitat"
+      ],
+      [
+       "mesures cautelars"
+      ],
+      [
+       "sancio"
+      ],
+      [
+       "2"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Mesures immediates: suspensió cautelar o precinte per risc (art. 43.4 Llei 18/2020), ordre de cessament si no es pot legalitzar, execució subsidiària de la retirada del material",
+     "weight": 13,
+     "keywords": [
+      [
+       "suspensio cautelar",
+       "precinte"
+      ],
+      [
+       "cessament"
+      ],
+      [
+       "execucio subsidiaria"
+      ],
+      [
+       "43"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Sanció: iniciar l'activitat sense comunicació amb risc = infracció molt greu (6.001-20.000 €) i normativa sectorial de residus (Llei 7/2022) i incendis",
+     "weight": 10,
+     "keywords": [
+      [
+       "molt greu"
+      ],
+      [
+       "20.000"
+      ],
+      [
+       "7/2022"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "No es pot transmetre el títol mentre hi hagi expedient obert (ordenança); comunicació a l'ARC (residus) i Bombers",
+     "weight": 11,
+     "keywords": [
+      [
+       "transmetre"
+      ],
+      [
+       "expedient"
+      ],
+      [
+       "arc"
+      ],
+      [
+       "bombers"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 2 de l'Ordenança d'activitats de Cornellà estableix que el SISTEMA MUNICIPAL D'INTERVENCIÓ ADMINISTRATIVA abasta la regulació i el CONTROL de les activitats, el RESTABLIMENT DE LA LEGALITAT i dels interessos generals vulnerats per l'incompliment de les normes, l'adopció de MESURES CAUTELARS i la SANCIÓ de les conductes infractores, aplicant la Llei 20/2009, la Llei 18/2020 i la normativa sectorial en allò que l'ordenança no reguli.\nb) Com que hi ha RISC per a les persones (càrrega de foc elevada a prop d'habitatges), l'inici del procediment comporta la SUSPENSIÓ CAUTELAR IMMEDIATA de l'activitat (art. 43.4 Llei 18/2020), amb PRECINTE si cal. Es notifica l'acord d'inici amb nomenament d'instructor i termini d'esmena; si l'activitat no es pot legalitzar (per incompatibilitat urbanística o per tractar-se d'una gestió de residus sense autorització), es dicta l'ORDRE DE CESSAMENT i la restitució de la situació, i es pot fer l'EXECUCIÓ SUBSIDIÀRIA de la retirada dels pneumàtics a càrrec del titular, amb multes coercitives. Paral·lelament, s'incoa el procediment SANCIONADOR: iniciar l'activitat sense comunicació amb risc és una infracció MOLT GREU de la Llei 18/2020 (6.001 a 20.000 €), sens perjudici de les infraccions de la normativa de residus.\nc) L'ordenança impedeix TRANSMETRE les comunicacions, llicències o autoritzacions quan el titular és objecte d'un EXPEDIENT sancionador o de restabliment fins a la resolució ferma, de manera que el canvi de titularitat no evita les responsabilitats. Com que l'emmagatzematge de pneumàtics usats pot ser una activitat de gestió de residus, cal COMUNICAR-HO a l'AGÈNCIA DE RESIDUS DE CATALUNYA i als BOMBERS de la Generalitat per les seves competències.",
+   "sources": [
+    "ORDACTCORN",
+    "L18_2020",
+    "L7_2022"
+   ]
+  },
+  {
+   "id": "c-t172-obra-domini-public",
+   "theme": 172,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Llicència per a una obra de canalització en domini públic",
+   "context": "Una companyia distribuïdora de gas sol·licita llicència a l'Ajuntament de Cornellà per obrir una rasa de 250 m en un carrer on, el mes següent, una operadora de telecomunicacions també vol fer obres i l'Ajuntament té previst renovar el paviment l'any següent.",
+   "prompt": "Expliqueu: a) la documentació i el procediment de la llicència d'obres en domini públic segons l'Ordenança de Cornellà; b) les regles de coordinació entre entitats i els terminis d'execució; c) el dipòsit de garantia i les causes de caducitat de la llicència.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Sol·licitud amb memòria, pressupost i plànol detallat en planta a escala 1/500 amb les instal·lacions projectades i la secció de la rasa; llicència que fixa terminis d'inici i acabament i condicions",
+     "weight": 12,
+     "keywords": [
+      [
+       "1/500"
+      ],
+      [
+       "planol"
+      ],
+      [
+       "seccio de la rasa"
+      ],
+      [
+       "terminis"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Coordinació: no s'autoritza el treball simultani de dues entitats al mateix tram, llevat que comparteixin la rasa o figuri en una proposta d'acció coordinada; programació amb les obres municipals",
+     "weight": 13,
+     "keywords": [
+      [
+       "simultani"
+      ],
+      [
+       "mateixa rasa"
+      ],
+      [
+       "coordinada"
+      ],
+      [
+       "programacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Dipòsit de garantia per cobrir la reposició de paviments, voreres, arbrat i elements urbans; es retorna després del termini de garantia i dels informes favorables",
+     "weight": 11,
+     "keywords": [
+      [
+       "diposit",
+       "garantia"
+      ],
+      [
+       "reposicio"
+      ],
+      [
+       "termini de garantia"
+      ],
+      [
+       "informes"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Caducitat si les obres no s'inicien en la data o termini assenyalats sense pròrroga justificada, i altres incompliments",
+     "weight": 9,
+     "keywords": [
+      [
+       "caducitat"
+      ],
+      [
+       "no s'inicien",
+       "inici"
+      ],
+      [
+       "prorroga"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ordenança sobre obres, instal·lacions i serveis en domini públic de Cornellà sotmet a LLICÈNCIA MUNICIPAL les obres de les companyies de serveis a la via pública. La sol·licitud ha d'incloure la memòria descriptiva, el pressupost, el termini d'execució i un PLÀNOL DETALLAT en planta a escala 1/500 amb les INSTAL·LACIONS projectades, en planta i en SECCIÓ DE LA RASA, i els serveis existents. La llicència atorga el dret a executar les obres dins el TERMINI assenyalat, amb les condicions especials que s'hi fixin (dates d'inici i acabament, horaris, senyalització, reposició).\nb) Per atorgar la llicència i fixar-ne les dates, l'ordenança estableix que NO s'autoritzarà el TREBALL SIMULTANI de dues entitats en el MATEIX TRAM de carrer, llevat que hagin d'utilitzar la MATEIXA RASA o que aquesta simultaneïtat figuri en una PROPOSTA D'ACCIÓ COORDINADA. En aquest cas, l'Ajuntament ha de COORDINAR la companyia de gas i l'operadora perquè facin servir una rasa conjunta o es programin consecutivament, i fer-ho coincidir amb la RENOVACIÓ DEL PAVIMENT municipal per evitar obrir un carrer acabat de reformar. També cal consultar les afectacions a les xarxes elèctriques i d'altres serveis.\nc) El titular ha de constituir un DIPÒSIT DE GARANTIA que cobreixi el COST DE REPOSICIÓ dels paviments i instal·lacions, voreres, ARBRAT, jardins i altres elements urbanístics malmesos, inclosos els paviments no afectats directament per l'execució si resulten danyats. La DEVOLUCIÓ es fa després del TERMINI DE GARANTIA i dels INFORMES previs que acreditin la correcta execució. La llicència CADUCA, entre altres causes, si les obres NO S'INICIEN en la data o el termini assenyalats sense justificació raonada i PRÒRROGA.",
+   "sources": [
+    "ORDDPCORN"
+   ]
+  },
+  {
+   "id": "c2-t172-afectacio-xarxa-electrica",
+   "theme": 172,
+   "block": 16,
+   "maxPoints": 45,
+   "title": "Obres prop de línies elèctriques soterrades",
+   "context": "Una empresa promotora vol executar a Cornellà unes obres d'urbanització que afecten un carrer amb línies soterrades de mitja i baixa tensió de la companyia distribuïdora. El projecte preveu modificar cotes de vorera i desplaçar un tram de línia.",
+   "prompt": "Expliqueu: a) el procediment de consulta prèvia d'afectacions a la xarxa elèctrica soterrada que estableix l'Ordenança de domini públic de Cornellà; b) les obligacions durant l'execució i en acabar les obres si es varia el traçat o la cota de les línies; c) els riscos laborals i les mesures de seguretat en treballs prop de línies elèctriques.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "La promotora sol·licita a la distribuïdora les afectacions; aquesta les ha de comunicar amb plànols i distàncies en el termini establert; si en 15 dies hàbils no respon, la promotora li notifica que iniciarà les obres",
+     "weight": 13,
+     "keywords": [
+      [
+       "distribuidora"
+      ],
+      [
+       "afectacions"
+      ],
+      [
+       "15 dies"
+      ],
+      [
+       "planols"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "En variar el traçat o les cotes, el tècnic director d'obra ha de trametre la informació actualitzada (plànols as built) en el termini de tres mesos",
+     "weight": 11,
+     "keywords": [
+      [
+       "tracat",
+       "tracat"
+      ],
+      [
+       "cotes"
+      ],
+      [
+       "tres mesos",
+       "3 mesos"
+      ],
+      [
+       "director d'obra"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Les modificacions de les línies les executa o supervisa la distribuïdora; condicions de reposició i senyalització",
+     "weight": 9,
+     "keywords": [
+      [
+       "distribuidora"
+      ],
+      [
+       "reposicio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "PRL: RD 614/2001 (risc elèctric), localització de serveis, excavació manual a prop de cables, distàncies de seguretat, coordinació d'activitats i pla de seguretat i salut",
+     "weight": 12,
+     "keywords": [
+      [
+       "614/2001"
+      ],
+      [
+       "excavacio manual"
+      ],
+      [
+       "distancies"
+      ],
+      [
+       "pla de seguretat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'Ordenança sobre obres, instal·lacions i serveis en domini públic de Cornellà regula un PROCEDIMENT DE CONSULTA D'AFECTACIONS a la xarxa elèctrica soterrada: l'empresa PROMOTORA ha de sol·licitar a l'EMPRESA ELÈCTRICA DISTRIBUÏDORA la informació sobre les possibles afectacions; la distribuïdora, un cop rebuda la sol·licitud, ha de verificar-les i COMUNICAR-LES amb els PLÀNOLS amb el màxim grau de detall i acotació de distàncies de què disposi i qualsevol informació rellevant. Si transcorregut el termini de 15 DIES HÀBILS la distribuïdora no ha fet cap comunicació, la promotora li ho notificarà i podrà continuar el procediment, sense que això l'eximeixi de les precaucions durant l'obra.\nb) Durant l'execució, cal respectar les condicions comunicades i coordinar amb la distribuïdora qualsevol MODIFICACIÓ de les línies, que ha de fer o supervisar la companyia. Si les obres suposen una VARIACIÓ DEL TRAÇAT o de les COTES de les línies soterrades, la persona TÈCNICA DIRECTORA D'OBRA ha de trametre la informació actualitzada (plànols finals) en el termini de TRES MESOS, perquè la cartografia de serveis quedi al dia. La reposició i la senyalització dels serveis s'han de fer segons les normes de la companyia.\nc) Els treballs prop de línies elèctriques estan regulats pel RD 614/2001 sobre RISC ELÈCTRIC: cal localitzar els serveis abans d'excavar (plànols i detectors), fer EXCAVACIÓ MANUAL a prop dels cables, respectar les DISTÀNCIES de seguretat, si cal sol·licitar el descàrrec de la línia, i preveure-ho al PLA DE SEGURETAT I SALUT de l'obra (RD 1627/1997) i en la COORDINACIÓ D'ACTIVITATS empresarials amb la distribuïdora (RD 171/2004).",
+   "sources": [
+    "ORDDPCORN",
+    "RD1627_1997",
+    "RD171_2004"
+   ]
   }
  ]
 }
