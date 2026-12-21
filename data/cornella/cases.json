@@ -10536,6 +10536,1109 @@
     "L16_2002",
     "ORDDPCORN"
    ]
+  },
+  {
+   "id": "c-t161-aia-projecte",
+   "theme": 161,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Avaluació d'impacte ambiental d'un projecte municipal",
+   "context": "L'Ajuntament de Cornellà promou un aparcament subterrani de 800 places i un vial de connexió de 1,5 km en una zona propera al Parc Agrari del Baix Llobregat. L'òrgan substantiu dubta si el projecte requereix avaluació d'impacte ambiental ordinària, simplificada o cap.",
+   "prompt": "Expliqueu: a) els criteris per determinar si un projecte se sotmet a AIA ordinària o simplificada (annexos I i II de la Llei 21/2013); b) les fases i els terminis de l'AIA simplificada i de l'ordinària; c) els efectes de l'informe o la declaració d'impacte ambiental i la seva vigència.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Ordinària per als projectes de l'annex I o quan l'informe simplificat ho determina; simplificada per a l'annex II i projectes que puguin afectar espais Natura 2000; projectes urbans com aparcaments a l'annex II segons llindars",
+     "weight": 13,
+     "keywords": [
+      [
+       "annex i"
+      ],
+      [
+       "annex ii"
+      ],
+      [
+       "simplificada"
+      ],
+      [
+       "natura 2000"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Simplificada: document ambiental, consultes (20 dies hàbils), informe d'impacte ambiental en 3 mesos; ordinària: abast (opcional), estudi d'impacte, informació pública (30 dies hàbils), declaració d'impacte ambiental en 4 mesos prorrogables 2",
+     "weight": 13,
+     "keywords": [
+      [
+       "3 mesos",
+       "tres mesos"
+      ],
+      [
+       "4 mesos",
+       "quatre mesos"
+      ],
+      [
+       "30 dies"
+      ],
+      [
+       "estudi d'impacte"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "La DIA és un informe preceptiu i determinant; l'òrgan substantiu l'incorpora a l'autorització; discrepàncies resoltes pel Consell de Ministres o el Govern",
+     "weight": 9,
+     "keywords": [
+      [
+       "preceptiu"
+      ],
+      [
+       "determinant"
+      ],
+      [
+       "discrepanc"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Vigència: la DIA perd vigència si el projecte no s'inicia en 4 anys (prorrogables 2); l'informe simplificat també té vigència de 4 anys",
+     "weight": 10,
+     "keywords": [
+      [
+       "4 anys",
+       "quatre anys"
+      ],
+      [
+       "prorrog"
+      ],
+      [
+       "vigencia"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 21/2013 sotmet a AVALUACIÓ D'IMPACTE AMBIENTAL ORDINÀRIA els projectes de l'ANNEX I, els de l'annex II quan l'òrgan ambiental ho decideixi en l'informe d'impacte ambiental, i els que ho sol·licita el promotor. Se sotmeten a AIA SIMPLIFICADA els projectes de l'ANNEX II (entre ells, projectes de zones urbanes i aparcaments que superen determinats llindars, i carreteres o vials que no són a l'annex I), els que puguin afectar directament o indirectament ESPAIS RED NATURA 2000, i les modificacions de projectes que puguin tenir efectes adversos significatius. Cal comprovar els llindars de l'annex II i la proximitat al Parc Agrari (espai protegit) i, a Catalunya, la Llei 20/2009 i les normes autonòmiques que també determinen projectes sotmesos. És previsible una AIA simplificada.\nb) AIA SIMPLIFICADA: el promotor presenta el DOCUMENT AMBIENTAL; l'òrgan ambiental fa CONSULTES a les administracions afectades i persones interessades (20 dies hàbils) i emet l'INFORME D'IMPACTE AMBIENTAL en un termini de TRES MESOS, que determina si el projecte té efectes significatius (cal AIA ordinària) o no (amb condicions). AIA ORDINÀRIA: sol·licitud opcional de l'ABAST de l'estudi; ESTUDI D'IMPACTE AMBIENTAL; INFORMACIÓ PÚBLICA de com a mínim 30 DIES HÀBILS i consultes; anàlisi tècnica i DECLARACIÓ D'IMPACTE AMBIENTAL (DIA) en QUATRE MESOS, prorrogables DOS.\nc) La DIA és un INFORME PRECEPTIU i DETERMINANT que fixa les condicions de protecció ambiental del projecte; l'òrgan substantiu l'ha d'incorporar a l'autorització o aprovació i, si discrepa, el conflicte el resol el Consell de Ministres o el Consell de Govern de la comunitat autònoma. La DIA (i l'informe d'impacte simplificat) PERD VIGÈNCIA si el projecte no comença en el termini de QUATRE ANYS des de la publicació, que es pot PRORROGAR dos anys més.",
+   "sources": [
+    "L21_2013",
+    "L20_2009"
+   ]
+  },
+  {
+   "id": "c2-t161-aae-pla",
+   "theme": 161,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Avaluació ambiental estratègica d'una modificació de planejament",
+   "context": "Cornellà tramita una modificació puntual del POUM per transformar un sector industrial obsolet de 8 ha en residencial i terciari, amb 900 habitatges. L'equip redactor vol saber si la modificació requereix avaluació ambiental estratègica i quina documentació ha d'incloure.",
+   "prompt": "Expliqueu: a) els supòsits d'avaluació ambiental estratègica ordinària i simplificada per a plans i les seves modificacions; b) el procediment de l'AAE ordinària (document d'abast, estudi ambiental estratègic, informació pública, declaració); c) els aspectes ambientals rellevants que l'estudi ha d'analitzar en aquest cas.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "AAE ordinària: plans que estableixen el marc per a projectes sotmesos a AIA o afecten Red Natura; simplificada: modificacions menors i plans d'àmbit reduït; l'òrgan ambiental pot decidir l'ordinària",
+     "weight": 12,
+     "keywords": [
+      [
+       "ordinaria"
+      ],
+      [
+       "simplificada"
+      ],
+      [
+       "modificacions menors"
+      ],
+      [
+       "marc"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Procediment: sol·licitud d'inici amb esborrany i document inicial estratègic, consultes (45 dies hàbils) i document d'abast; estudi ambiental estratègic; informació pública ≥ 45 dies hàbils; declaració ambiental estratègica",
+     "weight": 13,
+     "keywords": [
+      [
+       "document d'abast"
+      ],
+      [
+       "estudi ambiental estrategic"
+      ],
+      [
+       "45 dies"
+      ],
+      [
+       "declaracio ambiental estrategica"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Aspectes: sòls potencialment contaminats de l'antiga indústria (RD 9/2005), soroll i qualitat de l'aire, mobilitat generada, cicle de l'aigua i inundabilitat, energia i canvi climàtic, verd urbà",
+     "weight": 12,
+     "keywords": [
+      [
+       "contaminat"
+      ],
+      [
+       "soroll"
+      ],
+      [
+       "mobilitat"
+      ],
+      [
+       "inundab",
+       "aigua"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Integració dels resultats en el pla i seguiment ambiental",
+     "weight": 8,
+     "keywords": [
+      [
+       "seguiment"
+      ],
+      [
+       "integr"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 21/2013 (art. 6) sotmet a AVALUACIÓ AMBIENTAL ESTRATÈGICA ORDINÀRIA els plans i programes que estableixen el MARC per a la futura autorització de projectes sotmesos a AIA (urbanisme, transport, energia...), els que requereixen avaluació per afectar espais RED NATURA 2000 i les seves modificacions que constitueixin variacions fonamentals. Se sotmeten a l'AAE SIMPLIFICADA les MODIFICACIONS MENORS, els plans que estableixen l'ús de zones d'àmbit local reduït i els altres que no compleixen els requisits anteriors; en aquest cas, l'òrgan ambiental emet un informe ambiental estratègic que pot concloure que cal l'ordinària. A Catalunya, la Llei 6/2009 i la disposició addicional de la Llei 16/2015 concreten els supòsits de planejament urbanístic. Transformar 8 ha d'industrial a residencial, amb 900 habitatges, és un canvi rellevant que normalment requereix AAE ordinària.\nb) Procediment ordinari: sol·licitud d'inici amb l'ESBORRANY del pla i el DOCUMENT INICIAL ESTRATÈGIC; CONSULTES a administracions afectades i persones interessades (45 dies hàbils) i elaboració del DOCUMENT D'ABAST per l'òrgan ambiental; redacció de l'ESTUDI AMBIENTAL ESTRATÈGIC; aprovació inicial i INFORMACIÓ PÚBLICA d'un mínim de 45 dies hàbils, amb consultes; proposta final i DECLARACIÓ AMBIENTAL ESTRATÈGICA (informe preceptiu i determinant), que s'ha d'integrar al pla abans de l'aprovació definitiva. La llei fixa un termini global de 22 mesos.\nc) L'estudi ha d'analitzar alternatives i els efectes rellevants: els SÒLS POTENCIALMENT CONTAMINATS de les antigues activitats industrials (informes de situació, caracterització i recuperació segons el RD 9/2005 i la Llei 7/2022 abans del canvi d'ús), el SOROLL i la QUALITAT DE L'AIRE (proximitat a vies i indústries, zones de sensibilitat acústica), la MOBILITAT generada (estudi d'avaluació de la mobilitat generada), el cicle de l'AIGUA, el sanejament i la INUNDABILITAT, l'eficiència ENERGÈTICA i l'adaptació al CANVI CLIMÀTIC, el VERD urbà i la permeabilitat, i el paisatge. També ha d'incloure un pla de SEGUIMENT ambiental.",
+   "sources": [
+    "L21_2013",
+    "RD9_2005"
+   ]
+  },
+  {
+   "id": "c-t162-apca-caldera",
+   "theme": 162,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Activitat potencialment contaminadora de l'atmosfera",
+   "context": "Una indústria de Cornellà vol instal·lar una cabina de pintura amb un consum de dissolvents de 8 t/any, una caldera de gas natural de 3 MW tèrmics i un grup electrogen d'emergència de 500 kVA. L'oficina d'activitats ha d'informar sobre el règim aplicable en matèria d'atmosfera.",
+   "prompt": "Expliqueu: a) el catàleg d'activitats potencialment contaminadores de l'atmosfera (RD 100/2011) i els grups A, B i C; b) les obligacions d'autorització o notificació i els controls d'emissions; c) els requisits dels focus (xemeneies, punts de mostreig) i la normativa de COV.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Catàleg APCA (annex IV RD 100/2011) classifica les activitats en grups A, B i C segons potencial contaminant; la potència tèrmica i el combustible determinen el grup de les combustions",
+     "weight": 12,
+     "keywords": [
+      [
+       "apca"
+      ],
+      [
+       "grup a"
+      ],
+      [
+       "grup b"
+      ],
+      [
+       "grup c"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Grups A i B: autorització administrativa de la comunitat autònoma (art. 13.2 Llei 34/2007); grup C: notificació (art. 13.3); integració en la llicència ambiental",
+     "weight": 13,
+     "keywords": [
+      [
+       "autoritzacio"
+      ],
+      [
+       "notificacio"
+      ],
+      [
+       "13.2",
+       "13.3"
+      ],
+      [
+       "34/2007"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Controls periòdics d'emissions per entitat acreditada amb periodicitat segons grup (més freqüents en A i B; quinquennals en C) i valors límit; registre de dades",
+     "weight": 10,
+     "keywords": [
+      [
+       "controls"
+      ],
+      [
+       "entitat"
+      ],
+      [
+       "quinquen",
+       "cinc anys"
+      ],
+      [
+       "valors limit"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Focus: xemeneies amb alçada i punts de mostreig normalitzats; COV: RD 117/2003 (consum de dissolvents de pintura per sobre de llindars), pla de gestió de dissolvents",
+     "weight": 10,
+     "keywords": [
+      [
+       "xemeneia"
+      ],
+      [
+       "mostreig"
+      ],
+      [
+       "117/2003"
+      ],
+      [
+       "dissolvents"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 34/2007 de qualitat de l'aire i el RD 100/2011 estableixen el CATÀLEG D'ACTIVITATS POTENCIALMENT CONTAMINADORES DE L'ATMOSFERA (APCA, annex IV), que classifica les activitats en GRUPS A, B i C segons el seu potencial contaminant (A, el més alt). En les instal·lacions de COMBUSTIÓ, el grup depèn de la potència tèrmica nominal i del combustible: una caldera de gas natural de 3 MW i el grup electrogen se situen en grups intermedis o baixos segons els llindars, i les instal·lacions de 1 a 50 MW són a més INSTAL·LACIONS DE COMBUSTIÓ MITJANA (RD 1042/2017). Les activitats d'APLICACIÓ DE PINTURA amb dissolvents també són al catàleg segons el consum.\nb) Les instal·lacions on es desenvolupen activitats dels GRUPS A i B requereixen AUTORITZACIÓ ADMINISTRATIVA de la comunitat autònoma (art. 13.2 Llei 34/2007; art. 5 RD 100/2011); les del GRUP C, NOTIFICACIÓ (art. 13.3). A Catalunya s'integren en el règim de la Llei 20/2009 (llicència o autorització ambiental) i del Decret 139/2018. Les autoritzacions fixen VALORS LÍMIT D'EMISSIÓ i CONTROLS PERIÒDICS per ENTITAT D'INSPECCIÓ acreditada, més freqüents en els grups A i B; per a les notificades es mantenen els controls QUINQUENNALS quan no hi ha normativa específica. El titular ha de portar un registre de les emissions i incidències.\nc) Els FOCUS canalitzats han de tenir XEMENEIES amb alçada suficient per a la dispersió i PUNTS DE MOSTREIG normalitzats (plataforma i accés segur, UNE-EN 15259). La cabina de pintura amb 8 t/any de dissolvents pot superar el llindar d'aplicació del RD 117/2003 de compostos orgànics volàtils (COV), que exigeix complir valors límit d'emissió o un sistema de reducció i un PLA DE GESTIÓ DE DISSOLVENTS anual, i notificar-ho a l'autoritat competent.",
+   "sources": [
+    "L34_2007",
+    "RD100_2011",
+    "L20_2009"
+   ]
+  },
+  {
+   "id": "c2-t162-qualitat-aire-zpe",
+   "theme": 162,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Episodi de contaminació a la zona de protecció especial",
+   "context": "Cornellà forma part de la zona de protecció especial de l'ambient atmosfèric (ZPE) de l'àrea de Barcelona. La Generalitat declara un episodi ambiental per NO₂ i l'estació de mesura del municipi registra mitjanes anuals de 42 µg/m³ de NO₂ i episodis de PM10 superiors a 50 µg/m³ diaris.",
+   "prompt": "Expliqueu: a) els valors límit de qualitat de l'aire per a NO₂ i PM10 i la situació del municipi; b) els instruments de gestió (pla de millora de la qualitat de l'aire, ZBE, protocol d'episodis); c) les mesures municipals que es poden activar en un episodi i a llarg termini.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Valors límit (RD 102/2011): NO₂ 40 µg/m³ mitjana anual i 200 µg/m³ horari (no més de 18 vegades/any); PM10 40 µg/m³ anual i 50 µg/m³ diari (no més de 35 dies/any): supera el límit anual de NO₂",
+     "weight": 13,
+     "keywords": [
+      [
+       "40"
+      ],
+      [
+       "200"
+      ],
+      [
+       "50"
+      ],
+      [
+       "35"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Instruments: Pla de millora de la qualitat de l'aire de la ZPE, zona de baixes emissions (obligatòria en municipis > 50.000 habitants, art. 14 Llei 7/2021), protocol d'actuació en episodis",
+     "weight": 12,
+     "keywords": [
+      [
+       "pla de millora"
+      ],
+      [
+       "zbe",
+       "zona de baixes emissions"
+      ],
+      [
+       "50.000"
+      ],
+      [
+       "episodi"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Mesures en episodi: restriccions de trànsit dels vehicles més contaminants, foment del transport públic, reducció de velocitat, aturada d'obres amb pols, informació a la ciutadania",
+     "weight": 10,
+     "keywords": [
+      [
+       "restriccions"
+      ],
+      [
+       "transport public"
+      ],
+      [
+       "obres"
+      ],
+      [
+       "informacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Llarg termini: ZBE i pacificació, electrificació de flotes, aparcament i mobilitat activa, control d'activitats i obres, arbrat",
+     "weight": 10,
+     "keywords": [
+      [
+       "electrific"
+      ],
+      [
+       "mobilitat"
+      ],
+      [
+       "control"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RD 102/2011 relatiu a la millora de la qualitat de l'aire fixa per al DIÒXID DE NITROGEN (NO₂) un valor límit anual de 40 µg/m³ i un valor límit horari de 200 µg/m³ que no es pot superar més de 18 vegades per any civil; per a les PARTÍCULES PM10, un valor límit anual de 40 µg/m³ i un valor límit diari de 50 µg/m³ que no es pot superar més de 35 dies per any (la nova directiva europea rebaixa aquests valors cap al 2030). Amb 42 µg/m³ de mitjana anual de NO₂, el municipi SUPERA el valor límit anual, i cal vigilar el nombre de dies de superació de PM10.\nb) A Catalunya, la ZPE de l'àrea de Barcelona disposa d'un PLA DE MILLORA DE LA QUALITAT DE L'AIRE (Llei 34/2007 i normativa catalana) amb mesures per sectors i administracions, i d'un PROTOCOL D'ACTUACIÓ en EPISODIS ambientals de contaminació, que la Generalitat declara i al qual s'adhereixen els ajuntaments. L'art. 14 de la Llei 7/2021 obliga els municipis de més de 50.000 habitants a adoptar PLANS DE MOBILITAT URBANA SOSTENIBLE que incloguin ZONES DE BAIXES EMISSIONS; a l'àrea metropolitana, la ZBE Rondes i l'ordenança de Cornellà.\nc) Mesures en un EPISODI: RESTRICCIONS de circulació dels vehicles més contaminants (sense etiqueta ambiental), reducció de velocitat a les vies d'accés, reforç i tarificació del TRANSPORT PÚBLIC, limitació de les OBRES i activitats que generen pols o emissions, recomanacions sanitàries i INFORMACIÓ a la ciutadania. A llarg termini: consolidació de la ZBE i pacificació del trànsit, ELECTRIFICACIÓ de les flotes municipals i del transport públic, gestió de l'aparcament, mobilitat activa (bicicleta, a peu), control de les emissions d'activitats i d'obres, i increment del verd urbà.",
+   "sources": [
+    "L34_2007",
+    "L7_2021",
+    "ORDZBECORN"
+   ]
+  },
+  {
+   "id": "c-t163-sol-canvi-us",
+   "theme": 163,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Sòl potencialment contaminat en un canvi d'ús",
+   "context": "Un promotor vol construir habitatges a Cornellà en un solar on durant 40 anys hi va haver un taller de galvanització i un dipòsit soterrat de gasoil. L'Ajuntament està tramitant el planejament derivat i la llicència d'obres.",
+   "prompt": "Expliqueu: a) les obligacions dels titulars d'activitats potencialment contaminants del sòl i del propietari en un canvi d'ús (RD 9/2005 i Llei 7/2022); b) les fases d'investigació (informe preliminar, caracterització, anàlisi de riscos) i els criteris (nivells genèrics de referència); c) les conseqüències d'una declaració de sòl contaminat i el paper de l'Ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Activitats de l'annex I del RD 9/2005 (galvanització, emmagatzematge de combustibles) han de presentar informe preliminar de situació (termini de 2 anys) i informes periòdics; en el canvi d'ús o cessament, informe de situació (art. 98 Llei 7/2022)",
+     "weight": 13,
+     "keywords": [
+      [
+       "informe preliminar"
+      ],
+      [
+       "annex i"
+      ],
+      [
+       "2 anys",
+       "dos anys"
+      ],
+      [
+       "98"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Fases: informe preliminar, investigació exploratòria i detallada amb mostreig de sòls i aigües subterrànies, comparació amb nivells genèrics de referència (NGR) segons ús, anàlisi quantitativa de riscos per a la salut",
+     "weight": 13,
+     "keywords": [
+      [
+       "exploratoria",
+       "caracteritzacio"
+      ],
+      [
+       "ngr",
+       "nivells generics"
+      ],
+      [
+       "analisi de riscos"
+      ],
+      [
+       "aigues subterranies"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Declaració de sòl contaminat per la comunitat autònoma (art. 99): obligació de descontaminar i recuperar a càrrec dels causants, i subsidiàriament dels posseïdors i propietaris; nota marginal al Registre de la Propietat",
+     "weight": 11,
+     "keywords": [
+      [
+       "99"
+      ],
+      [
+       "descontamin",
+       "recuper"
+      ],
+      [
+       "causant"
+      ],
+      [
+       "registre"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Ajuntament: condicionar l'aprovació del planejament i la llicència a l'informe favorable de l'Agència de Residus de Catalunya i a la recuperació del sòl",
+     "weight": 8,
+     "keywords": [
+      [
+       "agencia de residus",
+       "arc"
+      ],
+      [
+       "llicencia"
+      ],
+      [
+       "condicion"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RD 9/2005 obliga els titulars de les ACTIVITATS POTENCIALMENT CONTAMINANTS DEL SÒL de l'ANNEX I (entre les quals hi ha el tractament de superfícies metàl·liques com la galvanització i l'emmagatzematge de combustibles) a presentar a la comunitat autònoma un INFORME PRELIMINAR DE SITUACIÓ en un termini no superior a DOS ANYS i informes periòdics. L'art. 98 de la Llei 7/2022 recull aquestes obligacions i exigeix presentar un INFORME DE SITUACIÓ en l'establiment, l'ampliació o el CESSAMENT de l'activitat, i quan es produeix un CANVI D'ÚS del sòl en què s'hagi desenvolupat una activitat potencialment contaminant. El propietari que promou el canvi a residencial ha d'aportar aquest informe.\nb) La investigació té fases: l'INFORME PRELIMINAR (història de l'activitat, substàncies, dipòsits, abocaments); si hi ha indicis, una INVESTIGACIÓ EXPLORATÒRIA i després DETALLADA amb sondatges i MOSTREIG de sòls i AIGÜES SUBTERRÀNIES (metalls pesants com zinc, níquel, crom; hidrocarburs del gasoil); comparació amb els NIVELLS GENÈRICS DE REFERÈNCIA (annexos V i VI), que l'òrgan competent fixa segons l'ÚS (més exigents per a ús residencial); i, si se superen, una ANÀLISI QUANTITATIVA DE RISCOS per a la salut humana i els ecosistemes que determina si el risc és inacceptable.\nc) Si el risc és inacceptable, la comunitat autònoma (a Catalunya, l'AGÈNCIA DE RESIDUS DE CATALUNYA) emet la DECLARACIÓ DE SÒL CONTAMINAT (art. 99 Llei 7/2022), que obliga a fer les actuacions de DESCONTAMINACIÓ i RECUPERACIÓ en la forma i terminis fixats, a càrrec dels CAUSANTS i, subsidiàriament, dels posseïdors i propietaris; es fa constar per nota marginal al REGISTRE DE LA PROPIETAT fins a la desclassificació. L'Ajuntament ha d'incorporar aquesta condició al planejament derivat i no ha d'atorgar la LLICÈNCIA d'obres d'habitatges fins que no consti l'informe favorable de l'ARC o la recuperació del sòl, coordinant-ho en la tramitació.",
+   "sources": [
+    "RD9_2005",
+    "L7_2022"
+   ]
+  },
+  {
+   "id": "c2-t163-fuita-dipòsit",
+   "theme": 163,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Fuita d'un dipòsit soterrat de gasoil en un equipament",
+   "context": "En el canvi de la caldera d'una escola municipal de Cornellà es detecta que el dipòsit soterrat de gasoil de 20.000 litres, de fa 35 anys, té una fuita: l'excavació mostra terres impregnades d'hidrocarburs i olor a l'aigua del pou d'un veí proper.",
+   "prompt": "Expliqueu: a) les actuacions immediates per contenir la contaminació i protegir les persones; b) la investigació i les comunicacions obligatòries; c) les opcions de remediació i la gestió dels residus i del dipòsit.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Immediates: aturar l'ús i buidar el dipòsit, contenir la fuita, evitar l'entrada a xarxes, protegir el pou (prohibir-ne l'ús), avaluar vapors a l'escola",
+     "weight": 12,
+     "keywords": [
+      [
+       "buidar"
+      ],
+      [
+       "contenir"
+      ],
+      [
+       "pou"
+      ],
+      [
+       "vapors"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Comunicació a l'òrgan competent en sòls (ARC) i a l'administració hidràulica (ACA) i, si escau, salut pública; responsabilitat mediambiental (Llei 26/2007) i investigació del sòl i les aigües subterrànies",
+     "weight": 12,
+     "keywords": [
+      [
+       "arc",
+       "agencia de residus"
+      ],
+      [
+       "aca"
+      ],
+      [
+       "26/2007"
+      ],
+      [
+       "aigues subterranies"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Remediació: excavació i gestió de terres contaminades per gestor autoritzat, extracció de fase lliure, bioremediació o extracció de vapors; control de l'aigua subterrània",
+     "weight": 12,
+     "keywords": [
+      [
+       "excavacio"
+      ],
+      [
+       "gestor autoritzat"
+      ],
+      [
+       "bioremediacio",
+       "extraccio de vapors"
+      ],
+      [
+       "control"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Dipòsit: retirada o inertització per empresa habilitada (APQ/ITC MI-IP03) amb certificat; residus perillosos documentats amb fitxa d'acceptació i document d'identificació",
+     "weight": 9,
+     "keywords": [
+      [
+       "inertitz",
+       "retirada"
+      ],
+      [
+       "ip03",
+       "ip 03"
+      ],
+      [
+       "perillosos"
+      ],
+      [
+       "document d'identificacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Actuacions immediates: ATURAR l'ús i BUIDAR el dipòsit per una empresa habilitada; CONTENIR la fuita i evitar que el producte arribi a xarxes de clavegueram o drenatge; avisar el veí i PROHIBIR L'ÚS DE L'AIGUA DEL POU fins a tenir analítiques; mesurar possibles VAPORS d'hidrocarburs a les aules i soterranis de l'escola i, si cal, ventilar o desallotjar; i abalisar la zona d'excavació.\nb) S'ha de COMUNICAR l'incident a l'Agència de Residus de Catalunya (ARC), competent en sòls contaminats, a l'Agència Catalana de l'Aigua (ACA) per l'afectació a les aigües subterrànies i, si hi ha risc per a la salut, a l'autoritat sanitària. La Llei 26/2007 de responsabilitat mediambiental obliga l'operador a adoptar mesures de prevenció i evitació de nous danys i a comunicar-ho. Cal una INVESTIGACIÓ del sòl i de les AIGÜES SUBTERRÀNIES (sondatges, piezòmetres, delimitació de la plometa) i una anàlisi de riscos, d'acord amb el RD 9/2005 i la Llei 7/2022, que pot acabar en la declaració de sòl contaminat.\nc) Opcions de REMEDIACIÓ: EXCAVACIÓ de les terres impregnades i gestió per GESTOR AUTORITZAT (residus perillosos o no segons la caracterització), EXTRACCIÓ de la fase lliure d'hidrocarbur, BIOREMEDIACIÓ, EXTRACCIÓ DE VAPORS del sòl o bombament i tractament de l'aigua, amb controls posteriors de l'aigua subterrània. El DIPÒSIT s'ha de RETIRAR o INERTITZAR (omplir amb material inert) per una empresa habilitada segons la normativa d'instal·lacions petrolíferes (ITC MI-IP03), amb certificat. Els residus perillosos s'han de documentar amb la fitxa d'acceptació, el contracte de tractament i el DOCUMENT D'IDENTIFICACIÓ per al trasllat. Convé substituir el gasoil per una solució sense combustibles fòssils.",
+   "sources": [
+    "RD9_2005",
+    "L7_2022"
+   ]
+  },
+  {
+   "id": "c-t164-productor-residus",
+   "theme": 164,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Obligacions d'un productor de residus industrials",
+   "context": "Un taller industrial de Cornellà genera anualment 15 t de residus perillosos (olis usats, dissolvents, draps contaminats, envasos de pintura) i 80 t de ferralla i cartró. En una inspecció es detecta que els residus perillosos s'emmagatzemen junts a l'exterior, des de fa 9 mesos, sense etiquetar.",
+   "prompt": "Expliqueu: a) les obligacions del productor de residus segons la Llei 7/2022 (jerarquia, emmagatzematge, gestió); b) els requisits específics dels residus perillosos (etiquetatge, temps màxim d'emmagatzematge, documentació de trasllat, registre); c) els incompliments detectats i les conseqüències.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Jerarquia: prevenció, preparació per a la reutilització, reciclatge, altra valorització i eliminació; separació en origen i lliurament a gestor autoritzat; arxiu cronològic (Llei 7/2022)",
+     "weight": 12,
+     "keywords": [
+      [
+       "jerarquia"
+      ],
+      [
+       "gestor autoritzat"
+      ],
+      [
+       "arxiu cronologic"
+      ],
+      [
+       "separacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Residus perillosos: envasos adequats i tancats, etiquetatge amb codi LER i pictogrames, emmagatzematge separat i protegit, màxim 6 mesos (art. 21 Llei 7/2022)",
+     "weight": 13,
+     "keywords": [
+      [
+       "etiquet"
+      ],
+      [
+       "ler"
+      ],
+      [
+       "6 mesos",
+       "sis mesos"
+      ],
+      [
+       "separat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Trasllat amb contracte de tractament, notificació prèvia i document d'identificació (RD 553/2020); a Catalunya, declaració anual i registre de productors (DL 1/2009)",
+     "weight": 10,
+     "keywords": [
+      [
+       "document d'identificacio"
+      ],
+      [
+       "553/2020"
+      ],
+      [
+       "declaracio anual"
+      ],
+      [
+       "registre"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Incompliments: emmagatzematge > 6 mesos, sense etiquetatge, barreja: infraccions greus de la Llei 7/2022; requeriment i sanció",
+     "weight": 10,
+     "keywords": [
+      [
+       "greu"
+      ],
+      [
+       "barreja"
+      ],
+      [
+       "sancio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Llei 7/2022 de residus i sòls contaminats per a una economia circular obliga el PRODUCTOR a aplicar la JERARQUIA DE RESIDUS (prevenció, preparació per a la reutilització, reciclatge, altres formes de valorització i, en últim lloc, eliminació), a SEPARAR els residus en origen i no barrejar-los, a gestionar-los per si mateix o lliurar-los a un GESTOR AUTORITZAT (o negociant), i a portar un ARXIU CRONOLÒGIC amb les quantitats, la naturalesa, l'origen i el destí dels residus. A Catalunya, el DL 1/2009 (text refós de la llei de residus) i l'ARC hi afegeixen la inscripció al registre de productors i la DECLARACIÓ ANUAL de residus industrials.\nb) Per als RESIDUS PERILLOSOS: envasos adequats i ben tancats, ETIQUETATGE amb el codi LER, el nom del productor, la data d'inici d'emmagatzematge i els PICTOGRAMES de perill; emmagatzematge SEPARAT per tipus, en un lloc cobert, impermeabilitzat i amb retenció de vessaments; i un temps màxim d'emmagatzematge de SIS MESOS (art. 21; dos anys per als no perillosos destinats a valorització, un any a eliminació). El TRASLLAT requereix un CONTRACTE DE TRACTAMENT amb el gestor, la NOTIFICACIÓ PRÈVIA quan escaigui i el DOCUMENT D'IDENTIFICACIÓ electrònic (RD 553/2020).\nc) Incompliments detectats: emmagatzematge de residus perillosos durant 9 MESOS (més dels 6 permesos), SENSE ETIQUETAR, BARREJATS i a l'exterior sense protecció. Són infraccions tipificades a la Llei 7/2022 (generalment GREUS, o molt greus si posen en perill la salut o el medi), sancionables per la comunitat autònoma. L'Ajuntament, en el control de l'activitat, ha de REQUERIR l'esmena immediata (lliurament a gestor, condicionament del magatzem) i comunicar-ho a l'ARC; també pot afectar la llicència o comunicació ambiental.",
+   "sources": [
+    "L7_2022",
+    "DL1_2009"
+   ]
+  },
+  {
+   "id": "c2-t164-gestor-residus",
+   "theme": 164,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Autorització d'una instal·lació de gestió de residus",
+   "context": "Una empresa vol implantar a Cornellà una planta de tractament de residus d'aparells elèctrics i electrònics (RAEE) amb capacitat per a 5.000 t/any, que inclou desmuntatge, emmagatzematge de components perillosos i trituració de plàstics. Es demana a l'oficina tècnica quin règim d'intervenció s'aplica.",
+   "prompt": "Expliqueu: a) les autoritzacions i comunicacions que requereix un gestor de residus (Llei 7/2022, DL 1/2009) i la seva relació amb la intervenció ambiental; b) els requisits tècnics de la instal·lació (impermeabilització, emmagatzematge, prevenció d'incendis, control d'emissions); c) les garanties financeres i les obligacions documentals.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Autorització de la instal·lació de tractament i de l'operador per la comunitat autònoma (art. 33 Llei 7/2022), inscripció al registre de gestors; integrada en l'autorització o llicència ambiental (Llei 20/2009)",
+     "weight": 13,
+     "keywords": [
+      [
+       "autoritzacio"
+      ],
+      [
+       "33"
+      ],
+      [
+       "registre"
+      ],
+      [
+       "20/2009"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Requisits: zones impermeabilitzades i cobertes, separació de fraccions i components perillosos (bateries, gasos refrigerants), control de pols i soroll, normativa específica de RAEE (RD 110/2015)",
+     "weight": 12,
+     "keywords": [
+      [
+       "impermeabil"
+      ],
+      [
+       "110/2015"
+      ],
+      [
+       "bateries"
+      ],
+      [
+       "pols"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Prevenció d'incendis (RSCIEI) amb sectorització, detecció, extinció i control de càrrega de foc; risc d'incendi de bateries de liti",
+     "weight": 9,
+     "keywords": [
+      [
+       "incendis"
+      ],
+      [
+       "bateries de liti",
+       "liti"
+      ],
+      [
+       "deteccio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Garanties: fiança i assegurança de responsabilitat civil o mediambiental; arxiu cronològic, memòria anual i traçabilitat",
+     "weight": 11,
+     "keywords": [
+      [
+       "fianca",
+       "garantia financera"
+      ],
+      [
+       "asseguranca"
+      ],
+      [
+       "memoria anual"
+      ],
+      [
+       "arxiu"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Segons la Llei 7/2022 (art. 33), les INSTAL·LACIONS on es fan operacions de TRACTAMENT de residus requereixen AUTORITZACIÓ de la comunitat autònoma on s'ubiquen, i les persones físiques o jurídiques que fan el tractament també han d'estar autoritzades; s'inscriuen al REGISTRE de producció i gestió de residus. A Catalunya, l'ARC gestiona aquestes autoritzacions (DL 1/2009) i s'INTEGREN en el règim de la Llei 20/2009: segons la capacitat i el tipus de residus, la planta pot estar a l'annex I (autorització ambiental) o a l'annex II (llicència ambiental municipal amb informe de l'ARC). Cal, a més, compatibilitat urbanística i, si escau, avaluació d'impacte ambiental.\nb) Requisits tècnics: superfícies IMPERMEABILITZADES i, per als components perillosos, cobertes i amb recollida de vessaments; separació de FRACCIONS i extracció dels components perillosos (piles i BATERIES, gasos REFRIGERANTS, condensadors amb PCB, mercuri) segons el RD 110/2015 de RAEE; control de POLS, soroll i aigües pluvials contaminades; i PREVENCIÓ D'INCENDIS d'acord amb el RSCIEI (sectorització, detecció, extinció, càrrega de foc i distàncies), amb atenció especial al risc d'incendi de les BATERIES DE LITI.\nc) Els gestors han de constituir les GARANTIES FINANCERES que fixi la normativa (fiança) i, per a residus perillosos, una ASSEGURANÇA de responsabilitat civil o mediambiental; portar l'ARXIU CRONOLÒGIC, presentar la MEMÒRIA ANUAL a l'autoritat competent, utilitzar els documents d'identificació en els trasllats i garantir la traçabilitat i el compliment dels objectius de reciclatge dels sistemes de responsabilitat ampliada del productor.",
+   "sources": [
+    "L7_2022",
+    "DL1_2009",
+    "L20_2009"
+   ]
+  },
+  {
+   "id": "c-t165-recollida-biorresidus",
+   "theme": 165,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Implantació de la recollida separada de biorresidus",
+   "context": "Cornellà (90.000 habitants) té un percentatge de recollida selectiva del 38 % i vol arribar al 55 % en tres anys. Es planteja passar de contenidors oberts a contenidors amb identificació d'usuari per a la fracció orgànica i la resta, i aplicar una taxa de residus que reflecteixi la generació.",
+   "prompt": "Expliqueu: a) les obligacions municipals de la Llei 7/2022 en recollida separada i els objectius de preparació per a la reutilització i reciclatge; b) els sistemes de recollida possibles (contenidors oberts, tancats amb identificació, porta a porta) i els seus avantatges; c) la taxa de residus i el seu disseny.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Recollida separada obligatòria de paper, metalls, plàstic, vidre, biorresidus (municipis > 5.000 hab. des de juny de 2022), tèxtils, olis de cuina i domèstics perillosos (des de 2025) (art. 25)",
+     "weight": 13,
+     "keywords": [
+      [
+       "biorresidus"
+      ],
+      [
+       "5.000"
+      ],
+      [
+       "textils"
+      ],
+      [
+       "25"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Objectius de preparació per a la reutilització i reciclatge dels residus municipals: 55 % el 2025, 60 % el 2030 i 65 % el 2035 (art. 26)",
+     "weight": 11,
+     "keywords": [
+      [
+       "55 %",
+       "55%"
+      ],
+      [
+       "60 %",
+       "60%"
+      ],
+      [
+       "65 %",
+       "65%"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Sistemes: contenidors tancats amb identificació d'usuari o porta a porta milloren la qualitat (menys impropis) i la quantitat; requereixen comunicació, calendaris i inspecció",
+     "weight": 11,
+     "keywords": [
+      [
+       "porta a porta"
+      ],
+      [
+       "identificacio"
+      ],
+      [
+       "impropis"
+      ],
+      [
+       "comunicacio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Taxa específica, diferenciada i no deficitària que reflecteixi el cost real del servei i incentivi el reciclatge (pagament per generació), obligatòria en un termini de tres anys des de l'entrada en vigor de la llei, és a dir abans d'abril de 2025 (art. 11.3)",
+     "weight": 10,
+     "keywords": [
+      [
+       "taxa"
+      ],
+      [
+       "no deficitaria",
+       "cost real"
+      ],
+      [
+       "pagament per generacio"
+      ],
+      [
+       "11"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 25 de la Llei 7/2022 obliga les entitats locals a establir la RECOLLIDA SEPARADA de, com a mínim: PAPER, METALLS, PLÀSTIC i VIDRE; BIORRESIDUS d'origen domèstic (abans del 30 de juny de 2022 en municipis de més de 5.000 habitants); RESIDUS TÈXTILS, OLIS DE CUINA usats i residus DOMÈSTICS PERILLOSOS (abans del 31 de desembre de 2024); i voluminosos. L'art. 26 fixa objectius de PREPARACIÓ PER A LA REUTILITZACIÓ I RECICLATGE dels residus municipals del 55 % el 2025, el 60 % el 2030 i el 65 % el 2035, i limita el dipòsit en abocador. L'Ajuntament (amb l'AMB, que gestiona el tractament a l'àrea metropolitana) ha d'adaptar el servei i l'ordenança.\nb) Sistemes: CONTENIDORS OBERTS (cinc fraccions), còmodes però amb molts impropis i percentatges baixos; CONTENIDORS TANCATS AMB IDENTIFICACIÓ D'USUARI (targeta o app), que milloren la qualitat i permeten aplicar incentius; i PORTA A PORTA, amb calendaris per fraccions, que assoleix els millors percentatges (70-80 %) però és més car i exigent per als veïns. El canvi requereix COMUNICACIÓ i educació ambiental, informadors, inspecció i sanció dels incompliments, i un seguiment de la qualitat de la fracció orgànica (impropis).\nc) L'art. 11.3 obliga les entitats locals a establir, abans d'abril de 2025, una TAXA o prestació patrimonial ESPECÍFICA, DIFERENCIADA i NO DEFICITÀRIA que cobreixi el COST REAL del servei (recollida, transport, tractament, inclosos els impostos sobre abocament i incineració) i que pot incorporar sistemes de PAGAMENT PER GENERACIÓ (bonificacions per l'ús de la deixalleria, compostatge, participació en la recollida separada).",
+   "sources": [
+    "L7_2022",
+    "ORDRESCORN"
+   ]
+  },
+  {
+   "id": "c2-t165-contracte-neteja",
+   "theme": 165,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Licitació del servei de recollida de residus i neteja viària",
+   "context": "L'Ajuntament de Cornellà prepara la licitació del contracte de recollida de residus i neteja viària per vuit anys (pressupost de 9 M€/any). Vol incorporar vehicles de baixes emissions, indicadors de qualitat i un sistema de seguiment amb GPS, i assegurar la subrogació del personal.",
+   "prompt": "Expliqueu: a) la naturalesa del contracte (servei o concessió de serveis) i la durada; b) les prescripcions tècniques i els indicadors de qualitat i de control; c) les condicions socials i ambientals (subrogació, vehicles, reducció d'emissions).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Contracte de serveis (o concessió si hi ha risc operacional); durada màxima de 5 anys en serveis (prorrogues incloses) excepte si cal per amortitzar inversions; harmonitzat",
+     "weight": 12,
+     "keywords": [
+      [
+       "serveis"
+      ],
+      [
+       "concessio"
+      ],
+      [
+       "5 anys",
+       "cinc anys"
+      ],
+      [
+       "amortitz"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Prescripcions: freqüències per fracció i zona, nombre de contenidors, rentat, neteja viària per sectors, temps de resposta; indicadors (nivell d'ompliment, incidències, impropis, qualitat de neteja) i penalitats",
+     "weight": 12,
+     "keywords": [
+      [
+       "frequenc"
+      ],
+      [
+       "indicador"
+      ],
+      [
+       "penalitat"
+      ],
+      [
+       "rentat"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Control: GPS i sensors en vehicles i contenidors, plataforma de gestió, inspecció municipal i informes mensuals",
+     "weight": 10,
+     "keywords": [
+      [
+       "gps"
+      ],
+      [
+       "plataforma"
+      ],
+      [
+       "inspeccio"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Condicions: subrogació del personal segons el conveni (art. 130 LCSP), vehicles elèctrics o de gas/biogàs, etiqueta ambiental, reducció de soroll nocturn",
+     "weight": 11,
+     "keywords": [
+      [
+       "subrogacio"
+      ],
+      [
+       "130"
+      ],
+      [
+       "electric",
+       "biogas"
+      ],
+      [
+       "soroll"
+      ]
+     ]
+    }
+   ],
+   "model": "a) És un servei públic de competència municipal (art. 26 LRBRL). Si el contractista cobra un preu de l'Ajuntament sense assumir risc operacional, és un CONTRACTE DE SERVEIS (art. 17 LCSP), harmonitzat per l'import; si assumís el risc d'explotació, seria una CONCESSIÓ DE SERVEIS. L'art. 29.4 LCSP limita els contractes de serveis de prestació successiva a CINC ANYS, pròrrogues incloses, llevat que sigui necessari un termini més llarg per AMORTITZAR inversions vinculades al contracte (vehicles i contenidors), cosa que s'ha de justificar per arribar a vuit anys.\nb) Les PRESCRIPCIONS TÈCNIQUES han de definir: FREQÜÈNCIES de recollida per fracció i zona, nombre i tipus de contenidors i el seu RENTAT i manteniment, serveis de voluminosos i deixalleria mòbil, NETEJA VIÀRIA per sectors (manual, mecànica, baldeig) i serveis extraordinaris (festes, mercats), i temps de resposta. INDICADORS de qualitat: grau d'ompliment de contenidors, incidències resoltes en termini, impropis per fracció, índex de qualitat de neteja per auditories, queixes ciutadanes; vinculats a PENALITATS i a una part variable del preu. El CONTROL es fa amb GPS als vehicles, sensors d'ompliment i identificació de contenidors, una PLATAFORMA de dades accessible per l'Ajuntament, inspecció municipal i informes mensuals.\nc) Condicions: SUBROGACIÓ del personal quan l'imposi el conveni col·lectiu, amb la informació de l'art. 130 LCSP als plecs; flota de VEHICLES de zero o baixes emissions (elèctrics, gas natural o BIOGÀS, etiqueta ambiental 0 o ECO), amb reducció de SOROLL en serveis nocturns; condicions especials d'execució ambientals i socials (art. 202), gestió dels residus segons la jerarquia i informes d'emissions.",
+   "sources": [
+    "LCSP",
+    "L7_2022",
+    "LRBRL"
+   ]
+  },
+  {
+   "id": "c-t166-rcd-obra",
+   "theme": 166,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Gestió dels residus d'una obra de rehabilitació",
+   "context": "Cornellà rehabilita una escola dels anys 70: s'han de substituir cobertes de fibrociment, enderrocar envans i renovar instal·lacions. El projecte preveu 900 t de residus de construcció i demolició (RCD), entre ells 12 t de plaques de fibrociment amb amiant.",
+   "prompt": "Expliqueu: a) les obligacions del productor (promotor) i del posseïdor (constructor) de RCD (RD 105/2008); b) la separació en fraccions exigida per la Llei 7/2022 i la gestió de l'amiant; c) el control municipal (fiança, acreditació de la gestió) a Catalunya.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Productor: estudi de gestió de RCD al projecte (estimació, mesures de prevenció, separació, plànols, cost), inventari de residus perillosos; posseïdor: pla de gestió aprovat per la direcció facultativa i lliurament a gestor (arts. 4 i 5 RD 105/2008)",
+     "weight": 13,
+     "keywords": [
+      [
+       "estudi de gestio"
+      ],
+      [
+       "pla de gestio"
+      ],
+      [
+       "inventari"
+      ],
+      [
+       "105/2008"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Separació obligatòria des de juliol de 2022 en fusta, fraccions minerals, metalls, vidre, plàstic i guix; demolició selectiva obligatòria des de 2024 (art. 30 Llei 7/2022)",
+     "weight": 12,
+     "keywords": [
+      [
+       "fusta"
+      ],
+      [
+       "guix"
+      ],
+      [
+       "demolicio selectiva"
+      ],
+      [
+       "30"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Amiant: pla de treball aprovat per l'autoritat laboral (RD 396/2006), empresa inscrita al RERA, retirada prèvia sense barrejar, embalatge i gestió com a residu perillós",
+     "weight": 11,
+     "keywords": [
+      [
+       "396/2006"
+      ],
+      [
+       "rera"
+      ],
+      [
+       "pla de treball"
+      ],
+      [
+       "perillos"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Control: fiança per garantir la gestió en la llicència d'obres i retorn amb el certificat del gestor (Decret 89/2010 a Catalunya)",
+     "weight": 9,
+     "keywords": [
+      [
+       "fianca"
+      ],
+      [
+       "certificat"
+      ],
+      [
+       "gestor"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El RD 105/2008 obliga el PRODUCTOR de RCD (el promotor, aquí l'Ajuntament) a INCLOURE al projecte d'execució un ESTUDI DE GESTIÓ DE RCD amb l'estimació de quantitats per codi LER, les mesures de prevenció, les operacions de reutilització, valorització o eliminació, les mesures de SEPARACIÓ, els plànols de les instal·lacions de gestió a l'obra, les prescripcions i el pressupost; en obres de rehabilitació i demolició, un INVENTARI DELS RESIDUS PERILLOSOS; i a disposar de la documentació que acrediti la gestió. El POSSEÏDOR (el constructor) ha de presentar un PLA DE GESTIÓ DE RCD, aprovat per la direcció facultativa i acceptat per la propietat, i lliurar els residus a un GESTOR autoritzat, amb els documents corresponents.\nb) L'art. 30 de la Llei 7/2022 exigeix, des del 1 de juliol de 2022, CLASSIFICAR els RCD no perillosos com a mínim en FUSTA, FRACCIONS MINERALS (formigó, maons, rajoles, ceràmica i pedra), METALLS, VIDRE, PLÀSTIC i GUIX, preferentment a l'obra, i separar els elements reutilitzables; la DEMOLICIÓ SELECTIVA és obligatòria des de l'1 de gener de 2024. Les substàncies perilloses, en particular l'AMIANT, s'han de retirar abans i sense barrejar. La retirada del fibrociment requereix una empresa inscrita al RERA i un PLA DE TREBALL aprovat per l'autoritat laboral (RD 396/2006), amb mesures de protecció dels treballadors, humectació, embalatge hermètic i etiquetat, i gestió com a RESIDU PERILLÓS en instal·lació autoritzada.\nc) A Catalunya, el Decret 89/2010 (programa de gestió de RCD) obliga l'Ajuntament a exigir, en atorgar la llicència d'obres, una FIANÇA o garantia proporcional als RCD previstos, que es retorna quan el productor acredita la correcta gestió amb el CERTIFICAT del gestor autoritzat. En obres municipals, la direcció facultativa ha de verificar aquesta documentació abans de la certificació final.",
+   "sources": [
+    "RD105_2008",
+    "L7_2022",
+    "RD1627_1997"
+   ]
+  },
+  {
+   "id": "c2-t166-olis-vehicles",
+   "theme": 166,
+   "block": 15,
+   "maxPoints": 45,
+   "title": "Altres fluxos de residus: olis de cuina, vehicles abandonats i llots",
+   "context": "L'Ajuntament de Cornellà detecta: restaurants que aboquen oli de cuina usat a la xarxa de clavegueram, 40 vehicles abandonats a la via pública cada any i dificultats per gestionar els llots de l'EDAR metropolitana. La regidoria vol un pla d'actuació.",
+   "prompt": "Expliqueu: a) la gestió dels olis de cuina usats domèstics i comercials i el control dels abocaments; b) el procediment per tractar vehicles abandonats com a residus i la seva gestió (vehicles fora d'ús); c) la gestió i les vies de valorització dels llots d'EDAR.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Olis de cuina: recollida separada obligatòria (des de 2025), contenidors i deixalleria per als domèstics; els establiments els lliuren a gestor autoritzat; prohibició d'abocar-los a la xarxa (ordenança d'abocaments) amb sancions",
+     "weight": 12,
+     "keywords": [
+      [
+       "olis de cuina",
+       "oli de cuina"
+      ],
+      [
+       "gestor autoritzat"
+      ],
+      [
+       "deixalleria"
+      ],
+      [
+       "xarxa"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Vehicles abandonats: es consideren residu domèstic si estan més d'un mes en el mateix lloc amb signes d'abandonament i, després del requeriment al titular, en el termini d'un mes; o després de dos mesos al dipòsit (Llei de trànsit, art. 106 RDL 6/2015)",
+     "weight": 12,
+     "keywords": [
+      [
+       "abandon"
+      ],
+      [
+       "un mes",
+       "1 mes"
+      ],
+      [
+       "dos mesos",
+       "2 mesos"
+      ],
+      [
+       "requeriment"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Vehicles fora d'ús: lliurament a centre autoritzat de tractament (CAT) que emet el certificat de destrucció i la baixa a la DGT (RD 265/2021)",
+     "weight": 10,
+     "keywords": [
+      [
+       "cat",
+       "centre autoritzat"
+      ],
+      [
+       "certificat de destruccio"
+      ],
+      [
+       "baixa"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Llots: valorització agrícola amb control de metalls i patògens (RD 1310/1990), compostatge, digestió anaeròbia amb biogàs i valorització energètica; abocador com a última opció",
+     "weight": 11,
+     "keywords": [
+      [
+       "valoritzacio agricola"
+      ],
+      [
+       "1310/1990"
+      ],
+      [
+       "compostatge"
+      ],
+      [
+       "biogas"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Els OLIS DE CUINA USATS domèstics s'han de recollir separadament (obligatori abans del 31 de desembre de 2024, art. 25 Llei 7/2022) mitjançant contenidors específics al carrer, punts en equipaments i la DEIXALLERIA. Els establiments comercials (restaurants) són productors de residus i els han de lliurar a un GESTOR AUTORITZAT, conservant-ne els justificants. ABOCAR OLI A LA XARXA està prohibit per l'ordenança d'abocaments i sanejament (provoca embussos, greixos i problemes a l'EDAR): l'Ajuntament pot inspeccionar els establiments, exigir els contractes de recollida i separadors de greixos i sancionar.\nb) Segons l'art. 106 del RDL 6/2015 (Llei de trànsit) i la Llei 7/2022, un vehicle es presumeix ABANDONAT i es tracta com a residu domèstic quan està estacionat MÉS D'UN MES en el mateix lloc amb desperfectes que impedeixen el seu desplaçament o sense plaques, o quan han passat més de DOS MESOS des que va ser retirat al dipòsit municipal sense que el titular el reclami. En tots dos casos, cal REQUERIR el titular (notificació) perquè el retiri en el termini d'UN MES, advertint-lo que es tractarà com a residu. Després, el vehicle es lliura a un CENTRE AUTORITZAT DE TRACTAMENT (CAT), que el descontamina, emet el CERTIFICAT DE DESTRUCCIÓ i en tramita la BAIXA definitiva a la DGT (RD 265/2021 de vehicles al final de la seva vida útil). Les despeses es repercuteixen al titular.\nc) Els LLOTS D'EDAR es poden VALORITZAR en sòls agrícoles si compleixen els límits de metalls pesants i els requisits del RD 1310/1990 (tractament previ, analítiques del llot i del sòl, registre), COMPOSTAR-SE, tractar per DIGESTIÓ ANAERÒBIA amb producció de BIOGÀS (habitual a les EDAR metropolitanes) i assecat tèrmic amb valorització energètica; l'abocador és l'última opció segons la jerarquia. Al Baix Llobregat, la gestió és competència de l'AMB.",
+   "sources": [
+    "L7_2022",
+    "ORDRESCORN",
+    "DEIXCORN"
+   ]
   }
  ]
 }
