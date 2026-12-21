@@ -12735,6 +12735,1107 @@
     "RD1627_1997",
     "RD171_2004"
    ]
+  },
+  {
+   "id": "c-t1-drets-principis",
+   "theme": 1,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Principis constitucionals i drets en una actuació municipal",
+   "context": "L'Ajuntament de Cornellà aprova una ordenança que prohibeix, amb efectes retroactius, les terrasses instal·lades l'any anterior i sanciona els titulars. A més, una convocatòria de subvencions exclou les entitats que no tinguin la seu en un determinat barri. Diversos afectats volen recórrer.",
+   "prompt": "Expliqueu: a) els principis de l'art. 9.3 de la Constitució afectats per l'ordenança i la seva retroactivitat sancionadora; b) el dret d'igualtat de l'art. 14 CE i la seva aplicació a la convocatòria; c) els mecanismes de protecció dels drets (recursos ordinaris, procediment preferent i sumari, empara) segons l'art. 53 CE.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Art. 9.3 CE: legalitat, jerarquia normativa, publicitat, irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals, seguretat jurídica, responsabilitat i interdicció de l'arbitrarietat",
+     "weight": 14,
+     "keywords": [
+      [
+       "9.3"
+      ],
+      [
+       "irretroactivitat"
+      ],
+      [
+       "seguretat juridica"
+      ],
+      [
+       "arbitrarietat"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Art. 14 CE: igualtat davant la llei i prohibició de discriminació; una diferència de tracte ha de tenir una justificació objectiva i raonable i ser proporcionada",
+     "weight": 11,
+     "keywords": [
+      [
+       "14"
+      ],
+      [
+       "igualtat"
+      ],
+      [
+       "justificacio objectiva",
+       "raonable"
+      ],
+      [
+       "proporcional"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Art. 53 CE: els drets del capítol II vinculen tots els poders públics; la secció 1a (i l'art. 14) té protecció per procediment preferent i sumari i recurs d'empara davant el TC",
+     "weight": 12,
+     "keywords": [
+      [
+       "53"
+      ],
+      [
+       "preferent i sumari"
+      ],
+      [
+       "empara"
+      ],
+      [
+       "tribunal constitucional",
+       "tc"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Estructura: títol preliminar i 10 títols, 169 articles; Estat social i democràtic de dret (art. 1)",
+     "weight": 8,
+     "keywords": [
+      [
+       "169"
+      ],
+      [
+       "titol preliminar"
+      ],
+      [
+       "estat social"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La Constitució de 1978 (títol preliminar, deu títols i 169 articles) configura Espanya com un ESTAT SOCIAL I DEMOCRÀTIC DE DRET (art. 1.1). L'art. 9.3 garanteix el principi de LEGALITAT, la JERARQUIA NORMATIVA, la PUBLICITAT de les normes, la IRRETROACTIVITAT de les disposicions SANCIONADORES no favorables o restrictives de drets individuals, la SEGURETAT JURÍDICA, la RESPONSABILITAT i la INTERDICCIÓ DE L'ARBITRARIETAT dels poders públics. Una ordenança que sanciona retroactivament conductes que eren lícites quan es van fer vulnera l'art. 9.3 i el principi de legalitat sancionadora (art. 25 CE): seria nul·la de ple dret en aquest punt.\nb) L'art. 14 CE reconeix la IGUALTAT davant la llei i prohibeix la discriminació per qualsevol condició o circumstància personal o social. No tota diferència de tracte és discriminatòria: ha de tenir una JUSTIFICACIÓ OBJECTIVA I RAONABLE i ser PROPORCIONADA a la finalitat. Excloure entitats segons el barri on tenen la seu pot ser contrari a l'art. 14 i als principis d'igualtat i no discriminació de la Llei 38/2003 de subvencions, llevat que la finalitat ho justifiqui (p. ex. un programa d'actuació en un barri concret, valorant l'activitat que s'hi fa i no la seu).\nc) L'art. 53 CE estableix que els drets del capítol II vinculen TOTS ELS PODERS PÚBLICS i només es poden regular per llei que en respecti el contingut essencial. Els drets de l'art. 14 i de la secció 1a del capítol II es poden demanar davant els tribunals ordinaris per un PROCEDIMENT basat en els principis de PREFERÈNCIA I SUMARIETAT (procediment especial de protecció dels drets fonamentals de la LJCA, arts. 114 i ss.) i, si escau, per RECURS D'EMPARA davant el TRIBUNAL CONSTITUCIONAL. Els principis rectors (capítol III) informen l'actuació dels poders públics però només es poden al·legar d'acord amb les lleis que els desenvolupen. Contra l'ordenança es pot interposar recurs contenciós administratiu directe en dos mesos.",
+   "sources": [
+    "CE1978",
+    "LJCA"
+   ]
+  },
+  {
+   "id": "c2-t1-reforma-constitucional",
+   "theme": 1,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Drets socials i principis rectors en la planificació municipal",
+   "context": "La regidoria de Medi Ambient de Cornellà defensa, en un debat sobre un pla de mobilitat, que el dret a un medi ambient adequat (art. 45 CE) obliga l'Ajuntament a tancar al trànsit tot el centre de manera immediata. Un grup municipal replica que això limitaria la llibertat de circulació i d'empresa. També es parla de reformar la Constitució per reconèixer el dret al clima.",
+   "prompt": "Expliqueu: a) la naturalesa jurídica dels principis rectors de la política social i econòmica (art. 45 CE) i com vinculen l'Ajuntament; b) la ponderació entre drets i principis en conflicte (llibertat de circulació, d'empresa, propietat) i el paper del legislador; c) els procediments de reforma constitucional (arts. 167 i 168 CE).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Principis rectors (capítol III): informen la legislació, la pràctica judicial i l'actuació dels poders públics, però només es poden al·legar davant els tribunals d'acord amb les lleis que els desenvolupen (art. 53.3)",
+     "weight": 13,
+     "keywords": [
+      [
+       "principis rectors"
+      ],
+      [
+       "53.3"
+      ],
+      [
+       "informen"
+      ],
+      [
+       "lleis que els desenvolupen"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Ponderació: la llibertat de circulació (art. 19), d'empresa (art. 38) i la propietat (art. 33, funció social) no són absoluts; limitacions per llei i proporcionades (Llei 7/2021, Llei 34/2007, ordenança ZBE)",
+     "weight": 12,
+     "keywords": [
+      [
+       "19"
+      ],
+      [
+       "38"
+      ],
+      [
+       "33"
+      ],
+      [
+       "proporcional"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Reforma ordinària (art. 167): 3/5 de cada cambra, comissió paritària, referèndum si ho demana 1/10 dels membres d'una cambra",
+     "weight": 10,
+     "keywords": [
+      [
+       "167"
+      ],
+      [
+       "3/5",
+       "tres cinquenes"
+      ],
+      [
+       "referendum"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Reforma agreujada (art. 168) per a revisió total, títol preliminar, secció 1a del capítol II o títol II: 2/3, dissolució de les Corts, ratificació per 2/3 i referèndum obligatori",
+     "weight": 10,
+     "keywords": [
+      [
+       "168"
+      ],
+      [
+       "2/3",
+       "dues terceres"
+      ],
+      [
+       "dissolucio"
+      ],
+      [
+       "referendum"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 45 CE (dret a gaudir d'un MEDI AMBIENT adequat i deure de conservar-lo) forma part dels PRINCIPIS RECTORS DE LA POLÍTICA SOCIAL I ECONÒMICA (capítol III del títol I). Segons l'art. 53.3 CE, aquests principis INFORMEN la legislació positiva, la pràctica judicial i l'actuació dels poders públics, però NOMÉS es poden AL·LEGAR davant la jurisdicció ordinària D'ACORD AMB LES LLEIS QUE ELS DESENVOLUPEN. Per tant, l'Ajuntament està obligat a orientar les seves polítiques a la protecció ambiental, però no hi ha un dret subjectiu directe a exigir el tancament immediat del centre: s'ha de fer mitjançant les eines previstes per les lleis (Llei 7/2021, Llei 34/2007, PMUS i ordenança ZBE).\nb) Hi ha drets en tensió: la LLIBERTAT DE CIRCULACIÓ (art. 19), la LLIBERTAT D'EMPRESA (art. 38) i la PROPIETAT (art. 33, delimitada per la seva FUNCIÓ SOCIAL). Cap dret no és absolut: es poden limitar per LLEI, respectant-ne el contingut essencial, amb una finalitat legítima (salut, medi ambient) i de manera PROPORCIONADA (idoneïtat, necessitat i proporcionalitat estricta). Correspon al legislador i, en el seu marc, a l'Ajuntament (amb ordenances) fer aquesta ponderació, amb mesures graduals, excepcions i estudis que la justifiquin.\nc) La reforma constitucional (títol X) té dos procediments. ORDINARI (art. 167): aprovació per majoria de TRES CINQUENES de cada cambra; si no hi ha acord, comissió paritària i, si escau, majoria absoluta del Senat i 2/3 del Congrés; REFERÈNDUM si ho sol·licita una desena part dels membres de qualsevol cambra en quinze dies. AGREUJAT (art. 168): per a la revisió total o parcial que afecti el TÍTOL PRELIMINAR, la SECCIÓ 1a DEL CAPÍTOL II del títol I o el TÍTOL II: aprovació del principi per DUES TERCERES de cada cambra, DISSOLUCIÓ immediata de les Corts, ratificació i aprovació del nou text per 2/3 de les noves cambres i REFERÈNDUM obligatori. Incloure un dret al clima a la secció 1a exigiria el procediment agreujat.",
+   "sources": [
+    "CE1978",
+    "L7_2021"
+   ]
+  },
+  {
+   "id": "c-t2-font-norma-ens",
+   "theme": 2,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Distribució de poders en una norma que afecta l'Ajuntament",
+   "context": "El Govern de l'Estat aprova un reial decret llei que modifica, per raons d'urgència, determinats preceptes sobre els requisits d'eficiència energètica d'edificis públics i imposa obligacions als ajuntaments. Un grup parlamentari considera que no hi ha extraordinària i urgent necessitat i que el decret llei afecta matèries vedades.",
+   "prompt": "Expliqueu: a) la potestat legislativa de les Corts Generals i els tipus de lleis (orgàniques i ordinàries); b) els requisits, límits i convalidació dels decrets llei (art. 86 CE) i la delegació legislativa (arts. 82-85); c) el control dels decrets llei pel Tribunal Constitucional i la posició del poder judicial.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Corts Generals (Congrés i Senat) exerceixen la potestat legislativa (art. 66); lleis orgàniques per a drets fonamentals, estatuts, règim electoral (art. 81, majoria absoluta del Congrés en votació final)",
+     "weight": 11,
+     "keywords": [
+      [
+       "66"
+      ],
+      [
+       "llei organica"
+      ],
+      [
+       "81"
+      ],
+      [
+       "majoria absoluta"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Decret llei: Govern, en cas d'extraordinària i urgent necessitat; no pot afectar l'ordenament de les institucions bàsiques, drets del títol I, règim de les CA ni dret electoral general; convalidació pel Congrés en 30 dies (art. 86)",
+     "weight": 14,
+     "keywords": [
+      [
+       "86"
+      ],
+      [
+       "extraordinaria i urgent necessitat"
+      ],
+      [
+       "30 dies",
+       "trenta dies"
+      ],
+      [
+       "convalidacio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Delegació legislativa: decrets legislatius (textos articulats per llei de bases, textos refosos per llei ordinària) (arts. 82-85)",
+     "weight": 9,
+     "keywords": [
+      [
+       "decret legislatiu"
+      ],
+      [
+       "text refos"
+      ],
+      [
+       "llei de bases"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Control: recurs d'inconstitucionalitat davant el TC (50 diputats o senadors, President, Defensor del Poble, CA) en 3 mesos; jutges i tribunals no poden inaplicar normes amb rang de llei, poden plantejar qüestió d'inconstitucionalitat",
+     "weight": 11,
+     "keywords": [
+      [
+       "recurs d'inconstitucionalitat"
+      ],
+      [
+       "3 mesos",
+       "tres mesos"
+      ],
+      [
+       "questio d'inconstitucionalitat"
+      ],
+      [
+       "50"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les CORTS GENERALS, formades pel Congrés dels Diputats i el Senat, representen el poble espanyol i exerceixen la POTESTAT LEGISLATIVA de l'Estat (art. 66 CE). Les LLEIS ORGÀNIQUES regulen el desenvolupament dels drets fonamentals i les llibertats públiques, els estatuts d'autonomia, el règim electoral general i altres matèries previstes (art. 81), i requereixen MAJORIA ABSOLUTA del Congrés en una votació final sobre el conjunt del projecte. Les LLEIS ORDINÀRIES regulen la resta de matèries per majoria simple.\nb) El GOVERN pot dictar DECRETS LLEI en cas d'EXTRAORDINÀRIA I URGENT NECESSITAT (art. 86 CE), com a disposicions legislatives provisionals. NO poden afectar l'ordenament de les INSTITUCIONS BÀSIQUES de l'Estat, els DRETS, deures i llibertats del TÍTOL I, el RÈGIM DE LES COMUNITATS AUTÒNOMES ni el DRET ELECTORAL general. S'han de sotmetre a debat i votació de totalitat del CONGRÉS en el termini de TRENTA DIES des de la promulgació, que els CONVALIDA o DEROGA, i es poden tramitar com a projecte de llei. La DELEGACIÓ LEGISLATIVA (arts. 82-85) permet al Govern dictar DECRETS LEGISLATIUS: TEXTOS ARTICULATS (per llei de bases) o TEXTOS REFOSOS (per llei ordinària), amb delegació expressa, per a matèria concreta i termini fixat.\nc) La valoració de l'«extraordinària i urgent necessitat» correspon primer al Govern i al Congrés, però el TRIBUNAL CONSTITUCIONAL pot controlar-la si la justificació és arbitrària o no hi ha connexió entre la situació i les mesures. Es pot interposar RECURS D'INCONSTITUCIONALITAT (art. 162 CE) pel President del Govern, el Defensor del Poble, 50 diputats, 50 senadors o els òrgans de les comunitats autònomes, en TRES MESOS des de la publicació. Els JUTGES I TRIBUNALS (poder judicial, títol VI, governat pel CGPJ) estan sotmesos a la llei i no poden inaplicar normes amb rang de llei, però poden plantejar una QÜESTIÓ D'INCONSTITUCIONALITAT al TC (art. 163); sí que poden inaplicar reglaments il·legals.",
+   "sources": [
+    "CE1978"
+   ]
+  },
+  {
+   "id": "c2-t2-govern-responsabilitat",
+   "theme": 2,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "El Govern, l'Administració i el control parlamentari",
+   "context": "Un diputat formula una pregunta al Govern sobre el retard en les ajudes estatals per a la rehabilitació energètica d'edificis municipals. Paral·lelament, un ajuntament es planteja anar als tribunals perquè la resolució ministerial que li denega l'ajuda no està motivada.",
+   "prompt": "Expliqueu: a) la composició i les funcions del Govern i la direcció de l'Administració (art. 97 CE) i els principis de l'Administració (art. 103 CE); b) els instruments de control parlamentari del Govern (preguntes, interpel·lacions, moció de censura, qüestió de confiança); c) l'organització del poder judicial i la jurisdicció contenciosa administrativa competent per al recurs de l'ajuntament.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Govern: President, vicepresidents i ministres; dirigeix la política interior i exterior, l'Administració civil i militar i la defensa, i exerceix la funció executiva i la potestat reglamentària (art. 97)",
+     "weight": 11,
+     "keywords": [
+      [
+       "97"
+      ],
+      [
+       "potestat reglamentaria"
+      ],
+      [
+       "funcio executiva"
+      ],
+      [
+       "ministres"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Art. 103 CE: l'Administració serveix amb objectivitat els interessos generals d'acord amb els principis d'eficàcia, jerarquia, descentralització, desconcentració i coordinació, amb submissió plena a la llei i al dret",
+     "weight": 12,
+     "keywords": [
+      [
+       "103"
+      ],
+      [
+       "objectivitat"
+      ],
+      [
+       "eficacia"
+      ],
+      [
+       "jerarquia"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Control: preguntes i interpel·lacions (art. 111), moció de censura constructiva per majoria absoluta del Congrés amb candidat (art. 113) i qüestió de confiança per majoria simple (art. 112)",
+     "weight": 12,
+     "keywords": [
+      [
+       "mocio de censura",
+       "mocio de censura"
+      ],
+      [
+       "113"
+      ],
+      [
+       "questio de confianca"
+      ],
+      [
+       "interpel·lacions",
+       "interpelacions"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Poder judicial: jutges i magistrats independents, CGPJ; recurs contra una resolució ministerial davant l'Audiència Nacional o el TSJ segons l'òrgan (LJCA); motivació obligatòria (art. 35 Llei 39/2015)",
+     "weight": 10,
+     "keywords": [
+      [
+       "cgpj"
+      ],
+      [
+       "audiencia nacional"
+      ],
+      [
+       "ljca"
+      ],
+      [
+       "motivacio"
+      ]
+     ]
+    }
+   ],
+   "model": "a) El GOVERN es compon del PRESIDENT, els VICEPRESIDENTS, si escau, els MINISTRES i els altres membres que estableixi la llei (art. 98). Segons l'art. 97 CE, DIRIGEIX la política interior i exterior, l'ADMINISTRACIÓ civil i militar i la defensa de l'Estat, i exerceix la FUNCIÓ EXECUTIVA i la POTESTAT REGLAMENTÀRIA d'acord amb la Constitució i les lleis. L'art. 103 CE disposa que l'ADMINISTRACIÓ PÚBLICA serveix amb OBJECTIVITAT els interessos generals i actua d'acord amb els principis d'EFICÀCIA, JERARQUIA, DESCENTRALITZACIÓ, DESCONCENTRACIÓ i COORDINACIÓ, amb SUBMISSIÓ PLENA A LA LLEI I AL DRET; l'accés a la funció pública es basa en el mèrit i la capacitat.\nb) El Govern respon solidàriament de la seva gestió política davant el CONGRÉS (art. 108). Instruments de control: les PREGUNTES i INTERPEL·LACIONS (art. 111), que poden donar lloc a mocions; les comissions d'investigació; la MOCIÓ DE CENSURA (art. 113), que ha de ser proposada per una desena part dels diputats, incloure un CANDIDAT a la Presidència (caràcter constructiu) i ser aprovada per MAJORIA ABSOLUTA; i la QÜESTIÓ DE CONFIANÇA (art. 112), plantejada pel President i que s'entén atorgada per MAJORIA SIMPLE. La pregunta del diputat és un instrument ordinari de control.\nc) El PODER JUDICIAL (títol VI) emana del poble i l'exerceixen JUTGES I MAGISTRATS independents, inamovibles, responsables i sotmesos a la llei; el CONSELL GENERAL DEL PODER JUDICIAL n'és l'òrgan de govern. L'ordre CONTENCIÓS ADMINISTRATIU controla l'actuació de les administracions (art. 106 CE). Contra una resolució d'un ministre, la LJCA atribueix el recurs a la Sala Contenciosa de l'AUDIÈNCIA NACIONAL o, segons l'òrgan i la matèria, als Jutjats Centrals o als TSJ. La manca de MOTIVACIÓ d'un acte que denega una ajuda (art. 35 Llei 39/2015) pot causar-ne l'anul·labilitat.",
+   "sources": [
+    "CE1978",
+    "LJCA",
+    "L39_2015"
+   ]
+  },
+  {
+   "id": "c-t3-competencies-territorials",
+   "theme": 3,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Distribució de competències en una actuació d'energia",
+   "context": "Cornellà vol aprovar una ordenança que obligui els nous edificis privats a instal·lar més potència fotovoltaica que la mínima del CTE, i crear un servei municipal de comercialització d'energia. Una associació empresarial al·lega que l'Ajuntament no té competència perquè l'energia és matèria estatal i autonòmica.",
+   "prompt": "Expliqueu: a) l'organització territorial de l'Estat (municipis, províncies i comunitats autònomes) i el principi d'autonomia (arts. 137, 140 i 141 CE); b) la distribució de competències entre l'Estat i les comunitats autònomes (arts. 148 i 149 CE) en energia i medi ambient; c) les competències municipals en aquesta matèria i els límits de l'ordenança.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Art. 137 CE: l'Estat s'organitza en municipis, províncies i comunitats autònomes, amb autonomia per a la gestió dels seus interessos; art. 140: autonomia dels municipis, govern per ajuntaments; art. 141: província",
+     "weight": 12,
+     "keywords": [
+      [
+       "137"
+      ],
+      [
+       "140"
+      ],
+      [
+       "autonomia"
+      ],
+      [
+       "provincia"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Art. 149.1.13, 22 i 25: bases i coordinació de la planificació econòmica i bases del règim energètic (Estat); art. 149.1.23: legislació bàsica de medi ambient, amb normes addicionals de protecció de les CA; competències de la Generalitat (EAC arts. 133 i 144)",
+     "weight": 13,
+     "keywords": [
+      [
+       "149.1.25",
+       "149.1.13"
+      ],
+      [
+       "149.1.23"
+      ],
+      [
+       "normes addicionals"
+      ],
+      [
+       "133",
+       "144"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Competències municipals: medi ambient urbà, protecció contra la contaminació, eficiència energètica (art. 25.2.b LRBRL), urbanisme; ordenances més exigents si una llei ho habilita o en l'àmbit de competència (Llei 16/2017, normes addicionals de protecció)",
+     "weight": 12,
+     "keywords": [
+      [
+       "25.2"
+      ],
+      [
+       "medi ambient urba"
+      ],
+      [
+       "ordenanc"
+      ],
+      [
+       "16/2017"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Comercialització d'energia: activitat econòmica en lliure competència; l'ens local pot exercir iniciativa econòmica (art. 128.2 CE, art. 86 LRBRL) amb expedient que n'acrediti l'oportunitat i sostenibilitat",
+     "weight": 8,
+     "keywords": [
+      [
+       "128"
+      ],
+      [
+       "86"
+      ],
+      [
+       "iniciativa economica"
+      ],
+      [
+       "comercialitz"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 137 CE disposa que l'Estat s'organitza territorialment en MUNICIPIS, PROVÍNCIES i les COMUNITATS AUTÒNOMES que es constitueixin, i que totes aquestes entitats gaudeixen d'AUTONOMIA per a la gestió dels seus interessos respectius. L'art. 140 garanteix l'AUTONOMIA DELS MUNICIPIS, amb personalitat jurídica plena, governats per AJUNTAMENTS (alcalde i regidors elegits per sufragi universal). L'art. 141 regula la PROVÍNCIA com a entitat local i divisió territorial. Les comunitats autònomes (art. 143 i ss.) tenen autonomia política, amb parlament i govern propis.\nb) L'art. 149.1 reserva a l'ESTAT, entre d'altres, les BASES i la coordinació de la planificació general de l'activitat econòmica (149.1.13), les BASES DEL RÈGIM MINER I ENERGÈTIC (149.1.25), l'autorització d'instal·lacions elèctriques supraautonòmiques (149.1.22) i la LEGISLACIÓ BÀSICA DE MEDI AMBIENT, sens perjudici de les facultats de les CA d'establir NORMES ADDICIONALS DE PROTECCIÓ (149.1.23). El CTE és normativa estatal bàsica. La GENERALITAT té competències compartides en energia (art. 133 EAC) i medi ambient (art. 144 EAC), on pot fixar objectius més exigents (Llei 16/2017 del canvi climàtic, Decret llei 16/2019).\nc) Els municipis tenen competències pròpies en MEDI AMBIENT URBÀ i protecció contra la contaminació atmosfèrica (art. 25.2.b LRBRL), urbanisme i eficiència energètica dels seus equipaments, i poden aprovar ORDENANCES. Una ordenança que imposi requisits més exigents que el CTE pot ser vàlida si troba cobertura en una llei (estatal o autonòmica) que l'habiliti o en la seva competència urbanística i ambiental, sense contradir la normativa bàsica ni restringir desproporcionadament la llibertat d'empresa; cal motivació tècnica. La COMERCIALITZACIÓ d'energia és una activitat econòmica en lliure competència (Llei 24/2013): l'Ajuntament pot exercir la INICIATIVA PÚBLICA en l'activitat econòmica (art. 128.2 CE, art. 86 LRBRL), però cal un expedient que n'acrediti l'oportunitat, la conveniència i la SOSTENIBILITAT financera, i fer-ho en règim de concurrència (p. ex. societat mercantil local).",
+   "sources": [
+    "CE1978",
+    "LRBRL",
+    "EAC2006",
+    "L16_2017"
+   ]
+  },
+  {
+   "id": "c2-t3-administracio-perifèrica",
+   "theme": 3,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Coordinació entre administracions en una infraestructura",
+   "context": "L'Estat (Ministeri de Transports) projecta la cobertura de la línia de ferrocarril que travessa Cornellà, la Generalitat hi vol fer passar una línia d'autobús interurbà i l'AMB hi té previst un col·lector. L'Ajuntament vol coordinar les obres i assegurar la urbanització posterior.",
+   "prompt": "Expliqueu: a) l'organització de l'Administració General de l'Estat (central i perifèrica) i de la Generalitat; b) les administracions locals supramunicipals que actuen a Cornellà (AMB, comarca, Diputació) i les seves competències; c) els instruments de col·laboració i coordinació entre administracions (convenis, consorcis, conferències) segons la Llei 40/2015.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "AGE: òrgans centrals (ministeris, secretaries d'Estat, subsecretaries, direccions generals) i perifèrics (delegats i subdelegats del Govern) (Llei 40/2015); Generalitat: Govern, departaments, serveis territorials",
+     "weight": 11,
+     "keywords": [
+      [
+       "ministeris"
+      ],
+      [
+       "delegat del govern",
+       "delegats del govern"
+      ],
+      [
+       "40/2015"
+      ],
+      [
+       "departaments"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Ens supramunicipals: AMB (Llei 31/2010: urbanisme metropolità, transport, aigua, residus, sanejament), consell comarcal del Baix Llobregat, Diputació de Barcelona (assistència i cooperació municipal)",
+     "weight": 12,
+     "keywords": [
+      [
+       "amb",
+       "area metropolitana"
+      ],
+      [
+       "consell comarcal"
+      ],
+      [
+       "diputacio"
+      ],
+      [
+       "31/2010"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Col·laboració: convenis interadministratius (arts. 47-53, durada màxima 4 anys prorrogables 4), consorcis (arts. 118-127), conferències sectorials i comissions bilaterals; deure de col·laboració (art. 140-141)",
+     "weight": 13,
+     "keywords": [
+      [
+       "convenis"
+      ],
+      [
+       "4 anys",
+       "quatre anys"
+      ],
+      [
+       "consorci"
+      ],
+      [
+       "140"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Coordinació d'obres: conveni tripartit amb distribució de costos, calendari, responsabilitats i recepció i manteniment de la urbanització",
+     "weight": 9,
+     "keywords": [
+      [
+       "conveni"
+      ],
+      [
+       "costos"
+      ],
+      [
+       "calendari"
+      ],
+      [
+       "manteniment"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ADMINISTRACIÓ GENERAL DE L'ESTAT (Llei 40/2015) s'organitza en ÒRGANS CENTRALS (ministeris, amb secretaries d'Estat, subsecretaries, secretaries generals i direccions generals) i en ADMINISTRACIÓ PERIFÈRICA (DELEGACIONS DEL GOVERN a les comunitats autònomes i SUBDELEGACIONS a les províncies), més l'administració a l'exterior i el sector públic institucional (organismes autònoms, entitats públiques empresarials, ADIF...). La GENERALITAT de Catalunya té el Govern i els DEPARTAMENTS, amb serveis territorials, i un sector públic propi (Ferrocarrils, ATM...).\nb) A Cornellà actuen ens locals supramunicipals: l'ÀREA METROPOLITANA DE BARCELONA (Llei 31/2010), amb competències en planejament urbanístic metropolità, transport públic i mobilitat, cicle de l'aigua i sanejament en alta, residus i medi ambient; el CONSELL COMARCAL del Baix Llobregat (cooperació i serveis comarcals); i la DIPUTACIÓ DE BARCELONA (assistència i cooperació jurídica, econòmica i tècnica als municipis, art. 36 LRBRL). L'Autoritat del Transport Metropolità (consorci) coordina el transport públic.\nc) La Llei 40/2015 estableix el DEURE DE COL·LABORACIÓ i coordinació entre administracions (arts. 140-141) i els instruments: CONVENIS interadministratius (arts. 47-53), amb una durada màxima de QUATRE ANYS prorrogables per un període igual, objecte, compromisos, finançament i mecanismes de seguiment; CONSORCIS (arts. 118-127), entitats amb personalitat jurídica per gestionar serveis comuns; conferències sectorials i comissions bilaterals. Per a aquesta actuació convé un CONVENI entre el Ministeri (o ADIF), la Generalitat, l'AMB i l'Ajuntament que fixi el projecte coordinat, la distribució de COSTOS, el CALENDARI, les responsabilitats d'obra i la RECEPCIÓ i el MANTENIMENT de la urbanització resultant.",
+   "sources": [
+    "L40_2015",
+    "LRBRL",
+    "CE1978"
+   ]
+  },
+  {
+   "id": "c-t4-estatut-competencies",
+   "theme": 4,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Competències de la Generalitat i dels municipis segons l'Estatut",
+   "context": "Cornellà vol crear un servei municipal d'inspecció d'instal·lacions tèrmiques en edificis privats i aprovar un reglament propi. La Generalitat recorda que la seguretat industrial és competència seva i que les inspeccions les fan entitats habilitades. L'Ajuntament invoca l'autonomia local reconeguda a l'Estatut.",
+   "prompt": "Expliqueu: a) l'estructura de l'Estatut d'autonomia de Catalunya de 2006 i els tipus de competències (exclusives, compartides i executives, arts. 110-112); b) les competències de la Generalitat en indústria i energia i el règim local a l'Estatut (arts. 84, 133, 160); c) si l'Ajuntament pot crear aquest servei i en quins termes.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Estatut 2006 (LO 6/2006): títol preliminar i set títols (drets, institucions, Poder Judicial, competències, relacions, finançament, reforma); competències exclusives, compartides i executives (arts. 110-112)",
+     "weight": 12,
+     "keywords": [
+      [
+       "6/2006"
+      ],
+      [
+       "exclusives"
+      ],
+      [
+       "compartides"
+      ],
+      [
+       "executives"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Indústria i seguretat industrial: competència exclusiva de la Generalitat (art. 139), respectant normativa estatal per raons de seguretat; energia, competència compartida (art. 133)",
+     "weight": 12,
+     "keywords": [
+      [
+       "139"
+      ],
+      [
+       "seguretat industrial"
+      ],
+      [
+       "133"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Règim local: art. 84 garanteix competències pròpies dels municipis (urbanisme, medi ambient, etc.); art. 160 competència exclusiva de la Generalitat en règim local; principi de subsidiarietat",
+     "weight": 11,
+     "keywords": [
+      [
+       "84"
+      ],
+      [
+       "160"
+      ],
+      [
+       "subsidiarietat"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "L'Ajuntament no pot substituir el règim d'inspecció del RITE ni crear un reglament que l'alteri; sí que pot fer campanyes, control en el marc de llicències i convenis de col·laboració amb la Generalitat",
+     "weight": 10,
+     "keywords": [
+      [
+       "rite"
+      ],
+      [
+       "conveni"
+      ],
+      [
+       "no pot"
+      ],
+      [
+       "campanyes"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'ESTATUT D'AUTONOMIA DE CATALUNYA (Llei orgànica 6/2006) té un preàmbul, un TÍTOL PRELIMINAR (Catalunya com a nacionalitat, llengua, símbols) i set títols: I (drets, deures i principis rectors), II (institucions: Parlament, President, Govern, Síndic, etc.), III (poder judicial a Catalunya), IV (competències), V (relacions institucionals), VI (finançament) i VII (reforma). Els arts. 110-112 tipifiquen les COMPETÈNCIES EXCLUSIVES (potestat legislativa, reglamentària i funció executiva íntegres), les COMPARTIDES (la Generalitat desenvolupa les bases estatals) i les EXECUTIVES (execució de la legislació de l'Estat). La STC 31/2010 en va matisar l'abast.\nb) L'art. 139 EAC atribueix a la Generalitat la competència EXCLUSIVA en INDÚSTRIA, inclosa la SEGURETAT de les activitats, instal·lacions i productes industrials, respectant les normes estatals per raons de seguretat i interès militar; l'art. 133, competència COMPARTIDA en ENERGIA. El RITE és normativa estatal i la Generalitat en regula l'aplicació (registre, entitats d'inspecció). En RÈGIM LOCAL, l'art. 160 atribueix a la Generalitat la competència exclusiva en determinats aspectes (relacions entre institucions, competències, formes d'organització) i l'art. 84 garanteix als municipis un nucli de COMPETÈNCIES PRÒPIES (urbanisme, medi ambient, serveis socials, etc.) d'acord amb el principi de SUBSIDIARIETAT.\nc) L'Ajuntament NO POT crear un règim d'inspecció que substitueixi o alteri el del RITE ni aprovar un reglament en matèria de seguretat industrial, perquè és competència de la Generalitat. Sí que pot: controlar les instal·lacions en el marc de les seves llicències i comunicacions d'activitats i d'obres, fer campanyes d'informació i d'eficiència energètica, inspeccionar els seus equipaments, comunicar irregularitats a l'òrgan competent i signar un CONVENI de col·laboració amb la Generalitat per a campanyes d'inspecció o de foment.",
+   "sources": [
+    "EAC2006",
+    "RITE",
+    "LRBRL"
+   ]
+  },
+  {
+   "id": "c2-t4-drets-estatutaris",
+   "theme": 4,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Drets estatutaris i llengua en un procediment municipal",
+   "context": "Una empresa de fora de Catalunya presenta en castellà una sol·licitud de llicència d'activitat a Cornellà i demana que tota la documentació li sigui notificada en castellà. Un veí demana que l'expedient es tramiti en català. A més, un col·lectiu reivindica el dret d'accés a la informació ambiental de l'expedient.",
+   "prompt": "Expliqueu: a) el règim lingüístic de les administracions a Catalunya (art. 6 EAC, art. 3 CE, Llei 1/1998) i la tramitació de l'expedient; b) els drets de les persones davant les administracions reconeguts a l'Estatut (arts. 30-33) i el dret a una bona administració; c) el dret d'accés a la informació ambiental i els seus límits.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Català i castellà oficials; dret d'opció lingüística dels ciutadans: l'Administració ha d'atendre i notificar en la llengua oficial escollida; el català és la llengua pròpia i d'ús normal de l'Administració (art. 6 EAC, art. 3 CE)",
+     "weight": 13,
+     "keywords": [
+      [
+       "oficials"
+      ],
+      [
+       "opcio linguistica",
+       "llengua escollida"
+      ],
+      [
+       "6"
+      ],
+      [
+       "llengua propia"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Tramitació: l'expedient es tramita normalment en català; les comunicacions a l'empresa en castellà si ho demana; procediments amb diversos interessats segons la llengua acordada o traduccions",
+     "weight": 10,
+     "keywords": [
+      [
+       "catala"
+      ],
+      [
+       "castella"
+      ],
+      [
+       "interessats"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Drets estatutaris: dret d'accés als serveis públics i a una bona administració (art. 30), protecció de dades (art. 31), drets lingüístics (arts. 32-33)",
+     "weight": 11,
+     "keywords": [
+      [
+       "30"
+      ],
+      [
+       "bona administracio"
+      ],
+      [
+       "32",
+       "33"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Informació ambiental: Llei 27/2006 i Llei 19/2014; qualsevol persona sense acreditar interès; termini d'un mes; límits taxats (secret industrial, dades personals) interpretats restrictivament",
+     "weight": 11,
+     "keywords": [
+      [
+       "27/2006"
+      ],
+      [
+       "19/2014"
+      ],
+      [
+       "un mes",
+       "1 mes"
+      ],
+      [
+       "limits"
+      ]
+     ]
+    }
+   ],
+   "model": "a) L'art. 3 CE estableix el castellà com a llengua oficial de l'Estat i la cooficialitat de les altres llengües a les comunitats autònomes segons els seus estatuts. L'art. 6 EAC declara el CATALÀ llengua PRÒPIA de Catalunya i, com a tal, la llengua d'ÚS NORMAL i preferent de les administracions; el català i el castellà són OFICIALS i tothom té el dret d'utilitzar-los. Els ciutadans tenen el DRET D'OPCIÓ LINGÜÍSTICA: a ser atesos oralment i per escrit en la llengua oficial que triïn i a rebre les comunicacions i notificacions en aquesta llengua (art. 33 EAC, Llei 1/1998 de política lingüística). Per tant, l'Ajuntament pot tramitar l'expedient en català, però ha de notificar a l'empresa en castellà si ho sol·licita; si hi ha diversos interessats amb opcions diferents, s'han de respectar els drets de cadascun (traduccions).\nb) L'Estatut reconeix, entre els drets en l'àmbit polític i de l'administració, el dret d'ACCÉS en condicions d'igualtat als SERVEIS PÚBLICS i a una BONA ADMINISTRACIÓ: que les administracions tractin els assumptes de manera objectiva i imparcial i en un termini raonable, i a accedir a la informació pública (art. 30); la protecció de DADES personals (art. 31); i els DRETS LINGÜÍSTICS davant les administracions (arts. 32-33). Aquests drets vinculen les administracions locals.\nc) El dret d'accés a la INFORMACIÓ AMBIENTAL es regula per la Llei 27/2006 (Conveni d'Aarhus) i, a Catalunya, per la Llei 19/2014 de transparència: el pot exercir QUALSEVOL PERSONA sense acreditar un interès, i l'Administració ha de resoldre en el termini d'UN MES (ampliable). Els LÍMITS (confidencialitat de dades comercials i industrials, propietat intel·lectual, dades personals, procediments judicials) són TAXATS i s'han d'interpretar de manera RESTRICTIVA, ponderant l'interès públic en la divulgació (especialment si es refereix a emissions); es pot donar accés parcial dissociant les dades protegides.",
+   "sources": [
+    "EAC2006",
+    "CE1978"
+   ]
+  },
+  {
+   "id": "c-t5-normes-ue-municipi",
+   "theme": 5,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Aplicació directa del dret de la Unió Europea en un municipi",
+   "context": "Cornellà licita un contracte de subministrament de vehicles elèctrics per un import superior al llindar comunitari. Una empresa al·lega que els plecs exigeixen una marca concreta i que la Directiva 2014/24/UE ho prohibeix. També hi ha una directiva de qualitat de l'aire encara no transposada en un aspecte concret.",
+   "prompt": "Expliqueu: a) els antecedents i els tractats de la Unió Europea (originaris i de modificació) i els seus objectius; b) les fonts del dret de la UE (reglaments, directives, decisions) i els principis de primacia i d'efecte directe; c) com afecten aquests principis a l'Ajuntament en aquest cas i les vies de reclamació.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Antecedents: CECA (1951), CEE i Euratom (Tractats de Roma, 1957); modificacions: Acta Única (1986), Maastricht (1992, UE), Amsterdam (1997), Niça (2001), Lisboa (2007, TUE i TFUE)",
+     "weight": 12,
+     "keywords": [
+      [
+       "roma"
+      ],
+      [
+       "maastricht"
+      ],
+      [
+       "lisboa"
+      ],
+      [
+       "tfue"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Fonts: dret originari (tractats) i derivat (art. 288 TFUE): reglaments obligatoris i directament aplicables, directives obligatòries quant al resultat que requereixen transposició, decisions obligatòries per als destinataris",
+     "weight": 13,
+     "keywords": [
+      [
+       "288"
+      ],
+      [
+       "reglament"
+      ],
+      [
+       "directiva"
+      ],
+      [
+       "transposicio"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Primacia del dret de la UE sobre el dret intern i efecte directe de les directives no transposades en termini si són clares, precises i incondicionals (efecte vertical, oposable a l'Administració)",
+     "weight": 12,
+     "keywords": [
+      [
+       "primacia"
+      ],
+      [
+       "efecte directe"
+      ],
+      [
+       "clares, precises i incondicionals",
+       "incondicional"
+      ],
+      [
+       "vertical"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Cas: la referència a marca és contrària a la Directiva 2014/24 i a l'art. 126 LCSP si no s'afegeix «o equivalent»; recurs especial en matèria de contractació davant el TCCSP",
+     "weight": 8,
+     "keywords": [
+      [
+       "o equivalent"
+      ],
+      [
+       "126"
+      ],
+      [
+       "recurs especial"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La integració europea comença amb la COMUNITAT EUROPEA DEL CARBÓ I DE L'ACER (Tractat de París, 1951) i els TRACTATS DE ROMA (1957) de la Comunitat Econòmica Europea i l'Euratom (tractats ORIGINARIS). Els tractats de MODIFICACIÓ: l'ACTA ÚNICA EUROPEA (1986, mercat interior), el Tractat de MAASTRICHT (1992, crea la Unió Europea i la unió econòmica i monetària), AMSTERDAM (1997), NIÇA (2001) i LISBOA (2007, en vigor des de 2009), que estructura la Unió en el Tractat de la Unió Europea (TUE) i el Tractat de Funcionament de la UE (TFUE). Objectius (art. 3 TUE): pau i benestar, espai de llibertat, seguretat i justícia, mercat interior, desenvolupament sostenible i protecció del medi ambient, cohesió econòmica, social i territorial. Espanya s'hi va adherir el 1986.\nb) El DRET ORIGINARI són els tractats i la Carta de drets fonamentals; el DRET DERIVAT (art. 288 TFUE): REGLAMENTS, d'abast general, obligatoris en tots els elements i DIRECTAMENT APLICABLES; DIRECTIVES, que obliguen quant al RESULTAT i deixen als estats la forma i els mitjans (TRANSPOSICIÓ en un termini); DECISIONS, obligatòries per als seus destinataris; i recomanacions i dictàmens no vinculants. El TJUE ha establert la PRIMACIA del dret de la Unió sobre el dret intern, que obliga a inaplicar la norma interna contrària, i l'EFECTE DIRECTE de les directives no transposades (o mal transposades) en termini quan els preceptes són CLARS, PRECISOS I INCONDICIONALS, invocables pels particulars davant l'ADMINISTRACIÓ (efecte vertical).\nc) Les administracions locals, com a part de l'Estat, han d'aplicar el dret de la UE i inaplicar la norma interna contrària. En el contracte, l'exigència d'una MARCA concreta vulnera la Directiva 2014/24/UE i l'art. 126 LCSP, que només l'admeten excepcionalment acompanyada de la menció «O EQUIVALENT». L'empresa pot interposar el RECURS ESPECIAL EN MATÈRIA DE CONTRACTACIÓ contra els plecs davant el Tribunal Català de Contractes del Sector Públic. Pel que fa a la directiva no transposada, els seus preceptes clars i incondicionals poden ser invocats davant l'Ajuntament.",
+   "sources": [
+    "LCSP"
+   ]
+  },
+  {
+   "id": "c2-t5-fons-europeus",
+   "theme": 5,
+   "block": 1,
+   "maxPoints": 45,
+   "title": "Gestió d'un projecte finançat amb fons europeus",
+   "context": "Cornellà obté una subvenció del Pla de Recuperació, Transformació i Resiliència (fons Next Generation EU) per rehabilitar energèticament tres escoles. La convocatòria exigeix complir el principi de no causar un perjudici significatiu al medi ambient (DNSH), etiquetatge climàtic, mesures antifrau i terminis estrictes d'execució.",
+   "prompt": "Expliqueu: a) les institucions de la UE que intervenen en l'aprovació i el control dels fons (Comissió, Consell, Parlament, Tribunal de Comptes) i el pressupost de la Unió; b) les obligacions de l'entitat beneficiària (DNSH, pla antifrau, conflicte d'interessos, publicitat, traçabilitat); c) com s'han d'adaptar els contractes i els riscos d'incompliment.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Institucions: Parlament Europeu i Consell (legislació i pressupost), Comissió (proposta, execució, control), Consell Europeu (impuls), TJUE i Tribunal de Comptes (control); Mecanisme de Recuperació i Resiliència (Reglament 2021/241)",
+     "weight": 12,
+     "keywords": [
+      [
+       "comissio"
+      ],
+      [
+       "parlament europeu"
+      ],
+      [
+       "tribunal de comptes"
+      ],
+      [
+       "2021/241"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Obligacions: principi DNSH, etiquetatge climàtic i digital, pla de mesures antifrau, declaracions d'absència de conflicte d'interessos (DACI), identificació del perceptor final, publicitat amb l'emblema UE (Ordre HFP/1030/2021)",
+     "weight": 14,
+     "keywords": [
+      [
+       "dnsh"
+      ],
+      [
+       "antifrau"
+      ],
+      [
+       "conflicte d'interessos",
+       "daci"
+      ],
+      [
+       "1030/2021"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Contractes: incloure als plecs les obligacions DNSH, de traçabilitat i de cessió de dades, condicions especials d'execució i terminis; tramitació d'urgència si cal (RDL 36/2020)",
+     "weight": 10,
+     "keywords": [
+      [
+       "plecs"
+      ],
+      [
+       "tracabilitat"
+      ],
+      [
+       "36/2020"
+      ],
+      [
+       "condicions especials"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Riscos: reintegrament total o parcial dels fons per incompliment de fites i objectius, del DNSH o per frau; auditories i controls de la IGAE i de la UE",
+     "weight": 9,
+     "keywords": [
+      [
+       "reintegrament"
+      ],
+      [
+       "fites"
+      ],
+      [
+       "auditor",
+       "control"
+      ]
+     ]
+    }
+   ],
+   "model": "a) Les institucions de la UE (art. 13 TUE) són el PARLAMENT EUROPEU, el CONSELL EUROPEU, el CONSELL, la COMISSIÓ EUROPEA, el TRIBUNAL DE JUSTÍCIA, el BANC CENTRAL EUROPEU i el TRIBUNAL DE COMPTES. El PRESSUPOST de la Unió l'aproven el Parlament i el Consell dins del marc financer plurianual; el Next Generation EU, amb el MECANISME DE RECUPERACIÓ I RESILIÈNCIA (Reglament (UE) 2021/241), finança els plans nacionals aprovats pel Consell a proposta de la Comissió, que en controla l'execució per FITES I OBJECTIUS; el Tribunal de Comptes Europeu i l'OLAF (antifrau) en fan el control.\nb) Com a entitat executora, l'Ajuntament ha de complir l'Ordre HFP/1030/2021 i la normativa del PRTR: garantir el principi de NO CAUSAR UN PERJUDICI SIGNIFICATIU al medi ambient (DNSH) en totes les actuacions, aplicar l'ETIQUETATGE CLIMÀTIC, aprovar un PLA DE MESURES ANTIFRAU (prevenció, detecció, correcció i persecució del frau, la corrupció i els conflictes d'interessos), signar les DECLARACIONS D'ABSÈNCIA DE CONFLICTE D'INTERESSOS (DACI) per part dels qui intervenen en els procediments, identificar els perceptors finals (contractistes i subcontractistes), fer PUBLICITAT amb l'emblema de la UE i el lema del finançament, i garantir la TRAÇABILITAT i la conservació de la documentació.\nc) Els plecs dels contractes han d'incloure les obligacions DNSH (gestió de residus de construcció, eficiència dels materials), les de traçabilitat i cessió de dades a efectes de control, les DACI del contractista, condicions especials d'execució i terminis compatibles amb les fites; el RDL 36/2020 preveu mesures d'agilització (tramitació d'urgència). L'incompliment de les FITES i OBJECTIUS, del principi DNSH o la detecció de frau pot comportar el REINTEGRAMENT total o parcial dels fons. L'Ajuntament està sotmès als controls de la IGAE, del Tribunal de Comptes i de les institucions europees.",
+   "sources": [
+    "LCSP",
+    "L38_2003"
+   ]
+  },
+  {
+   "id": "c-t6-autonomia-local",
+   "theme": 6,
+   "block": 2,
+   "maxPoints": 45,
+   "title": "Garantia de l'autonomia local davant una llei",
+   "context": "Una llei autonòmica sectorial atribueix a la Generalitat l'atorgament de totes les autoritzacions d'obres en equipaments esportius, fins i tot els municipals, i obliga els ajuntaments a assumir el manteniment sense finançament. Cornellà considera que vulnera l'autonomia local.",
+   "prompt": "Expliqueu: a) els principis constitucionals del règim local i el concepte d'autonomia local (arts. 137, 140 i 142 CE, Carta Europea d'Autonomia Local); b) el marc normatiu (LRBRL, TRLMRLC) i el sistema de competències municipals (pròpies, delegades i altres); c) les vies de defensa de l'autonomia local (conflicte en defensa de l'autonomia local).",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Autonomia local com a garantia institucional: dret i capacitat efectiva de regular i gestionar els assumptes públics (Carta Europea d'Autonomia Local, 1985); arts. 137, 140 i suficiència financera (art. 142)",
+     "weight": 13,
+     "keywords": [
+      [
+       "garantia institucional"
+      ],
+      [
+       "carta europea"
+      ],
+      [
+       "142"
+      ],
+      [
+       "suficiencia financera"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Marc normatiu: LRBRL (bàsica, art. 149.1.18), TRLMRLC (Decret legislatiu 2/2003) i lleis sectorials; competències pròpies (arts. 25-26), delegades (art. 27) i altres sense duplicitats i amb sostenibilitat (art. 7.4)",
+     "weight": 12,
+     "keywords": [
+      [
+       "lrbrl"
+      ],
+      [
+       "2/2003"
+      ],
+      [
+       "25"
+      ],
+      [
+       "27"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "Les lleis sectorials que atribueixen competències han de respectar l'autonomia local i preveure els recursos necessaris (art. 25.3-5 LRBRL); no poden buidar el nucli de competències",
+     "weight": 10,
+     "keywords": [
+      [
+       "25.3",
+       "25.5",
+       "recursos"
+      ],
+      [
+       "nucli"
+      ],
+      [
+       "llei sectorial"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Conflicte en defensa de l'autonomia local davant el TC (LOTC arts. 75 bis i ss.): municipis que representin 1/7 dels existents i 1/6 de la població, dictamen previ del Consell de Garanties Estatutàries",
+     "weight": 10,
+     "keywords": [
+      [
+       "conflicte en defensa de l'autonomia local"
+      ],
+      [
+       "1/7",
+       "setena"
+      ],
+      [
+       "1/6",
+       "sisena"
+      ],
+      [
+       "tc"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La CE garanteix l'AUTONOMIA dels municipis per a la gestió dels seus interessos (arts. 137 i 140) i la SUFICIÈNCIA FINANCERA de les hisendes locals (art. 142). El TC l'ha configurat com una GARANTIA INSTITUCIONAL: el legislador no pot eliminar la institució ni buidar-la d'un nucli de competències recognoscible. La CARTA EUROPEA D'AUTONOMIA LOCAL (1985, ratificada per Espanya) la defineix com el dret i la capacitat efectiva de les col·lectivitats locals de regular i gestionar, sota la seva responsabilitat i en profit de la població, una part important dels afers públics, amb els principis de subsidiarietat i de suficiència de recursos.\nb) El règim local es regula per la LRBRL (Llei 7/1985), dictada a l'empara de l'art. 149.1.18 CE (bases del règim jurídic de les administracions), pel TRLMRLC de Catalunya (Decret legislatiu 2/2003), per la legislació sectorial i per les ordenances. Els municipis tenen COMPETÈNCIES PRÒPIES (art. 25 LRBRL, en les matèries que determinin les lleis, i art. 26, serveis mínims obligatoris segons la població), DELEGADES (art. 27) i poden exercir-ne d'altres diferents si no posen en risc la sostenibilitat financera ni hi ha duplicitat (art. 7.4). L'art. 25.3-5 exigeix que les lleis que atribueixen competències avaluïn la conveniència, preveguin la DOTACIÓ DE RECURSOS i evitin duplicitats.\nc) Una llei que retira als ajuntaments el control de les obres dels seus equipaments i els imposa càrregues sense finançament podria vulnerar l'autonomia local. La via específica és el CONFLICTE EN DEFENSA DE L'AUTONOMIA LOCAL davant el TRIBUNAL CONSTITUCIONAL (LOTC, arts. 75 bis i ss.), que poden plantejar els municipis afectats o un nombre de municipis que representin almenys una SETENA PART dels existents en l'àmbit de la norma i una SISENA PART de la població, en el termini de tres mesos, previ dictamen del Consell de Garanties Estatutàries. També es pot instar el recurs d'inconstitucionalitat pels legitimats i, contra els reglaments, el recurs contenciós.",
+   "sources": [
+    "CE1978",
+    "LRBRL",
+    "DL2_2003"
+   ]
+  },
+  {
+   "id": "c2-t6-relacions-interadministratives",
+   "theme": 6,
+   "block": 2,
+   "maxPoints": 45,
+   "title": "Requeriment de la Generalitat contra un acord municipal",
+   "context": "El ple de l'Ajuntament de Cornellà aprova un acord que atorga una llicència d'obres d'un equipament esportiu en sòl no urbanitzable sense l'informe preceptiu de la Generalitat. La Generalitat considera que l'acord infringeix l'ordenament i vol actuar.",
+   "prompt": "Expliqueu: a) els principis de les relacions entre les administracions local, autonòmica i estatal (col·laboració, cooperació, coordinació, informació) en la LRBRL; b) el procediment d'impugnació dels actes locals per l'Estat o la comunitat autònoma (arts. 65-67 LRBRL); c) la suspensió d'acords que atemptin greument contra l'interès general d'Espanya i la impossibilitat de controls d'oportunitat.",
+   "criteria": [
+    {
+     "id": "c1",
+     "label": "Relacions: lleialtat institucional, informació mútua, col·laboració i cooperació; coordinació per llei quan les activitats excedeixen l'interès local (arts. 10, 55-59 LRBRL)",
+     "weight": 11,
+     "keywords": [
+      [
+       "col·laboracio",
+       "colaboracio"
+      ],
+      [
+       "coordinacio"
+      ],
+      [
+       "55"
+      ],
+      [
+       "informacio"
+      ]
+     ]
+    },
+    {
+     "id": "c2",
+     "label": "Impugnació (art. 65): requeriment motivat a l'ens local en 15 dies hàbils des de la recepció de la comunicació de l'acord perquè l'anul·li en un mes; després recurs contenciós en 2 mesos",
+     "weight": 14,
+     "keywords": [
+      [
+       "65"
+      ],
+      [
+       "requeriment"
+      ],
+      [
+       "15 dies"
+      ],
+      [
+       "un mes"
+      ]
+     ]
+    },
+    {
+     "id": "c3",
+     "label": "També es pot impugnar directament davant la jurisdicció contenciosa (art. 66) quan s'envaeixin competències; deure dels ens locals de remetre còpia dels actes (art. 56)",
+     "weight": 10,
+     "keywords": [
+      [
+       "66"
+      ],
+      [
+       "56"
+      ],
+      [
+       "impugnacio directa",
+       "directament"
+      ]
+     ]
+    },
+    {
+     "id": "c4",
+     "label": "Suspensió per atemptat greu a l'interès general d'Espanya (art. 67, delegat del Govern); no hi ha controls d'oportunitat ni tutela, només de legalitat",
+     "weight": 10,
+     "keywords": [
+      [
+       "67"
+      ],
+      [
+       "interes general d'espanya"
+      ],
+      [
+       "legalitat"
+      ],
+      [
+       "oportunitat"
+      ]
+     ]
+    }
+   ],
+   "model": "a) La LRBRL estableix que les relacions entre administracions s'ajusten als principis de LLEIALTAT institucional, INFORMACIÓ mútua, COL·LABORACIÓ, COOPERACIÓ i COORDINACIÓ (arts. 10 i 55). Per efectivitat de la coordinació i l'eficàcia, les administracions han de respectar l'exercici legítim de les competències de les altres, ponderar els interessos públics implicats i facilitar-se informació; l'Estat i les comunitats autònomes poden COORDINAR per llei l'activitat local quan excedeixi l'interès propi (art. 59). Els ens locals han de REMETRE a l'Administració de l'Estat i a la de la comunitat autònoma còpia o extracte dels actes i acords (art. 56).\nb) L'art. 65 LRBRL regula la IMPUGNACIÓ per infracció de l'ordenament: l'Administració de l'Estat o de la comunitat autònoma pot REQUERIR l'ens local, de manera motivada i amb expressió de la normativa vulnerada, en el termini de QUINZE DIES HÀBILS des de la recepció de la comunicació de l'acord, perquè l'anul·li en el termini màxim d'UN MES. Si l'ens local no atén el requeriment, es pot impugnar davant la jurisdicció CONTENCIOSA ADMINISTRATIVA dins del termini de DOS MESOS. Alternativament, es pot impugnar directament sense requeriment previ (art. 65.4) i, quan l'acte envaeix competències, a l'empara de l'art. 66. En aquest cas, la Generalitat pot requerir l'Ajuntament i, si no anul·la la llicència, recórrer i demanar la suspensió cautelar.\nc) L'art. 67 permet al DELEGAT DEL GOVERN suspendre els actes i acords dels ens locals que ATEMPTIN GREUMENT CONTRA L'INTERÈS GENERAL D'ESPANYA, impugnant-los en deu dies davant la jurisdicció contenciosa. Fora d'aquests supòsits, no hi ha CONTROLS D'OPORTUNITAT ni de tutela sobre els ens locals: el control és de LEGALITAT i correspon als tribunals, com a conseqüència de l'autonomia local.",
+   "sources": [
+    "LRBRL",
+    "LJCA",
+    "TRLUC"
+   ]
   }
  ]
 }
