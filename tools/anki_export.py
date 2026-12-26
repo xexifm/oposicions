@@ -5,7 +5,8 @@
 Sortida: anki/<muni>.apkg  (cal `pip install genanki`)
 
 - Dues branques, amb un subdeck per tema dins d'un deck per bloc:
-    <Oposició>::1 Xifres i conceptes::<Bloc>::<Tema>   (fitxes de buits de data/<muni>/fitxes.json)
+    <Oposició>::1 Xifres i conceptes::<Bloc>::<Tema>   (fitxes de conceptes de
+        data/<muni>/conceptes.json i fitxes de buits de data/<muni>/fitxes.json)
     <Oposició>::2 Preguntes de l'app::<Bloc>::<Tema>   (una nota per pregunta del banc)
 - Cada pregunta del banc és una nota (anvers: enunciat; revers: resposta,
   explicació i font). Les preguntes que només tenen sentit amb les opcions
@@ -13,7 +14,7 @@ Sortida: anki/<muni>.apkg  (cal `pip install genanki`)
 - Les notes tenen un GUID estable (derivat de l'id de la pregunta): si es torna
   a generar i importar el paquet, Anki actualitza les targetes sense perdre
   l'historial de repàs.
-- Etiquetes: tema::T101, bloc::B06, norma::<CLAU> per filtrar repassos.
+- Etiquetes: tema::T101, bloc::B06, norma::<CLAU>, conceptes, xifres, preguntes.
 """
 import html
 import json
@@ -83,6 +84,21 @@ CLOZE = genanki.Model(
     sort_field_index=3,
 )
 
+CONCEPT_ID = 1734567003
+
+CONCEPT = genanki.Model(
+    CONCEPT_ID, 'Oposicions · concepte',
+    fields=[{'name': n} for n in ('Pregunta', 'Resposta', 'Font', 'Tema', 'Id')],
+    templates=[{
+        'name': 'Concepte',
+        'qfmt': '<div class="tema">{{Tema}}</div><div class="q">{{Pregunta}}</div>',
+        'afmt': '{{FrontSide}}<hr id="answer"><div class="ans">{{Resposta}}</div>'
+                '{{#Font}}<div class="font">{{Font}}</div>{{/Font}}',
+    }],
+    css=CSS,
+    sort_field_index=4,
+)
+
 
 def esc(s):
     return html.escape(s, quote=False)
@@ -114,6 +130,19 @@ def main(muni):
                                        f"{top}::2 Preguntes de l'app::{sub}")
         fdecks[t['num']] = genanki.Deck(DECK_BASE + 1000 + t['num'],
                                         f"{top}::1 Xifres i conceptes::{sub}")
+
+    cpath = os.path.join(base, 'conceptes.json')
+    conceptes = json.load(open(cpath))['cards'] if os.path.exists(cpath) else []
+    for c in conceptes:
+        t = themes[c['theme']]
+        tags = [f"tema::{theme_code(c['theme'])}", f"bloc::B{int(t['block']):02d}", 'conceptes']
+        fdecks[c['theme']].add_note(genanki.Note(
+            model=CONCEPT,
+            fields=[esc(c['front']), esc(c['back']), esc(c.get('source', '')),
+                    esc(f"{theme_code(c['theme'])} · {short(t['title'], 90)}"), c['id']],
+            tags=tags,
+            guid=genanki.guid_for(muni, c['id']),
+        ))
 
     fpath = os.path.join(base, 'fitxes.json')
     fitxes = json.load(open(fpath))['fitxes'] if os.path.exists(fpath) else []
@@ -156,7 +185,8 @@ def main(muni):
     os.makedirs(out_dir, exist_ok=True)
     out = os.path.join(out_dir, f'{muni}.apkg')
     genanki.Package(list(fdecks.values()) + list(decks.values())).write_to_file(out)
-    print(out, len(fitxes), 'fitxes de buits,', len(qs), 'preguntes,', len(decks), 'temes')
+    print(out, len(conceptes), 'conceptes,', len(fitxes), 'fitxes de buits,',
+          len(qs), 'preguntes,', len(decks), 'temes')
 
 
 if __name__ == '__main__':
