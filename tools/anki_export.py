@@ -4,7 +4,9 @@
 Ús:  python3 tools/anki_export.py cornella
 Sortida: anki/<muni>.apkg  (cal `pip install genanki`)
 
-- Un subdeck per tema, dins d'un deck per bloc:  <Oposició>::<Bloc>::<Tema>
+- Dues branques, amb un subdeck per tema dins d'un deck per bloc:
+    <Oposició>::1 Xifres i conceptes::<Bloc>::<Tema>   (fitxes de buits de data/<muni>/fitxes.json)
+    <Oposició>::2 Preguntes de l'app::<Bloc>::<Tema>   (una nota per pregunta del banc)
 - Cada pregunta del banc és una nota (anvers: enunciat; revers: resposta,
   explicació i font). Les preguntes que només tenen sentit amb les opcions
   («quina d'aquestes…», «NO», «FALSA»…) mostren les opcions a l'anvers.
@@ -65,6 +67,22 @@ MODEL = genanki.Model(
     sort_field_index=6,
 )
 
+CLOZE_ID = 1734567002
+
+CLOZE = genanki.Model(
+    CLOZE_ID, 'Oposicions · xifra clau',
+    model_type=genanki.Model.CLOZE,
+    fields=[{'name': n} for n in ('Text', 'Font', 'Tema', 'Id')],
+    templates=[{
+        'name': 'Buit',
+        'qfmt': '<div class="tema">{{Tema}}</div><div class="q">{{cloze:Text}}</div>',
+        'afmt': '<div class="tema">{{Tema}}</div><div class="q">{{cloze:Text}}</div>'
+                '{{#Font}}<div class="font">{{Font}}</div>{{/Font}}',
+    }],
+    css=CSS + ".cloze { color: #2f7d5b; font-weight: 700; }",
+    sort_field_index=3,
+)
+
 
 def esc(s):
     return html.escape(s, quote=False)
@@ -87,12 +105,28 @@ def main(muni):
     themes = {t['num']: t for t in temari['temari']}
     top = NAMES.get(muni, muni)
 
-    decks = {}
+    decks, fdecks = {}, {}
     for t in temari['temari']:
         b = str(t['block'])
-        name = (f"{top}::B{int(b):02d} {blocks[b]}::"
-                f"{theme_code(t['num'])} {short(t['title'])}")
-        decks[t['num']] = genanki.Deck(DECK_BASE + t['num'], name)
+        sub = (f"B{int(b):02d} {blocks[b]}::"
+               f"{theme_code(t['num'])} {short(t['title'])}")
+        decks[t['num']] = genanki.Deck(DECK_BASE + t['num'],
+                                       f"{top}::2 Preguntes de l'app::{sub}")
+        fdecks[t['num']] = genanki.Deck(DECK_BASE + 1000 + t['num'],
+                                        f"{top}::1 Xifres i conceptes::{sub}")
+
+    fpath = os.path.join(base, 'fitxes.json')
+    fitxes = json.load(open(fpath))['fitxes'] if os.path.exists(fpath) else []
+    for f in fitxes:
+        t = themes[f['theme']]
+        tags = [f"tema::{theme_code(f['theme'])}", f"bloc::B{int(t['block']):02d}", 'xifres']
+        fdecks[f['theme']].add_note(genanki.Note(
+            model=CLOZE,
+            fields=[esc(f['text']), esc(f.get('source', '')),
+                    esc(f"{theme_code(f['theme'])} · {short(t['title'], 90)}"), f['id']],
+            tags=tags,
+            guid=genanki.guid_for(muni, f['id']),
+        ))
 
     letters = 'ABCD'
     for q in qs:
@@ -104,7 +138,7 @@ def main(muni):
                 f'<li>{esc(o)}</li>' for o in q['options']) + '</ol>'
             correct = f"{letters[q['correct']]}) {correct}"
         font = ' · '.join(x for x in (q.get('article'), q.get('source')) if x)
-        tags = [f"tema::{theme_code(q['theme'])}", f"bloc::B{int(q['block']):02d}"]
+        tags = [f"tema::{theme_code(q['theme'])}", f"bloc::B{int(q['block']):02d}", 'preguntes']
         if q.get('source'):
             tags.append('norma::' + re.sub(r'\W', '_', q['source']))
         note = genanki.Note(
@@ -121,8 +155,8 @@ def main(muni):
     out_dir = os.path.join(ROOT, 'anki')
     os.makedirs(out_dir, exist_ok=True)
     out = os.path.join(out_dir, f'{muni}.apkg')
-    genanki.Package(list(decks.values())).write_to_file(out)
-    print(out, len(qs), 'targetes,', len(decks), 'temes')
+    genanki.Package(list(fdecks.values()) + list(decks.values())).write_to_file(out)
+    print(out, len(fitxes), 'fitxes de buits,', len(qs), 'preguntes,', len(decks), 'temes')
 
 
 if __name__ == '__main__':
