@@ -1,0 +1,1854 @@
+{
+ "_meta": {
+  "info": "Casos pràctics amb preguntes tancades (format de l'exercici 2 de les bases de Cornellà, BOPB 18-12-2026). Material no oficial: contrasta-ho amb la normativa vigent."
+ },
+ "cases": [
+  {
+   "id": "CT01",
+   "title": "Bar musical en la planta baixa d'un edifici d'habitatges",
+   "themes": [
+    154,
+    159,
+    160,
+    116,
+    118,
+    122,
+    171
+   ],
+   "minutes": 60,
+   "context": [
+    "L'empresa Nits del Llobregat SL vol obrir a Cornellà un bar musical amb música en directe els caps de setmana, en un local de 350 m² construïts situat a la planta baixa d'un edifici d'habitatges. L'aforament previst és de 300 persones, l'activitat és permanent i el local no té cap llicència anterior.",
+    "Dades del projecte: potència elèctrica prevista de 45 kW; nivell d'emissió de la música en directe de 95 dB(A); sortida única a un carrer de 10 m d'amplada; recorregut d'evacuació més desfavorable de 28 m; cuina amb aparells de 18 kW; la vorera davant del local es vol ocupar amb una terrassa de 8 taules.",
+    "Com a enginyer/a d'activitats has d'emetre l'informe tècnic sobre la sol·licitud i, un cop en funcionament, atendre una denúncia veïnal per soroll."
+   ],
+   "questions": [
+    {
+     "q": "Quin títol habilitant requereix l'obertura d'aquest bar musical segons la Llei 11/2009?",
+     "options": [
+      "Llicència municipal d'establiment permanent no desmuntable",
+      "Comunicació prèvia d'activitat innòcua presentada a la finestreta única",
+      "Autorització de la Generalitat per a espectacles de caràcter extraordinari",
+      "Declaració responsable d'obertura, perquè l'aforament no arriba a 500 persones"
+     ],
+     "correct": 0,
+     "explain": "Els establiments oberts al públic d'espectacles i activitats recreatives de caràcter PERMANENT NO DESMUNTABLE requereixen LLICÈNCIA MUNICIPAL (arts. 29 i 40 Llei 11/2009). Les activitats extraordinàries són les esporàdiques en espais amb una altra llicència.",
+     "source": "L11_2009",
+     "article": "Arts. 29 i 40",
+     "theme": 154
+    },
+    {
+     "q": "Si l'Ajuntament no resol la sol·licitud de llicència dins del termini, quins efectes té el silenci?",
+     "options": [
+      "Estimatoris: l'activitat es pot obrir sota responsabilitat del titular",
+      "Desestimatoris: la sol·licitud s'entén denegada",
+      "Estimatoris, però només si l'informe de Bombers ha estat favorable",
+      "Cap efecte fins que el titular presenti una denúncia de mora"
+     ],
+     "correct": 1,
+     "explain": "L'art. 33.2 de la Llei 11/2009 estableix que la falta de resolució expressa dins dels terminis té EFECTES DENEGATORIS de la sol·licitud, a diferència del silenci positiu general de l'art. 24 de la Llei 39/2015.",
+     "source": "L11_2009",
+     "article": "Art. 33.2",
+     "theme": 154
+    },
+    {
+     "q": "Quina és l'ocupació de càlcul per a l'evacuació si el projecte justifica 300 persones d'aforament en zona de públic dret?",
+     "options": [
+      "Sempre 1 persona per cada 10 m² construïts, és a dir 35 persones",
+      "La que indiqui el titular, perquè el DB SI no s'aplica a locals existents",
+      "L'aforament de la llicència, limitat per la densitat del DB SI 3",
+      "La meitat de l'aforament, perquè només s'omple els caps de setmana"
+     ],
+     "correct": 2,
+     "explain": "El DB SI 3 (taula 2.1) fixa densitats d'ocupació per a zones de públic dret en bars i locals d'oci (de l'ordre de 1 persona/m² o 0,5 m²/persona en zones de públic dret). L'aforament de la llicència no pot superar l'ocupació que admeten l'evacuació i el càlcul del DB SI.",
+     "source": "CTE",
+     "article": "DB SI 3, taula 2.1",
+     "theme": 116
+    },
+    {
+     "q": "Amb 300 persones i un recorregut de 28 m, és suficient una sola sortida de recinte?",
+     "options": [
+      "Sí: una sola sortida s'admet fins a 500 persones si dona a un carrer ample",
+      "Sí: el límit de 25 m només s'aplica a edificis d'ús residencial",
+      "No: cal una sortida per cada 50 persones d'aforament previst",
+      "No: una sortida única només val fins a 100 persones i 25 m"
+     ],
+     "correct": 3,
+     "explain": "La taula 3.1 del DB SI 3 admet una sola sortida quan l'ocupació no excedeix 100 persones i el recorregut fins a la sortida no supera 25 m (50 m en casos determinats). Amb 300 persones i 28 m cal més d'una sortida.",
+     "source": "CTE",
+     "article": "DB SI 3, taula 3.1",
+     "theme": 116
+    },
+    {
+     "q": "Cal l'informe previ de prevenció d'incendis de la Generalitat per a aquest establiment?",
+     "options": [
+      "Només si l'activitat és a l'annex 1 de la Llei 3/2010",
+      "Sempre, perquè tots els bars musicals requereixen l'informe dels Bombers",
+      "No, perquè la prevenció d'incendis la controla sempre l'Ajuntament",
+      "Només si el local té més de 2.000 m² o una altura superior a 28 m"
+     ],
+     "correct": 0,
+     "explain": "L'art. 22 de la Llei 3/2010 exigeix l'informe previ de prevenció d'incendis per a les activitats de l'annex 1 (segons ús, superfície i ocupació). Si no s'hi inclou, l'Ajuntament verifica el compliment del DB SI en la tramitació.",
+     "source": "L3_2010",
+     "article": "Art. 22 i annex 1",
+     "theme": 118
+    },
+    {
+     "q": "Quina documentació elèctrica requereix la instal·lació del bar segons el REBT?",
+     "options": [
+      "Memòria tècnica de disseny, perquè la potència no arriba a 50 kW",
+      "Projecte, perquè és pública concurrència sense límit",
+      "Cap document, perquè la instal·lació ja existeix a l'edifici",
+      "Projecte només si la potència supera 100 kW per caixa general de protecció"
+     ],
+     "correct": 1,
+     "explain": "La ITC-BT-04 (grup i) exigeix PROJECTE a les instal·lacions de locals de PÚBLICA CONCURRÈNCIA SENSE LÍMIT de potència. A més, la ITC-BT-05 obliga a fer inspecció inicial per organisme de control.",
+     "source": "REBT",
+     "article": "ITC-BT-04 i ITC-BT-05",
+     "theme": 122
+    },
+    {
+     "q": "Amb quina periodicitat s'haurà d'inspeccionar per organisme de control la instal·lació elèctrica?",
+     "options": [
+      "Cada 10 anys, com les zones comunes dels edificis d'habitatges",
+      "Cada 2 anys, perquè és un local amb música en directe",
+      "Cada 5 anys, perquè va requerir inspecció inicial",
+      "No cal inspecció periòdica si es fa el manteniment anual"
+     ],
+     "correct": 2,
+     "explain": "La ITC-BT-05 (ap. 4.2) estableix inspeccions periòdiques CADA 5 ANYS de totes les instal·lacions que van precisar inspecció inicial, com els locals de pública concurrència; cada 10 anys només les comunes d'habitatges de més de 100 kW.",
+     "source": "REBT",
+     "article": "ITC-BT-05 ap. 4.2",
+     "theme": 122
+    },
+    {
+     "q": "Quin element és imprescindible per garantir que la música no superi el nivell autoritzat?",
+     "options": [
+      "Un sonòmetre de classe 2 que el titular llegeix cada nit en tancar",
+      "Un cartell que indiqui el nivell màxim permès a la cabina del discjòquei",
+      "Una assegurança que cobreixi les molèsties per soroll als veïns",
+      "Un limitador-enregistrador de so precintat i programat"
+     ],
+     "correct": 3,
+     "explain": "En activitats musicals, les ordenances i la Llei 16/2002 exigeixen un LIMITADOR-ENREGISTRADOR de so, precintat i programat amb el nivell de disseny de l'estudi d'impacte acústic, que registri l'historial de nivells.",
+     "source": "L16_2002",
+     "article": "Llei 16/2002 i ordenança",
+     "theme": 160
+    },
+    {
+     "q": "Si l'emissió és de 95 dB(A) i l'objectiu a l'interior dels dormitoris de nit és de l'ordre de 25 dB(A), quin aïllament aproximat cal?",
+     "options": [
+      "Un aïllament a soroll aeri d'uns 70 dB(A)",
+      "Un aïllament d'uns 25 dB(A), que és el valor límit nocturn",
+      "Un aïllament de 50 dB(A), el mínim del DB HR entre unitats d'ús",
+      "No cal aïllament si la música s'atura abans de les 23 hores"
+     ],
+     "correct": 0,
+     "explain": "L'aïllament necessari és aproximadament la diferència entre l'emissió i l'objectiu: 95 − 25 = 70 dB(A). El mínim del DB HR entre unitats d'ús (50 dBA) és insuficient per a una activitat musical: calen sostre i parets flotants i vestíbul acústic.",
+     "source": "L16_2002",
+     "article": "Annex 4 Llei 16/2002 · DB HR",
+     "theme": 160
+    },
+    {
+     "q": "En la mesura de la denúncia, quantes mesures vàlides s'han de fer de cada fase de soroll?",
+     "options": [
+      "Una sola mesura de 15 minuts amb el sonòmetre del titular",
+      "Almenys 3, amb una diferència entre extrems no superior a 3 dB(A)",
+      "Almenys 5, amb una diferència entre extrems no superior a 1 dB(A)",
+      "Les que decideixi el veí denunciant, amb la finestra oberta de bat a bat"
+     ],
+     "correct": 1,
+     "explain": "L'annex 4 de la Llei 16/2002 exigeix com a mínim 3 mesures representatives de cada fase de soroll, vàlides si la diferència entre els valors extrems és menor o igual a 3 dB(A); si no, cal allargar-les.",
+     "source": "L16_2002",
+     "article": "Annex 4",
+     "theme": 160
+    },
+    {
+     "q": "Com es calcula el nivell d'avaluació LAr que es compara amb el valor límit?",
+     "options": [
+      "LAeq,T menys el soroll de fons i menys 3 dB per activitat existent",
+      "El nivell màxim instantani enregistrat durant la mesura",
+      "LAeq,T més les correccions per components tonals, de baixa freqüència i impulsius",
+      "La mitjana dels nivells de dia, vespre i nit de tot l'any"
+     ],
+     "correct": 2,
+     "explain": "L'annex 4 de la Llei 16/2002 defineix LAr = LAeq,T + Kt + Kf + Ki, amb correccions per components tonals (Kt), de baixa freqüència (Kf) i impulsius (Ki).",
+     "source": "L16_2002",
+     "article": "Annex 4",
+     "theme": 160
+    },
+    {
+     "q": "Els tècnics constaten de nit un excés d'aforament que posa en risc el públic. Quina mesura poden adoptar els agents de policia?",
+     "options": [
+      "Cap mesura fins que l'alcalde dicti una resolució de suspensió motivada",
+      "Una multa coercitiva diària fins que l'aforament torni a la normalitat",
+      "Només aixecar acta i proposar la incoació de l'expedient sancionador",
+      "Desallotjar i suspendre, comunicant-ho en 48 hores"
+     ],
+     "correct": 3,
+     "explain": "L'art. 65 de la Llei 11/2009 permet als agents adoptar MESURES PROVISIONALS IMMEDIATES (suspensió, precinte, desallotjament) en urgència; s'han de comunicar en 48 HORES a l'òrgan competent, que les confirma, modifica o revoca en CINC DIES.",
+     "source": "L11_2009",
+     "article": "Art. 65",
+     "theme": 153
+    },
+    {
+     "q": "Com es qualifica l'excés d'aforament que suposa un risc per a la seguretat de les persones?",
+     "options": [
+      "Falta molt greu, multa de 10.001 a 100.000 euros",
+      "Falta greu, sancionable amb multa de 1.001 a 10.000 euros",
+      "Falta lleu, sancionable amb multa de fins a 1.000 euros",
+      "Infracció de la Llei 18/2020 sancionable amb fins a 20.000 euros"
+     ],
+     "correct": 0,
+     "explain": "L'art. 47.c de la Llei 11/2009 qualifica de MOLT GREU excedir l'aforament quan suposa risc per a la seguretat; l'art. 50 la sanciona amb multa de 10.001 a 100.000 € (fins a 200.000 € en reincidència). Sense risc, és greu (art. 48.f).",
+     "source": "L11_2009",
+     "article": "Arts. 47 i 50",
+     "theme": 153
+    },
+    {
+     "q": "Quin títol requereix la terrassa de 8 taules a la vorera?",
+     "options": [
+      "Cap, perquè la terrassa forma part de la llicència del bar musical",
+      "Autorització municipal d'ocupació de la via pública",
+      "Concessió administrativa de domini públic aprovada pel ple",
+      "Comunicació a la Generalitat com a ampliació de l'aforament"
+     ],
+     "correct": 1,
+     "explain": "La terrassa és un ús privatiu temporal del domini públic que no el transforma: requereix AUTORITZACIÓ o llicència municipal d'ocupació, segons l'ordenança, i la taxa per aprofitament especial (art. 20 TRLHL). La concessió és per a usos que transformen el domini públic.",
+     "source": "D336_1988",
+     "article": "Art. 57 Decret 336/1988",
+     "theme": 172
+    },
+    {
+     "q": "La cuina del bar té aparells de 18 kW. Com s'ha de considerar segons el DB SI?",
+     "options": [
+      "És local de risc especial alt perquè hi ha aparells de cocció en un bar",
+      "Requereix extinció automàtica a la campana perquè supera els 10 kW",
+      "No és local de risc especial: no supera els 20 kW",
+      "És local de risc especial mitjà perquè està sota habitatges"
+     ],
+     "correct": 2,
+     "explain": "La taula 2.1 del DB SI 1 considera les cuines locals de risc especial a partir de 20 kW de potència instal·lada (baix 20-30 kW, mitjà 30-50 kW, alt > 50 kW); l'extinció automàtica a la campana s'exigeix per sobre de 50 kW (SI 4).",
+     "source": "CTE",
+     "article": "DB SI 1, taula 2.1",
+     "theme": 116
+    }
+   ]
+  },
+  {
+   "id": "CT02",
+   "title": "Taller de reparació de vehicles amb cabina de pintura",
+   "themes": [
+    151,
+    162,
+    164,
+    156,
+    126,
+    148,
+    171
+   ],
+   "minutes": 60,
+   "context": [
+    "Un taller de reparació i pintura de vehicles vol instal·lar-se a Cornellà en una nau de 900 m² d'un polígon industrial (qualificació urbanística industrial). Disposarà d'una cabina de pintura amb un consum de dissolvents de 6 t/any, un compressor, un elevador i un pont de rentat.",
+    "Generarà anualment uns 4.000 litres d'olis usats, filtres, draps contaminats, envasos de pintura i bateries. Emmagatzemarà 400 litres de dissolvents i pintures (punt d'inflamació de 25 °C) en un armari interior. Les aigües del pont de rentat aniran a la xarxa municipal de clavegueram.",
+    "L'activitat està inclosa a l'annex III de la Llei 20/2009. Has de revisar la comunicació presentada i, mesos després, fer una inspecció de control."
+   ],
+   "questions": [
+    {
+     "q": "Com s'ha de formalitzar la intervenció ambiental d'una activitat de l'annex III?",
+     "options": [
+      "Comunicació un cop acabades les obres, amb projecte i certificació",
+      "Llicència ambiental amb informació pública de 30 dies",
+      "Autorització ambiental de la Generalitat amb declaració d'impacte",
+      "Declaració responsable sense cap documentació tècnica adjunta"
+     ],
+     "correct": 0,
+     "explain": "L'art. 52 de la Llei 20/2009 disposa que la COMUNICACIÓ es formalitza un cop acabades les obres, amb el projecte bàsic amb memòria ambiental i la certificació del tècnic que acredita el compliment. La llicència ambiental és per a l'annex II.",
+     "source": "L20_2009",
+     "article": "Art. 52",
+     "theme": 151
+    },
+    {
+     "q": "Quina documentació addicional exigeix l'Ordenança d'activitats de Cornellà a les activitats de l'annex III?",
+     "options": [
+      "Informe previ preceptiu de l'òrgan tècnic ambiental municipal",
+      "Certificació favorable d'una entitat de control ambiental",
+      "Autorització prèvia de l'Agència de Residus de Catalunya",
+      "Cap, n'hi ha prou amb el certificat del tècnic redactor"
+     ],
+     "correct": 1,
+     "explain": "L'Ordenança d'activitats de Cornellà (art. 7) exigeix que la comunicació d'inici o de modificació substancial de les activitats de l'annex III vagi acompanyada d'una CERTIFICACIÓ TÈCNICA FAVORABLE d'una ENTITAT DE CONTROL ambiental.",
+     "source": "ORDACTCORN",
+     "article": "Art. 7",
+     "theme": 171
+    },
+    {
+     "q": "Amb quina periodicitat s'han de fer els controls periòdics d'aquesta activitat segons l'ordenança municipal?",
+     "options": [
+      "Cada quatre anys, com les activitats de l'annex I.2",
+      "Cada sis anys, com les activitats de l'annex II",
+      "Cada vuit anys, si no hi ha un termini menor",
+      "No en requereix, perquè és una activitat de l'annex III"
+     ],
+     "correct": 2,
+     "explain": "L'Ordenança d'activitats de Cornellà fixa controls periòdics CADA VUIT ANYS per a les activitats de l'annex III, per comprovar emissions (sorolls, vibracions, atmosfera, aigua, residus), si no hi ha un termini menor. La Llei 20/2009 fixa 4 anys (I.2) i 6 anys (II).",
+     "source": "ORDACTCORN",
+     "article": "Ordenança d'activitats",
+     "theme": 171
+    },
+    {
+     "q": "Què s'ha d'adjuntar a l'inici de l'activitat pel que fa a les instal·lacions (compressor, elèctrica, PCI)?",
+     "options": [
+      "Només el butlletí elèctric signat per l'instal·lador",
+      "Un certificat de l'Ajuntament que les instal·lacions funcionen",
+      "Les factures de compra dels equips i les seves garanties",
+      "Les inscripcions al RITSIC de totes les instal·lacions"
+     ],
+     "correct": 3,
+     "explain": "L'art. 4 de l'Ordenança d'activitats de Cornellà obliga a adjuntar les INSCRIPCIONS al RITSIC (Registre d'instal·lacions tècniques de seguretat industrial de Catalunya) de totes les instal·lacions de l'activitat i les inspeccions inicials o periòdiques exigides.",
+     "source": "ORDACTCORN",
+     "article": "Art. 4",
+     "theme": 171
+    },
+    {
+     "q": "Quina norma regula les emissions de COV de la cabina de pintura quan se superen els llindars de consum de dissolvents?",
+     "options": [
+      "El RD 117/2003 de compostos orgànics volàtils",
+      "El RD 1367/2007 de zonificació acústica",
+      "El RD 9/2005 de sòls potencialment contaminats",
+      "El RD 656/2017 d'emmagatzematge de productes químics"
+     ],
+     "correct": 0,
+     "explain": "El RD 117/2003 limita les emissions de COV en determinades activitats amb dissolvents (com el recobriment de vehicles) quan se superen els llindars de consum; obliga a complir valors límit o un sistema de reducció i un pla de gestió de dissolvents.",
+     "source": "RD100_2011",
+     "article": "RD 117/2003",
+     "theme": 162
+    },
+    {
+     "q": "La cabina és un focus d'una activitat potencialment contaminadora de l'atmosfera del grup C. Quin règim té?",
+     "options": [
+      "Autorització administrativa prèvia de la comunitat autònoma",
+      "Notificació a l'òrgan competent de la comunitat autònoma",
+      "Cap, perquè els grups C estan exempts de tot control",
+      "Llicència municipal específica d'emissions atmosfèriques"
+     ],
+     "correct": 1,
+     "explain": "Segons l'art. 13.3 de la Llei 34/2007 i l'art. 5 del RD 100/2011, les instal·lacions amb activitats del grup C es sotmeten a NOTIFICACIÓ; les dels grups A i B, a AUTORITZACIÓ. A Catalunya s'integra en la intervenció ambiental de la Llei 20/2009.",
+     "source": "RD100_2011",
+     "article": "Art. 5 RD 100/2011",
+     "theme": 162
+    },
+    {
+     "q": "Quant temps pot emmagatzemar el taller els seus residus perillosos (olis, draps, envasos)?",
+     "options": [
+      "Un màxim de dos anys",
+      "Fins que s'omplin els contenidors",
+      "Un màxim de sis mesos",
+      "Un màxim d'un any"
+     ],
+     "correct": 2,
+     "explain": "L'art. 21 de la Llei 7/2022 limita l'emmagatzematge de residus perillosos pel productor a SIS MESOS; els no perillosos, dos anys si es destinen a valorització i un any si es destinen a eliminació.",
+     "source": "L7_2022",
+     "article": "Art. 21",
+     "theme": 164
+    },
+    {
+     "q": "Com s'han d'identificar els envasos de residus perillosos emmagatzemats?",
+     "options": [
+      "Amb el nom comercial del producte que contenien",
+      "Només amb un color diferent per a cada residu",
+      "No cal si el gestor els recull cada mes",
+      "Etiquetats amb el codi LER, la data i els pictogrames"
+     ],
+     "correct": 3,
+     "explain": "Els residus perillosos s'han d'envasar i ETIQUETAR amb el codi LER, el nom i l'adreça del productor, la data d'inici de l'emmagatzematge i els PICTOGRAMES de perill, i emmagatzemar-se separats (art. 21 Llei 7/2022).",
+     "source": "L7_2022",
+     "article": "Art. 21",
+     "theme": 164
+    },
+    {
+     "q": "Què cal per traslladar els olis usats fins al gestor?",
+     "options": [
+      "Contracte de tractament i document d'identificació",
+      "Una factura del gestor amb el pes aproximat del residu",
+      "L'autorització prèvia de l'Ajuntament per a cada trasllat",
+      "Res, si el transport el fa el mateix taller amb el seu vehicle"
+     ],
+     "correct": 0,
+     "explain": "El RD 553/2020 regula el trasllat de residus a l'interior de l'Estat: cal CONTRACTE DE TRACTAMENT amb el gestor, notificació prèvia quan escaigui i el DOCUMENT D'IDENTIFICACIÓ electrònic que acompanya el residu.",
+     "source": "L7_2022",
+     "article": "RD 553/2020",
+     "theme": 164
+    },
+    {
+     "q": "Els 400 litres de dissolvents de classe B1 en un armari interior: quina documentació requereixen segons la ITC MIE APQ-1?",
+     "options": [
+      "Memòria, perquè no arriben als 3.000 litres",
+      "Projecte, perquè superen els 300 litres en interior",
+      "Cap, perquè estan per sota del llindar d'exclusió",
+      "Memòria, perquè l'armari és protegit"
+     ],
+     "correct": 1,
+     "explain": "L'art. 7 de la ITC MIE APQ-1 permet substituir el projecte per una memòria en emmagatzematges de classe B inferiors a 300 litres en interior (500 en exterior). Amb 400 litres en interior cal PROJECTE i comunicació de posada en servei.",
+     "source": "RD656_2017",
+     "article": "Art. 7 ITC MIE APQ-1",
+     "theme": 156
+    },
+    {
+     "q": "Quina subclasse són els dissolvents amb un punt d'inflamació de 25 °C?",
+     "options": [
+      "B2, perquè és inferior a 55 °C",
+      "C, perquè és inferior a 100 °C",
+      "B1, perquè és inferior a 38 °C",
+      "A, perquè són productes liquats"
+     ],
+     "correct": 2,
+     "explain": "La ITC MIE APQ-1 classifica com a CLASSE B els productes amb punt d'inflamació inferior a 55 °C: subclasse B1 si és inferior a 38 °C i B2 entre 38 i 55 °C. La classe C és entre 55 i 100 °C.",
+     "source": "RD656_2017",
+     "article": "ITC MIE APQ-1",
+     "theme": 156
+    },
+    {
+     "q": "La zona de la cabina de pintura és un emplaçament amb risc d'explosió. Qui en fa la classificació de zones?",
+     "options": [
+      "L'Ajuntament, en la resolució de la llicència",
+      "La companyia distribuïdora d'electricitat",
+      "L'empresa instal·ladora després de muntar-la",
+      "El projectista, amb la norma UNE-EN 60079-10"
+     ],
+     "correct": 3,
+     "explain": "La ITC-BT-29 encarrega la CLASSIFICACIÓ dels emplaçaments amb risc d'incendi o explosió (zones 0, 1 i 2 per a gasos i vapors) al PROJECTISTA, amb els criteris de la UNE-EN 60079-10. Els equips han de tenir la categoria ATEX adequada.",
+     "source": "REBT",
+     "article": "ITC-BT-29",
+     "theme": 126
+    },
+    {
+     "q": "Els locals amb risc d'incendi o explosió de classe I requereixen projecte elèctric?",
+     "options": [
+      "Sí, sense límit de potència",
+      "Només per sobre de 10 kW",
+      "Només per sobre de 50 kW",
+      "No, n'hi ha prou amb memòria"
+     ],
+     "correct": 0,
+     "explain": "La ITC-BT-04 (grup l) exigeix PROJECTE a les instal·lacions de locals amb risc d'incendi o explosió SENSE LÍMIT de potència, excepte els aparcaments. La ITC-BT-05 hi exigeix també inspecció inicial per OC.",
+     "source": "REBT",
+     "article": "ITC-BT-04 grup l",
+     "theme": 126
+    },
+    {
+     "q": "Les aigües del pont de rentat porten olis i greixos. Quin element s'ha d'exigir abans de la connexió al clavegueram?",
+     "options": [
+      "Una fossa sèptica i un pou d'infiltració al terreny",
+      "Un separador d'hidrocarburs i una arqueta de presa de mostres",
+      "Només una reixa per retenir els sòlids més grossos",
+      "Una bomba que impulsi l'aigua directament a la xarxa"
+     ],
+     "correct": 1,
+     "explain": "Per complir els límits d'abocament al sistema públic de sanejament (reglament metropolità d'abocaments i ordenances), cal un SEPARADOR D'HIDROCARBURS i una ARQUETA DE REGISTRE I PRESA DE MOSTRES accessible abans de la connexió.",
+     "source": "CTE",
+     "article": "Reglament metropolità d'abocaments",
+     "theme": 148
+    },
+    {
+     "q": "En la inspecció es detecta que l'activitat ha ampliat la nau amb una segona cabina sense comunicar-ho. Com es qualifica segons la Llei 18/2020?",
+     "options": [
+      "Infracció lleu: canvi no comunicat d'escassa entitat",
+      "No és infracció si el tècnic la certifica a posteriori",
+      "Infracció greu: modificació substancial sense comunicació",
+      "Infracció molt greu en tots els casos, per reincidència"
+     ],
+     "correct": 2,
+     "explain": "L'art. 47.2.c de la Llei 18/2020 qualifica de GREU fer modificacions substancials de les condicions de l'activitat sense presentar la comunicació; es sanciona amb multa de 3.001 a 6.000 € (art. 48), sens perjudici de la normativa ambiental específica.",
+     "source": "L18_2020",
+     "article": "Arts. 47-48",
+     "theme": 153
+    }
+   ]
+  },
+  {
+   "id": "CT03",
+   "title": "Magatzem logístic en una nau industrial",
+   "themes": [
+    119,
+    120,
+    158,
+    121,
+    152,
+    122
+   ],
+   "minutes": 60,
+   "context": [
+    "Una empresa de distribució vol implantar a Cornellà un magatzem logístic en una nau aïllada de 3.000 m² construïts, situada a 2,5 m de la nau veïna d'una altra empresa. Hi haurà un únic sector d'incendi amb prestatgeries de 7 m d'alçada.",
+    "El càlcul del projecte dona una densitat de càrrega de foc ponderada i corregida Qs = 1.500 MJ/m². La nau no té ruixadors i la façana accessible és el 40 % del perímetre. La potència elèctrica prevista és de 120 kW i a la nau hi treballaran 35 persones.",
+    "Has d'informar la comunicació d'inici d'activitat i verificar el compliment del Reglament de seguretat contra incendis en els establiments industrials (RD 164/2025)."
+   ],
+   "questions": [
+    {
+     "q": "Quina configuració té l'establiment segons el RSCIEI?",
+     "options": [
+      "Tipus B: edifici independent a 3 m o menys d'un altre establiment",
+      "Tipus C: edifici aïllat de qualsevol altre establiment",
+      "Tipus A: ocupa parcialment un edifici amb altres usos",
+      "Tipus D: activitat a l'aire lliure sense cobriment"
+     ],
+     "correct": 0,
+     "explain": "Segons l'annex I del RSCIEI, el TIPUS C exigeix una distància de més de 3 m respecte de l'edifici més proper d'altres establiments; amb 2,5 m, l'establiment ocupa totalment un edifici a 3 m o menys d'un altre: TIPUS B.",
+     "source": "RD164_2025",
+     "article": "Annex I, ap. 1.1",
+     "theme": 119
+    },
+    {
+     "q": "Amb Qs = 1.500 MJ/m², quin nivell de risc intrínsec té el sector?",
+     "options": [
+      "Risc baix, nivell 2",
+      "Risc mitjà, nivell 4",
+      "Risc mitjà, nivell 5",
+      "Risc alt, nivell 6"
+     ],
+     "correct": 1,
+     "explain": "La taula 1.3.1 del RSCIEI (RD 164/2025) assigna el nivell MITJÀ 4 a 1.275 < Qs ≤ 1.700 MJ/m²; el mitjà 5 va de 1.700 a 3.400 i l'alt comença a partir de 3.400 MJ/m².",
+     "source": "RD164_2025",
+     "article": "Taula 1.3.1",
+     "theme": 119
+    },
+    {
+     "q": "Quina és la superfície màxima del sector per a tipus B i risc mitjà 4, sense correccions?",
+     "options": [
+      "3.000 m²",
+      "8.000 m²",
+      "6.000 m²",
+      "Sense límit"
+     ],
+     "correct": 2,
+     "explain": "La taula 2.1.1 del RSCIEI fixa per a la configuració TIPUS B i risc mitjà 4 una superfície màxima construïda de 6.000 m² per sector (7.000 per al nivell 3 i 5.000 per al 5). El sector de 3.000 m² compleix.",
+     "source": "RD164_2025",
+     "article": "Taula 2.1.1",
+     "theme": 119
+    },
+    {
+     "q": "La façana accessible és el 40 % del perímetre. Es pot aplicar el factor 1,25 a la superfície màxima?",
+     "options": [
+      "Sí, perquè supera el 25 % del perímetre",
+      "Sí, en tots els establiments de tipus B",
+      "No, només s'aplica amb ruixadors",
+      "No, cal que sigui igual o superior al 50 %"
+     ],
+     "correct": 3,
+     "explain": "La nota 2 de la taula 2.1.1 permet multiplicar per 1,25 la superfície màxima si la façana accessible és igual o superior al 50 % del perímetre. Els ruixadors permeten multiplicar per 2 (nota 3), i les dues correccions es poden sumar (2,5).",
+     "source": "RD164_2025",
+     "article": "Taula 2.1.1, notes 2 i 3",
+     "theme": 119
+    },
+    {
+     "q": "Pot l'empresa presentar una memòria tècnica en lloc de projecte?",
+     "options": [
+      "No: la memòria només val per a menys de 300 m² i risc baix",
+      "Sí, perquè el sector no supera la superfície màxima",
+      "Sí, si la signa un tècnic titulat competent",
+      "No, perquè la memòria només s'admet en tipus C"
+     ],
+     "correct": 0,
+     "explain": "L'art. 10.4 del RSCIEI permet substituir el projecte per una memòria tècnica quan la superfície construïda és inferior a 300 m², tots els sectors són de risc baix i no s'apliquen els arts. 10.3 ni 5.3.",
+     "source": "RD164_2025",
+     "article": "Art. 10.4",
+     "theme": 119
+    },
+    {
+     "q": "Cal acta d'inspecció inicial d'un organisme de control per a la posada en servei?",
+     "options": [
+      "No, només és necessària en el risc alt",
+      "Sí, perquè el risc mitjà suma 1.000 m² o més",
+      "No, n'hi ha prou amb el certificat del tècnic",
+      "Sí, en tots els establiments industrials"
+     ],
+     "correct": 1,
+     "explain": "L'art. 11.1.c del RSCIEI exigeix l'acta d'inspecció inicial d'un organisme de control quan la superfície dels sectors de risc mitjà i alt suma 1.000 m² o més, o quan s'apliquen els arts. 10.3 o 5.3.",
+     "source": "RD164_2025",
+     "article": "Art. 11.1.c",
+     "theme": 119
+    },
+    {
+     "q": "Amb quina periodicitat mínima s'han de fer les inspeccions periòdiques del RSCIEI?",
+     "options": [
+      "Cada deu anys",
+      "Cada dos anys",
+      "Cada cinc anys",
+      "Cada tres anys"
+     ],
+     "correct": 2,
+     "explain": "L'art. 13 del RSCIEI obliga el titular a sol·licitar a un organisme de control la inspecció periòdica, almenys cada 5 anys. Les deficiències significatives s'han d'esmenar en un termini màxim de 6 mesos (art. 15).",
+     "source": "RD164_2025",
+     "article": "Art. 13",
+     "theme": 119
+    },
+    {
+     "q": "Quin coeficient R correspon a un emmagatzematge en prestatgeries de 7 m que afavoreix la propagació ràpida?",
+     "options": [
+      "0,8",
+      "1,0",
+      "2,0",
+      "1,4"
+     ],
+     "correct": 3,
+     "explain": "La taula 1.3.4 del RSCIEI fixa R = 1,4 quan hi ha més probabilitat d'inici o una distribució dels materials que permet una propagació ràpida (emmagatzematges en alçada), i 1,8 si es donen totes dues situacions. 0,8 és per a emmagatzematges baixos i petits.",
+     "source": "RD164_2025",
+     "article": "Taula 1.3.4",
+     "theme": 158
+    },
+    {
+     "q": "Quina és la resistència al foc mínima dels elements separadors amb altres establiments en risc mitjà?",
+     "options": [
+      "EI 180",
+      "EI 60",
+      "EI 120",
+      "EI 240"
+     ],
+     "correct": 0,
+     "explain": "La taula 2.2.1 del RSCIEI fixa la resistència al foc dels elements separadors amb altres establiments: EI 120 en risc baix, EI 180 en risc mitjà i EI 240 en risc alt (REI si són portants).",
+     "source": "RD164_2025",
+     "article": "Taula 2.2.1",
+     "theme": 158
+    },
+    {
+     "q": "Qui ha de fer el manteniment de les instal·lacions de protecció contra incendis de la nau?",
+     "options": [
+      "L'empresa instal·ladora durant tota la vida útil",
+      "Una empresa mantenidora habilitada",
+      "Els Bombers en les seves visites periòdiques",
+      "Qualsevol treballador formalment designat"
+     ],
+     "correct": 1,
+     "explain": "L'art. 14 del RIPCI exigeix que el manteniment el facin EMPRESES MANTENIDORES habilitades, llevat que el titular disposi de mitjans i assegurança i presenti declaració responsable com a mantenidor. Algunes operacions trimestrals les pot fer el titular.",
+     "source": "RD513_2017",
+     "article": "Art. 14",
+     "theme": 120
+    },
+    {
+     "q": "Quina assegurança mínima de responsabilitat civil ha de tenir la mantenidora de PCI?",
+     "options": [
+      "300.000 euros per sinistre",
+      "600.000 euros per sinistre",
+      "800.000 euros per sinistre",
+      "1.500.000 euros per sinistre"
+     ],
+     "correct": 2,
+     "explain": "Els arts. 10 i 15 del RIPCI exigeixen a les empreses instal·ladores i mantenidores una assegurança de responsabilitat civil o garantia equivalent d'almenys 800.000 € per sinistre, a més d'un sistema de gestió de la qualitat certificat.",
+     "source": "RD513_2017",
+     "article": "Arts. 10 i 15",
+     "theme": 120
+    },
+    {
+     "q": "Amb 35 treballadors i aquesta superfície, la nau ha de tenir pla d'autoprotecció segons el Decret 30/2015?",
+     "options": [
+      "Sí, totes les naus de més de 2.000 m² en tenen",
+      "No, els magatzems estan exclosos del decret",
+      "Sí, a partir de 25 treballadors en tots els casos",
+      "Només si l'activitat és en algun epígraf de l'annex I"
+     ],
+     "correct": 3,
+     "explain": "El Decret 30/2015 només obliga a tenir pla d'autoprotecció les activitats de l'annex I (epígrafs A i B), definides per tipus d'activitat, ocupació o característiques. Per a les industrials hi ha criteris com la càrrega de foc (p. ex. ≥ 13.600 MJ/m²).",
+     "source": "D30_2015",
+     "article": "Annex I",
+     "theme": 121
+    },
+    {
+     "q": "Com es tramita l'inici d'activitat del magatzem a l'Ajuntament segons la Llei 18/2020?",
+     "options": [
+      "Comunicació a la FUE amb certificat tècnic o projecte",
+      "Llicència municipal d'obertura amb silenci negatiu",
+      "Declaració responsable sense cap document tècnic",
+      "Autorització prèvia de la Generalitat en matèria d'indústria"
+     ],
+     "correct": 0,
+     "explain": "Els arts. 31 i 32 de la Llei 18/2020 estableixen la COMUNICACIÓ de control posterior per als establiments, tramitada per la Finestreta Única Empresarial, amb un certificat tècnic en model normalitzat i, segons la dimensió, un projecte detallat.",
+     "source": "L18_2020",
+     "article": "Arts. 31-32",
+     "theme": 152
+    },
+    {
+     "q": "Amb 120 kW de potència, la instal·lació elèctrica industrial requereix inspecció inicial per OC?",
+     "options": [
+      "No, perquè no és local de pública concurrència",
+      "Sí, perquè és industrial amb projecte i supera 100 kW",
+      "Sí, a totes les indústries de més de 20 kW",
+      "No, n'hi ha prou amb el certificat de l'instal·lador"
+     ],
+     "correct": 1,
+     "explain": "La ITC-BT-05 (ap. 4.1.a) exigeix inspecció inicial per organisme de control a les instal·lacions industrials que precisen projecte amb una potència instal·lada superior a 100 kW. La ITC-BT-04 hi exigeix projecte a partir de 20 kW.",
+     "source": "REBT",
+     "article": "ITC-BT-05 ap. 4.1",
+     "theme": 122
+    },
+    {
+     "q": "Si l'empresa amplia el sector i passa a risc mitjà 5, com es considera aquesta modificació?",
+     "options": [
+      "Modificació no significativa, si no canvia la superfície",
+      "Una simple actualització que només cal anotar al llibre",
+      "Modificació significativa: cal tornar a presentar la documentació",
+      "Un canvi que només afecta la llicència d'obres"
+     ],
+     "correct": 2,
+     "explain": "L'art. 3.h del RSCIEI defineix com a modificacions significatives les que augmenten la superfície o el nivell de risc intrínsec dels sectors; segons l'art. 12.4, cal tornar a presentar els documents dels arts. 10 i 11 per a la part afectada.",
+     "source": "RD164_2025",
+     "article": "Arts. 3.h i 12.4",
+     "theme": 158
+    }
+   ]
+  },
+  {
+   "id": "CT04",
+   "title": "Supermercat amb aparcament i punts de recàrrega",
+   "themes": [
+    152,
+    116,
+    117,
+    125,
+    133,
+    114,
+    141
+   ],
+   "minutes": 60,
+   "context": [
+    "Una cadena d'alimentació vol obrir a Cornellà un supermercat en un edifici nou de 2.400 m² construïts: 1.600 m² de sala de vendes en planta baixa, magatzem, obrador i un aparcament soterrani de 60 places per als clients amb ventilació forçada.",
+    "Es preveuen 6 estacions de recàrrega de vehicles elèctrics en mode 3 a l'aparcament, enllumenat LED a la sala de vendes amb 500 lux, climatització amb bomba de calor de 180 kW i dues places d'aparcament accessibles.",
+    "Has d'informar la documentació d'inici d'activitat, verificant les exigències de seguretat contra incendis, instal·lacions, eficiència energètica i accessibilitat."
+   ],
+   "questions": [
+    {
+     "q": "Quina densitat d'ocupació s'aplica a la sala de vendes en planta baixa segons el DB SI 3?",
+     "options": [
+      "2 m² per persona",
+      "1 m² per persona",
+      "3 m² per persona",
+      "10 m² per persona"
+     ],
+     "correct": 0,
+     "explain": "La taula 2.1 del DB SI 3 fixa per a zones de venda d'establiments comercials en soterrani, planta baixa i entreplanta 2 m²/persona, i 3 m²/persona en les altres plantes. 1.600 m² / 2 = 800 persones.",
+     "source": "CTE",
+     "article": "DB SI 3, taula 2.1",
+     "theme": 116
+    },
+    {
+     "q": "Com s'ha de tractar l'aparcament soterrani des del punt de vista de la sectorització?",
+     "options": [
+      "Com part del sector comercial si té ventilació forçada",
+      "Com un sector d'incendi diferent, amb vestíbul d'independència",
+      "No cal sectoritzar-lo si té menys de 100 places",
+      "Com un local de risc especial baix del supermercat"
+     ],
+     "correct": 1,
+     "explain": "Segons la taula 1.1 del DB SI 1, un aparcament de més de 100 m² integrat en un edifici d'un altre ús ha de constituir un SECTOR D'INCENDI DIFERENT, i les comunicacions amb la resta de l'edifici s'han de fer a través de VESTÍBULS D'INDEPENDÈNCIA.",
+     "source": "CTE",
+     "article": "DB SI 1, taula 1.1",
+     "theme": 116
+    },
+    {
+     "q": "A quina distància màxima d'un origen d'evacuació s'han de situar els extintors?",
+     "options": [
+      "25 metres de recorregut",
+      "10 metres en línia recta",
+      "15 metres de recorregut",
+      "30 metres de recorregut"
+     ],
+     "correct": 2,
+     "explain": "L'annex I del RIPCI i el DB SI 4 exigeixen que el recorregut des de qualsevol origen d'evacuació fins a un extintor no superi 15 m; la part superior de l'extintor ha de quedar entre 80 i 120 cm del terra.",
+     "source": "RD513_2017",
+     "article": "Annex I RIPCI",
+     "theme": 117
+    },
+    {
+     "q": "Quina separació màxima pot haver-hi entre boques d'incendi equipades (BIE)?",
+     "options": [
+      "25 metres",
+      "40 metres",
+      "75 metres",
+      "50 metres"
+     ],
+     "correct": 3,
+     "explain": "L'annex I del RIPCI estableix que la separació entre BIE no pot superar 50 m, que n'hi ha d'haver una a menys de 5 m de cada sortida de sector i que tota la superfície ha de quedar coberta pel radi d'acció.",
+     "source": "RD513_2017",
+     "article": "Annex I RIPCI",
+     "theme": 117
+    },
+    {
+     "q": "Com s'han de protegir els punts de connexió de les estacions de recàrrega?",
+     "options": [
+      "Amb un diferencial individual de 30 mA de classe A",
+      "Amb un únic diferencial general de 300 mA",
+      "Amb un diferencial de 100 mA per cada tres estacions",
+      "Amb magnetotèrmics, sense protecció diferencial"
+     ],
+     "correct": 0,
+     "explain": "La ITC-BT-52 obliga a protegir cada punt de connexió individualment amb un dispositiu de protecció diferencial de corrent diferencial-residual assignada màxima de 30 mA, de classe A, a més de protegir els circuits contra sobretensions.",
+     "source": "REBT",
+     "article": "ITC-BT-52 ap. 6",
+     "theme": 125
+    },
+    {
+     "q": "Quina caiguda de tensió màxima s'admet des de l'origen del circuit fins al punt de recàrrega?",
+     "options": [
+      "1,5 %",
+      "5 %",
+      "3 %",
+      "8 %"
+     ],
+     "correct": 1,
+     "explain": "La ITC-BT-52 fixa una caiguda de tensió màxima del 5 % des de l'origen del circuit fins al punt de recàrrega, amb conductors de secció no inferior a 2,5 mm².",
+     "source": "REBT",
+     "article": "ITC-BT-52 ap. 5",
+     "theme": 125
+    },
+    {
+     "q": "A quina altura s'han d'instal·lar les preses de recàrrega d'ús públic?",
+     "options": [
+      "Entre 40 i 100 cm",
+      "Entre 80 i 150 cm",
+      "Entre 60 i 120 cm",
+      "Sense límit si estan senyalitzades"
+     ],
+     "correct": 2,
+     "explain": "La ITC-BT-52 fixa una altura mínima de 60 cm de les preses i connectors i, si l'estació és d'ús públic, una altura màxima de 120 cm; a les places accessibles han de tenir contrast cromàtic.",
+     "source": "REBT",
+     "article": "ITC-BT-52 ap. 5",
+     "theme": 125
+    },
+    {
+     "q": "Quina dotació mínima d'estacions de recàrrega exigeix el DB HE 6 en un edifici no residencial nou amb 60 places?",
+     "options": [
+      "Una estació per cada 20 places: 3 estacions",
+      "Una estació per cada 10 places: 6 estacions",
+      "Cap, només la preinstal·lació de canalitzacions",
+      "Una estació per cada 40 places: 2 estacions"
+     ],
+     "correct": 3,
+     "explain": "El DB HE 6 exigeix als edificis nous d'ús diferent del residencial privat amb aparcament de més de 10 places una estació de recàrrega per cada 40 places o fracció (2 estacions per a 60 places), a més de la preinstal·lació en un percentatge de les places. Les 6 previstes compleixen.",
+     "source": "CTE",
+     "article": "DB HE 6",
+     "theme": 133
+    },
+    {
+     "q": "Quin és el VEEI límit per a l'enllumenat d'un supermercat segons el DB HE 3?",
+     "options": [
+      "5,0 W/m² per cada 100 lux",
+      "3,0 W/m² per cada 100 lux",
+      "8,0 W/m² per cada 100 lux",
+      "2,5 W/m² per cada 100 lux"
+     ],
+     "correct": 0,
+     "explain": "La taula 3.1-HE3 fixa per a supermercats, hipermercats i grans magatzems un VEEI límit de 5,0; per a botigues i petit comerç, 8,0; per a l'administratiu, 3,0.",
+     "source": "CTE",
+     "article": "DB HE 3, taula 3.1",
+     "theme": 133
+    },
+    {
+     "q": "Quin és el límit de potència instal·lada d'enllumenat per superfície amb 500 lux?",
+     "options": [
+      "5 W/m²",
+      "10 W/m²",
+      "15 W/m²",
+      "25 W/m²"
+     ],
+     "correct": 1,
+     "explain": "La taula 3.2-HE3 limita la potència total de làmpades i equips per superfície il·luminada a 10 W/m² amb il·luminàncies fins a 600 lux, a 25 W/m² per sobre de 600 lux i a 5 W/m² en aparcaments.",
+     "source": "CTE",
+     "article": "DB HE 3, taula 3.2",
+     "theme": 133
+    },
+    {
+     "q": "La bomba de calor de 180 kW requereix projecte segons el RITE?",
+     "options": [
+      "No, n'hi ha prou amb memòria tècnica",
+      "Només si fa també calefacció",
+      "Sí, perquè supera 70 kW",
+      "No, perquè és un equip autònom"
+     ],
+     "correct": 2,
+     "explain": "L'art. 15 del RITE exigeix PROJECTE quan la potència tèrmica nominal en generació de calor o fred és superior a 70 kW; entre 5 i 70 kW n'hi ha prou amb memòria tècnica. Amb més de 70 kW cal també contracte de manteniment.",
+     "source": "RITE",
+     "article": "Art. 15",
+     "theme": 141
+    },
+    {
+     "q": "Quina temperatura màxima de l'aire s'admet a la sala de vendes en calefacció, per limitació de consum?",
+     "options": [
+      "19 °C",
+      "23 °C",
+      "24 °C",
+      "21 °C"
+     ],
+     "correct": 3,
+     "explain": "La IT 3.8.2 del RITE limita la temperatura dels recintes calefactats d'ús comercial a un màxim de 21 °C i la dels refrigerats a un mínim de 26 °C, amb humitat relativa entre el 30 % i el 70 %.",
+     "source": "RITE",
+     "article": "IT 3.8.2",
+     "theme": 141
+    },
+    {
+     "q": "Amb 60 places d'aparcament públic per a clients, quantes places accessibles exigeix el Decret 209/2023?",
+     "options": [
+      "2 places (1 cada 33 o fracció fins a 200)",
+      "1 plaça (1 cada 100 o fracció)",
+      "3 places (1 cada 20 o fracció)",
+      "6 places (mínim fix en tots els casos)"
+     ],
+     "correct": 0,
+     "explain": "L'art. 20.2 del Decret 209/2023 fixa per als pàrquings públics de fins a 200 places 1 plaça accessible cada 33 places o fracció: 60/33 = 1,8 → 2 places. A la via pública és 1 cada 30.",
+     "source": "D209_2023",
+     "article": "Art. 20.2",
+     "theme": 114
+    },
+    {
+     "q": "El supermercat ha de presentar projecte detallat amb la comunicació a l'Ajuntament?",
+     "options": [
+      "No, mai: n'hi ha prou amb el certificat tècnic normalitzat",
+      "Sí, si ho exigeix l'annex de la Llei 18/2020 per la seva dimensió",
+      "Només si l'aforament supera les 2.000 persones",
+      "Només si l'Ajuntament el requereix en el control posterior"
+     ],
+     "correct": 1,
+     "explain": "L'art. 32.3 de la Llei 18/2020 exigeix incorporar un PROJECTE DETALLAT signat per tècnic competent quan, segons l'annex, la dimensió o la capacitat de l'establiment requereixen una descripció tècnica més precisa.",
+     "source": "L18_2020",
+     "article": "Art. 32.3",
+     "theme": 152
+    },
+    {
+     "q": "Quina documentació requereix la instal·lació elèctrica de l'aparcament amb ventilació forçada?",
+     "options": [
+      "Memòria, si té menys de 100 places",
+      "Projecte, només si supera 50 kW",
+      "Projecte, qualsevol que sigui l'ocupació",
+      "Cap, s'inclou a la del supermercat"
+     ],
+     "correct": 2,
+     "explain": "La ITC-BT-04 (grup g) exigeix projecte a les instal·lacions d'aparcaments que requereixen ventilació forçada, qualsevol que sigui la seva ocupació; els de ventilació natural, a partir de 5 places.",
+     "source": "REBT",
+     "article": "ITC-BT-04 grup g",
+     "theme": 122
+    }
+   ]
+  },
+  {
+   "id": "CT05",
+   "title": "Gimnàs amb piscina coberta en un local comercial",
+   "themes": [
+    146,
+    145,
+    126,
+    141,
+    160,
+    152,
+    144
+   ],
+   "minutes": 60,
+   "context": [
+    "Una empresa vol obrir a Cornellà un centre esportiu privat de 1.400 m² en la planta baixa i el soterrani d'un edifici amb habitatges a sobre. Tindrà sala de màquines i pesos lliures, sales de classes dirigides amb música, vestidors amb 20 dutxes i una piscina coberta de 20 × 10 m amb una profunditat mitjana d'1,4 m i un petit vas d'hidromassatge.",
+    "Les instal·lacions previstes són: deshumectadora i UTA per a la sala de la piscina, producció d'ACS amb caldera de gas de 150 kW i acumuladors, potència elèctrica de 90 kW i enllumenat subaquàtic al vas.",
+    "Has d'informar el projecte i, després de l'obertura, revisar els controls sanitaris de l'aigua i una queixa per sorolls d'impactes dels veïns del primer pis."
+   ],
+   "questions": [
+    {
+     "q": "Quin és el rang de clor lliure residual permès a l'aigua del vas segons el RD 742/2013?",
+     "options": [
+      "Entre 0,5 i 2,0 mg/L",
+      "Entre 0,2 i 1,0 mg/L",
+      "Entre 1,0 i 3,0 mg/L",
+      "Entre 2,0 i 5,0 mg/L"
+     ],
+     "correct": 0,
+     "explain": "L'annex I del RD 742/2013 fixa el clor lliure residual entre 0,5 i 2,0 mg/L quan s'utilitza cloro o derivats; si és absent o supera 5 mg/L s'ha de tancar el vas.",
+     "source": "RD742_2013",
+     "article": "Annex I",
+     "theme": 146
+    },
+    {
+     "q": "A partir de quin valor de clor combinat residual s'ha de tancar el vas?",
+     "options": [
+      "Més de 0,6 mg/L",
+      "Més de 3 mg/L",
+      "Més de 1,5 mg/L",
+      "Més de 5 mg/L"
+     ],
+     "correct": 1,
+     "explain": "El valor paramètric del clor combinat és ≤ 0,6 mg/L, però la condició de TANCAMENT del vas és que superi 3 mg/L; en piscines cobertes cal, a més, intensificar la renovació de l'aire (annex I RD 742/2013).",
+     "source": "RD742_2013",
+     "article": "Annex I",
+     "theme": 146
+    },
+    {
+     "q": "Quin rang de pH ha de tenir l'aigua del vas?",
+     "options": [
+      "Entre 6,0 i 7,0",
+      "Entre 6,5 i 7,5",
+      "Entre 7,2 i 8,0",
+      "Entre 8,0 i 9,0"
+     ],
+     "correct": 2,
+     "explain": "L'annex I del RD 742/2013 fixa el pH entre 7,2 i 8,0; fora del rang cal calcular l'índex de Langelier, i si baixa de 6,0 o supera 9,0 s'ha de tancar el vas.",
+     "source": "RD742_2013",
+     "article": "Annex I",
+     "theme": 146
+    },
+    {
+     "q": "Quina humitat relativa màxima ha de tenir l'aire de la sala de la piscina coberta?",
+     "options": [
+      "Inferior al 50 %",
+      "Inferior al 75 %",
+      "Inferior al 85 %",
+      "Inferior al 65 %"
+     ],
+     "correct": 3,
+     "explain": "L'annex II del RD 742/2013 fixa per a l'aire de les piscines cobertes una humitat relativa inferior al 65 %, una temperatura 1-2 °C superior a la de l'aigua i un CO₂ que no superi en més de 500 ppm el de l'exterior.",
+     "source": "RD742_2013",
+     "article": "Annex II",
+     "theme": 146
+    },
+    {
+     "q": "Amb quin cabal s'ha de recircular un volum de 280 m³ si es vol renovar en 4 hores?",
+     "options": [
+      "70 m³/h",
+      "56 m³/h",
+      "112 m³/h",
+      "280 m³/h"
+     ],
+     "correct": 0,
+     "explain": "El volum del vas és 20 × 10 × 1,4 = 280 m³. Per a un temps de recirculació de 4 hores, el cabal és 280 / 4 = 70 m³/h, que determina la mida de les bombes i dels filtres.",
+     "source": "RD742_2013",
+     "article": "Càlcul",
+     "theme": 146
+    },
+    {
+     "q": "A quina temperatura mínima s'ha de mantenir l'aigua dels acumuladors finals d'ACS?",
+     "options": [
+      "50 °C",
+      "60 °C",
+      "55 °C",
+      "70 °C"
+     ],
+     "correct": 1,
+     "explain": "L'annex IV del RD 487/2022 exigeix una temperatura homogènia i mínima de 60 °C a tota l'aigua dels acumuladors finals i superior a 50 °C als punts terminals i al retorn.",
+     "source": "RD487_2022",
+     "article": "Annex IV",
+     "theme": 145
+    },
+    {
+     "q": "El vas d'hidromassatge amb aerosolització està afectat pel RD 487/2022?",
+     "options": [
+      "No, perquè l'aigua està clorada contínuament",
+      "Només si la temperatura de l'aigua supera 40 °C",
+      "Sí, és una instal·lació amb risc de proliferació de Legionella",
+      "No, les piscines només es regeixen pel RD 742/2013"
+     ],
+     "correct": 2,
+     "explain": "El RD 487/2022 inclou els sistemes d'aigua climatitzada amb agitació constant i aerosolització, com els vasos d'hidromassatge; requereixen pla de prevenció i control i controls de Legionella (< 100 UFC/L segons el RD 742/2013).",
+     "source": "RD487_2022",
+     "article": "Art. 3 RD 487/2022",
+     "theme": 145
+    },
+    {
+     "q": "Quin sistema de protecció és l'únic admès per a l'enllumenat dins del volum 0 del vas?",
+     "options": [
+      "Tensió de 230 V amb diferencial de 30 mA",
+      "Tensió de 48 V amb transformador dins del vas",
+      "Qualsevol tensió si les lluminàries són IP68",
+      "MBTS de 12 V amb la font fora dels volums 0, 1 i 2"
+     ],
+     "correct": 3,
+     "explain": "La ITC-BT-31 només admet al volum 0 la protecció per muy baixa tensió de seguretat (MBTS) a 12 V en corrent altern, amb la font de seguretat instal·lada fora dels volums 0, 1 i 2.",
+     "source": "REBT",
+     "article": "ITC-BT-31",
+     "theme": 126
+    },
+    {
+     "q": "La instal·lació elèctrica de la piscina (90 kW) requereix inspecció inicial per organisme de control?",
+     "options": [
+      "Sí, les piscines de més de 10 kW la requereixen",
+      "No, només les de més de 100 kW",
+      "No, n'hi ha prou amb la verificació de l'instal·lador",
+      "Només si la piscina és d'ús públic gratuït"
+     ],
+     "correct": 0,
+     "explain": "La ITC-BT-05 exigeix inspecció inicial per organisme de control a les piscines amb potència instal·lada superior a 10 kW, a més dels locals mullats de més de 25 kW i els de pública concurrència.",
+     "source": "REBT",
+     "article": "ITC-BT-05 ap. 4.1",
+     "theme": 126
+    },
+    {
+     "q": "Quina categoria de qualitat de l'aire interior correspon a un gimnàs segons el RITE?",
+     "options": [
+      "IDA 1, amb 20 dm³/s per persona",
+      "IDA 3, amb 8 dm³/s per persona",
+      "IDA 2, amb 12,5 dm³/s per persona",
+      "IDA 4, amb 5 dm³/s per persona"
+     ],
+     "correct": 1,
+     "explain": "La IT 1.1.4.2.1 del RITE inclou els gimnasos en la categoria IDA 3 (aire de qualitat mitjana), amb un cabal mínim d'aire exterior de 8 dm³/s per persona pel mètode indirecte.",
+     "source": "RITE",
+     "article": "IT 1.1.4.2",
+     "theme": 141
+    },
+    {
+     "q": "Amb quina periodicitat s'ha d'inspeccionar l'eficiència energètica de la caldera de 150 kW?",
+     "options": [
+      "Cada 2 anys",
+      "Cada 5 anys",
+      "Cada 4 anys",
+      "Cada 10 anys"
+     ],
+     "correct": 2,
+     "explain": "La IT 4.3.1 del RITE fixa inspeccions d'eficiència energètica cada 4 anys per als sistemes de calefacció i ACS amb generadors de més de 70 kW; als 15 anys, inspecció de la instal·lació completa.",
+     "source": "RITE",
+     "article": "IT 4.3.1",
+     "theme": 141
+    },
+    {
+     "q": "Si la canonada d'ACS fins a la dutxa més allunyada fa 30 m, què exigeix el DB HS 4?",
+     "options": [
+      "Un escalfador elèctric a cada dutxa",
+      "Un acumulador més gran a la sala",
+      "Res, si l'aigua surt a 60 °C",
+      "Una xarxa de retorn d'ACS"
+     ],
+     "correct": 3,
+     "explain": "El DB HS 4 obliga a disposar de xarxa de retorn quan la longitud de la canonada d'anada fins al punt de consum més allunyat és igual o superior a 15 m.",
+     "source": "CTE",
+     "article": "DB HS 4",
+     "theme": 144
+    },
+    {
+     "q": "Quin element constructiu és el més eficaç per reduir el soroll d'impactes dels pesos lliures cap als veïns?",
+     "options": [
+      "Un terra flotant sobre material elàstic",
+      "Un fals sostre de plaques de guix",
+      "Unes finestres amb doble vidre",
+      "Una pintura acústica a les parets"
+     ],
+     "correct": 0,
+     "explain": "El soroll d'impactes es transmet per l'estructura: la solució és desolidaritzar el paviment amb un TERRA FLOTANT sobre una capa elàstica i paviments esmorteïdors a la zona de pesos, i bancades antivibratòries per a la maquinària.",
+     "source": "L16_2002",
+     "article": "DB HR · Llei 16/2002",
+     "theme": 160
+    },
+    {
+     "q": "Per a una activitat existent, quant s'incrementa el valor límit d'immissió a l'interior dels habitatges?",
+     "options": [
+      "5 dB(A)",
+      "3 dB(A)",
+      "6 dB(A)",
+      "10 dB(A)"
+     ],
+     "correct": 1,
+     "explain": "L'annex 4 de la Llei 16/2002 preveu que, per a les activitats existents, el valor límit d'immissió a l'interior s'incrementa en 3 dB(A).",
+     "source": "L16_2002",
+     "article": "Annex 4",
+     "theme": 160
+    },
+    {
+     "q": "Si l'activitat obre sense comunicació i hi ha risc per a les persones, quina és la conseqüència immediata?",
+     "options": [
+      "Una multa coercitiva de 150 euros cada setmana",
+      "Un requeriment d'esmena amb tres mesos de termini",
+      "La suspensió cautelar immediata de l'activitat",
+      "Una advertència verbal sense cap efecte jurídic"
+     ],
+     "correct": 2,
+     "explain": "L'art. 43.4 de la Llei 18/2020 disposa que l'inici del procediment de comprovació comporta la SUSPENSIÓ CAUTELAR IMMEDIATA de l'activitat si hi ha risc per a les persones, els béns o el medi ambient.",
+     "source": "L18_2020",
+     "article": "Art. 43.4",
+     "theme": 152
+    }
+   ]
+  },
+  {
+   "id": "CT06",
+   "title": "Restaurant amb terrassa i cuina industrial",
+   "themes": [
+    116,
+    139,
+    154,
+    160,
+    166,
+    148,
+    172
+   ],
+   "minutes": 60,
+   "context": [
+    "Un restaurant de Cornellà amplia la cuina amb dues fregidores de 25 litres cadascuna, una cuina de gas de 30 kW i un forn de 20 kW. La cuina és a la planta baixa d'un edifici d'habitatges i la campana extreu fums per un conducte fins a la coberta.",
+    "El titular vol ampliar la terrassa a la vorera fins a 12 taules i instal·lar-hi un altaveu. També canviarà la instal·lació receptora de gas, que passarà a tenir 110 kW de potència total. Els veïns es queixen de l'olor i del soroll de l'extractor a la nit, i la brigada ha detectat greixos a la xarxa de clavegueram del carrer.",
+    "Has d'informar sobre la modificació de l'activitat i proposar les mesures que calgui."
+   ],
+   "questions": [
+    {
+     "q": "Com es computen les fregidores en el càlcul de la potència de la cuina segons el DB SI?",
+     "options": [
+      "A raó d'1 kW per litre de capacitat",
+      "Per la potència elèctrica de la placa",
+      "A raó de 2 kW per litre de capacitat",
+      "No es computen, perquè són elèctriques"
+     ],
+     "correct": 0,
+     "explain": "La nota de la taula 2.1 del DB SI 1 indica que, per calcular la potència instal·lada de les cuines, les fregidores es computen a 1 kW per litre de capacitat. 2 × 25 = 50 kW.",
+     "source": "CTE",
+     "article": "DB SI 1, taula 2.1",
+     "theme": 116
+    },
+    {
+     "q": "Amb 50 kW de fregidores, 30 kW de gas i 20 kW de forn, quina és la potència total de càlcul i el risc de la cuina?",
+     "options": [
+      "80 kW: local de risc especial mitjà (30-50 kW)",
+      "100 kW: local de risc especial alt (> 50 kW)",
+      "50 kW: local de risc especial baix (20-30 kW)",
+      "100 kW: no és local de risc especial"
+     ],
+     "correct": 1,
+     "explain": "Potència: 50 + 30 + 20 = 100 kW. La taula 2.1 del DB SI 1 classifica les cuines de més de 50 kW com a locals de risc especial ALT (20-30 kW baix; 30-50 kW mitjà), amb requisits de resistència al foc, portes i evacuació.",
+     "source": "CTE",
+     "article": "DB SI 1, taula 2.1",
+     "theme": 116
+    },
+    {
+     "q": "Cal un sistema automàtic d'extinció a la campana?",
+     "options": [
+      "No, n'hi ha prou amb extintors de pols ABC",
+      "Només si la cuina és a una planta soterrani",
+      "Sí, perquè supera 50 kW en ús de restauració",
+      "Sí, a totes les cuines de més de 10 kW"
+     ],
+     "correct": 2,
+     "explain": "El DB SI 4 exigeix un sistema automàtic d'extinció a les cuines on la potència instal·lada supera 50 kW en usos diferents de l'hospitalari i el residencial públic (on el llindar és de 20 kW).",
+     "source": "CTE",
+     "article": "DB SI 4, taula 1.1",
+     "theme": 116
+    },
+    {
+     "q": "A quina distància mínima han d'estar les campanes dels materials que no siguin A1?",
+     "options": [
+      "10 cm",
+      "25 cm",
+      "1 m",
+      "50 cm"
+     ],
+     "correct": 3,
+     "explain": "El DB SI 1 (ap. 3) exigeix que les campanes estiguin separades almenys 50 cm de qualsevol material que no sigui A1, i que els conductes d'extracció siguin independents i els ventiladors tinguin classificació F400 90.",
+     "source": "CTE",
+     "article": "DB SI 1, ap. 3",
+     "theme": 116
+    },
+    {
+     "q": "Amb 110 kW, quina documentació requereix la nova instal·lació receptora de gas?",
+     "options": [
+      "Projecte signat per tècnic competent",
+      "Memòria tècnica de l'empresa instal·ladora",
+      "Només el certificat de l'empresa instal·ladora",
+      "Cap, si es manté el mateix comptador"
+     ],
+     "correct": 0,
+     "explain": "L'ITC-ICG 07 del RD 919/2006 exigeix PROJECTE per a les instal·lacions receptores individuals de potència útil superior a 70 kW; per sota n'hi ha prou amb memòria tècnica.",
+     "source": "RD919_2006",
+     "article": "ITC-ICG 07",
+     "theme": 139
+    },
+    {
+     "q": "Cada quant temps s'ha d'inspeccionar la instal·lació receptora de gas alimentada des de la xarxa?",
+     "options": [
+      "Cada dos anys",
+      "Cada cinc anys",
+      "Cada deu anys",
+      "Cada any"
+     ],
+     "correct": 1,
+     "explain": "L'ITC-ICG 07 (ap. 4.1) fixa inspeccions periòdiques cada cinc anys de les instal·lacions receptores alimentades des de xarxes de distribució; les fa la distribuïdora o, a elecció del titular, una empresa instal·ladora.",
+     "source": "RD919_2006",
+     "article": "ITC-ICG 07 ap. 4.1",
+     "theme": 139
+    },
+    {
+     "q": "En una inspecció es detecta una fuita que no es pot corregir al moment. Què s'ha de fer?",
+     "options": [
+      "Donar 15 dies hàbils al titular per corregir-la",
+      "Anotar-ho a l'acta per a la propera inspecció periòdica",
+      "Interrompre el subministrament i precintar la part afectada",
+      "Comunicar-ho a l'Ajuntament en el termini d'un mes"
+     ],
+     "correct": 2,
+     "explain": "Segons l'ITC-ICG 07, davant una ANOMALIA PRINCIPAL que no es pot corregir en el moment s'ha d'interrompre el subministrament i precintar la part de la instal·lació o l'aparell afectat. Les secundàries tenen 15 dies hàbils.",
+     "source": "RD919_2006",
+     "article": "ITC-ICG 07",
+     "theme": 139
+    },
+    {
+     "q": "Quina és la primera actuació municipal davant la queixa pel soroll nocturn de l'extractor?",
+     "options": [
+      "Una sanció immediata al titular sense mesures",
+      "Arxivar-la si el titular té la llicència",
+      "Demanar al veí un informe pericial pagat per ell",
+      "Una inspecció amb mesures sonomètriques a l'habitatge"
+     ],
+     "correct": 3,
+     "explain": "Davant una denúncia, l'Ajuntament ha de comprovar els fets amb una INSPECCIÓ i MESURES SONOMÈTRIQUES segons l'annex 4 de la Llei 16/2002; si es constata l'incompliment, requereix mesures correctores amb termini i pot sancionar.",
+     "source": "L16_2002",
+     "article": "Annex 4",
+     "theme": 160
+    },
+    {
+     "q": "Quina mesura correctora és adequada per al soroll de l'extractor a la coberta?",
+     "options": [
+      "Suports antivibratoris i silenciadors al conducte",
+      "Augmentar la velocitat del ventilador",
+      "Pintar el conducte amb pintura ignífuga",
+      "Retirar el filtre de greixos de la campana"
+     ],
+     "correct": 0,
+     "explain": "Les mesures habituals per al soroll i les vibracions dels extractors són suports ANTIVIBRATORIS, SILENCIADORS, encapsulament, ventiladors de baixa velocitat i limitació d'horaris de funcionament.",
+     "source": "L16_2002",
+     "article": "Llei 16/2002",
+     "theme": 160
+    },
+    {
+     "q": "Pot el titular posar un altaveu a la terrassa?",
+     "options": [
+      "Sí, sempre que no superi els 95 dB(A) d'emissió",
+      "Només si l'ordenança i l'autorització de terrassa ho permeten",
+      "Sí, perquè la terrassa forma part del local",
+      "Sí, si avisa la Policia Local amb antelació"
+     ],
+     "correct": 1,
+     "explain": "La música a l'exterior és un emissor acústic regulat per la Llei 16/2002 i les ordenances; les autoritzacions de terrassa solen prohibir aparells de música a la via pública. L'Ajuntament pot fixar aquestes condicions en l'autorització.",
+     "source": "L16_2002",
+     "article": "Ordenança de via pública",
+     "theme": 154
+    },
+    {
+     "q": "Quin títol cal per ampliar la terrassa a la vorera?",
+     "options": [
+      "Una modificació de la llicència de la instal·lació de gas",
+      "Una comunicació prèvia a la Generalitat de Catalunya",
+      "Una nova autorització d'ocupació de la via pública",
+      "Cap, si les taules i cadires són plegables"
+     ],
+     "correct": 2,
+     "explain": "L'ampliació de la terrassa és una nova ocupació privativa temporal del domini públic que requereix AUTORITZACIÓ municipal amb les condicions de l'ordenança (pas lliure, horaris, nombre de taules) i la taxa corresponent.",
+     "source": "D336_1988",
+     "article": "Art. 57 Decret 336/1988",
+     "theme": 172
+    },
+    {
+     "q": "Quina amplada lliure mínima de vorera s'ha de mantenir per a l'itinerari de vianants?",
+     "options": [
+      "La que decideixi el titular segons les taules",
+      "Mig metre entre la façana i les taules",
+      "Cap, si la terrassa es retira cada nit",
+      "La de l'itinerari accessible del Codi d'accessibilitat"
+     ],
+     "correct": 3,
+     "explain": "El Decret 209/2023 (Codi d'accessibilitat) exigeix mantenir un itinerari de vianants accessible, amb l'amplada lliure que fixa el codi (en general, almenys 1,80 m en vies noves, amb excepcions), que les ordenances de terrasses han de respectar.",
+     "source": "D209_2023",
+     "article": "Decret 209/2023",
+     "theme": 114
+    },
+    {
+     "q": "Per evitar els greixos a la xarxa de clavegueram, quin element s'ha d'exigir al restaurant?",
+     "options": [
+      "Un separador de greixos abans de la connexió",
+      "Un dipòsit anti-DSU a l'interior del local",
+      "Un pou de registre cada 5 metres a la cuina",
+      "Una bomba de pressió a l'escomesa d'aigua"
+     ],
+     "correct": 0,
+     "explain": "Els restaurants han d'instal·lar un SEPARADOR DE GREIXOS abans de connectar les aigües de la cuina a la xarxa, segons les ordenances i el reglament d'abocaments; s'ha de mantenir i buidar periòdicament.",
+     "source": "CTE",
+     "article": "Reglament d'abocaments",
+     "theme": 148
+    },
+    {
+     "q": "Com ha de gestionar el restaurant l'oli de cuina usat?",
+     "options": [
+      "Abocant-lo a l'aigüera amb aigua calenta i detergent",
+      "Lliurant-lo a un gestor autoritzat i guardant-ne els justificants",
+      "Portant-lo al contenidor de la fracció orgànica",
+      "Barrejant-lo amb la fracció resta en bosses tancades"
+     ],
+     "correct": 1,
+     "explain": "Els establiments comercials són productors de residus i han de lliurar l'oli de cuina usat a un GESTOR AUTORITZAT. Abocar-lo a la xarxa està prohibit per les ordenances d'abocaments i de residus i és sancionable.",
+     "source": "L7_2022",
+     "article": "Llei 7/2022 · ordenances",
+     "theme": 166
+    },
+    {
+     "q": "Si el titular no executa les mesures correctores en el termini fixat, què pot fer l'Ajuntament?",
+     "options": [
+      "Res, fins que hi hagi una sentència ferma",
+      "Retirar la llicència de gas a l'empresa distribuïdora",
+      "Imposar multes coercitives i, si escau, suspendre l'activitat",
+      "Només enviar un recordatori per correu ordinari"
+     ],
+     "correct": 2,
+     "explain": "La Llei 18/2020 (arts. 43 i 45) permet imposar MULTES COERCITIVES de 150 a 3.000 € per forçar el compliment i, si hi ha risc o incompliment greu, la suspensió o el cessament de l'activitat, a més del procediment sancionador.",
+     "source": "L18_2020",
+     "article": "Arts. 43 i 45",
+     "theme": 153
+    }
+   ]
+  },
+  {
+   "id": "CT07",
+   "title": "Escola bressol municipal de nova construcció",
+   "themes": [
+    169,
+    121,
+    113,
+    132,
+    134,
+    140,
+    117,
+    115
+   ],
+   "minutes": 60,
+   "context": [
+    "L'Ajuntament de Cornellà construeix una escola bressol municipal de 1.100 m² en dues plantes, per a 140 infants i 25 treballadors. La gestionarà una empresa per contracte de serveis. L'edifici té ascensor, cuina de 25 kW, calefacció per bomba de calor de 60 kW i una coberta amb plaques fotovoltaiques.",
+    "L'edifici és a la zona climàtica C2. Abans de posar-lo en funcionament, el departament d'Activitats ha d'informar sobre els tràmits d'activitat, autoprotecció, instal·lacions i eficiència energètica."
+   ],
+   "questions": [
+    {
+     "q": "Com es tramita la intervenció administrativa d'una activitat de titularitat municipal segons l'ordenança de Cornellà?",
+     "options": [
+      "Amb l'aprovació del projecte i els informes tècnics",
+      "Amb una comunicació ordinària a la Finestreta Única",
+      "Amb una llicència ambiental de l'annex II",
+      "No cal cap tràmit perquè és un equipament públic"
+     ],
+     "correct": 0,
+     "explain": "L'art. 14 de l'Ordenança d'activitats de Cornellà disposa que, quan l'activitat és de titularitat municipal (gestionada directament o per contracte), la intervenció es fa amb l'aprovació del projecte i els informes tècnics, i ha de complir igualment la normativa sectorial.",
+     "source": "ORDACTCORN",
+     "article": "Art. 14",
+     "theme": 169
+    },
+    {
+     "q": "Una escola bressol amb 140 infants necessita pla d'autoprotecció segons el Decret 30/2015?",
+     "options": [
+      "No: només a partir de 1.000 persones d'ocupació",
+      "Sí: llars d'infants de més de 100 alumnes (epígraf B)",
+      "Sí: totes les escoles en tenen (epígraf A)",
+      "No: els equipaments municipals n'estan exempts"
+     ],
+     "correct": 1,
+     "explain": "L'annex I.B.d.2 del Decret 30/2015 inclou en l'epígraf B (interès per a la protecció civil local) les llars d'infants, ludoteques i similars amb més de 100 alumnes, a més dels docents d'entre 1.000 i 2.000 persones.",
+     "source": "D30_2015",
+     "article": "Annex I.B",
+     "theme": 121
+    },
+    {
+     "q": "Qui homologa el pla d'autoprotecció d'aquesta escola bressol?",
+     "options": [
+      "La Comissió de Protecció Civil de Catalunya",
+      "La direcció general d'educació infantil",
+      "La comissió municipal de protecció civil",
+      "El cos de Bombers de la Generalitat"
+     ],
+     "correct": 2,
+     "explain": "Segons l'art. 15 del Decret 30/2015, la comissió municipal de protecció civil homologa els plans d'autoprotecció de l'epígraf B (interès local), amb l'informe tècnic previ de l'Ajuntament.",
+     "source": "D30_2015",
+     "article": "Art. 15",
+     "theme": 121
+    },
+    {
+     "q": "Amb quina periodicitat mínima s'han de fer simulacres?",
+     "options": [
+      "Cada dos anys",
+      "Cada sis mesos",
+      "Cada quatre anys",
+      "Una vegada l'any"
+     ],
+     "correct": 3,
+     "explain": "L'art. 13 del Decret 30/2015 obliga a fer simulacres amb una periodicitat mínima anual i a elaborar un informe d'autoavaluació en els 20 dies hàbils següents. El pla es revisa almenys cada quatre anys.",
+     "source": "D30_2015",
+     "article": "Art. 13",
+     "theme": 121
+    },
+    {
+     "q": "Quina altura mínima han de tenir les baranes de protecció en un desnivell de 3 m?",
+     "options": [
+      "0,90 m",
+      "0,75 m",
+      "1,10 m",
+      "1,20 m"
+     ],
+     "correct": 0,
+     "explain": "El DB SUA 1 fixa una altura mínima de 0,90 m quan la diferència de cota no supera 6 m i d'1,10 m en la resta. En zones amb presència d'infants han de ser no escalables i sense obertures que deixin passar una esfera de 10 cm.",
+     "source": "CTE",
+     "article": "DB SUA 1",
+     "theme": 113
+    },
+    {
+     "q": "Quin diàmetre màxim d'esfera han d'impedir les obertures de les baranes en zones amb infants?",
+     "options": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+     ],
+     "correct": 1,
+     "explain": "El DB SUA 1 exigeix que les barreres de protecció en zones on poden haver-hi infants no tinguin obertures que puguin ser travessades per una esfera de 10 cm de diàmetre i que no siguin escalables.",
+     "source": "CTE",
+     "article": "DB SUA 1",
+     "theme": 113
+    },
+    {
+     "q": "Quina transmitància límit han de complir els murs de façana a la zona climàtica C?",
+     "options": [
+      "0,40 W/m²K",
+      "0,56 W/m²K",
+      "0,49 W/m²K",
+      "0,70 W/m²K"
+     ],
+     "correct": 2,
+     "explain": "La taula 3.1.1.a del DB HE 1 fixa a la zona C una Ulim de 0,49 W/m²K per a murs en contacte amb l'aire exterior, 0,40 per a cobertes i 2,1 per a buits.",
+     "source": "CTE",
+     "article": "DB HE 1",
+     "theme": 132
+    },
+    {
+     "q": "Quin és el límit de consum d'energia primària no renovable per a ús no residencial a la zona C?",
+     "options": [
+      "32 kWh/m²·any fixos",
+      "55 + 8 · CFI kWh/m²·any",
+      "140 + 9 · CFI kWh/m²·any",
+      "35 + 8 · CFI kWh/m²·any"
+     ],
+     "correct": 3,
+     "explain": "La taula 3.1.b del DB HE 0 fixa per a usos diferents del residencial privat a la zona C Cep,nren,lim = 35 + 8 · CFI; el límit de consum total és 140 + 9 · CFI. 32 és el valor per a habitatges nous.",
+     "source": "CTE",
+     "article": "DB HE 0",
+     "theme": 132
+    },
+    {
+     "q": "Ha d'exhibir l'etiqueta d'eficiència energètica l'escola bressol?",
+     "options": [
+      "Sí, perquè és de l'Administració i supera 250 m²",
+      "No, només els edificis que es venen o lloguen",
+      "Només si la qualificació obtinguda és A o B",
+      "No, només els edificis de més de 1.000 m² útils"
+     ],
+     "correct": 0,
+     "explain": "L'art. 16 del RD 390/2021 obliga a exhibir l'etiqueta en lloc destacat i visible als edificis de l'art. 3.1.c (Administració pública amb més de 250 m² útils) i 3.1.e (determinats usos de més de 500 m²).",
+     "source": "RD390_2021",
+     "article": "Arts. 3 i 16",
+     "theme": 134
+    },
+    {
+     "q": "Quina documentació requereix la instal·lació de calefacció de 60 kW segons el RITE?",
+     "options": [
+      "Projecte",
+      "Memòria tècnica",
+      "Cap document",
+      "Projecte i auditoria"
+     ],
+     "correct": 1,
+     "explain": "L'art. 15 del RITE exigeix memòria tècnica per a potències entre 5 i 70 kW i projecte per a més de 70 kW. Amb 60 kW n'hi ha prou amb memòria; el manteniment l'ha de fer una empresa mantenidora segons el manual.",
+     "source": "RITE",
+     "article": "Art. 15",
+     "theme": 140
+    },
+    {
+     "q": "Quina categoria de qualitat de l'aire interior correspon a una llar d'infants?",
+     "options": [
+      "IDA 2",
+      "IDA 3",
+      "IDA 1",
+      "IDA 4"
+     ],
+     "correct": 2,
+     "explain": "La IT 1.1.4.2.1 del RITE inclou les guarderies (llars d'infants) a la categoria IDA 1, aire d'òptima qualitat, amb 20 dm³/s per persona; aules i oficines són IDA 2.",
+     "source": "RITE",
+     "article": "IT 1.1.4.2.1",
+     "theme": 141
+    },
+    {
+     "q": "L'edifici té 1.100 m² d'ús docent. Està obligat a la inspecció decennal per OC de les instal·lacions de PCI?",
+     "options": [
+      "Sí, tots els edificis públics hi estan obligats",
+      "Sí, perquè hi ha infants de menys de 3 anys",
+      "No, perquè les inspeccions les fan els Bombers",
+      "No, l'ús docent de menys de 2.000 m² n'està exempt"
+     ],
+     "correct": 3,
+     "explain": "L'art. 22.2 del RIPCI exceptua de la inspecció periòdica cada 10 anys per organisme de control, entre d'altres, l'ús administratiu i l'ús docent amb superfície construïda inferior a 2.000 m². El manteniment de l'annex II és obligatori igualment.",
+     "source": "RD513_2017",
+     "article": "Art. 22",
+     "theme": 117
+    },
+    {
+     "q": "Amb quina periodicitat s'ha d'inspeccionar l'ascensor d'un edifici de pública concurrència?",
+     "options": [
+      "Cada 2 anys",
+      "Cada 4 anys",
+      "Cada 6 anys",
+      "Cada any"
+     ],
+     "correct": 0,
+     "explain": "La ITC AEM 1 (RD 355/2024) fixa inspeccions cada 2 anys en edificis industrials i de pública concurrència, cada 4 anys en edificis de més de 20 habitatges o més de 4 plantes, i cada 6 anys en la resta.",
+     "source": "RD355_2024",
+     "article": "Art. 11 ITC AEM 1",
+     "theme": 115
+    },
+    {
+     "q": "La cuina de 25 kW de l'escola bressol, com es classifica segons el DB SI?",
+     "options": [
+      "Local de risc especial mitjà",
+      "Local de risc especial baix",
+      "Local de risc especial alt",
+      "No és local de risc especial"
+     ],
+     "correct": 1,
+     "explain": "La taula 2.1 del DB SI 1 classifica les cuines segons la potència instal·lada: 20-30 kW risc baix, 30-50 kW risc mitjà i més de 50 kW risc alt. Amb 25 kW és de risc especial baix.",
+     "source": "CTE",
+     "article": "DB SI 1, taula 2.1",
+     "theme": 116
+    },
+    {
+     "q": "La instal·lació fotovoltaica de 30 kW de la coberta, quina documentació requereix segons el REBT?",
+     "options": [
+      "Memòria, perquè no arriba a 50 kW",
+      "Cap, perquè és d'autoconsum sense excedents",
+      "Projecte, perquè és un generador de més de 10 kW",
+      "Projecte, només si aboca excedents a la xarxa"
+     ],
+     "correct": 2,
+     "explain": "La ITC-BT-04 (grup c) exigeix projecte per als generadors i convertidors de més de 10 kW; la instal·lació s'ha de tramitar com a autoconsum segons el RD 244/2019.",
+     "source": "REBT",
+     "article": "ITC-BT-04 grup c",
+     "theme": 136
+    }
+   ]
+  },
+  {
+   "id": "CT08",
+   "title": "Inspecció i restabliment de la legalitat d'una indústria",
+   "themes": [
+    153,
+    151,
+    152,
+    157,
+    163,
+    164,
+    16
+   ],
+   "minutes": 60,
+   "context": [
+    "En aplicació del pla anual d'inspecció, els tècnics municipals visiten una indústria de tractament de superfícies metàl·liques de Cornellà que té llicència ambiental de l'annex II des de fa 7 anys. Comproven que no ha fet cap control periòdic, que ha ampliat la nau 600 m² sense títol urbanístic i que emmagatzema residus perillosos a l'exterior des de fa més de 8 mesos.",
+    "També constaten que el titular de l'activitat ha canviat fa un any sense comunicar-ho i que hi ha taques d'hidrocarburs al terra d'una zona sense impermeabilitzar. El nou titular vol vendre l'empresa.",
+    "Has de redactar l'informe d'inspecció i proposar les actuacions."
+   ],
+   "questions": [
+    {
+     "q": "Amb quina periodicitat s'han de fer els controls periòdics d'una activitat de l'annex II?",
+     "options": [
+      "Cada sis anys",
+      "Cada quatre anys",
+      "Cada vuit anys",
+      "Cada dos anys"
+     ],
+     "correct": 0,
+     "explain": "L'art. 71 de la Llei 20/2009 fixa els controls periòdics de les activitats de l'annex II cada sis anys i de l'annex I.2 cada quatre anys, si l'autorització o la llicència no fixen un termini més curt. Als 7 anys, el control està vençut.",
+     "source": "L20_2009",
+     "article": "Art. 71",
+     "theme": 151
+    },
+    {
+     "q": "Com es qualifica no comunicar el canvi de titularitat segons la Llei 18/2020?",
+     "options": [
+      "Infracció greu",
+      "Infracció lleu",
+      "Infracció molt greu",
+      "No és infracció"
+     ],
+     "correct": 1,
+     "explain": "L'art. 47.1.c de la Llei 18/2020 qualifica d'infracció LLEU l'incompliment de l'obligació de comunicar a l'Administració els canvis de titularitat de les activitats (multa de 150 a 3.000 €).",
+     "source": "L18_2020",
+     "article": "Art. 47.1.c",
+     "theme": 153
+    },
+    {
+     "q": "Quin és l'import de les sancions per infraccions greus de la Llei 18/2020?",
+     "options": [
+      "De 150 a 3.000 euros",
+      "De 6.001 a 20.000 euros",
+      "De 3.001 a 6.000 euros",
+      "De 10.001 a 100.000 euros"
+     ],
+     "correct": 2,
+     "explain": "L'art. 48 de la Llei 18/2020 sanciona les infraccions lleus amb multa de 150 a 3.000 €, les greus de 3.001 a 6.000 € i les molt greus de 6.001 a 20.000 €.",
+     "source": "L18_2020",
+     "article": "Art. 48",
+     "theme": 153
+    },
+    {
+     "q": "Què ha de fer l'Ajuntament amb l'ampliació de 600 m² feta sense títol urbanístic?",
+     "options": [
+      "Ordenar l'enderroc immediat sense audiència",
+      "Arxivar-ho perquè han passat més de sis mesos",
+      "Esperar el proper control ambiental periòdic",
+      "Requerir la legalització en dos mesos"
+     ],
+     "correct": 3,
+     "explain": "L'art. 205 del TRLUC obliga a incoar el procediment de protecció de la legalitat urbanística; si les obres ja s'han executat, cal requerir l'interessat perquè en dos mesos sol·liciti el títol habilitant. Si no és legalitzable, s'ordena la restauració (art. 206).",
+     "source": "TRLUC",
+     "article": "Arts. 205-206",
+     "theme": 157
+    },
+    {
+     "q": "En quin termini prescriu l'acció de restauració de la legalitat urbanística en sòl urbà?",
+     "options": [
+      "Sis anys",
+      "Quatre anys",
+      "Dos anys",
+      "Mai no prescriu"
+     ],
+     "correct": 0,
+     "explain": "L'art. 207 del TRLUC fixa la prescripció de l'acció de restauració en sis anys des de la vulneració o el cessament de les actuacions il·lícites; no prescriu mai en espais lliures, sistema viari o sòl no urbanitzable protegit.",
+     "source": "TRLUC",
+     "article": "Art. 207",
+     "theme": 157
+    },
+    {
+     "q": "Quina irregularitat hi ha en l'emmagatzematge dels residus perillosos?",
+     "options": [
+      "Cap, si els residus són al recinte de l'empresa",
+      "Supera el màxim de sis mesos i no està protegit",
+      "Només la falta de cartells de prohibit fumar",
+      "Supera el màxim de dos anys per a perillosos"
+     ],
+     "correct": 1,
+     "explain": "L'art. 21 de la Llei 7/2022 limita a sis mesos l'emmagatzematge de residus perillosos pel productor i exigeix zones protegides de la intempèrie, impermeabilitzades i amb control de vessaments.",
+     "source": "L7_2022",
+     "article": "Art. 21",
+     "theme": 164
+    },
+    {
+     "q": "Per què és rellevant la naturalesa de l'activitat (tractament de superfícies) pel que fa al sòl?",
+     "options": [
+      "Perquè està exempta de tota normativa de sòls",
+      "Perquè només afecta la qualitat de l'aire",
+      "És una activitat potencialment contaminant del sòl",
+      "Perquè els metalls no contaminen el terreny"
+     ],
+     "correct": 2,
+     "explain": "El tractament de superfícies metàl·liques és a l'annex I del RD 9/2005: el titular ha de presentar informe preliminar de situació i informes periòdics, i en el cessament o el canvi d'ús, informe de situació (art. 98 Llei 7/2022).",
+     "source": "RD9_2005",
+     "article": "Annex I RD 9/2005",
+     "theme": 163
+    },
+    {
+     "q": "Si es demostra contaminació del sòl amb risc inacceptable, qui en fa la declaració?",
+     "options": [
+      "L'Ajuntament, en el procediment sancionador",
+      "El Ministeri per a la Transició Ecològica",
+      "El jutjat contenciós administratiu",
+      "La comunitat autònoma (a Catalunya, l'ARC)"
+     ],
+     "correct": 3,
+     "explain": "L'art. 99 de la Llei 7/2022 atribueix a la comunitat autònoma la declaració de sòl contaminat; a Catalunya l'exerceix l'Agència de Residus de Catalunya, que en determina les actuacions de descontaminació.",
+     "source": "L7_2022",
+     "article": "Art. 99",
+     "theme": 163
+    },
+    {
+     "q": "Quina durada màxima té el procediment de comprovació de requisits materials de la Llei 18/2020?",
+     "options": [
+      "Sis mesos",
+      "Tres mesos",
+      "Un any",
+      "Un mes"
+     ],
+     "correct": 0,
+     "explain": "L'art. 43.1 de la Llei 18/2020 estableix que el procediment d'esmena per incompliment de requisits materials té una durada màxima de sis mesos; l'interessat té un mes, ampliable a tres, per esmenar.",
+     "source": "L18_2020",
+     "article": "Art. 43",
+     "theme": 152
+    },
+    {
+     "q": "Quin termini té el titular per esmenar els defectes materials detectats?",
+     "options": [
+      "Quinze dies, improrrogables",
+      "Un mes, ampliable fins a tres",
+      "Sis mesos, en tots els casos",
+      "Deu dies hàbils, improrrogables"
+     ],
+     "correct": 1,
+     "explain": "L'art. 43.3 de la Llei 18/2020 dona a l'interessat un mes per esmenar, ampliable fins a tres mesos si es justifica per la complexitat de les actuacions.",
+     "source": "L18_2020",
+     "article": "Art. 43.3",
+     "theme": 152
+    },
+    {
+     "q": "El procediment d'esmena i el sancionador, com es relacionen?",
+     "options": [
+      "L'esmena exclou la sanció",
+      "La sanció s'imposa abans de l'esmena",
+      "Són independents i compatibles",
+      "Només es pot tramitar l'un o l'altre"
+     ],
+     "correct": 2,
+     "explain": "L'art. 43.7 de la Llei 18/2020 estableix que el procediment de subsanació de defectes és independent i compatible amb el procediment sancionador que pugui derivar de l'incompliment.",
+     "source": "L18_2020",
+     "article": "Art. 43.7",
+     "theme": 153
+    },
+    {
+     "q": "Pot el titular transmetre la llicència mentre hi ha un expedient sancionador obert?",
+     "options": [
+      "Sí, perquè la llicència és del local",
+      "Sí, si el comprador assumeix l'expedient",
+      "Només amb l'autorització de la Generalitat",
+      "No, fins que hi hagi resolució ferma"
+     ],
+     "correct": 3,
+     "explain": "L'Ordenança d'activitats de Cornellà impedeix transmetre comunicacions, llicències o autoritzacions quan el titular és objecte d'un expedient sancionador o de restabliment, fins que hi hagi resolució ferma.",
+     "source": "ORDACTCORN",
+     "article": "Ordenança d'activitats",
+     "theme": 171
+    },
+    {
+     "q": "Quin principi impedeix sancionar dues vegades els mateixos fets amb el mateix fonament?",
+     "options": [
+      "Non bis in idem",
+      "Tipicitat",
+      "Irretroactivitat",
+      "Proporcionalitat"
+     ],
+     "correct": 0,
+     "explain": "L'art. 31 de la Llei 40/2015 prohibeix sancionar els fets que ja han estat sancionats penalment o administrativament quan hi ha identitat de subjecte, fet i fonament (non bis in idem).",
+     "source": "L40_2015",
+     "article": "Art. 31",
+     "theme": 16
+    },
+    {
+     "q": "En quin termini prescriuen les infraccions greus si la llei sectorial no en fixa un altre?",
+     "options": [
+      "Sis mesos",
+      "Dos anys",
+      "Un any",
+      "Tres anys"
+     ],
+     "correct": 1,
+     "explain": "L'art. 30 de la Llei 40/2015 fixa, si la llei no disposa una altra cosa, la prescripció de les infraccions molt greus als tres anys, les greus als dos anys i les lleus als sis mesos.",
+     "source": "L40_2015",
+     "article": "Art. 30",
+     "theme": 16
+    },
+    {
+     "q": "Quina mesura pot adoptar l'Ajuntament si l'emmagatzematge exterior suposa un risc immediat de vessament?",
+     "options": [
+      "Cap, fins que finalitzi el procediment sancionador",
+      "La revocació automàtica de la llicència ambiental",
+      "Una mesura provisional motivada, com la suspensió parcial",
+      "Només una recomanació escrita al titular"
+     ],
+     "correct": 2,
+     "explain": "L'art. 56 de la Llei 39/2015 i la normativa d'activitats permeten adoptar mesures provisionals motivades i proporcionades (suspensió parcial, retirada, precinte) per evitar riscos, que s'han de confirmar en l'acord d'iniciació si s'han adoptat abans.",
+     "source": "L39_2015",
+     "article": "Art. 56",
+     "theme": 153
+    }
+   ]
+  }
+ ]
+}

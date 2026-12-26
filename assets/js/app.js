@@ -28,7 +28,7 @@ const MUNIS = {
     footnote:'Convocatòria BOPB 18-3-2026, CVE 202610051525.',
   },
   cornella: {
-    id:'cornella', dir:'cornella',
+    id:'cornella', dir:'cornella', hasCT:true,
     name:'Cornellà de Llobregat · Activitats', short:'Cornellà · Activitats',
     role:'Enginyer/a industrial (activitats i manteniment) · general (1-18) i específic (101-172)',
     crest:'C', color:'#a61a2f', shield:'assets/icons/cornella-escut.png',
@@ -485,7 +485,7 @@ const routes = {
   'historial': historial, 'fonts': fonts,
   'quiz': quizRoute, 'errades': erradesRoute,
   'casquiz': casquizRoute, 'temahist': temahistView,
-  'sim': simRoute, 'norma': normaView,
+  'sim': simRoute, 'norma': normaView, 'ctancat': ctancatRoute,
 };
 let examState = null;
 
@@ -533,7 +533,7 @@ async function render(){
   const fn = routes[route] || estudi;
   view.innerHTML = '';
   // Municipi sense temari carregat encara: les vistes de contingut mostren "en preparació".
-  const needsContent = ['','estudi','tema','examen','fonts','quiz','errades','casquiz','temahist','sim','norma'].includes(route);
+  const needsContent = ['','estudi','tema','examen','fonts','quiz','errades','casquiz','temahist','sim','norma','ctancat'].includes(route);
   if (needsContent && !contentReady()) prepView();
   else fn(param);
   // navegació: prefixa l'oposició als enllaços i marca l'actiu
@@ -542,7 +542,7 @@ async function render(){
     a.href = '#/' + muniSeg + '/' + a.dataset.route;
     a.classList.toggle('active', a.dataset.route === active ||
       (['tema','quiz','casquiz','temahist','sim'].includes(active) && a.dataset.route==='estudi') ||
-      (active==='errades' && a.dataset.route==='examen'));
+      (['errades','ctancat'].includes(active) && a.dataset.route==='examen'));
   });
   scrollTop();
 }
@@ -930,7 +930,7 @@ function estudi(){
       <span class="munilabel">${esc(lb.kind)}: <b>${esc(m.name)}</b>${copyNote?' '+copyNote:''}</span>
       <a class="btn ghost sm" href="#/" title="Tria una altra oposició o curs">Canvia</a>
     </div>
-    ${dueCard}${mistCard}
+    ${dueCard}${ctLinkCard()}${mistCard}
     <h1>Estudi del temari</h1>
     <p class="lead">Els ${temari.length} ${esc(lb.themes)}, agrupats en ${esc(lb.blocks)}. Toca ${esc(lb.aTheme)} per estudiar-ne el resum, o
     practica'l directament amb el quiz (test)${cases?' i el cas pràctic':''}. Toca els percentatges per veure en què falles.</p>
@@ -1225,6 +1225,7 @@ function examenConfig(){
     <h1>Configura l'examen</h1>
     <p class="lead">Tria com vols practicar. La puntuació segueix ${esc(generalFormat().label)}.</p>
     ${pendingBanner}
+    ${ctLinkCard()}
     ${mistCard}
     ${themeSimCards}
     ${simCard}
@@ -1480,6 +1481,124 @@ function casquizRoute(num){
   }
   store.clearPendingExam();
   startExam({ themes:[num], n:0, cases:1, timer:minutesPerCase(formatFor([num])), quick:true });
+}
+
+/* ===========================================================================
+   CASOS PRÀCTICS TANCATS (Prova 2 amb preguntes tancades)
+   Fitxer opcional data/<muni>/casostancats.json:
+   { cases:[{ id, title, themes:[..], minutes, context:[paràgrafs],
+              questions:[{q,options,correct,explain,source,article,theme}] }] }
+   =========================================================================== */
+const _ctCache = {};
+async function loadCT(){
+  const muni = muniConf();
+  if (muni.private) return [];
+  if (_ctCache[muni.id]) return _ctCache[muni.id];
+  const base = location.pathname.replace(/index\.html$/,'');
+  try {
+    const r = await fetch(base + 'data/' + muni.dir + '/casostancats.json', {cache:'no-cache'});
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    return (_ctCache[muni.id] = (j.cases || j || []));
+  } catch(e){ return (_ctCache[muni.id] = []); }
+}
+function ctLinkCard(){
+  const m = muniConf();
+  if (!m || !m.hasCT) return '';
+  return `<div class="card">
+    <b>🧩 Casos pràctics tancats (Prova 2)</b>
+    <p class="muted" style="margin:.3em 0 .7em">Un cas pràctic amb preguntes tancades, com a l'exercici 2 de les bases: un supòsit amb dades i preguntes tipus test sobre el mateix cas.</p>
+    <a class="btn primary" href="#/${esc(store.muni())}/ctancat">Obre els casos tancats →</a>
+  </div>`;
+}
+function ctBest(){ return store.get('ctBest', {}); }
+function ctCtx(c){ return (Array.isArray(c.context)?c.context:[c.context]).map(p=>`<p>${esc(p)}</p>`).join(''); }
+async function ctancatRoute(id){
+  const list = await loadCT();
+  const back = `<a class="backlink" href="#/${store.muni()}/examen">← Examen</a>`;
+  const f = generalFormat();
+  const maxP = casesMax(f), minP = casesMin(f), pen = f.penalty ?? 0;
+  if (!id){
+    const best = ctBest();
+    view.innerHTML = back + `<h1>Casos pràctics tancats</h1>
+      <p class="lead">Format de la Prova 2: un cas pràctic amb preguntes tancades (${fmt(maxP)} punts, mínim ${fmt(minP)}, ${fmtMin(minutesPerCase(f))}).
+      Cada error resta el ${fmt(pen*100)} % del valor d'una pregunta: és una hipòtesi de pràctica, perquè les bases no ho concreten.</p>
+      ${list.length ? list.map(c=>{
+        const b = best[c.id];
+        return `<div class="card">
+          <div class="qmeta"><span class="qnum">${esc(c.id)}</span>
+            <span class="pill">${c.questions.length} preguntes</span>
+            <span class="pill">Temes ${esc(c.themes.join(', '))}</span>
+            ${b?`<span class="pill ${b.pts>=minP?'green':'amber'}">Millor: ${fmt(b.pts)} / ${fmt(maxP)}</span>`:''}</div>
+          <h3 style="margin:.3em 0">${esc(c.title)}</h3>
+          <a class="btn primary" href="#/${store.muni()}/ctancat/${encodeURIComponent(c.id)}">Comença →</a>
+        </div>`;}).join('') : '<p class="muted">Encara no hi ha casos tancats.</p>'}`;
+    return;
+  }
+  const c = list.find(x=>x.id===decodeURIComponent(id));
+  if (!c){ view.innerHTML = back + '<p>No s\'ha trobat el cas.</p>'; return; }
+  const ans = new Array(c.questions.length).fill(null);
+  const minutes = c.minutes || minutesPerCase(f);
+  const deadline = Date.now() + minutes*60000;
+  const per = maxP / c.questions.length;
+  view.innerHTML = back + `<h1>${esc(c.title)}</h1>
+    <div class="exambar"><div class="exambar-row">
+      <div class="progress" style="flex:1;margin:0"><i id="ctprog" style="width:0%"></i></div>
+      <span class="timer" id="cttimer">--:--</span></div>
+      <p class="muted" style="font-size:.8rem;margin:6px 0 0">${c.questions.length} preguntes · ${fmt(maxP)} punts · ${fmtMin(minutes)}</p></div>
+    <div class="card ctctx"><h3 style="margin-top:0">Supòsit</h3>${ctCtx(c)}</div>
+    ${c.questions.map((q,i)=>`<div class="card" data-q="${i}">
+      <div class="qmeta"><span class="qnum">Pregunta ${i+1}</span></div>
+      <p style="font-weight:500;font-size:1.05rem">${esc(q.q)}</p>
+      <div class="opts">${q.options.map((o,oi)=>`<button class="opt" data-q="${i}" data-o="${oi}">
+        <span class="mk">${'ABCD'[oi]}</span><span>${esc(o)}</span></button>`).join('')}</div></div>`).join('')}
+    <div class="sticky-bar"><button class="btn primary block lg" id="ctSubmit">Corregir el cas</button></div>`;
+  const prog = ()=>{ const n = ans.filter(a=>a!==null).length; const el = byId('ctprog'); if (el) el.style.width = (100*n/ans.length)+'%'; };
+  $$('.opt').forEach(b=>b.addEventListener('click',()=>{
+    const qi=+b.dataset.q, oi=+b.dataset.o;
+    ans[qi] = ans[qi]===oi ? null : oi;
+    view.querySelectorAll(`.opt[data-q="${qi}"]`).forEach(x=>x.classList.toggle('sel', +x.dataset.o===ans[qi]));
+    prog();
+  }));
+  let done = false;
+  const tick = ()=>{
+    const el = byId('cttimer'); if (!el || done){ clearInterval(timer); return; }
+    const r = Math.max(0, deadline-Date.now()); const m = Math.floor(r/60000), sec = Math.floor(r%60000/1000);
+    el.textContent = `${String(m).padStart(2,'0')}:${String(sec).padStart(2,'0')}`;
+    if (r<=0) finish();
+  };
+  const timer = setInterval(tick, 1000); tick();
+  function finish(){
+    if (done) return; done = true; clearInterval(timer);
+    let ok=0, ko=0;
+    c.questions.forEach((q,i)=>{ if (ans[i]===null) return; if (ans[i]===q.correct) ok++; else ko++; });
+    const pts = Math.max(0, ok*per - ko*per*pen);
+    const best = ctBest();
+    if (!best[c.id] || pts > best[c.id].pts){ best[c.id] = { pts, date: Date.now() }; store.set('ctBest', best); }
+    const pass = pts >= minP;
+    view.innerHTML = back + `<h1>${esc(c.title)}</h1>
+      <div class="card"><h2 style="margin:0">${fmt(pts)} / ${fmt(maxP)} punts ${pass?'<span class="pill green">Superat</span>':'<span class="pill amber">No superat</span>'}</h2>
+      <p class="muted">${ok} correctes · ${ko} incorrectes · ${ans.filter(a=>a===null).length} en blanc · mínim ${fmt(minP)}</p>
+      <a class="btn" href="#/${store.muni()}/ctancat/${encodeURIComponent(c.id)}">Torna-hi</a>
+      <a class="btn ghost" href="#/${store.muni()}/ctancat">Altres casos</a></div>
+      <details class="card"><summary><b>Supòsit</b></summary>${ctCtx(c)}</details>
+      ${c.questions.map((q,i)=>{
+        const a = ans[i];
+        const opts = q.options.map((o,oi)=>`<div class="opt${oi===q.correct?' correct':(oi===a?' wrong':'')}"><span class="mk">${'ABCD'[oi]}</span><span>${esc(o)}</span></div>`).join('');
+        const st = a===null?'<span class="pill">En blanc</span>':a===q.correct?'<span class="pill green">Correcta</span>':'<span class="pill" style="background:var(--red-bg);color:var(--red)">Incorrecta</span>';
+        const src = q.source ? normRef(q.source) : null;
+        return `<div class="card"><div class="qmeta"><span class="qnum">Pregunta ${i+1}</span> ${st} ${q.theme?themeLabel(q.theme):''}</div>
+          <p style="font-weight:500">${esc(q.q)}</p>${opts}
+          ${q.explain?`<div class="explain">${linkifyLaw(esc(q.explain), q.source||null)}
+          ${src?`<br><a class="src" href="${esc(src.url)}" target="_blank" rel="noopener noreferrer">${esc(src.name)}${q.article?', '+esc(q.article):''} ↗</a>`:''}</div>`:''}</div>`;
+      }).join('')}`;
+    scrollTop();
+  }
+  byId('ctSubmit').addEventListener('click', ()=>{
+    const blank = ans.filter(a=>a===null).length;
+    if (blank && !confirm(`Tens ${blank} pregunta(es) en blanc. Vols corregir igualment?`)) return;
+    finish();
+  });
 }
 
 /* Ruta #/errades: examen només amb les preguntes del banc d'errades. */
