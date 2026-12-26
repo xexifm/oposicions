@@ -8,6 +8,8 @@ qualitat de la [guia de contingut](../GUIA-CONTINGUT.md) (seccions 3 i 4).
   equilibrades (<12% de diferència correcta vs distractors).
 - **`fetch_norma.py`** — baixa el text oficial d'una norma (BOE, Portal Jurídic o BOPB) a
   `data/normativa/<CLAU>.txt` i l'enllaça a `norms` de totes les oposicions (vegeu la GUIA, secció 5 bis).
+- **`anki_export.py`** — genera `anki/<muni>.apkg` (un subdeck per tema, etiquetes
+  `tema::`, `bloc::`, `norma::`) a partir de `questions.json`. Cal `pip install genanki`.
 - **`cadd.py`** — afegeix casos pràctics a `data/<muni>/cases.json`. Valida
   pesos dels criteris (40-50), keywords i camps obligatoris.
 
